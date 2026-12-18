@@ -17,3 +17,7 @@ Before student inference, add a second full-table condition. Show exactly the sa
 ## Exploratory route notation
 
 After observing the primary and labeled-state scores, test one further way of requesting the same states. Keep all supplied rows visible. Prime the output with the starting symbol and an arrow. Between predicted symbols append only an arrow separator. No lookup, corrected state, route example, or stage-specific question. Use the same blocked panel and valid alphabets. This is an exploratory format comparison on existing cases.
+
+## Holdout after the arrow result
+
+Keep the arrow format and alphabets fixed. Recombine full tables from three different blocks of the frozen library, using (b, b+5, b+10 modulo 16) for b = 0 through 7. All 27 variants and three starts give 648 three-step cases. Draw a new row order triple for each block from unused triples, ensuring no complete prompt repeats. Do not use targets to select cases. Verify no full question overlap, then reload the student. Score final state and entire trace. This tests new table combinations in the same symbolic domain. It reuses atomic memories.
