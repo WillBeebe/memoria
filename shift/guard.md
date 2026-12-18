@@ -1,0 +1,3 @@
+# Supplemental rule fixed before scoring
+
+Alongside the [original plan](protocol.md), test one extra routing rule to reduce needless changes. Start from the lifetime winner in the initial 64 observations for each topic. Track one incumbent per topic. A challenger must lead it by at least two hits among the last eight outcomes to displace it. Update once per topic after the entire round has resolved. The reader still uses Qwen's inferred topic. Carry incumbents across forks and through restoration of reliability. Compare with plain eight-event and sixteen-event lookups on exactly the same events. This is a supplemental engineering comparison, with no threshold search.
