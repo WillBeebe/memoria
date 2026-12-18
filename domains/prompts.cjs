@@ -4,9 +4,10 @@ const fs=require('node:fs')
 const assert=require('node:assert/strict')
 const {restore}=require('../trust/bank.cjs')
 const {sha,chat}=require('../retrieve/infer.cjs')
-const requests=require('../build/domains/requests.json')
-const topics=Object.keys(require('./questions.json'))
-const banks=Object.fromEntries([4,16,64].map(n=>[n,require('../build/domains/banks'+n+'.json').map(s=>restore(s))]))
+const {load,forms,root}=require('./config.cjs')
+const requests=load('requests')
+const topics=Object.keys(forms)
+const banks=Object.fromEntries([4,16,64].map(n=>[n,load('banks'+n).map(s=>restore(s))]))
 const jobs=new Map()
 const keys=requests.map(({world,question,label,rows,offset})=>{
   const record={}
@@ -35,6 +36,6 @@ const keys=requests.map(({world,question,label,rows,offset})=>{
   return record
 })
 const lines=[...jobs].sort(([a],[b])=>a<b?-1:1).map(row=>JSON.stringify(row)+'\n').join('')
-fs.writeFileSync('build/domains/local.in',lines)
-fs.writeFileSync('build/domains/keys.json',JSON.stringify(keys)+'\n')
+fs.writeFileSync(root+'local.in',lines)
+fs.writeFileSync(root+'keys.json',JSON.stringify(keys)+'\n')
 console.log(jobs.size,'isolated prompts',sha(lines))

@@ -4,10 +4,10 @@ const fs=require('node:fs')
 const assert=require('node:assert/strict')
 const {restore}=require('../trust/bank.cjs')
 const {sha}=require('../retrieve/infer.cjs')
-const root='build/domains/'
+const {load,root,logs}=require('./config.cjs')
 const lines=file=>fs.readFileSync(file,'utf8').trimEnd().split('\n').map(JSON.parse)
 const jobs=lines(root+'local.in')
-const replies=lines('domains/results/qwen.jsonl')
+const replies=lines(logs+'qwen.jsonl')
 assert.equal(jobs.length,replies.length)
 const answers=new Map()
 for(const [i,[key,text]] of jobs.entries()){
@@ -18,9 +18,9 @@ for(const [i,[key,text]] of jobs.entries()){
   answers.set(key,raw.trim())
 }
 assert.equal(answers.size,jobs.length)
-const banks=require('../build/domains/banks64.json').map(s=>restore(s))
-const requests=require('../build/domains/requests.json')
-const keys=require('../build/domains/keys.json')
+const banks=load('banks64').map(s=>restore(s))
+const requests=load('requests')
+const keys=load('keys')
 const decisions=requests.map(({world,label,rows},i)=>{
   const bank=banks[world]
   const choices={}

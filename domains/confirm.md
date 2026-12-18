@@ -1,0 +1,5 @@
+# Confirmation plan
+
+Freeze before inference. Repeat the design with three entirely new topic names and 24 new question forms, 12 new network histories, cases and presentation orders. Seeds for history, events and layout are 901753, 370453, 211793. Keep the original simulation rates, anonymous IDs, allocations, model, decoder, wording around the table, normalizations and all seven first-stage prompts unchanged. Start a second fresh process for the two single-row prompts based solely on Qwen’s topic replies.
+
+Primary confirmation is the change in true specialist selections between the two-call single-row approach and one-call whole-table Qwen across all 288 cases. Also compare forecasts and source consistency under the same letter rotation. Report Qwen topic plus Fari at each evidence depth, whole-table and pooled Qwen, voting and supplied-topic controls. Count any unparseable topic as a failed two-call choice. Report network-level paired bootstrap intervals. The single-row approach has an additional model call. These new domains test routing on different terms under the same designed expertise, with separate calibration for each.

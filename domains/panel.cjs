@@ -2,9 +2,9 @@
 // Roles, current forecasts and outcomes stay with the scorer.
 'use strict'
 const fs=require('node:fs')
-const forms=require('./questions.json')
+const {root,forms,confirm}=require('./config.cjs')
 const topics=Object.keys(forms)
-const sites='Ash Bay Birch Cove Elm Fern Glen Hill Isle Lake Moss Oak'.split(' ')
+const sites=(confirm?'Alder Brook Clark Drift Flint Green Hope Knoll Moon Ridge Spring Vale':'Ash Bay Birch Cove Elm Fern Glen Hill Isle Lake Moss Oak').split(' ')
 const ids=['s0','s1','s2','s3']
 function rng(seed){
   return n=>{
@@ -20,7 +20,7 @@ function shuffle(list,r){
   }
   return a
 }
-const past=rng(620481),future=rng(807293),layout=rng(91547)
+const past=rng(confirm?901753:620481),future=rng(confirm?370453:807293),layout=rng(confirm?211793:91547)
 const history=[],requests=[],held=[]
 for(const [world,site] of sites.entries()){
   // Rotate a fresh random assignment in blocks of four balanced networks.
@@ -47,6 +47,6 @@ for(const [world,site] of sites.entries()){
     }
   }
 }
-fs.mkdirSync('build/domains',{recursive:true})
+fs.mkdirSync(root,{recursive:true})
 for(const [k,v] of Object.entries({history,requests,held}))
-  fs.writeFileSync('build/domains/'+k+'.json',JSON.stringify(v)+'\n')
+  fs.writeFileSync(root+k+'.json',JSON.stringify(v)+'\n')

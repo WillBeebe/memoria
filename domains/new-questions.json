@@ -1,0 +1,32 @@
+{
+  "Agriculture": [
+    "Will the wheat at {site} be ready to harvest next week?",
+    "Will the orchard at {site} produce more apples than last year?",
+    "Will the seedlings at {site} survive the transplant?",
+    "Will the vineyard near the {site} power station develop mildew?",
+    "Will the {site} corn crop yield more than five tons per acre?",
+    "Will the market garden at {site} have ripe melons by June?",
+    "Will the barley at {site} germinate on schedule?",
+    "Will the solar greenhouse at {site} produce a second crop?"
+  ],
+  "Electricity": [
+    "Will demand on the {site} grid peak after sunset?",
+    "Will the solar panels at {site} produce enough power today?",
+    "Will the stores in {site} consume more kilowatt hours tomorrow?",
+    "Will the wind farm near {site} exceed its generation target?",
+    "Will the voltage at {site} dip below the limit this evening?",
+    "Will the {site} hydro plant deliver a megawatt by noon?",
+    "Will the irrigation pumps at {site} overload the circuit?",
+    "Will battery storage meet overnight power demand in {site}?"
+  ],
+  "Retail": [
+    "Will the shop in {site} sell out of bread this morning?",
+    "Will checkout traffic in {site} exceed last Saturday?",
+    "Will the {site} market sell more seeds after the sale starts?",
+    "Will customers in {site} return more items in December?",
+    "Will the {site} appliance store hit its sales target?",
+    "Will the discount on bulbs increase purchases in {site}?",
+    "Will customer spending at the {site} farm stand rise tomorrow?",
+    "Will shoppers in {site} buy more batteries this weekend?"
+  ]
+}

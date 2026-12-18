@@ -1,6 +1,7 @@
 'use strict'
 const {ledger}=require('../trust/bank.cjs')
-const history=require('../build/domains/history.json')
+const {load,root}=require('./config.cjs')
+const history=load('history')
 const fs=require('node:fs')
 for(const n of [4,16,64]){
   const banks=history.map(network=>{
@@ -15,5 +16,5 @@ for(const n of [4,16,64]){
     }
     return bank.freeze()
   })
-  fs.writeFileSync('build/domains/banks'+n+'.json',JSON.stringify(banks)+'\n')
+  fs.writeFileSync(root+'banks'+n+'.json',JSON.stringify(banks)+'\n')
 }

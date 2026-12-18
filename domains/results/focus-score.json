@@ -1,0 +1,30 @@
+{
+  "four": {
+    "correct": 234,
+    "invalid": 0,
+    "specialist": 190
+  },
+  "full": {
+    "correct": 255,
+    "invalid": 0,
+    "specialist": 263
+  },
+  "letters": {
+    "A": 74,
+    "B": 76,
+    "C": 67,
+    "D": 71
+  },
+  "renamed": {
+    "correct": 252,
+    "invalid": 0,
+    "specialist": 256
+  },
+  "responses": "7bce255b74f4de00a86fa99c89e40b9eddb2dbf7dc9e4f0673ef92f3abf78c80",
+  "sameSource": 265,
+  "sixteen": {
+    "correct": 251,
+    "invalid": 0,
+    "specialist": 248
+  }
+}
