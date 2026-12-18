@@ -1,0 +1,30 @@
+fari 4
+export game precision
+# The bank has at most 1,000,000 contributors with 12 events each.
+# Numerator stays below 2^48 at five places. Round half up.
+fn rate(count, total, digits)
+    var scale = 1
+    repeat i 5
+        when i < digits
+            set scale = scale * 10
+        end
+    end
+    return floor((200 * count * scale + total) / (2 * total))
+end
+# The first precision that preserves a unique leader. -1 means abstain.
+fn places(a, b, c)
+    let n = a + b + c
+    when n <= 0 || n > 12000000 || a < 0 || b < 0 || c < 0
+        return -1
+    end
+    repeat d 6
+        let x = rate(a, n, d)
+        let y = rate(b, n, d)
+        let z = rate(c, n, d)
+        when (x > y && x > z) || (y > x && y > z) || (z > x && z > y)
+            return d
+        end
+    end
+    return -1
+end
+end

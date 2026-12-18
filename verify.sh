@@ -1,0 +1,34 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+mkdir -p build
+if [[ ${1:-} != --replay ]]; then
+    bash build.sh
+fi
+"${NODE:-node}" test.cjs
+for phase in pilot confirm; do
+    "${NODE:-node}" make-data.cjs "$phase"
+    "${NODE:-node}" prompts.cjs
+    cmp "results/$phase/manifest.json" build/manifest.json
+    cp "results/$phase/logits.jsonl" build/logits.jsonl
+    "${NODE:-node}" score.cjs
+    python3 check.py
+    for f in score.json checks.json; do
+        cmp "results/$phase/$f" "build/$f"
+    done
+done
+"${NODE:-node}" scale.cjs
+cmp build/scale/build/tree.json results/scale/tree.json
+cp results/scale/logits.jsonl build/scale/build/logits.jsonl
+"${NODE:-node}" scale-score.cjs
+cmp build/scale/build/score.json results/scale/score.json
+python3 scale-check.py
+"${NODE:-node}" precision/panel.cjs
+python3 precision/zeros.py build/precision/jobs.json
+"${NODE:-node}" precision/transfer.cjs
+python3 precision/summarize.py
+cmp build/precision/summary.json precision/results/summary.json
+if [[ ${1:-} != --replay ]]; then
+    "${NODE:-node}" replay.cjs
+    python3 site/build.py
+fi

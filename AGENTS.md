@@ -1,0 +1,9 @@
+# Working on Memoria
+
+Memoria is the source of truth for the predictive bank, the local CLI, the replay and the experiments. Start with [the README](README.md) and [the operating guide](docs/usage.md).
+
+- Use Node 22+ and run `make test` for a local smoke test. No account, cloud compute, model, or package install is needed.
+- Edit learning semantics in `shared.fari` and display precision in `precision/policy.fari`. Generated files under `runtime/` are checked in for offline readers. Run `make runtime` with the pinned compiler after editing Fari, then `make verify`. Review schema changes before mixing old and new snapshots.
+- Keep rooms and sources separate. Preserve exact counters. Reserve full test histories before generating observations. A teacher vote is a forecast. It must never enter the observed event stream.
+- Run verification from the repository root. Ordinary tests replay recorded logits. New inference is optional and documented in [the study](docs/precision.md). Keep model files, live registries, user data and credentials out of Git.
+- The public page is hosted under [fari.fyi/memoria/](https://fari.fyi/memoria/). Run `make verify`, then copy `build/site/` into the Fari checkout’s `site/memoria/` and run `python3 site/build.py --check` and `python3 site/build.py` there. Keep the Fari and Nectere entry points short. Link here for operating instructions.

@@ -1,0 +1,70 @@
+<p align="center"><img src="assets/memoria.svg" alt="Memoria" width="84" height="84"></p>
+
+<h1 align="center">Memoria</h1>
+
+<p align="center">
+  <strong>Shared predictive memory for Fari agents.</strong><br>
+  Let a new agent make its first forecast from what other agents have observed.
+</p>
+
+<p align="center">
+  <a href="https://fari.fyi/memoria/">Website</a> ·
+  <a href="https://fari.fyi/memoria/replay.html">Interactive replay</a> ·
+  <a href="docs/usage.md">Reader and publisher guide</a> ·
+  <a href="docs/precision.md">Precision study</a> ·
+  <a href="AGENTS.md">Agent guide</a>
+</p>
+
+Memoria is Latin for *memory* or *remembrance*. An agent records outcomes, a publisher combines them into a versioned snapshot, and another agent can read it in a fresh process. The durable record contains counts. A small reader can request whole percentages while a second reader uses five decimals from the same snapshot.
+
+This experimental release predicts the next symbol in a three-symbol game. The previous two symbols select one of nine contexts. Each room keeps its own 27 counters. It works offline, without model downloads or API keys.
+
+## Try it in a minute
+
+Use Node.js 22 or later. The [compiled Fari modules](runtime/) ship with the repository.
+
+```sh
+git clone https://github.com/WillBeebe/memoria.git
+cd memoria
+node test.cjs
+pool=$(mktemp -d)
+node -e 'console.log(JSON.stringify({id:"alice",events:Array(12).fill(["ABB","C"])}))' |
+  node share.cjs learn "$pool" example > "$pool/alice.jsonl"
+node share.cjs publish "$pool" example initial < "$pool/alice.jsonl"
+node share.cjs predict "$pool" example CABB --decimals auto
+```
+
+The last command starts a fresh reader. It sees the suffix `BB`, finds twelve observations of `C`, and returns `"prediction":"C"`. Try `CAA` instead. With no observations for `AA`, the reader abstains.
+
+## What lives here
+
+| Part | Job |
+| --- | --- |
+| [Fari bank](shared.fari) | Learn outcomes, merge bounded contributions, freeze a snapshot and forecast. |
+| [Fari precision policy](precision/policy.fari) | Round percentages or choose the fewest places that preserve a unique leader. |
+| [Local transport](memory.cjs) | Validate a contribution, reject duplicate IDs and stale writes, and publish a SHA-256 version. |
+| [Experiments](docs/experiments.md) | Rebuild synthetic populations and check stored model decisions without inference. |
+| [Teacher transfer](docs/precision.md#can-a-larger-model-write-for-a-smaller-reader) | Test a separate library of predictions from a larger model. |
+
+[Fari](https://github.com/WillBeebe/fari) supplies the language and compiler. [Nectere](https://github.com/WillBeebe/nectere) can coordinate the processes. Memoria owns the memory format, operating instructions and experiments. Nectere’s signed collaboration notes and Fari’s execution timelines have separate purposes.
+
+## What transferred?
+
+Across 256 held-out decisions in 32 synthetic rooms, a frozen Qwen3 8B 4-bit reader got **93** right with only the sequence, **155** with percentages from 4,096 simulated contributors per room and **88** with another room’s percentages. The Fari counter alone got **191**. When the rule changed, the same evidence hurt accuracy.
+
+The [follow-up study](docs/precision.md) separates extra information from extra digits. On 42 covered cases, the 8B reader scored 17 from 14B votes and 34 from observed frequencies shown to two decimals. These are small, task-specific experiments. Models stay frozen. Keep predictions separate from verified outcomes and recheck the population when conditions change.
+
+## Reproduce the experiments
+
+For the full suite, use Node 22+, Python 3.11+, Go 1.26+, make and a sibling checkout of the [tested Fari revision](https://github.com/WillBeebe/fari/tree/2c2409cee79098c726e37701ce13e00372a159b5). From the Memoria root, if you do not already have Fari installed, run
+
+```sh
+git clone https://github.com/WillBeebe/fari.git ../fari
+git -C ../fari checkout --detach 2c2409cee79098c726e37701ce13e00372a159b5
+make -C ../fari/games/tell build/faric
+make verify
+```
+
+Alternatively, set `FARIC` to an existing compiler’s absolute path. Verification regenerates both runtime modules, compares them byte for byte, checks saved results and builds the interactive replay under `build/`. It requires no GPU. See [AGENTS.md](AGENTS.md) for the maintenance workflow.
+
+[Apache 2.0](LICENSE) · [Origin and attribution](NOTICE)
