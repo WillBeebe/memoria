@@ -21,3 +21,7 @@ After observing the primary and labeled-state scores, test one further way of re
 ## Holdout after the arrow result
 
 Keep the arrow format and alphabets fixed. Recombine full tables from three different blocks of the frozen library, using (b, b+5, b+10 modulo 16) for b = 0 through 7. All 27 variants and three starts give 648 three-step cases. Draw a new row order triple for each block from unused triples, ensuring no complete prompt repeats. Do not use targets to select cases. Verify no full question overlap, then reload the student. Score final state and entire trace. This tests new table combinations in the same symbolic domain. It reuses atomic memories.
+
+## Merging paths
+
+Checking the reshuffled panel without row order showed that all its map functions already appeared on the original grid. To test a different structure, keep all 648 cases, layouts, alphabets and arrow prompts, replacing just the first map. Read its three rows from distinct blocks b, j, k at the same variant. Choose the lexicographically first b < j < k excluding the other two stages' sources for which every variant has exactly two distinct outputs. Use only frozen votes for selection. This lets two starts converge, which no previous map allowed. The last two stages remain permutations, so the preferred endpoint is still the most likely. Check for overlap after discarding row order. Score all three choices, whole routes and the final destination. This follow-up tests a new routing structure on previously stored edges.

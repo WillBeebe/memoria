@@ -14,27 +14,39 @@ const order=()=>{
   for(let k=2;k;k--){let j=r(k+1);[x[k],x[j]]=[x[j],x[k]]}
   return x
 }
+const merge=process.argv.includes('--merge')
+const folder=merge?'merge':'holdout'
+function firstSources([b,next,last]){
+  if(!merge)return [b,b,b]
+  for(let j=b+1;j<16;j++)for(let k=j+1;k<16;k++){
+    if([j,k].some(x=>x===next||x===last))continue
+    const src=[b,j,k]
+    if(states.every(v=>new Set(src.map((s,i)=>maps[0][s][v][i])).size===2))return src
+  }
+  throw Error('no converging maps')
+}
 const jobs=[],cases=[]
 for(let b=0;b<8;b++){
   const sources=[b,(b+5)%16,(b+10)%16]
+  const first=firstSources(sources)
   let layout
   do {layout=states.map(order)} while(used.has(layout.flat().join('')))
   used.add(layout.flat().join(''))
   for(let id=0;id<27;id++){
     const variants=states.map(s=>Math.floor(id/3**s)%3)
     const lines=states.map(s=>'Stage '+(s+1)+': '+layout[s].map(i=>
-      letters[s][i]+' -> '+letters[s+1][maps[s][sources[s]][variants[s]][i]]).join(', '))
+      letters[s][i]+' -> '+letters[s+1][maps[s][s===0?first[i]:sources[s]][variants[s]][i]]).join(', '))
     for(const start of states){
       const text=chat('Follow the maps in stage number order.\n'+lines.join('\n')+'\nStart at '+letters[0][start]+'. Where do you end after stage 3? Answer only A, B or C.')
       const key=sha(text).slice(0,20)
       assert(!original.has(key))
       jobs.push([key,text])
-      cases.push({b,sources,variants,start,key})
+      cases.push({b,sources,first,variants,start,key})
     }
   }
 }
 assert.equal(new Set(jobs.map(x=>x[0])).size,648)
-fs.mkdirSync(dir+'holdout',{recursive:true})
-save('holdout/student.in',encode(jobs.sort(([a],[b])=>a<b?-1:1)))
-save('holdout/cases.json',JSON.stringify(cases))
-console.log('648 new three-step prompts. No complete input repeated.')
+fs.mkdirSync(dir+folder,{recursive:true})
+save(folder+'/student.in',encode(jobs.sort(([a],[b])=>a<b?-1:1)))
+save(folder+'/cases.json',JSON.stringify(cases))
+console.log(folder,'648 new three-step prompts. No complete input repeated.')
