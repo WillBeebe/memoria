@@ -27,12 +27,23 @@ function rank(clues){
   if(!cache.has(key))cache.set(key,candidates(clues.map(c=>table.get(c))))
   return cache.get(key)
 }
+function plan(q,d,hints,options){
+  const next=record=>{
+    const text=chat(q.goal+' Which other company do you visit next? Answer with its option letter only.\n'+
+      display(record.refs.map(r=>'The current company '+r.relation+' this company.')))
+    const choice=directions.get(sha(JSON.stringify([text,'AB'])))
+    return record.refs[choice].description[d]
+  }
+  return search({first:q.description[d],open:async id=>graph[id],rank,next,hints,...options})
+}
 const modes={
   greedy:{width:1,backtrack:false},
   blank:{width:12,receipt:'none'},
   fixed:{width:12,backtrack:false},
   three:{width:3},six:{width:6},twelve:{width:12},
-  shuffled:{width:12,receipt:'shift'}
+  shuffled:{width:12,receipt:'shift'},
+  lateFixed:{width:12,delayAll:true,backtrack:false},
+  lateReopen:{width:12,delayAll:true}
 }
 async function run(){
   const results={}
@@ -42,13 +53,7 @@ async function run(){
       const out=[]
       for(const [i,q] of queries.entries()){
         const hints=receipt==='none'?undefined:queries[receipt==='shift'?(i+2)%queries.length:i].hints
-        const next=record=>{
-          const text=chat(q.goal+' Which other company do you visit next? Answer with its option letter only.\n'+
-            display(record.refs.map(r=>'The current company '+r.relation+' this company.')))
-          const choice=directions.get(sha(JSON.stringify([text,'AB'])))
-          return record.refs[choice].description[d]
-        }
-        out.push(await search({first:q.description[d],open:async id=>graph[id],rank,next,hints,...options}))
+        out.push(await plan(q,d,hints,options))
       }
       results[name][method]=out
     }
@@ -57,4 +62,5 @@ async function run(){
   fs.writeFileSync('build/beam/search.json',bytes)
   console.log('Sealed blind searches',sha(bytes))
 }
-run().catch(e=>{console.error(e);process.exitCode=1})
+module.exports={plan,queries}
+if(require.main===module)run().catch(e=>{console.error(e);process.exitCode=1})

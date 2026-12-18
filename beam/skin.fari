@@ -1,0 +1,90 @@
+rule ".wrap"
+    width = "min(92vw, 980px)"
+end
+rule "h1"
+    font_size = "clamp(34px, 5vw, 55px)"
+end
+rule ".metrics, .path"
+    display = "grid"
+    gap = "10px"
+    grid_template_columns = "repeat(3, minmax(0,1fr))"
+end
+rule ".metrics"
+    margin = "18px 0"
+end
+rule ".metrics b"
+    display = "block"
+    font_size = "clamp(17px, 4vw, 29px)"
+end
+rule ".card"
+    padding = "15px"
+    border_radius = "14px"
+end
+rule ".path"
+    grid_template_columns = "1fr 1fr 1fr 0.5fr"
+    padding = "10px"
+    font_size = "14px"
+    border_top = "1px solid #ffffff18"
+end
+rule ".chosen"
+    background = "#87e3d211"
+end
+rule "em"
+    font_style = "normal"
+    display = "block"
+    margin_top = "3px"
+    font_size = "12px"
+end
+rule "summary, label, input"
+    cursor = "pointer"
+end
+rule "summary"
+    padding = "14px 0"
+    font_weight = "600"
+    line_height = "1.6"
+end
+rule "details"
+    border_top = "1px solid #ffffff28"
+end
+rule ".cases"
+    margin_top = "16px"
+end
+rule "#reroute:checked ~ .cases details.same"
+    display = "none"
+end
+rule "label"
+    font_size = "14px"
+end
+rule ".path small"
+    text_align = "right"
+end
+rule ".path span"
+    min_width = "0"
+end
+rule ".plan"
+    background = "#131d27"
+    padding = "14px"
+    border_radius = "12px"
+    margin_bottom = "10px"
+    line_height = "1.7"
+    font_size = "14px"
+end
+media "(max-width: 680px)"
+    rule ".card"
+        padding = "10px"
+    end
+    rule ".metrics"
+        gap = "6px"
+    end
+    rule ".path"
+        gap = "5px"
+        grid_template_columns = "repeat(3,minmax(0,1fr))"
+        font_size = "13px"
+        padding = "9px 4px"
+    end
+    rule ".path small"
+        grid_column = "1 / -1"
+        text_align = "left"
+    end
+end
+end

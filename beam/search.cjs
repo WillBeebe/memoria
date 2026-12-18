@@ -39,8 +39,9 @@ function candidates(scores,k=24){
   return result
 }
 
-async function search({first,rank,open,next,hints=empty,width=12,backtrack=true,accuracy=7/8}){
+async function search({first,rank,open,next,hints=empty,width=12,backtrack=true,delayAll=false,accuracy=7/8}){
   const f=frontier()
+  assert(Number.isInteger(width)&&width>=1&&width<=12)
   assert(f.begin(width)===1&&hints.length===3&&hints.every(v=>v===-1||validLane(v)))
   assert(Number.isFinite(accuracy)&&accuracy>=1/8&&accuracy<1)
   const penalty=Math.round(SCALE*Math.log(7*accuracy/(1-accuracy)))
@@ -85,7 +86,7 @@ async function search({first,rank,open,next,hints=empty,width=12,backtrack=true,
       }else extend(item,next(record))
     }
     finished.sort((a,b)=>b.score-a.score||a.seq-b.seq)
-    if(wave===1)evidence=[hints[0],-1,-1]
+    if(wave===1&&!delayAll)evidence=[hints[0],-1,-1]
     if(wave>=2)evidence=hints
     waves.push({opened:batch.map(t=>t.ids),leader:finished[0]?.ids??null})
   }
@@ -100,4 +101,11 @@ async function search({first,rank,open,next,hints=empty,width=12,backtrack=true,
     unresolved:unseen>=winner.score,waves,reads:waves.reduce((n,w)=>n+w.opened.length,0),
     alternatives:finished.map(t=>({path:t.ids,score:t.score/SCALE}))}
 }
-module.exports={search,candidates}
+// Relative support among completed paths only. This excludes pending and
+// truncated branches and is not an estimate of real-world correctness.
+function support(result){
+  const weights=result.alternatives.map(p=>Math.exp(p.score-result.score))
+  const total=weights.reduce((a,b)=>a+b,0)
+  return result.alternatives.map((p,i)=>({...p,share:weights[i]/total}))
+}
+module.exports={search,candidates,support}
