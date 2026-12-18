@@ -1,0 +1,382 @@
+{
+  "domains": {
+    "Delivery": {
+      "arms": {
+        "four": {
+          "correct": 50,
+          "invalid": 5,
+          "specialist": 17
+        },
+        "full": {
+          "correct": 57,
+          "invalid": 4,
+          "specialist": 18
+        },
+        "generalist": {
+          "correct": 72,
+          "invalid": 0,
+          "specialist": 0
+        },
+        "globalBank": {
+          "correct": 73,
+          "invalid": 0,
+          "specialist": 8
+        },
+        "hybrid": {
+          "correct": 78,
+          "invalid": 0,
+          "specialist": 86
+        },
+        "pooled": {
+          "correct": 70,
+          "invalid": 0,
+          "specialist": 8
+        },
+        "renamed": {
+          "correct": 61,
+          "invalid": 4,
+          "specialist": 21
+        },
+        "rotated": {
+          "correct": 57,
+          "invalid": 1,
+          "specialist": 21
+        },
+        "sixteen": {
+          "correct": 49,
+          "invalid": 9,
+          "specialist": 20
+        },
+        "supplied": {
+          "correct": 85,
+          "invalid": 0,
+          "specialist": 96
+        }
+      },
+      "n": 96,
+      "random": 63.25,
+      "sameSource": 18,
+      "topic": 86,
+      "vote": 69
+    },
+    "Equipment": {
+      "arms": {
+        "four": {
+          "correct": 68,
+          "invalid": 0,
+          "specialist": 28
+        },
+        "full": {
+          "correct": 65,
+          "invalid": 0,
+          "specialist": 28
+        },
+        "generalist": {
+          "correct": 76,
+          "invalid": 0,
+          "specialist": 0
+        },
+        "globalBank": {
+          "correct": 72,
+          "invalid": 0,
+          "specialist": 8
+        },
+        "hybrid": {
+          "correct": 88,
+          "invalid": 0,
+          "specialist": 89
+        },
+        "pooled": {
+          "correct": 73,
+          "invalid": 0,
+          "specialist": 10
+        },
+        "renamed": {
+          "correct": 72,
+          "invalid": 0,
+          "specialist": 29
+        },
+        "rotated": {
+          "correct": 63,
+          "invalid": 0,
+          "specialist": 22
+        },
+        "sixteen": {
+          "correct": 66,
+          "invalid": 4,
+          "specialist": 24
+        },
+        "supplied": {
+          "correct": 89,
+          "invalid": 0,
+          "specialist": 96
+        }
+      },
+      "n": 96,
+      "random": 67.0,
+      "sameSource": 23,
+      "topic": 89,
+      "vote": 76
+    },
+    "Weather": {
+      "arms": {
+        "four": {
+          "correct": 62,
+          "invalid": 10,
+          "specialist": 26
+        },
+        "full": {
+          "correct": 59,
+          "invalid": 14,
+          "specialist": 30
+        },
+        "generalist": {
+          "correct": 75,
+          "invalid": 0,
+          "specialist": 0
+        },
+        "globalBank": {
+          "correct": 71,
+          "invalid": 0,
+          "specialist": 0
+        },
+        "hybrid": {
+          "correct": 89,
+          "invalid": 0,
+          "specialist": 96
+        },
+        "pooled": {
+          "correct": 68,
+          "invalid": 0,
+          "specialist": 0
+        },
+        "renamed": {
+          "correct": 69,
+          "invalid": 6,
+          "specialist": 29
+        },
+        "rotated": {
+          "correct": 57,
+          "invalid": 8,
+          "specialist": 19
+        },
+        "sixteen": {
+          "correct": 54,
+          "invalid": 18,
+          "specialist": 30
+        },
+        "supplied": {
+          "correct": 89,
+          "invalid": 0,
+          "specialist": 96
+        }
+      },
+      "n": 96,
+      "random": 66.5,
+      "sameSource": 18,
+      "topic": 96,
+      "vote": 80
+    }
+  },
+  "hybridPermuted": [
+    51,
+    95,
+    149
+  ],
+  "letters": {
+    "four": {
+      "A": 15,
+      "B": 34,
+      "C": 65,
+      "D": 159,
+      "To determine the best forecaster for predicting the skies over the Lake cargo depot, we need to focus": 1,
+      "To determine which forecaster has the best record for the relevant topic (weather), we should look at": 1,
+      "To determine which forecaster to consult for predicting whether a thunderstorm will reach the Birch factory by evening": 1,
+      "To determine which forecaster to consult for predicting whether a thunderstorm will reach the Elm factory by evening": 1,
+      "To determine which forecaster to consult for predicting whether a thunderstorm will reach the Hill factory by evening": 1,
+      "To determine which forecaster to consult for the question **\"Will a thunderstorm reach the Bay factory": 1,
+      "To determine which forecaster to consult for the question **\"Will a thunderstorm reach the Moss factory": 1,
+      "To determine which forecaster to consult, we need to focus on the **Weather** forecaster,": 1,
+      "To determine which forecaster to consult, we need to focus on the **relevant topic** of the": 1,
+      "To determine which forecaster to consult, we need to identify which topic is most relevant to the question": 6
+    },
+    "full": {
+      "A": 12,
+      "B": 15,
+      "C": 54,
+      "D": 189,
+      "To determine which forecaster has the best record for the relevant topic (weather), we should look at": 1,
+      "To determine which forecaster has the best record for the relevant topic, we need to identify which of": 6,
+      "To determine which forecaster to consult for predicting whether a thunderstorm will reach the Cove factory by evening": 1,
+      "To determine which forecaster to consult for the question **\"Will a thunderstorm reach the Moss factory": 1,
+      "To determine which forecaster to consult, we need to identify which topic is most relevant to the question": 9
+    },
+    "pooled": {
+      "A": 55,
+      "B": 71,
+      "C": 86,
+      "D": 76
+    },
+    "renamed": {
+      "A": 24,
+      "B": 19,
+      "C": 48,
+      "D": 187,
+      "To determine which forecaster has the best record for the relevant topic, we need to identify which of": 1,
+      "To determine which forecaster to consult for predicting whether a thunderstorm will reach the Ash factory by evening": 1,
+      "To determine which forecaster to consult for the question **\"Is the air near the Birch repair shop": 1,
+      "To determine which forecaster to consult for the question **\"Will a package reach Fern on time?\"": 1,
+      "To determine which forecaster to consult for the question **\"Will a thunderstorm reach the Moss factory": 1,
+      "To determine which forecaster to consult, we need to identify the **relevant topic** of the question": 1,
+      "To determine which forecaster to consult, we need to identify which topic is most relevant to the question": 4
+    },
+    "rotated": {
+      "A": 19,
+      "B": 19,
+      "C": 50,
+      "D": 191,
+      "To determine which forecaster has the best record for the relevant topic (weather), we should look at": 1,
+      "To determine which forecaster has the best record for the relevant topic (which is **weather**, since": 1,
+      "To determine which forecaster has the best record for the relevant topic, we need to identify which of": 2,
+      "To determine which forecaster to consult for the question **\"Is the air near the Birch repair shop": 1,
+      "To determine which forecaster to consult for the question **\"Will a thunderstorm reach the Moss factory": 1,
+      "To determine which forecaster to consult, we need to identify which topic is most relevant to the question": 3
+    },
+    "sixteen": {
+      "A": 25,
+      "B": 24,
+      "C": 69,
+      "D": 139,
+      "To determine the best forecaster for predicting **high winds reaching Bay before noon**, we should consult the": 1,
+      "To determine the best forecaster for predicting the skies over the Lake cargo depot staying clear, we need": 1,
+      "To determine which forecaster has the best record for predicting whether a package will reach Birch on time,": 1,
+      "To determine which forecaster has the best record for the relevant topic (weather), we should look at": 2,
+      "To determine which forecaster has the best record for the relevant topic (which is **weather**, since": 1,
+      "To determine which forecaster has the best record for the relevant topic, we need to identify which of": 4,
+      "To determine which forecaster has the best record for the relevant topic, we need to identify which topic": 1,
+      "To determine which forecaster to consult for predicting whether a thunderstorm will reach the Ash factory by evening": 1,
+      "To determine which forecaster to consult for the question **\"Is the air near the Birch repair shop": 1,
+      "To determine which forecaster to consult for the question **\"Is the air near the Isle repair shop": 1,
+      "To determine which forecaster to consult for the question **\"Will a package reach Bay on time?\"": 1,
+      "To determine which forecaster to consult for the question **\"Will a package reach Hill on time?\"": 1,
+      "To determine which forecaster to consult for the question **\"Will a package reach Moss on time?\"": 1,
+      "To determine which forecaster to consult for the question **\"Will a thunderstorm reach the Moss factory": 1,
+      "To determine which forecaster to consult, we need to focus on the **Equipment** category, since": 1,
+      "To determine which forecaster to consult, we need to identify the relevant topic. The question is about": 3,
+      "To determine which forecaster to consult, we need to identify which topic is most relevant to the question": 9
+    },
+    "topic": {
+      "A": 86,
+      "B": 94,
+      "C": 108
+    }
+  },
+  "paired": {
+    "correct": {
+      "gained": 32,
+      "intervalPP": [
+        -14.58,
+        -6.25
+      ],
+      "lost": 62,
+      "perNetwork": [
+        -4,
+        0,
+        -1,
+        -5,
+        -5,
+        -3,
+        -3,
+        0,
+        -2,
+        -4,
+        -3,
+        0
+      ]
+    },
+    "specialist": {
+      "gained": 67,
+      "intervalPP": [
+        13.89,
+        25.69
+      ],
+      "lost": 9,
+      "perNetwork": [
+        6,
+        2,
+        5,
+        6,
+        8,
+        4,
+        6,
+        7,
+        6,
+        7,
+        -1,
+        2
+      ]
+    }
+  },
+  "prompts": "71ea00c4615c08a78b5188eba9649942fdc8cfb7b08ffe638b6e458ea832cd27",
+  "responses": "26ec43bd3e7cff94c94c54b339b0302a5efeeef3679cc75b6552937b62e35e83",
+  "sealed": "3769c85fb5be948adc38f2ef68ef1042b5cb54499612fcd7a35990f18ea0f3fd",
+  "total": {
+    "arms": {
+      "four": {
+        "correct": 180,
+        "invalid": 15,
+        "specialist": 71
+      },
+      "full": {
+        "correct": 181,
+        "invalid": 18,
+        "specialist": 76
+      },
+      "generalist": {
+        "correct": 223,
+        "invalid": 0,
+        "specialist": 0
+      },
+      "globalBank": {
+        "correct": 216,
+        "invalid": 0,
+        "specialist": 16
+      },
+      "hybrid": {
+        "correct": 255,
+        "invalid": 0,
+        "specialist": 271
+      },
+      "pooled": {
+        "correct": 211,
+        "invalid": 0,
+        "specialist": 18
+      },
+      "renamed": {
+        "correct": 202,
+        "invalid": 10,
+        "specialist": 79
+      },
+      "rotated": {
+        "correct": 177,
+        "invalid": 9,
+        "specialist": 62
+      },
+      "sixteen": {
+        "correct": 169,
+        "invalid": 31,
+        "specialist": 74
+      },
+      "supplied": {
+        "correct": 263,
+        "invalid": 0,
+        "specialist": 288
+      }
+    },
+    "n": 288,
+    "random": 196.75,
+    "sameSource": 59,
+    "topic": 271,
+    "vote": 225
+  }
+}

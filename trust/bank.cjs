@@ -56,7 +56,32 @@ function ledger(){
   function consult(reader,source,own,vote){
     return prefer(reader,source)?promote(own,vote):own
   }
-  return {record,counts,freeze,lane,prefer,reliance,reports,consult}
+  // A null topic explicitly requests pooled evidence. Never pool other tasks.
+  function profile(topic,source){
+    if(topic!==null)key(topic,source)
+    const local=topic===null?-1:slot('domain.'+topic,source)
+    const pooled=[0,0]
+    for(const [k,i] of slots){
+      if(!k.startsWith('domain.')||!k.endsWith('/'+source))continue
+      pooled[0]+=bank.won(i)
+      pooled[1]+=bank.total(i)
+    }
+    key('domain',source)
+    const score=bank.expertise(local,...pooled)
+    if(score<0)return {source,basis:'none',hits:0,total:0,rate:null}
+    const [hits,total]=local<0?pooled:[bank.won(local),bank.total(local)]
+    return {source,basis:local<0?'pooled':'domain',hits,total,rate:score}
+  }
+  function choose(topic,sources){
+    assert(Array.isArray(sources)&&new Set(sources).size===sources.length,'duplicate source')
+    let best=null
+    for(const id of sources.slice().sort()){
+      const row=profile(topic,id)
+      if(row.rate!==null&&(!best||row.rate>best.rate))best=row
+    }
+    return best
+  }
+  return {record,counts,freeze,lane,prefer,reliance,reports,consult,profile,choose}
 }
 function restore(snapshot,{resume=false}={}){
   assert(snapshot.kind===kind&&Array.isArray(snapshot.rows))

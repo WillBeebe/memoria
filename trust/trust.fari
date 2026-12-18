@@ -68,4 +68,15 @@ fn best(a, b, c, d)
     end
     return pick
 end
+# Binary forecasting. Use local history when available, else the pooled
+# observations for this contributor. A negative value means no evidence.
+fn expertise(slot, pooledHits, pooledTotal)
+    when valid(slot) && total(slot) > 0
+        return (won(slot) + 1) / (total(slot) + 2)
+    end
+    when pooledTotal > 0
+        return (pooledHits + 1) / (pooledTotal + 2)
+    end
+    return -1
+end
 end

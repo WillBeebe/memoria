@@ -1,0 +1,32 @@
+{
+  "Weather": [
+    "Will it rain on the runway at {site} tomorrow?",
+    "Will high winds reach {site} before noon?",
+    "Could snow fall on the delivery vans at {site} tonight?",
+    "Is the air near the {site} repair shop likely to freeze?",
+    "Will the fog have lifted over {site} by sunrise?",
+    "Will hail hit the {site} rail terminal this afternoon?",
+    "Will the skies over the {site} cargo depot stay clear?",
+    "Will a thunderstorm reach the {site} factory by evening?"
+  ],
+  "Delivery": [
+    "Will a package reach {site} on time?",
+    "Will the replacement motor arrive at {site} by Friday?",
+    "Will the courier make the promised handoff at {site}?",
+    "Can the truck get its load to {site} before the deadline despite the rain?",
+    "Will the sensor parcel miss its connection at {site}?",
+    "Will the shipment of pumps clear the {site} hub today?",
+    "Can the crates reach {site} before the fog lifts?",
+    "Will the last order leave {site} before the cutoff?"
+  ],
+  "Equipment": [
+    "Will the compressor at {site} fail on its next shift?",
+    "Will the conveyor at the {site} loading dock jam today?",
+    "Will the forklift battery at {site} last the shift?",
+    "Will the wind sensor at {site} break down tonight?",
+    "Will the coolant pump at {site} spring a leak?",
+    "Will the engine of the {site} delivery van overheat?",
+    "Will the generator at {site} start after the freeze?",
+    "Will the {site} parcel scanner malfunction this morning?"
+  ]
+}

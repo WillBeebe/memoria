@@ -86,6 +86,16 @@ function fari_trust() {
     return finite(_pick);
   return 0;
   }
+    function _expertise(_slot,_pooledHits,_pooledTotal) { tick();
+    if ((((_valid(_slot))!==0&&(((_total(_slot))>(0)?1:0))!==0)?1:0)) {
+      return finite((((((_won(_slot))+(1))))/((((_total(_slot))+(2))))));
+    }
+    if (((_pooledTotal)>(0)?1:0)) {
+      return finite((((((_pooledHits)+(1))))/((((_pooledTotal)+(2))))));
+    }
+    return finite((-(1)));
+  return 0;
+  }
   return Object.freeze({
     valid: (...a)=>{fuel=0;if(a.length!==1)throw new TypeError('arity'); return _valid(...a.map(finite));},
     total: (...a)=>{fuel=0;if(a.length!==1)throw new TypeError('arity'); return _total(...a.map(finite));},
@@ -95,6 +105,7 @@ function fari_trust() {
     lane: (...a)=>{fuel=0;if(a.length!==1)throw new TypeError('arity'); return _lane(...a.map(finite));},
     prefer: (...a)=>{fuel=0;if(a.length!==1)throw new TypeError('arity'); return _prefer(...a.map(finite));},
     best: (...a)=>{fuel=0;if(a.length!==4)throw new TypeError('arity'); return _best(...a.map(finite));},
+    expertise: (...a)=>{fuel=0;if(a.length!==3)throw new TypeError('arity'); return _expertise(...a.map(finite));},
   });
 }
 if(typeof module!=='undefined' && module.exports) module.exports=fari_trust;
