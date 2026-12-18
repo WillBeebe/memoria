@@ -1,0 +1,32 @@
+{
+  "versions": {
+    "1": {
+      "file": "votes-1.json",
+      "sha256": "ec5a2f5f0047615ec5faf524f3bb3cedbc616cdc1972e62687a4489f64acca23",
+      "bytes": 2425
+    },
+    "2": {
+      "file": "votes-2.json",
+      "sha256": "8f56cd33ba31d6c2263d0f24d6a8ec19fae3b76fc396b2e9b6a7ce653166e463",
+      "bytes": 2425
+    },
+    "4": {
+      "file": "votes-4.json",
+      "sha256": "e2b1ffb8044c88e25061fa297f8296c3d490c45fdd15584b3a915013e58b1298",
+      "bytes": 2425
+    },
+    "8": {
+      "file": "votes-8.json",
+      "sha256": "c4e86699216ec01c4eac064e7bff9da1debea1f06c888dfd6628abbd2bfe89c5",
+      "bytes": 2425
+    },
+    "16": {
+      "file": "votes-16.json",
+      "sha256": "822abdeea65805ae7752cf8f94753851ce1b46fbdbed2d6b532c534668d6ad13",
+      "bytes": 2707
+    }
+  },
+  "source": "74fe6cd37718b22f03814e3a1390c595ff85ff216ae8d0db26c354092506b8be",
+  "sha256": "0f008cf62174aef705c42cabb273bdc832751e45722fffc1cb399bc5f4f7abe5",
+  "input": "196ce5ab775da5dbb6c0d66299ce4311230f1ba44d3641e8c8fb7cb9793d6773"
+}

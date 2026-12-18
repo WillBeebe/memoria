@@ -1,0 +1,41 @@
+fari 4
+export game votes
+# Teacher forecasts have their own bank, separate from observed outcomes.
+# One cell per room and two-symbol suffix. Store exact hard votes.
+state cells[864]
+state sealed = 0
+fn count(cell, k)
+    return cells(cell * 3 + k)
+end
+fn support(cell)
+    return count(cell, 0) + count(cell, 1) + count(cell, 2)
+end
+fn add(cell, k, n)
+    when sealed || cell < 0 || cell >= 288 || cell != floor(cell)
+        return 0
+    end
+    when k < 0 || k >= 3 || k != floor(k) || n < 0 || floor(n) != n || n > 1000000
+        return 0
+    end
+    when support(cell) + n > 1000000
+        return 0
+    end
+    set cells(cell * 3 + k) = count(cell, k) + n
+    return 1
+end
+fn freeze()
+    set sealed = 1
+end
+# p0..p2 are nonnegative likelihoods in ABC order with a common scale.
+# The denominator of the smoothed vote distribution cancels on normalization.
+fn posterior(cell, k, p0, p1, p2)
+    let a = p0 * (count(cell, 0) + 1)
+    let b = p1 * (count(cell, 1) + 1)
+    let c = p2 * (count(cell, 2) + 1)
+    let total = a + b + c
+    when total <= 0
+        return 0
+    end
+    return choose(k == 0, a, choose(k == 1, b, c)) / total
+end
+end

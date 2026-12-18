@@ -1,0 +1,433 @@
+{
+  "n": 1152,
+  "bank": "482fbd12c049960ea9bf1b230ed99e5b877442a9fd5ed0544d841af2f8651cc5",
+  "cases": "6b86fd5690a3d291bf02d03948816b7deda4821ba5752387cf4ff98150412d74",
+  "answers": "92f43431d0cf6770ec36c00dc026dfdf4a8c3f3cdbfbe887662d75619d21245a",
+  "bare": {
+    "input": "a30660c96bc96d943c76a692ef81b42e94e9ab29059da13857ca40fb25f55d07",
+    "output": "e62a9c52c38b8ef6bf20002a9ea3382a3252f8f05c5c7e31861a13a81f31b58c"
+  },
+  "text": null,
+  "totalTokens": {
+    "bare": 50688,
+    "text": 0
+  },
+  "temperatures": {},
+  "methods": {
+    "bare": {
+      "correct": 337,
+      "shift": 393,
+      "ties": 0,
+      "loss": 3.258989
+    },
+    "soft1": {
+      "correct": 628,
+      "shift": 294,
+      "ties": 0,
+      "loss": 0.96923
+    },
+    "mismatch1": {
+      "correct": 381,
+      "shift": 380,
+      "ties": 0,
+      "loss": 1.185236
+    },
+    "numeric1": {
+      "correct": 343,
+      "shift": 388,
+      "ties": 0,
+      "loss": 2.972906
+    },
+    "swap1": {
+      "correct": 338,
+      "shift": 393,
+      "ties": 0,
+      "loss": 3.188912
+    },
+    "teacher1": {
+      "correct": 781,
+      "shift": 160,
+      "ties": 0,
+      "loss": 0.916374
+    },
+    "observed1": {
+      "correct": 824,
+      "shift": 139,
+      "ties": 8,
+      "loss": 0.836984
+    },
+    "soft2": {
+      "correct": 799,
+      "shift": 148,
+      "ties": 0,
+      "loss": 0.893223
+    },
+    "mismatch2": {
+      "correct": 415,
+      "shift": 373,
+      "ties": 0,
+      "loss": 1.245621
+    },
+    "numeric2": {
+      "correct": 352,
+      "shift": 380,
+      "ties": 0,
+      "loss": 2.819966
+    },
+    "swap2": {
+      "correct": 337,
+      "shift": 392,
+      "ties": 0,
+      "loss": 3.172365
+    },
+    "teacher2": {
+      "correct": 796,
+      "shift": 150,
+      "ties": 108,
+      "loss": 0.848978
+    },
+    "observed2": {
+      "correct": 828,
+      "shift": 135,
+      "ties": 0,
+      "loss": 0.819902
+    },
+    "soft4": {
+      "correct": 808,
+      "shift": 148,
+      "ties": 0,
+      "loss": 0.845217
+    },
+    "mismatch4": {
+      "correct": 415,
+      "shift": 384,
+      "ties": 0,
+      "loss": 1.354186
+    },
+    "numeric4": {
+      "correct": 367,
+      "shift": 375,
+      "ties": 0,
+      "loss": 2.637199
+    },
+    "swap4": {
+      "correct": 341,
+      "shift": 396,
+      "ties": 0,
+      "loss": 3.146168
+    },
+    "teacher4": {
+      "correct": 808,
+      "shift": 144,
+      "ties": 36,
+      "loss": 0.814898
+    },
+    "observed4": {
+      "correct": 828,
+      "shift": 135,
+      "ties": 0,
+      "loss": 0.808869
+    },
+    "soft8": {
+      "correct": 822,
+      "shift": 136,
+      "ties": 0,
+      "loss": 0.838721
+    },
+    "mismatch8": {
+      "correct": 408,
+      "shift": 383,
+      "ties": 0,
+      "loss": 1.547046
+    },
+    "numeric8": {
+      "correct": 390,
+      "shift": 361,
+      "ties": 0,
+      "loss": 2.438124
+    },
+    "swap8": {
+      "correct": 341,
+      "shift": 394,
+      "ties": 0,
+      "loss": 3.146449
+    },
+    "teacher8": {
+      "correct": 814,
+      "shift": 138,
+      "ties": 16,
+      "loss": 0.821856
+    },
+    "observed8": {
+      "correct": 828,
+      "shift": 135,
+      "ties": 0,
+      "loss": 0.801836
+    },
+    "soft16": {
+      "correct": 828,
+      "shift": 136,
+      "ties": 0,
+      "loss": 0.884295
+    },
+    "mismatch16": {
+      "correct": 412,
+      "shift": 381,
+      "ties": 0,
+      "loss": 1.781738
+    },
+    "numeric16": {
+      "correct": 433,
+      "shift": 346,
+      "ties": 0,
+      "loss": 2.247049
+    },
+    "swap16": {
+      "correct": 347,
+      "shift": 400,
+      "ties": 0,
+      "loss": 3.144491
+    },
+    "teacher16": {
+      "correct": 824,
+      "shift": 136,
+      "ties": 4,
+      "loss": 0.878736
+    },
+    "observed16": {
+      "correct": 828,
+      "shift": 135,
+      "ties": 0,
+      "loss": 0.794806
+    }
+  },
+  "numeric16Vs": {
+    "bare": {
+      "changes": 166,
+      "won": 121,
+      "lost": 25,
+      "delta": 96,
+      "pairGains": [
+        5,
+        6,
+        15,
+        7,
+        8,
+        5,
+        5,
+        4,
+        6,
+        7,
+        2,
+        7,
+        3,
+        1,
+        12,
+        3
+      ],
+      "pTwoSided": 0.000030517578125
+    },
+    "swap16": {
+      "changes": 200,
+      "won": 116,
+      "lost": 30,
+      "delta": 86,
+      "pairGains": [
+        6,
+        8,
+        7,
+        8,
+        7,
+        0,
+        10,
+        6,
+        4,
+        11,
+        1,
+        7,
+        1,
+        2,
+        5,
+        3
+      ],
+      "pTwoSided": 0.00006103515625
+    },
+    "teacher16": {
+      "changes": 648,
+      "won": 86,
+      "lost": 477,
+      "delta": -391,
+      "pairGains": [
+        -26,
+        -28,
+        -32,
+        -20,
+        -19,
+        -25,
+        -29,
+        -20,
+        -30,
+        -32,
+        -20,
+        -22,
+        -23,
+        -27,
+        -23,
+        -15
+      ],
+      "pTwoSided": 0.000030517578125
+    },
+    "observed16": {
+      "changes": 644,
+      "won": 82,
+      "lost": 477,
+      "delta": -395,
+      "pairGains": [
+        -26,
+        -28,
+        -32,
+        -20,
+        -19,
+        -25,
+        -29,
+        -20,
+        -30,
+        -32,
+        -20,
+        -22,
+        -23,
+        -27,
+        -23,
+        -19
+      ],
+      "pTwoSided": 0.000030517578125
+    }
+  },
+  "soft16Vs": {
+    "bare": {
+      "changes": 810,
+      "won": 598,
+      "lost": 107,
+      "delta": 491,
+      "pairGains": [
+        31,
+        34,
+        47,
+        27,
+        27,
+        30,
+        34,
+        24,
+        36,
+        39,
+        23,
+        29,
+        26,
+        28,
+        35,
+        21
+      ],
+      "pTwoSided": 0.000030517578125
+    },
+    "swap16": {
+      "changes": 789,
+      "won": 582,
+      "lost": 101,
+      "delta": 481,
+      "pairGains": [
+        32,
+        36,
+        39,
+        28,
+        26,
+        25,
+        39,
+        26,
+        34,
+        43,
+        22,
+        29,
+        24,
+        29,
+        28,
+        21
+      ],
+      "pTwoSided": 0.000030517578125
+    },
+    "teacher16": {
+      "changes": 4,
+      "won": 4,
+      "lost": 0,
+      "delta": 4,
+      "pairGains": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "pTwoSided": 0.5
+    },
+    "observed16": {
+      "changes": 2,
+      "won": 1,
+      "lost": 1,
+      "delta": 0,
+      "pairGains": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1
+      ],
+      "pTwoSided": 1
+    },
+    "mismatch16": {
+      "changes": 748,
+      "won": 532,
+      "lost": 116,
+      "delta": 416,
+      "pairGains": [
+        23,
+        28,
+        22,
+        37,
+        25,
+        27,
+        34,
+        30,
+        25,
+        49,
+        22,
+        24,
+        13,
+        23,
+        16,
+        18
+      ],
+      "pTwoSided": 0.000030517578125
+    }
+  }
+}

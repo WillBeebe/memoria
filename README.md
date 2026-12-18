@@ -12,6 +12,7 @@
   <a href="https://fari.fyi/memoria/replay.html">Interactive replay</a> ·
   <a href="docs/usage.md">Reader and publisher guide</a> ·
   <a href="docs/precision.md">Precision study</a> ·
+  <a href="docs/handoff.md">Numeric handoff</a> ·
   <a href="AGENTS.md">Agent guide</a>
 </p>
 
@@ -54,6 +55,10 @@ Across 256 held-out decisions in 32 synthetic rooms, a frozen Qwen3 8B 4-bit rea
 
 The [follow-up study](docs/precision.md) separates extra information from extra digits. On 42 covered cases, the 8B reader scored 17 from 14B votes and 34 from observed frequencies shown to two decimals. These are small, task-specific experiments. Models stay frozen. Keep predictions separate from verified outcomes and recheck the population when conditions change.
 
+### Can an 8B inherit a 14B library?
+
+The [numeric handoff](docs/handoff.md) combines the student's first-token scores with a Fari vote bank. We ran 9,216 teacher predictions across two independent sets of rooms. In validation the adjusted system got **828 of 1,152** right, compared with 337 for the bare 8B and 824 for direct teacher lookup. The 8B changed only four of the teacher's choices. The gain comes largely from retrieval. [Try a recorded decision](docs/handoff.md#try-one-handoff) or run `make handoff` without a GPU.
+
 ## Reproduce the experiments
 
 For the full suite, use Node 22+, Python 3.11+, Go 1.26+, make and a sibling checkout of the [tested Fari revision](https://github.com/WillBeebe/fari/tree/2c2409cee79098c726e37701ce13e00372a159b5). From the Memoria root, if you do not already have Fari installed, run
@@ -65,6 +70,6 @@ make -C ../fari/games/tell build/faric
 make verify
 ```
 
-Alternatively, set `FARIC` to an existing compiler’s absolute path. Verification regenerates both runtime modules, compares them byte for byte, checks saved results and builds the interactive replay under `build/`. It requires no GPU. See [AGENTS.md](AGENTS.md) for the maintenance workflow.
+Alternatively, set `FARIC` to an existing compiler’s absolute path. Verification regenerates all three runtime modules, compares them byte for byte, checks saved results and builds the interactive replay under `build/`. It requires no GPU. See [AGENTS.md](AGENTS.md) for the maintenance workflow.
 
 [Apache 2.0](LICENSE) · [Origin and attribution](NOTICE)

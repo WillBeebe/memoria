@@ -1,0 +1,122 @@
+fari 4
+export game transfer
+state cells[50]
+state level = 4
+state adjusted = 1
+fn size(i)
+    return cells(i * 10)
+end
+fn score(i)
+    return cells(level * 10 + i)
+end
+fn amount(i)
+    set level = i
+end
+fn mode(i)
+    set adjusted = i
+end
+fn method(i)
+    return choose(i == 0, 1, choose(i == 1, 2 + adjusted, i + 2))
+end
+fn points(i)
+    when i == 4 && adjusted
+        return score(9)
+    end
+    return score(method(i))
+end
+fn tenths(i)
+    return floor(points(i) * 1000 / 1152 + 0.5) / 10
+end
+# DATA
+scene
+    node main wrap
+        node header
+            node div brand
+                text "✦   MEMORIA    /    FARI"
+            end
+            node div
+                text "32 new rooms"
+            end
+        end
+        node h1
+            text "What did the 8B inherit?"
+        end
+        node p
+            text "Replay 1,152 first-turn predictions. Change the size of the 14B library or how much the reader trusts the 8B’s own scores."
+        end
+        node section card
+            node p
+                text "Votes per context  ·  {size(level) * 288} teacher predictions"
+            end
+            node nav sizes
+                repeat i 5
+                    node button
+                        pressed level == i
+                        flag selected level == i
+                        click amount(i)
+                        text "{size(i)}"
+                    end
+                end
+            end
+            node nav weights
+                node button
+                    pressed adjusted == 0
+                    flag selected adjusted == 0
+                    click mode(0)
+                    text "Original  ·  T = 1"
+                end
+                node button
+                    pressed adjusted == 1
+                    flag selected adjusted == 1
+                    click mode(1)
+                    text "Adjusted  ·  T = 8"
+                end
+            end
+            repeat i 5
+                node div datum
+                    flag b i == 1
+                    flag a i == 2
+                    node div choice
+                        node span
+                            show i == 0
+                            text "8B alone"
+                        end
+                        node span
+                            show i == 1
+                            text "8B + numeric handoff"
+                        end
+                        node span
+                            show i == 2
+                            text "Teacher votes alone"
+                        end
+                        node span
+                            show i == 3
+                            text "Observed counts alone"
+                        end
+                        node span
+                            show i == 4
+                            text "8B + wrong room"
+                        end
+                        node b
+                            text "{points(i)}  ·  {tenths(i)}%"
+                        end
+                    end
+                    node div track
+                        repeat j 48
+                            node span mark
+                                flag fill j < floor(points(i) / 24 + 0.5)
+                            end
+                        end
+                    end
+                end
+            end
+            node p
+                text "Compared with teacher votes alone, adding the 8B changes {score(7 + adjusted)} choices. Net change in correct forecasts  {points(1) - points(2)}."
+            end
+        end
+        node small
+            text "Frozen Qwen3 models on synthetic data. T = 8 reduces the student’s influence. The 8B always sees 44 input tokens."
+        end
+    end
+end
+end

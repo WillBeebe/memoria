@@ -9,9 +9,13 @@ delivery = Path(sys.argv[1])
 root = Path((build/"extended-root").read_text().strip())
 with ZipFile(delivery/"Memoria.zip", "w", ZIP_DEFLATED) as z:
     z.write(build/"Memory.html","Memory.html")
+    z.write(build/"Handoff.html","Handoff.html")
     z.write("runtime/collective.cjs")
     z.write("runtime/precision.cjs")
+    z.write("runtime/votes.cjs")
     z.writestr("START.md", """# Shared memory in Fari
+
+Open **Handoff.html** to change teacher support and student temperature on the validation set.
 
 Open **Memory.html** locally. You can select a writer count and switch between rooms that saw the same sequence. The stored Qwen decisions are from the recorded experiment. Reveal the outcome before moving to the next pair.
 
@@ -26,7 +30,7 @@ Try a different room from second00 to second31. These are read-only snapshots fr
     for p in Path('.').iterdir():
         if p.is_file() and not p.name.startswith('.'):
             z.write(p)
-    for folder in ('results','precision','docs','site','assets'):
+    for folder in ('results','precision','docs','site','assets','handoff'):
         for p in Path(folder).rglob('*'):
             if p.is_file() and '__pycache__' not in p.parts:
                 z.write(p)
