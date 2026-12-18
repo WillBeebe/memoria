@@ -32,11 +32,13 @@ bash handoff/verify.sh
 bash compose/verify.sh
 bash retrieve/verify.sh
 bash beam/verify.sh
+bash flash/verify.sh
 if [[ ${1:-} != --replay ]]; then
     "${NODE:-node}" replay.cjs
     "${NODE:-node}" handoff/view.cjs --validation
     "${NODE:-node}" compose/view.cjs
     "${NODE:-node}" retrieve/view.cjs
     "${NODE:-node}" beam/view.cjs
+    "${NODE:-node}" flash/view.cjs
     python3 site/build.py
 fi

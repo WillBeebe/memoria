@@ -16,6 +16,7 @@
   <a href="docs/composition.md">Multi-step predictions</a> ·
   <a href="docs/retrieval.md">Memory retrieval</a> ·
   <a href="docs/twelve.md">Twelve paths</a> ·
+  <a href="docs/flash.md">DeepSeek comparison</a> ·
   <a href="AGENTS.md">Agent guide</a>
 </p>
 
@@ -73,6 +74,10 @@ We [gave a fresh 8B a 4,096-card library](docs/retrieval.md) and asked it to fin
 ### Can the reader recover from a wrong turn?
 
 [Memoria now explores up to twelve paths concurrently](docs/twelve.md) and can reopen a saved branch when new evidence contradicts an earlier choice. On 128 new searches with reworded clues it recovered 62 paths with one choice, 65 with twelve choices alone and 108 with twelve choices plus simulated shipping receipts. Three paths with backtracking and the same receipts also reached 108. Run `make beam` and [try the interactive search CLI](beam/README.md).
+
+### What happens with a different reader?
+
+[DeepSeek Flash and Qwen3 8B](docs/flash.md) answered 277 matched prompts each. DeepSeek found 128/128 routes without receipts and 109/128 with simulated receipts. The controller sometimes overruled a correct prediction. Qwen was sensitive to the output format. Run `make flash` to replay the two scoring rules offline or `make verify` to build `build/Flash.html`.
 
 ## Reproduce the experiments
 

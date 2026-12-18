@@ -1,5 +1,5 @@
 NODE ?= node
-.PHONY: beam retrieve compose handoff test verify runtime replay
+.PHONY: flash beam retrieve compose handoff test verify runtime replay
 test:
 	$(NODE) test.cjs
 	$(NODE) handoff/test.cjs
@@ -20,3 +20,5 @@ retrieve:
 	bash retrieve/verify.sh
 beam:
 	bash beam/verify.sh
+flash: beam
+	bash flash/verify.sh

@@ -1,0 +1,62 @@
+rule "h1"
+    font_size = "clamp(35px, 6vw, 56px)"
+end
+rule "h2"
+    font_size = "25px"
+    margin_bottom = "12px"
+end
+rule ".card"
+    margin = "16px 0"
+end
+rule "summary, label, input"
+    cursor = "pointer"
+end
+rule "summary"
+    line_height = "1.6"
+    padding = "13px 0"
+end
+rule "details"
+    border_top = "1px solid #ffffff21"
+end
+rule ".line"
+    display = "grid"
+    grid_template_columns = "1.5fr 1fr 1fr"
+    gap = "10px"
+    align_items = "center"
+    padding = "9px 0"
+    font_size = "15px"
+end
+rule ".line b"
+    text_align = "right"
+end
+rule "label"
+    font_size = "15px"
+end
+rule ".extended, #loose:checked ~ .strict"
+    display = "none"
+end
+rule "#loose:checked ~ .extended"
+    display = "block"
+end
+rule ".case"
+    padding = "7px 0"
+    line_height = "1.55"
+    border_top = "1px solid #ffffff18"
+    font_size = "14px"
+end
+rule ".case span"
+    display = "block"
+end
+rule "h3"
+    font_weight = "500"
+end
+media "(max-width: 500px)"
+    rule ".card"
+        padding = "14px"
+    end
+    rule ".line"
+        font_size = "13px"
+        gap = "5px"
+    end
+end
+end

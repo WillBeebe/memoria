@@ -16,23 +16,31 @@ const modes={
   twelve:{}
 }
 const tidy=s=>s.trim().toLowerCase().replace(/\.$/,'')
-async function compare(name){
+async function compare(name,extended){
   const data=fs.readFileSync('flash/results/'+name+'.jsonl','utf8')
   const rows=data.trimEnd().split('\n').map(JSON.parse)
   assert.equal(rows.length,277)
+  const longer=extended&&name==='qwen'?new Map(fs.readFileSync('flash/results/extended.jsonl','utf8').trim().split('\n').map(line=>{
+    const [id,,,value]=JSON.parse(line)
+    return [id,value]
+  })):new Map()
   const word=new Map(),direction=new Map(),routes=new Map()
   for(const [i,{id,kind,text,key}] of jobs.entries()){
-    const [hash,model,,answer]=rows[i]
+    const [hash,model,,raw]=rows[i]
+    const answer=longer.get(id)??raw
     assert.equal(id,hash)
     assert.equal(hash,sha(text))
     if(name==='deepseek')assert.equal(model,'tencent/deepseek/deepseek-flash')
     if(kind==='arrow'){
-      const path=answer.trim().split(/\s*(?:->|→)\s*/)
+      const chain=extended?Array.from(answer.matchAll(/\b[123]\s*(?:->|→)\s*[PQR]\s*(?:->|→)\s*[XYZ]\s*(?:->|→)\s*[ABC]\b/g))
+        .map(m=>m[0]).find(s=>s[0]===String(key[3]+1)):undefined
+      const path=(chain??answer).trim().split(/\s*(?:->|→)\s*/)
       const valid=path.length===4&&path[0]===String(key[3]+1)&&
         path.slice(1).every((v,j)=>v.length===1&&['PQR','XYZ','ABC'][j].includes(v))
       routes.set(key.join(),valid?path.slice(1).map((v,j)=>['PQR','XYZ','ABC'][j].indexOf(v)):null)
     }else if(kind==='direction'){
-      direction.set(key.join('|'),['a','b'].indexOf(tidy(answer)))
+      const head=extended?tidy(answer).match(/^[ab]\b/)?.[0]:undefined
+      direction.set(key.join('|'),['a','b'].indexOf(head??tidy(answer)))
     }else{
       const words=kind==='single'?[tidy(answer)]:tidy(answer).split(',').slice(0,3).map(x=>x.trim())
       word.set(kind+'|'+key,words)
@@ -78,10 +86,10 @@ async function compare(name){
     }
   }
   const output={digest:sha(data),panels,routes:Object.fromEntries(routes)}
-  fs.writeFileSync('build/flash/'+name+'.json',JSON.stringify(output)+'\n')
+  fs.writeFileSync('build/flash/'+name+(extended?'-extended':'')+'.json',JSON.stringify(output)+'\n')
   console.log('Sealed',name,output.digest)
 }
 async function main(){
-  for(const name of ['qwen','deepseek'])await compare(name)
+  for(const name of ['qwen','deepseek'])for(const extended of [false,true])await compare(name,extended)
 }
 main().catch(e=>{console.error(e);process.exitCode=1})

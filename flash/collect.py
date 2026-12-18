@@ -37,7 +37,7 @@ def ask(row):
         raise ValueError('Unexpected model or provider')
     choice=doc['choices'][0]
     text=choice['message'].get('content') or ''
-    record={k:usage.get(k) for k in ['prompt_tokens','completion_tokens','cost_usd','cost_written_off_usd']}
+    record={k:usage.get(k) for k in ['prompt_tokens','completion_tokens']}
     record['reasoning_tokens']=(usage.get('completion_tokens_details') or {}).get('reasoning_tokens',0)
     return [key,MODEL,choice['finish_reason'],text,record]
 
