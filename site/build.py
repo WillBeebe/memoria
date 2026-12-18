@@ -3,6 +3,7 @@ import json
 import re
 import shutil
 import subprocess
+from urllib.parse import urljoin
 from pathlib import Path
 
 out = Path("build/site")
@@ -37,6 +38,11 @@ for name, value in dict(inputs=widths, labels=labels, cards=cards, rules=rules, 
     template = template.replace("@"+name+"@", "\n".join(value))
 assert scale["fari4096"]["natural"] == 191 and scale["qwen4096"]["natural"] == 155
 assert not re.search(r'@[a-z]+@',template)
+base = re.search(r'<base href="([^"]+)">', template)[1]
+for entry in ("https://fari.fyi/memoria", "https://fari.fyi/memoria/"):
+    for asset in ("memoria.svg", "replay.html"):
+        assert f'./{asset}' in template
+        assert urljoin(urljoin(entry, base), "./"+asset) == "https://fari.fyi/memoria/"+asset
 (out/"index.html").write_text(template)
 shutil.copyfile("assets/memoria.svg", out/"memoria.svg")
 shutil.copyfile("build/Memory.html", out/"replay.html")
