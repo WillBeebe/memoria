@@ -13,3 +13,7 @@ Use the same frozen ABC-restricted 8B logits throughout. A separate scaffold pre
 ## Additional intermediate-state check
 
 Before student inference, add a second full-table condition. Show exactly the same complete maps but request one state per stage in sequence. Limit each output to the three valid state names for that stage. Append only the student's own chosen symbol and the next stage label. Keep every row visible throughout. Never tell it which row to use or which symbol is right. Evaluate final accuracy and whether every intermediate matches the path implied by the stored tables. This structured read changes the question and compute budget. It remains distinct from both the single-token test and a controller selecting local prompts.
+
+## Exploratory route notation
+
+After observing the primary and labeled-state scores, test one further way of requesting the same states. Keep all supplied rows visible. Prime the output with the starting symbol and an arrow. Between predicted symbols append only an arrow separator. No lookup, corrected state, route example, or stage-specific question. Use the same blocked panel and valid alphabets. This is an exploratory format comparison on existing cases.
