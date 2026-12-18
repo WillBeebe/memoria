@@ -1,0 +1,71 @@
+rule "h1"
+    font_size = "clamp(37px, 6vw, 59px)"
+end
+rule "h2"
+    font_size = "25px"
+end
+rule "input, label, summary"
+    cursor = "pointer"
+end
+rule "label"
+    margin_right = "20px"
+end
+rule ".phase"
+    display = "none"
+end
+rule "#rotate:checked ~ .rotate, #fail:checked ~ .fail, #recover:checked ~ .recover"
+    display = "block"
+end
+rule ".card"
+    margin = "18px 0"
+end
+rule ".phase p, details p"
+    font_size = "14px"
+end
+rule ".phase svg"
+    display = "block"
+    width = "100%"
+    margin = "20px 0 12px"
+end
+rule ".score"
+    display = "grid"
+    grid_template_columns = "1.5fr 1fr 1fr 1fr"
+    align_items = "center"
+    gap = "10px"
+    font_size = "14px"
+    padding = "11px 0"
+    border_top = "1px solid #ffffff23"
+    text_align = "right"
+end
+rule ".score span"
+    text_align = "left"
+end
+rule "summary"
+    padding = "15px 0"
+    font_weight = "600"
+end
+rule "details"
+    border_top = "1px solid #ffffff25"
+end
+rule ".key"
+    display = "flex"
+    justify_content = "space-between"
+    gap = "6px"
+    font_size = "14px"
+end
+media "(max-width: 550px)"
+    rule ".card"
+        padding = "13px"
+    end
+    rule "header, label"
+        font_size = "13px"
+    end
+    rule "label"
+        margin_right = "8px"
+    end
+    rule ".score, .key"
+        gap = "4px"
+        font_size = "12px"
+    end
+end
+end

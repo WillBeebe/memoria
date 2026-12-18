@@ -1,0 +1,3262 @@
+{
+  "phases": {
+    "before": {
+      "all": {
+        "best": 269,
+        "bestAt": [
+          36,
+          36,
+          36,
+          29,
+          36,
+          36,
+          24,
+          36
+        ],
+        "correct": 267,
+        "earlyCorrect": 267,
+        "finalThree": 24,
+        "gained": 5,
+        "invalid": 0,
+        "lateCorrect": 267,
+        "lost": 0,
+        "missedWhenBestCorrect": 8,
+        "n": 288
+      },
+      "frozen": {
+        "best": 269,
+        "bestAt": [
+          36,
+          36,
+          36,
+          29,
+          36,
+          36,
+          24,
+          36
+        ],
+        "correct": 267,
+        "earlyCorrect": 267,
+        "finalThree": 24,
+        "gained": 5,
+        "invalid": 0,
+        "lateCorrect": 267,
+        "lost": 0,
+        "missedWhenBestCorrect": 8,
+        "n": 288
+      },
+      "guard": {
+        "best": 263,
+        "bestAt": [
+          36,
+          35,
+          35,
+          28,
+          35,
+          35,
+          24,
+          35
+        ],
+        "correct": 267,
+        "earlyCorrect": 267,
+        "finalThree": 24,
+        "gained": 6,
+        "invalid": 0,
+        "lateCorrect": 267,
+        "lost": 1,
+        "missedWhenBestCorrect": 9,
+        "n": 288
+      },
+      "lifetime": {
+        "best": 259,
+        "bestAt": [
+          33,
+          35,
+          35,
+          29,
+          34,
+          36,
+          23,
+          34
+        ],
+        "correct": 262,
+        "earlyCorrect": 262,
+        "finalThree": 22,
+        "gained": 0,
+        "invalid": 0,
+        "lateCorrect": 262,
+        "lost": 0,
+        "missedWhenBestCorrect": 13,
+        "n": 288
+      },
+      "supplied": {
+        "best": 273,
+        "bestAt": [
+          35,
+          33,
+          33,
+          34,
+          35,
+          35,
+          34,
+          34
+        ],
+        "correct": 273,
+        "earlyCorrect": 273,
+        "finalThree": 34,
+        "gained": 14,
+        "invalid": 0,
+        "lateCorrect": 273,
+        "lost": 3,
+        "missedWhenBestCorrect": 3,
+        "n": 288
+      },
+      "w16": {
+        "best": 255,
+        "bestAt": [
+          35,
+          33,
+          33,
+          27,
+          35,
+          35,
+          23,
+          34
+        ],
+        "correct": 265,
+        "earlyCorrect": 265,
+        "finalThree": 23,
+        "gained": 6,
+        "invalid": 0,
+        "lateCorrect": 265,
+        "lost": 3,
+        "missedWhenBestCorrect": 11,
+        "n": 288
+      },
+      "w32": {
+        "best": 261,
+        "bestAt": [
+          35,
+          35,
+          35,
+          29,
+          36,
+          35,
+          22,
+          34
+        ],
+        "correct": 266,
+        "earlyCorrect": 266,
+        "finalThree": 22,
+        "gained": 5,
+        "invalid": 0,
+        "lateCorrect": 266,
+        "lost": 1,
+        "missedWhenBestCorrect": 9,
+        "n": 288
+      },
+      "w4": {
+        "best": 184,
+        "bestAt": [
+          22,
+          25,
+          24,
+          19,
+          24,
+          25,
+          19,
+          26
+        ],
+        "correct": 236,
+        "earlyCorrect": 236,
+        "finalThree": 18,
+        "gained": 6,
+        "invalid": 0,
+        "lateCorrect": 236,
+        "lost": 32,
+        "missedWhenBestCorrect": 41,
+        "n": 288
+      },
+      "w8": {
+        "best": 231,
+        "bestAt": [
+          29,
+          31,
+          32,
+          25,
+          30,
+          31,
+          23,
+          30
+        ],
+        "correct": 259,
+        "earlyCorrect": 259,
+        "finalThree": 20,
+        "gained": 8,
+        "invalid": 0,
+        "lateCorrect": 259,
+        "lost": 11,
+        "missedWhenBestCorrect": 18,
+        "n": 288
+      },
+      "window": {
+        "best": 242,
+        "bestAt": [
+          34,
+          35,
+          30,
+          26,
+          32,
+          33,
+          23,
+          29
+        ],
+        "correct": 263,
+        "earlyCorrect": 263,
+        "finalThree": 17,
+        "gained": 6,
+        "invalid": 0,
+        "lateCorrect": 263,
+        "lost": 5,
+        "missedWhenBestCorrect": 13,
+        "n": 288
+      }
+    },
+    "fail": {
+      "all": {
+        "best": 113,
+        "bestAt": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          3,
+          6,
+          6,
+          5,
+          7,
+          8,
+          8,
+          8,
+          8,
+          9,
+          11,
+          12,
+          14
+        ],
+        "correct": 267,
+        "delay": {
+          "by": {
+            "8": 1,
+            "12": 2,
+            "16": 4,
+            "23": 11
+          },
+          "censored": 25,
+          "median": null,
+          "n": 36,
+          "reached": 11
+        },
+        "earlyCorrect": 72,
+        "eligible": {
+          "by": {
+            "8": 1,
+            "12": 2,
+            "16": 4,
+            "23": 11
+          },
+          "censored": 25,
+          "median": null,
+          "n": 36,
+          "reached": 11
+        },
+        "finalThree": 8,
+        "firstExit": {
+          "by": {
+            "8": 17,
+            "12": 20,
+            "16": 21,
+            "23": 24
+          },
+          "censored": 12,
+          "median": 9,
+          "n": 36,
+          "reached": 24
+        },
+        "gained": 16,
+        "invalid": 0,
+        "lateCorrect": 109,
+        "lost": 37,
+        "lostAgain": 3,
+        "missedWhenBestCorrect": 427,
+        "n": 864,
+        "sustainedExit": {
+          "by": {
+            "8": 1,
+            "12": 2,
+            "16": 7,
+            "23": 11
+          },
+          "censored": 25,
+          "median": null,
+          "n": 36,
+          "reached": 11
+        }
+      },
+      "frozen": {
+        "best": 0,
+        "bestAt": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "correct": 200,
+        "delay": {
+          "by": {
+            "8": 0,
+            "12": 0,
+            "16": 0,
+            "23": 0
+          },
+          "censored": 36,
+          "median": null,
+          "n": 36,
+          "reached": 0
+        },
+        "earlyCorrect": 70,
+        "eligible": {
+          "by": {
+            "8": 0,
+            "12": 0,
+            "16": 0,
+            "23": 0
+          },
+          "censored": 36,
+          "median": null,
+          "n": 36,
+          "reached": 0
+        },
+        "finalThree": 0,
+        "firstExit": {
+          "by": {
+            "8": 16,
+            "12": 16,
+            "16": 16,
+            "23": 16
+          },
+          "censored": 20,
+          "median": null,
+          "n": 36,
+          "reached": 16
+        },
+        "gained": 3,
+        "invalid": 0,
+        "lateCorrect": 63,
+        "lost": 91,
+        "lostAgain": 0,
+        "missedWhenBestCorrect": 495,
+        "n": 864,
+        "sustainedExit": {
+          "by": {
+            "8": 0,
+            "12": 0,
+            "16": 0,
+            "23": 0
+          },
+          "censored": 36,
+          "median": null,
+          "n": 36,
+          "reached": 0
+        }
+      },
+      "guard": {
+        "best": 543,
+        "bestAt": [
+          1,
+          2,
+          6,
+          10,
+          16,
+          17,
+          20,
+          27,
+          28,
+          29,
+          27,
+          26,
+          27,
+          27,
+          28,
+          26,
+          25,
+          26,
+          28,
+          30,
+          30,
+          29,
+          28,
+          30
+        ],
+        "correct": 533,
+        "delay": {
+          "by": {
+            "8": 20,
+            "12": 29,
+            "16": 32,
+            "23": 35
+          },
+          "censored": 1,
+          "median": 8,
+          "n": 36,
+          "reached": 35
+        },
+        "earlyCorrect": 118,
+        "eligible": {
+          "by": {
+            "8": 19,
+            "12": 28,
+            "16": 31,
+            "23": 34
+          },
+          "censored": 1,
+          "median": 8,
+          "n": 35,
+          "reached": 34
+        },
+        "finalThree": 26,
+        "firstExit": {
+          "by": {
+            "8": 36,
+            "12": 36,
+            "16": 36,
+            "23": 36
+          },
+          "censored": 0,
+          "median": 3,
+          "n": 36,
+          "reached": 36
+        },
+        "gained": 297,
+        "invalid": 0,
+        "lateCorrect": 204,
+        "lost": 52,
+        "lostAgain": 11,
+        "missedWhenBestCorrect": 141,
+        "n": 864,
+        "sustainedExit": {
+          "by": {
+            "8": 32,
+            "12": 36,
+            "16": 36,
+            "23": 36
+          },
+          "censored": 0,
+          "median": 6,
+          "n": 36,
+          "reached": 36
+        }
+      },
+      "lifetime": {
+        "best": 153,
+        "bestAt": [
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          1,
+          5,
+          4,
+          3,
+          6,
+          10,
+          11,
+          5,
+          8,
+          7,
+          13,
+          10,
+          12,
+          11,
+          12,
+          11,
+          13
+        ],
+        "correct": 288,
+        "delay": {
+          "by": {
+            "8": 0,
+            "12": 0,
+            "16": 3,
+            "23": 10
+          },
+          "censored": 26,
+          "median": null,
+          "n": 36,
+          "reached": 10
+        },
+        "earlyCorrect": 76,
+        "eligible": {
+          "by": {
+            "8": 0,
+            "12": 0,
+            "16": 3,
+            "23": 9
+          },
+          "censored": 25,
+          "median": null,
+          "n": 34,
+          "reached": 9
+        },
+        "finalThree": 6,
+        "firstExit": {
+          "by": {
+            "8": 23,
+            "12": 29,
+            "16": 31,
+            "23": 33
+          },
+          "censored": 3,
+          "median": 6,
+          "n": 36,
+          "reached": 33
+        },
+        "gained": 0,
+        "invalid": 0,
+        "lateCorrect": 109,
+        "lost": 0,
+        "lostAgain": 6,
+        "missedWhenBestCorrect": 404,
+        "n": 864,
+        "sustainedExit": {
+          "by": {
+            "8": 0,
+            "12": 0,
+            "16": 5,
+            "23": 10
+          },
+          "censored": 26,
+          "median": null,
+          "n": 36,
+          "reached": 10
+        }
+      },
+      "supplied": {
+        "best": 566,
+        "bestAt": [
+          2,
+          4,
+          9,
+          13,
+          13,
+          19,
+          24,
+          28,
+          29,
+          28,
+          30,
+          30,
+          27,
+          30,
+          29,
+          28,
+          28,
+          27,
+          28,
+          29,
+          29,
+          27,
+          27,
+          28
+        ],
+        "correct": 526,
+        "delay": {
+          "by": {
+            "8": 23,
+            "12": 30,
+            "16": 32,
+            "23": 34
+          },
+          "censored": 2,
+          "median": 7,
+          "n": 36,
+          "reached": 34
+        },
+        "earlyCorrect": 117,
+        "eligible": {
+          "by": {
+            "8": 21,
+            "12": 28,
+            "16": 30,
+            "23": 32
+          },
+          "censored": 2,
+          "median": 7,
+          "n": 34,
+          "reached": 32
+        },
+        "finalThree": 24,
+        "firstExit": {
+          "by": {
+            "8": 33,
+            "12": 36,
+            "16": 36,
+            "23": 36
+          },
+          "censored": 0,
+          "median": 5,
+          "n": 36,
+          "reached": 36
+        },
+        "gained": 293,
+        "invalid": 0,
+        "lateCorrect": 205,
+        "lost": 55,
+        "lostAgain": 18,
+        "missedWhenBestCorrect": 144,
+        "n": 864,
+        "sustainedExit": {
+          "by": {
+            "8": 27,
+            "12": 36,
+            "16": 36,
+            "23": 36
+          },
+          "censored": 0,
+          "median": 7,
+          "n": 36,
+          "reached": 36
+        }
+      },
+      "w16": {
+        "best": 564,
+        "bestAt": [
+          2,
+          4,
+          9,
+          13,
+          13,
+          19,
+          20,
+          28,
+          29,
+          28,
+          30,
+          29,
+          27,
+          30,
+          31,
+          28,
+          28,
+          27,
+          28,
+          29,
+          29,
+          27,
+          28,
+          28
+        ],
+        "correct": 524,
+        "delay": {
+          "by": {
+            "8": 20,
+            "12": 29,
+            "16": 31,
+            "23": 34
+          },
+          "censored": 2,
+          "median": 7,
+          "n": 36,
+          "reached": 34
+        },
+        "earlyCorrect": 115,
+        "eligible": {
+          "by": {
+            "8": 18,
+            "12": 27,
+            "16": 29,
+            "23": 32
+          },
+          "censored": 2,
+          "median": 8,
+          "n": 34,
+          "reached": 32
+        },
+        "finalThree": 23,
+        "firstExit": {
+          "by": {
+            "8": 35,
+            "12": 36,
+            "16": 36,
+            "23": 36
+          },
+          "censored": 0,
+          "median": 3,
+          "n": 36,
+          "reached": 36
+        },
+        "gained": 288,
+        "invalid": 0,
+        "lateCorrect": 204,
+        "lost": 52,
+        "lostAgain": 19,
+        "missedWhenBestCorrect": 144,
+        "n": 864,
+        "sustainedExit": {
+          "by": {
+            "8": 27,
+            "12": 36,
+            "16": 36,
+            "23": 36
+          },
+          "censored": 0,
+          "median": 7,
+          "n": 36,
+          "reached": 36
+        }
+      },
+      "w32": {
+        "best": 477,
+        "bestAt": [
+          2,
+          2,
+          2,
+          1,
+          3,
+          5,
+          4,
+          12,
+          14,
+          17,
+          22,
+          20,
+          25,
+          27,
+          21,
+          28,
+          31,
+          32,
+          33,
+          34,
+          35,
+          35,
+          36,
+          36
+        ],
+        "correct": 470,
+        "delay": {
+          "by": {
+            "8": 3,
+            "12": 20,
+            "16": 26,
+            "23": 35
+          },
+          "censored": 1,
+          "median": 12,
+          "n": 36,
+          "reached": 35
+        },
+        "earlyCorrect": 84,
+        "eligible": {
+          "by": {
+            "8": 1,
+            "12": 18,
+            "16": 24,
+            "23": 33
+          },
+          "censored": 1,
+          "median": 12,
+          "n": 34,
+          "reached": 33
+        },
+        "finalThree": 35,
+        "firstExit": {
+          "by": {
+            "8": 25,
+            "12": 30,
+            "16": 35,
+            "23": 36
+          },
+          "censored": 0,
+          "median": 6,
+          "n": 36,
+          "reached": 36
+        },
+        "gained": 215,
+        "invalid": 0,
+        "lateCorrect": 213,
+        "lost": 33,
+        "lostAgain": 7,
+        "missedWhenBestCorrect": 203,
+        "n": 864,
+        "sustainedExit": {
+          "by": {
+            "8": 8,
+            "12": 21,
+            "16": 27,
+            "23": 36
+          },
+          "censored": 0,
+          "median": 12,
+          "n": 36,
+          "reached": 36
+        }
+      },
+      "w4": {
+        "best": 490,
+        "bestAt": [
+          7,
+          19,
+          22,
+          21,
+          23,
+          23,
+          18,
+          21,
+          21,
+          15,
+          18,
+          17,
+          20,
+          24,
+          18,
+          18,
+          19,
+          24,
+          24,
+          28,
+          23,
+          22,
+          23,
+          22
+        ],
+        "correct": 552,
+        "delay": {
+          "by": {
+            "8": 22,
+            "12": 27,
+            "16": 29,
+            "23": 35
+          },
+          "censored": 1,
+          "median": 5,
+          "n": 36,
+          "reached": 35
+        },
+        "earlyCorrect": 156,
+        "eligible": {
+          "by": {
+            "8": 15,
+            "12": 20,
+            "16": 22,
+            "23": 25
+          },
+          "censored": 1,
+          "median": 5,
+          "n": 26,
+          "reached": 25
+        },
+        "finalThree": 14,
+        "firstExit": {
+          "by": {
+            "8": 36,
+            "12": 36,
+            "16": 36,
+            "23": 36
+          },
+          "censored": 0,
+          "median": 1,
+          "n": 36,
+          "reached": 36
+        },
+        "gained": 334,
+        "invalid": 0,
+        "lateCorrect": 199,
+        "lost": 70,
+        "lostAgain": 29,
+        "missedWhenBestCorrect": 142,
+        "n": 864,
+        "sustainedExit": {
+          "by": {
+            "8": 36,
+            "12": 36,
+            "16": 36,
+            "23": 36
+          },
+          "censored": 0,
+          "median": 3,
+          "n": 36,
+          "reached": 36
+        }
+      },
+      "w8": {
+        "best": 571,
+        "bestAt": [
+          4,
+          9,
+          17,
+          26,
+          22,
+          23,
+          29,
+          30,
+          26,
+          26,
+          22,
+          20,
+          25,
+          23,
+          23,
+          23,
+          25,
+          28,
+          26,
+          29,
+          29,
+          29,
+          29,
+          28
+        ],
+        "correct": 553,
+        "delay": {
+          "by": {
+            "8": 29,
+            "12": 30,
+            "16": 32,
+            "23": 36
+          },
+          "censored": 0,
+          "median": 5,
+          "n": 36,
+          "reached": 36
+        },
+        "earlyCorrect": 148,
+        "eligible": {
+          "by": {
+            "8": 23,
+            "12": 24,
+            "16": 26,
+            "23": 30
+          },
+          "censored": 0,
+          "median": 6,
+          "n": 30,
+          "reached": 30
+        },
+        "finalThree": 24,
+        "firstExit": {
+          "by": {
+            "8": 36,
+            "12": 36,
+            "16": 36,
+            "23": 36
+          },
+          "censored": 0,
+          "median": 2,
+          "n": 36,
+          "reached": 36
+        },
+        "gained": 323,
+        "invalid": 0,
+        "lateCorrect": 206,
+        "lost": 58,
+        "lostAgain": 28,
+        "missedWhenBestCorrect": 122,
+        "n": 864,
+        "sustainedExit": {
+          "by": {
+            "8": 36,
+            "12": 36,
+            "16": 36,
+            "23": 36
+          },
+          "censored": 0,
+          "median": 4,
+          "n": 36,
+          "reached": 36
+        }
+      },
+      "window": {
+        "best": 570,
+        "bestAt": [
+          1,
+          5,
+          11,
+          14,
+          15,
+          20,
+          23,
+          32,
+          29,
+          28,
+          28,
+          29,
+          28,
+          30,
+          30,
+          25,
+          29,
+          30,
+          25,
+          27,
+          27,
+          26,
+          29,
+          29
+        ],
+        "correct": 537,
+        "delay": {
+          "by": {
+            "8": 22,
+            "12": 29,
+            "16": 32,
+            "23": 33
+          },
+          "censored": 3,
+          "median": 7,
+          "n": 36,
+          "reached": 33
+        },
+        "earlyCorrect": 125,
+        "eligible": {
+          "by": {
+            "8": 17,
+            "12": 22,
+            "16": 25,
+            "23": 26
+          },
+          "censored": 3,
+          "median": 8,
+          "n": 29,
+          "reached": 26
+        },
+        "finalThree": 21,
+        "firstExit": {
+          "by": {
+            "8": 35,
+            "12": 36,
+            "16": 36,
+            "23": 36
+          },
+          "censored": 0,
+          "median": 3,
+          "n": 36,
+          "reached": 36
+        },
+        "gained": 296,
+        "invalid": 0,
+        "lateCorrect": 205,
+        "lost": 47,
+        "lostAgain": 24,
+        "missedWhenBestCorrect": 134,
+        "n": 864,
+        "sustainedExit": {
+          "by": {
+            "8": 28,
+            "12": 36,
+            "16": 36,
+            "23": 36
+          },
+          "censored": 0,
+          "median": 7,
+          "n": 36,
+          "reached": 36
+        }
+      }
+    },
+    "recover": {
+      "all": {
+        "best": 549,
+        "bestAt": [
+          19,
+          20,
+          20,
+          15,
+          22,
+          22,
+          16,
+          23,
+          24,
+          23,
+          24,
+          17,
+          26,
+          26,
+          18,
+          28,
+          28,
+          28,
+          28,
+          21,
+          27,
+          27,
+          19,
+          28
+        ],
+        "correct": 724,
+        "delay": {
+          "by": {
+            "8": 22,
+            "12": 23,
+            "16": 25,
+            "23": 28
+          },
+          "censored": 8,
+          "median": 2,
+          "n": 36,
+          "reached": 28
+        },
+        "earlyCorrect": 238,
+        "eligible": {
+          "by": {
+            "8": 2,
+            "12": 2,
+            "16": 4,
+            "23": 6
+          },
+          "censored": 8,
+          "median": null,
+          "n": 14,
+          "reached": 6
+        },
+        "finalThree": 19,
+        "firstExit": {
+          "by": {
+            "8": 28,
+            "12": 30,
+            "16": 31,
+            "23": 31
+          },
+          "censored": 5,
+          "median": 0,
+          "n": 36,
+          "reached": 31
+        },
+        "gained": 10,
+        "invalid": 0,
+        "lateCorrect": 244,
+        "lost": 11,
+        "lostAgain": 13,
+        "missedWhenBestCorrect": 89,
+        "n": 864,
+        "sustainedExit": {
+          "by": {
+            "8": 22,
+            "12": 23,
+            "16": 27,
+            "23": 28
+          },
+          "censored": 8,
+          "median": 2,
+          "n": 36,
+          "reached": 28
+        }
+      },
+      "frozen": {
+        "best": 807,
+        "bestAt": [
+          36,
+          36,
+          36,
+          29,
+          36,
+          36,
+          24,
+          36,
+          36,
+          36,
+          36,
+          29,
+          36,
+          36,
+          24,
+          36,
+          36,
+          36,
+          36,
+          29,
+          36,
+          36,
+          24,
+          36
+        ],
+        "correct": 774,
+        "delay": {
+          "by": {
+            "8": 36,
+            "12": 36,
+            "16": 36,
+            "23": 36
+          },
+          "censored": 0,
+          "median": 2,
+          "n": 36,
+          "reached": 36
+        },
+        "earlyCorrect": 256,
+        "eligible": {
+          "by": {
+            "8": 0,
+            "12": 0,
+            "16": 0,
+            "23": 0
+          },
+          "censored": 0,
+          "median": null,
+          "n": 0,
+          "reached": 0
+        },
+        "finalThree": 24,
+        "firstExit": {
+          "by": {
+            "8": 36,
+            "12": 36,
+            "16": 36,
+            "23": 36
+          },
+          "censored": 0,
+          "median": 0,
+          "n": 36,
+          "reached": 36
+        },
+        "gained": 66,
+        "invalid": 0,
+        "lateCorrect": 257,
+        "lost": 17,
+        "lostAgain": 16,
+        "missedWhenBestCorrect": 24,
+        "n": 864,
+        "sustainedExit": {
+          "by": {
+            "8": 36,
+            "12": 36,
+            "16": 36,
+            "23": 36
+          },
+          "censored": 0,
+          "median": 2,
+          "n": 36,
+          "reached": 36
+        }
+      },
+      "guard": {
+        "best": 443,
+        "bestAt": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          3,
+          9,
+          19,
+          22,
+          25,
+          20,
+          28,
+          28,
+          19,
+          29,
+          31,
+          31,
+          31,
+          25,
+          33,
+          33,
+          23,
+          32
+        ],
+        "correct": 695,
+        "delay": {
+          "by": {
+            "8": 2,
+            "12": 23,
+            "16": 26,
+            "23": 34
+          },
+          "censored": 2,
+          "median": 10,
+          "n": 36,
+          "reached": 34
+        },
+        "earlyCorrect": 201,
+        "eligible": {
+          "by": {
+            "8": 1,
+            "12": 20,
+            "16": 23,
+            "23": 29
+          },
+          "censored": 1,
+          "median": 10,
+          "n": 30,
+          "reached": 29
+        },
+        "finalThree": 23,
+        "firstExit": {
+          "by": {
+            "8": 24,
+            "12": 33,
+            "16": 34,
+            "23": 35
+          },
+          "censored": 1,
+          "median": 8,
+          "n": 36,
+          "reached": 35
+        },
+        "gained": 48,
+        "invalid": 0,
+        "lateCorrect": 253,
+        "lost": 78,
+        "lostAgain": 15,
+        "missedWhenBestCorrect": 123,
+        "n": 864,
+        "sustainedExit": {
+          "by": {
+            "8": 10,
+            "12": 27,
+            "16": 31,
+            "23": 35
+          },
+          "censored": 1,
+          "median": 10,
+          "n": 36,
+          "reached": 35
+        }
+      },
+      "lifetime": {
+        "best": 539,
+        "bestAt": [
+          17,
+          20,
+          20,
+          16,
+          23,
+          19,
+          16,
+          23,
+          23,
+          23,
+          24,
+          19,
+          24,
+          25,
+          18,
+          26,
+          27,
+          28,
+          26,
+          19,
+          28,
+          28,
+          19,
+          28
+        ],
+        "correct": 725,
+        "delay": {
+          "by": {
+            "8": 21,
+            "12": 24,
+            "16": 26,
+            "23": 28
+          },
+          "censored": 8,
+          "median": 6,
+          "n": 36,
+          "reached": 28
+        },
+        "earlyCorrect": 240,
+        "eligible": {
+          "by": {
+            "8": 2,
+            "12": 4,
+            "16": 5,
+            "23": 5
+          },
+          "censored": 8,
+          "median": null,
+          "n": 13,
+          "reached": 5
+        },
+        "finalThree": 17,
+        "firstExit": {
+          "by": {
+            "8": 31,
+            "12": 33,
+            "16": 33,
+            "23": 35
+          },
+          "censored": 1,
+          "median": 1,
+          "n": 36,
+          "reached": 35
+        },
+        "gained": 0,
+        "invalid": 0,
+        "lateCorrect": 243,
+        "lost": 0,
+        "lostAgain": 19,
+        "missedWhenBestCorrect": 89,
+        "n": 864,
+        "sustainedExit": {
+          "by": {
+            "8": 21,
+            "12": 24,
+            "16": 26,
+            "23": 28
+          },
+          "censored": 8,
+          "median": 4,
+          "n": 36,
+          "reached": 28
+        }
+      },
+      "supplied": {
+        "best": 383,
+        "bestAt": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          3,
+          8,
+          9,
+          16,
+          20,
+          23,
+          29,
+          35,
+          34,
+          34,
+          35,
+          34,
+          34,
+          34,
+          33
+        ],
+        "correct": 684,
+        "delay": {
+          "by": {
+            "8": 0,
+            "12": 7,
+            "16": 23,
+            "23": 35
+          },
+          "censored": 1,
+          "median": 15,
+          "n": 36,
+          "reached": 35
+        },
+        "earlyCorrect": 201,
+        "eligible": {
+          "by": {
+            "8": 0,
+            "12": 5,
+            "16": 18,
+            "23": 27
+          },
+          "censored": 1,
+          "median": 15,
+          "n": 28,
+          "reached": 27
+        },
+        "finalThree": 32,
+        "firstExit": {
+          "by": {
+            "8": 8,
+            "12": 18,
+            "16": 35,
+            "23": 36
+          },
+          "censored": 0,
+          "median": 12,
+          "n": 36,
+          "reached": 36
+        },
+        "gained": 56,
+        "invalid": 0,
+        "lateCorrect": 260,
+        "lost": 97,
+        "lostAgain": 5,
+        "missedWhenBestCorrect": 138,
+        "n": 864,
+        "sustainedExit": {
+          "by": {
+            "8": 5,
+            "12": 13,
+            "16": 25,
+            "23": 35
+          },
+          "censored": 1,
+          "median": 15,
+          "n": 36,
+          "reached": 35
+        }
+      },
+      "w16": {
+        "best": 361,
+        "bestAt": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          3,
+          8,
+          8,
+          16,
+          20,
+          18,
+          29,
+          35,
+          34,
+          34,
+          28,
+          34,
+          34,
+          23,
+          33
+        ],
+        "correct": 679,
+        "delay": {
+          "by": {
+            "8": 0,
+            "12": 7,
+            "16": 20,
+            "23": 34
+          },
+          "censored": 2,
+          "median": 16,
+          "n": 36,
+          "reached": 34
+        },
+        "earlyCorrect": 202,
+        "eligible": {
+          "by": {
+            "8": 0,
+            "12": 5,
+            "16": 15,
+            "23": 26
+          },
+          "censored": 2,
+          "median": 16,
+          "n": 28,
+          "reached": 26
+        },
+        "finalThree": 22,
+        "firstExit": {
+          "by": {
+            "8": 11,
+            "12": 21,
+            "16": 36,
+            "23": 36
+          },
+          "censored": 0,
+          "median": 11,
+          "n": 36,
+          "reached": 36
+        },
+        "gained": 48,
+        "invalid": 0,
+        "lateCorrect": 255,
+        "lost": 94,
+        "lostAgain": 18,
+        "missedWhenBestCorrect": 145,
+        "n": 864,
+        "sustainedExit": {
+          "by": {
+            "8": 4,
+            "12": 11,
+            "16": 26,
+            "23": 35
+          },
+          "censored": 1,
+          "median": 15,
+          "n": 36,
+          "reached": 35
+        }
+      },
+      "w32": {
+        "best": 40,
+        "bestAt": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          3,
+          6,
+          7,
+          13
+        ],
+        "correct": 650,
+        "delay": {
+          "by": {
+            "8": 0,
+            "12": 0,
+            "16": 1,
+            "23": 6
+          },
+          "censored": 30,
+          "median": null,
+          "n": 36,
+          "reached": 6
+        },
+        "earlyCorrect": 213,
+        "eligible": {
+          "by": {
+            "8": 0,
+            "12": 0,
+            "16": 1,
+            "23": 6
+          },
+          "censored": 30,
+          "median": null,
+          "n": 36,
+          "reached": 6
+        },
+        "finalThree": 6,
+        "firstExit": {
+          "by": {
+            "8": 3,
+            "12": 4,
+            "16": 8,
+            "23": 19
+          },
+          "censored": 17,
+          "median": 23,
+          "n": 36,
+          "reached": 19
+        },
+        "gained": 50,
+        "invalid": 0,
+        "lateCorrect": 224,
+        "lost": 125,
+        "lostAgain": 0,
+        "missedWhenBestCorrect": 197,
+        "n": 864,
+        "sustainedExit": {
+          "by": {
+            "8": 2,
+            "12": 2,
+            "16": 3,
+            "23": 9
+          },
+          "censored": 27,
+          "median": null,
+          "n": 36,
+          "reached": 9
+        }
+      },
+      "w4": {
+        "best": 459,
+        "bestAt": [
+          0,
+          0,
+          4,
+          8,
+          23,
+          22,
+          19,
+          24,
+          24,
+          22,
+          25,
+          17,
+          22,
+          23,
+          21,
+          25,
+          25,
+          23,
+          21,
+          18,
+          21,
+          24,
+          20,
+          28
+        ],
+        "correct": 690,
+        "delay": {
+          "by": {
+            "8": 21,
+            "12": 31,
+            "16": 33,
+            "23": 34
+          },
+          "censored": 2,
+          "median": 6,
+          "n": 36,
+          "reached": 34
+        },
+        "earlyCorrect": 217,
+        "eligible": {
+          "by": {
+            "8": 11,
+            "12": 19,
+            "16": 21,
+            "23": 21
+          },
+          "censored": 1,
+          "median": 8,
+          "n": 22,
+          "reached": 21
+        },
+        "finalThree": 17,
+        "firstExit": {
+          "by": {
+            "8": 36,
+            "12": 36,
+            "16": 36,
+            "23": 36
+          },
+          "censored": 0,
+          "median": 2,
+          "n": 36,
+          "reached": 36
+        },
+        "gained": 57,
+        "invalid": 0,
+        "lateCorrect": 239,
+        "lost": 92,
+        "lostAgain": 32,
+        "missedWhenBestCorrect": 130,
+        "n": 864,
+        "sustainedExit": {
+          "by": {
+            "8": 30,
+            "12": 34,
+            "16": 36,
+            "23": 36
+          },
+          "censored": 0,
+          "median": 6,
+          "n": 36,
+          "reached": 36
+        }
+      },
+      "w8": {
+        "best": 489,
+        "bestAt": [
+          0,
+          0,
+          0,
+          2,
+          3,
+          5,
+          9,
+          21,
+          28,
+          29,
+          30,
+          24,
+          32,
+          32,
+          23,
+          31,
+          31,
+          31,
+          26,
+          24,
+          27,
+          29,
+          21,
+          31
+        ],
+        "correct": 708,
+        "delay": {
+          "by": {
+            "8": 9,
+            "12": 29,
+            "16": 33,
+            "23": 35
+          },
+          "censored": 1,
+          "median": 9,
+          "n": 36,
+          "reached": 35
+        },
+        "earlyCorrect": 212,
+        "eligible": {
+          "by": {
+            "8": 7,
+            "12": 24,
+            "16": 27,
+            "23": 27
+          },
+          "censored": 1,
+          "median": 9,
+          "n": 28,
+          "reached": 27
+        },
+        "finalThree": 19,
+        "firstExit": {
+          "by": {
+            "8": 35,
+            "12": 35,
+            "16": 36,
+            "23": 36
+          },
+          "censored": 0,
+          "median": 5,
+          "n": 36,
+          "reached": 36
+        },
+        "gained": 53,
+        "invalid": 0,
+        "lateCorrect": 246,
+        "lost": 70,
+        "lostAgain": 23,
+        "missedWhenBestCorrect": 111,
+        "n": 864,
+        "sustainedExit": {
+          "by": {
+            "8": 16,
+            "12": 32,
+            "16": 36,
+            "23": 36
+          },
+          "censored": 0,
+          "median": 9,
+          "n": 36,
+          "reached": 36
+        }
+      },
+      "window": {
+        "best": 352,
+        "bestAt": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          2,
+          0,
+          3,
+          6,
+          8,
+          19,
+          16,
+          17,
+          32,
+          34,
+          34,
+          33,
+          28,
+          31,
+          34,
+          22,
+          31
+        ],
+        "correct": 666,
+        "delay": {
+          "by": {
+            "8": 0,
+            "12": 5,
+            "16": 19,
+            "23": 34
+          },
+          "censored": 2,
+          "median": 16,
+          "n": 36,
+          "reached": 34
+        },
+        "earlyCorrect": 196,
+        "eligible": {
+          "by": {
+            "8": 0,
+            "12": 4,
+            "16": 16,
+            "23": 27
+          },
+          "censored": 2,
+          "median": 16,
+          "n": 29,
+          "reached": 27
+        },
+        "finalThree": 21,
+        "firstExit": {
+          "by": {
+            "8": 19,
+            "12": 29,
+            "16": 36,
+            "23": 36
+          },
+          "censored": 0,
+          "median": 7,
+          "n": 36,
+          "reached": 36
+        },
+        "gained": 44,
+        "invalid": 0,
+        "lateCorrect": 251,
+        "lost": 103,
+        "lostAgain": 21,
+        "missedWhenBestCorrect": 156,
+        "n": 864,
+        "sustainedExit": {
+          "by": {
+            "8": 3,
+            "12": 9,
+            "16": 26,
+            "23": 36
+          },
+          "censored": 0,
+          "median": 15,
+          "n": 36,
+          "reached": 36
+        }
+      }
+    },
+    "rotate": {
+      "all": {
+        "best": 36,
+        "bestAt": [
+          0,
+          0,
+          0,
+          7,
+          0,
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          7,
+          0,
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          7,
+          0,
+          0,
+          5,
+          0
+        ],
+        "correct": 475,
+        "delay": {
+          "by": {
+            "8": 0,
+            "12": 0,
+            "16": 0,
+            "23": 0
+          },
+          "censored": 36,
+          "median": null,
+          "n": 36,
+          "reached": 0
+        },
+        "earlyCorrect": 168,
+        "eligible": {
+          "by": {
+            "8": 0,
+            "12": 0,
+            "16": 0,
+            "23": 0
+          },
+          "censored": 36,
+          "median": null,
+          "n": 36,
+          "reached": 0
+        },
+        "finalThree": 0,
+        "firstExit": {
+          "by": {
+            "8": 16,
+            "12": 16,
+            "16": 17,
+            "23": 19
+          },
+          "censored": 17,
+          "median": 20,
+          "n": 36,
+          "reached": 19
+        },
+        "gained": 8,
+        "invalid": 0,
+        "lateCorrect": 164,
+        "lost": 13,
+        "lostAgain": 0,
+        "missedWhenBestCorrect": 352,
+        "n": 864,
+        "sustainedExit": {
+          "by": {
+            "8": 0,
+            "12": 0,
+            "16": 1,
+            "23": 2
+          },
+          "censored": 34,
+          "median": null,
+          "n": 36,
+          "reached": 2
+        }
+      },
+      "frozen": {
+        "best": 36,
+        "bestAt": [
+          0,
+          0,
+          0,
+          7,
+          0,
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          7,
+          0,
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          7,
+          0,
+          0,
+          5,
+          0
+        ],
+        "correct": 472,
+        "delay": {
+          "by": {
+            "8": 0,
+            "12": 0,
+            "16": 0,
+            "23": 0
+          },
+          "censored": 36,
+          "median": null,
+          "n": 36,
+          "reached": 0
+        },
+        "earlyCorrect": 168,
+        "eligible": {
+          "by": {
+            "8": 0,
+            "12": 0,
+            "16": 0,
+            "23": 0
+          },
+          "censored": 36,
+          "median": null,
+          "n": 36,
+          "reached": 0
+        },
+        "finalThree": 0,
+        "firstExit": {
+          "by": {
+            "8": 16,
+            "12": 16,
+            "16": 16,
+            "23": 16
+          },
+          "censored": 20,
+          "median": null,
+          "n": 36,
+          "reached": 16
+        },
+        "gained": 6,
+        "invalid": 0,
+        "lateCorrect": 161,
+        "lost": 14,
+        "lostAgain": 0,
+        "missedWhenBestCorrect": 355,
+        "n": 864,
+        "sustainedExit": {
+          "by": {
+            "8": 0,
+            "12": 0,
+            "16": 0,
+            "23": 0
+          },
+          "censored": 36,
+          "median": null,
+          "n": 36,
+          "reached": 0
+        }
+      },
+      "guard": {
+        "best": 488,
+        "bestAt": [
+          0,
+          0,
+          0,
+          7,
+          3,
+          6,
+          9,
+          18,
+          23,
+          23,
+          25,
+          22,
+          29,
+          29,
+          22,
+          33,
+          32,
+          32,
+          32,
+          26,
+          32,
+          32,
+          20,
+          33
+        ],
+        "correct": 678,
+        "delay": {
+          "by": {
+            "8": 7,
+            "12": 23,
+            "16": 26,
+            "23": 34
+          },
+          "censored": 2,
+          "median": 9,
+          "n": 36,
+          "reached": 34
+        },
+        "earlyCorrect": 185,
+        "eligible": {
+          "by": {
+            "8": 7,
+            "12": 23,
+            "16": 26,
+            "23": 33
+          },
+          "censored": 2,
+          "median": 9,
+          "n": 35,
+          "reached": 33
+        },
+        "finalThree": 20,
+        "firstExit": {
+          "by": {
+            "8": 35,
+            "12": 36,
+            "16": 36,
+            "23": 36
+          },
+          "censored": 0,
+          "median": 5,
+          "n": 36,
+          "reached": 36
+        },
+        "gained": 243,
+        "invalid": 0,
+        "lateCorrect": 252,
+        "lost": 45,
+        "lostAgain": 18,
+        "missedWhenBestCorrect": 140,
+        "n": 864,
+        "sustainedExit": {
+          "by": {
+            "8": 19,
+            "12": 33,
+            "16": 36,
+            "23": 36
+          },
+          "censored": 0,
+          "median": 8,
+          "n": 36,
+          "reached": 36
+        }
+      },
+      "lifetime": {
+        "best": 37,
+        "bestAt": [
+          0,
+          0,
+          0,
+          7,
+          0,
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          7,
+          0,
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          7,
+          1,
+          0,
+          5,
+          0
+        ],
+        "correct": 480,
+        "delay": {
+          "by": {
+            "8": 0,
+            "12": 0,
+            "16": 0,
+            "23": 0
+          },
+          "censored": 36,
+          "median": null,
+          "n": 36,
+          "reached": 0
+        },
+        "earlyCorrect": 171,
+        "eligible": {
+          "by": {
+            "8": 0,
+            "12": 0,
+            "16": 0,
+            "23": 0
+          },
+          "censored": 34,
+          "median": null,
+          "n": 34,
+          "reached": 0
+        },
+        "finalThree": 0,
+        "firstExit": {
+          "by": {
+            "8": 23,
+            "12": 23,
+            "16": 24,
+            "23": 25
+          },
+          "censored": 11,
+          "median": 6,
+          "n": 36,
+          "reached": 25
+        },
+        "gained": 0,
+        "invalid": 0,
+        "lateCorrect": 164,
+        "lost": 0,
+        "lostAgain": 0,
+        "missedWhenBestCorrect": 348,
+        "n": 864,
+        "sustainedExit": {
+          "by": {
+            "8": 0,
+            "12": 0,
+            "16": 1,
+            "23": 3
+          },
+          "censored": 33,
+          "median": null,
+          "n": 36,
+          "reached": 3
+        }
+      },
+      "supplied": {
+        "best": 468,
+        "bestAt": [
+          0,
+          0,
+          0,
+          2,
+          1,
+          5,
+          7,
+          6,
+          12,
+          16,
+          19,
+          23,
+          27,
+          29,
+          31,
+          32,
+          32,
+          32,
+          33,
+          30,
+          31,
+          34,
+          33,
+          33
+        ],
+        "correct": 672,
+        "delay": {
+          "by": {
+            "8": 5,
+            "12": 19,
+            "16": 31,
+            "23": 35
+          },
+          "censored": 1,
+          "median": 12,
+          "n": 36,
+          "reached": 35
+        },
+        "earlyCorrect": 176,
+        "eligible": {
+          "by": {
+            "8": 5,
+            "12": 19,
+            "16": 30,
+            "23": 33
+          },
+          "censored": 1,
+          "median": 12,
+          "n": 34,
+          "reached": 33
+        },
+        "finalThree": 33,
+        "firstExit": {
+          "by": {
+            "8": 25,
+            "12": 35,
+            "16": 36,
+            "23": 36
+          },
+          "censored": 0,
+          "median": 6,
+          "n": 36,
+          "reached": 36
+        },
+        "gained": 233,
+        "invalid": 0,
+        "lateCorrect": 258,
+        "lost": 41,
+        "lostAgain": 5,
+        "missedWhenBestCorrect": 146,
+        "n": 864,
+        "sustainedExit": {
+          "by": {
+            "8": 16,
+            "12": 29,
+            "16": 36,
+            "23": 36
+          },
+          "censored": 0,
+          "median": 9,
+          "n": 36,
+          "reached": 36
+        }
+      },
+      "w16": {
+        "best": 444,
+        "bestAt": [
+          0,
+          0,
+          0,
+          8,
+          1,
+          5,
+          8,
+          6,
+          12,
+          16,
+          19,
+          20,
+          27,
+          29,
+          21,
+          32,
+          32,
+          32,
+          33,
+          24,
+          31,
+          34,
+          21,
+          33
+        ],
+        "correct": 662,
+        "delay": {
+          "by": {
+            "8": 4,
+            "12": 18,
+            "16": 26,
+            "23": 34
+          },
+          "censored": 2,
+          "median": 12,
+          "n": 36,
+          "reached": 34
+        },
+        "earlyCorrect": 178,
+        "eligible": {
+          "by": {
+            "8": 4,
+            "12": 18,
+            "16": 25,
+            "23": 32
+          },
+          "censored": 2,
+          "median": 12,
+          "n": 34,
+          "reached": 32
+        },
+        "finalThree": 21,
+        "firstExit": {
+          "by": {
+            "8": 30,
+            "12": 36,
+            "16": 36,
+            "23": 36
+          },
+          "censored": 0,
+          "median": 5,
+          "n": 36,
+          "reached": 36
+        },
+        "gained": 231,
+        "invalid": 0,
+        "lateCorrect": 252,
+        "lost": 49,
+        "lostAgain": 19,
+        "missedWhenBestCorrect": 157,
+        "n": 864,
+        "sustainedExit": {
+          "by": {
+            "8": 15,
+            "12": 29,
+            "16": 35,
+            "23": 36
+          },
+          "censored": 0,
+          "median": 9,
+          "n": 36,
+          "reached": 36
+        }
+      },
+      "w32": {
+        "best": 200,
+        "bestAt": [
+          0,
+          0,
+          0,
+          7,
+          0,
+          0,
+          5,
+          0,
+          1,
+          1,
+          1,
+          9,
+          4,
+          4,
+          6,
+          7,
+          11,
+          14,
+          17,
+          17,
+          22,
+          25,
+          20,
+          29
+        ],
+        "correct": 573,
+        "delay": {
+          "by": {
+            "8": 0,
+            "12": 1,
+            "16": 3,
+            "23": 23
+          },
+          "censored": 13,
+          "median": 21,
+          "n": 36,
+          "reached": 23
+        },
+        "earlyCorrect": 169,
+        "eligible": {
+          "by": {
+            "8": 0,
+            "12": 1,
+            "16": 3,
+            "23": 23
+          },
+          "censored": 11,
+          "median": 21,
+          "n": 34,
+          "reached": 23
+        },
+        "finalThree": 17,
+        "firstExit": {
+          "by": {
+            "8": 20,
+            "12": 24,
+            "16": 29,
+            "23": 36
+          },
+          "censored": 0,
+          "median": 7,
+          "n": 36,
+          "reached": 36
+        },
+        "gained": 133,
+        "invalid": 0,
+        "lateCorrect": 232,
+        "lost": 40,
+        "lostAgain": 7,
+        "missedWhenBestCorrect": 257,
+        "n": 864,
+        "sustainedExit": {
+          "by": {
+            "8": 4,
+            "12": 9,
+            "16": 15,
+            "23": 32
+          },
+          "censored": 4,
+          "median": 17,
+          "n": 36,
+          "reached": 32
+        }
+      },
+      "w4": {
+        "best": 475,
+        "bestAt": [
+          3,
+          7,
+          12,
+          14,
+          25,
+          24,
+          21,
+          24,
+          26,
+          25,
+          26,
+          21,
+          26,
+          24,
+          16,
+          25,
+          23,
+          21,
+          21,
+          16,
+          20,
+          20,
+          15,
+          20
+        ],
+        "correct": 699,
+        "delay": {
+          "by": {
+            "8": 27,
+            "12": 29,
+            "16": 31,
+            "23": 33
+          },
+          "censored": 3,
+          "median": 6,
+          "n": 36,
+          "reached": 33
+        },
+        "earlyCorrect": 215,
+        "eligible": {
+          "by": {
+            "8": 22,
+            "12": 23,
+            "16": 24,
+            "23": 25
+          },
+          "censored": 1,
+          "median": 6,
+          "n": 26,
+          "reached": 25
+        },
+        "finalThree": 10,
+        "firstExit": {
+          "by": {
+            "8": 36,
+            "12": 36,
+            "16": 36,
+            "23": 36
+          },
+          "censored": 0,
+          "median": 1,
+          "n": 36,
+          "reached": 36
+        },
+        "gained": 289,
+        "invalid": 0,
+        "lateCorrect": 237,
+        "lost": 70,
+        "lostAgain": 31,
+        "missedWhenBestCorrect": 124,
+        "n": 864,
+        "sustainedExit": {
+          "by": {
+            "8": 35,
+            "12": 36,
+            "16": 36,
+            "23": 36
+          },
+          "censored": 0,
+          "median": 3,
+          "n": 36,
+          "reached": 36
+        }
+      },
+      "w8": {
+        "best": 518,
+        "bestAt": [
+          1,
+          1,
+          4,
+          9,
+          9,
+          18,
+          18,
+          28,
+          31,
+          31,
+          29,
+          24,
+          32,
+          31,
+          21,
+          30,
+          28,
+          28,
+          28,
+          21,
+          27,
+          27,
+          17,
+          25
+        ],
+        "correct": 711,
+        "delay": {
+          "by": {
+            "8": 20,
+            "12": 30,
+            "16": 31,
+            "23": 35
+          },
+          "censored": 1,
+          "median": 8,
+          "n": 36,
+          "reached": 35
+        },
+        "earlyCorrect": 207,
+        "eligible": {
+          "by": {
+            "8": 17,
+            "12": 27,
+            "16": 27,
+            "23": 29
+          },
+          "censored": 1,
+          "median": 8,
+          "n": 30,
+          "reached": 29
+        },
+        "finalThree": 16,
+        "firstExit": {
+          "by": {
+            "8": 36,
+            "12": 36,
+            "16": 36,
+            "23": 36
+          },
+          "censored": 0,
+          "median": 3,
+          "n": 36,
+          "reached": 36
+        },
+        "gained": 284,
+        "invalid": 0,
+        "lateCorrect": 249,
+        "lost": 53,
+        "lostAgain": 25,
+        "missedWhenBestCorrect": 109,
+        "n": 864,
+        "sustainedExit": {
+          "by": {
+            "8": 33,
+            "12": 36,
+            "16": 36,
+            "23": 36
+          },
+          "censored": 0,
+          "median": 5,
+          "n": 36,
+          "reached": 36
+        }
+      },
+      "window": {
+        "best": 433,
+        "bestAt": [
+          0,
+          0,
+          0,
+          7,
+          1,
+          3,
+          7,
+          9,
+          9,
+          15,
+          20,
+          21,
+          25,
+          29,
+          22,
+          30,
+          34,
+          31,
+          30,
+          24,
+          33,
+          30,
+          21,
+          32
+        ],
+        "correct": 669,
+        "delay": {
+          "by": {
+            "8": 3,
+            "12": 15,
+            "16": 25,
+            "23": 33
+          },
+          "censored": 3,
+          "median": 13,
+          "n": 36,
+          "reached": 33
+        },
+        "earlyCorrect": 186,
+        "eligible": {
+          "by": {
+            "8": 3,
+            "12": 13,
+            "16": 21,
+            "23": 26
+          },
+          "censored": 3,
+          "median": 13,
+          "n": 29,
+          "reached": 26
+        },
+        "finalThree": 16,
+        "firstExit": {
+          "by": {
+            "8": 29,
+            "12": 36,
+            "16": 36,
+            "23": 36
+          },
+          "censored": 0,
+          "median": 3,
+          "n": 36,
+          "reached": 36
+        },
+        "gained": 237,
+        "invalid": 0,
+        "lateCorrect": 250,
+        "lost": 48,
+        "lostAgain": 24,
+        "missedWhenBestCorrect": 148,
+        "n": 864,
+        "sustainedExit": {
+          "by": {
+            "8": 16,
+            "12": 30,
+            "16": 34,
+            "23": 36
+          },
+          "censored": 0,
+          "median": 9,
+          "n": 36,
+          "reached": 36
+        }
+      }
+    },
+    "stable": {
+      "all": {
+        "anyWrong": 16,
+        "best": 807,
+        "bestAt": [
+          36,
+          36,
+          36,
+          29,
+          36,
+          36,
+          24,
+          36,
+          36,
+          36,
+          36,
+          29,
+          36,
+          36,
+          24,
+          36,
+          36,
+          36,
+          36,
+          29,
+          36,
+          36,
+          24,
+          36
+        ],
+        "changes": 114,
+        "correct": 769,
+        "earlyCorrect": 253,
+        "finalThree": 24,
+        "gained": 2,
+        "invalid": 0,
+        "lateCorrect": 262,
+        "lost": 0,
+        "missedWhenBestCorrect": 27,
+        "n": 864,
+        "sustainedWrong": 0
+      },
+      "frozen": {
+        "anyWrong": 16,
+        "best": 807,
+        "bestAt": [
+          36,
+          36,
+          36,
+          29,
+          36,
+          36,
+          24,
+          36,
+          36,
+          36,
+          36,
+          29,
+          36,
+          36,
+          24,
+          36,
+          36,
+          36,
+          36,
+          29,
+          36,
+          36,
+          24,
+          36
+        ],
+        "changes": 114,
+        "correct": 769,
+        "earlyCorrect": 253,
+        "finalThree": 24,
+        "gained": 2,
+        "invalid": 0,
+        "lateCorrect": 262,
+        "lost": 0,
+        "missedWhenBestCorrect": 27,
+        "n": 864,
+        "sustainedWrong": 0
+      },
+      "guard": {
+        "anyWrong": 17,
+        "best": 759,
+        "bestAt": [
+          35,
+          35,
+          34,
+          28,
+          34,
+          34,
+          24,
+          33,
+          34,
+          34,
+          34,
+          27,
+          34,
+          34,
+          24,
+          35,
+          34,
+          34,
+          33,
+          26,
+          33,
+          32,
+          22,
+          32
+        ],
+        "changes": 121,
+        "correct": 762,
+        "earlyCorrect": 251,
+        "finalThree": 22,
+        "gained": 7,
+        "invalid": 0,
+        "lateCorrect": 258,
+        "lost": 12,
+        "missedWhenBestCorrect": 39,
+        "n": 864,
+        "sustainedWrong": 6
+      },
+      "lifetime": {
+        "anyWrong": 17,
+        "best": 799,
+        "bestAt": [
+          35,
+          35,
+          35,
+          28,
+          35,
+          36,
+          24,
+          36,
+          36,
+          36,
+          36,
+          28,
+          36,
+          35,
+          24,
+          36,
+          35,
+          36,
+          36,
+          29,
+          36,
+          36,
+          24,
+          36
+        ],
+        "changes": 128,
+        "correct": 767,
+        "earlyCorrect": 252,
+        "finalThree": 24,
+        "gained": 0,
+        "invalid": 0,
+        "lateCorrect": 262,
+        "lost": 0,
+        "missedWhenBestCorrect": 29,
+        "n": 864,
+        "sustainedWrong": 0
+      },
+      "supplied": {
+        "anyWrong": 12,
+        "best": 796,
+        "bestAt": [
+          34,
+          34,
+          33,
+          33,
+          35,
+          35,
+          33,
+          33,
+          33,
+          35,
+          32,
+          32,
+          33,
+          34,
+          35,
+          34,
+          33,
+          33,
+          32,
+          31,
+          32,
+          32,
+          33,
+          32
+        ],
+        "changes": 36,
+        "correct": 783,
+        "earlyCorrect": 255,
+        "finalThree": 31,
+        "gained": 33,
+        "invalid": 0,
+        "lateCorrect": 265,
+        "lost": 17,
+        "missedWhenBestCorrect": 17,
+        "n": 864,
+        "sustainedWrong": 8
+      },
+      "w16": {
+        "anyWrong": 21,
+        "best": 745,
+        "bestAt": [
+          34,
+          34,
+          33,
+          27,
+          35,
+          35,
+          24,
+          33,
+          33,
+          35,
+          32,
+          25,
+          33,
+          34,
+          24,
+          34,
+          33,
+          33,
+          32,
+          24,
+          32,
+          32,
+          22,
+          32
+        ],
+        "changes": 139,
+        "correct": 759,
+        "earlyCorrect": 248,
+        "finalThree": 22,
+        "gained": 6,
+        "invalid": 0,
+        "lateCorrect": 258,
+        "lost": 14,
+        "missedWhenBestCorrect": 42,
+        "n": 864,
+        "sustainedWrong": 8
+      },
+      "w32": {
+        "anyWrong": 17,
+        "best": 786,
+        "bestAt": [
+          34,
+          35,
+          36,
+          29,
+          36,
+          36,
+          24,
+          36,
+          36,
+          36,
+          36,
+          28,
+          35,
+          34,
+          24,
+          34,
+          34,
+          34,
+          34,
+          27,
+          35,
+          35,
+          24,
+          34
+        ],
+        "changes": 119,
+        "correct": 767,
+        "earlyCorrect": 251,
+        "finalThree": 24,
+        "gained": 4,
+        "invalid": 0,
+        "lateCorrect": 261,
+        "lost": 4,
+        "missedWhenBestCorrect": 31,
+        "n": 864,
+        "sustainedWrong": 2
+      },
+      "w4": {
+        "anyWrong": 33,
+        "best": 514,
+        "bestAt": [
+          24,
+          25,
+          25,
+          20,
+          25,
+          24,
+          19,
+          22,
+          17,
+          25,
+          22,
+          18,
+          21,
+          19,
+          15,
+          22,
+          22,
+          19,
+          22,
+          17,
+          24,
+          27,
+          18,
+          22
+        ],
+        "changes": 258,
+        "correct": 705,
+        "earlyCorrect": 231,
+        "finalThree": 16,
+        "gained": 19,
+        "invalid": 0,
+        "lateCorrect": 243,
+        "lost": 81,
+        "missedWhenBestCorrect": 105,
+        "n": 864,
+        "sustainedWrong": 22
+      },
+      "w8": {
+        "anyWrong": 28,
+        "best": 634,
+        "bestAt": [
+          31,
+          34,
+          31,
+          26,
+          30,
+          30,
+          23,
+          28,
+          27,
+          30,
+          29,
+          21,
+          26,
+          27,
+          18,
+          27,
+          25,
+          22,
+          26,
+          21,
+          28,
+          27,
+          20,
+          27
+        ],
+        "changes": 174,
+        "correct": 745,
+        "earlyCorrect": 246,
+        "finalThree": 19,
+        "gained": 13,
+        "invalid": 0,
+        "lateCorrect": 252,
+        "lost": 35,
+        "missedWhenBestCorrect": 62,
+        "n": 864,
+        "sustainedWrong": 16
+      },
+      "window": {
+        "anyWrong": 28,
+        "best": 710,
+        "bestAt": [
+          35,
+          33,
+          32,
+          27,
+          35,
+          34,
+          22,
+          33,
+          31,
+          33,
+          30,
+          22,
+          34,
+          33,
+          22,
+          30,
+          31,
+          30,
+          28,
+          24,
+          28,
+          30,
+          22,
+          31
+        ],
+        "changes": 214,
+        "correct": 759,
+        "earlyCorrect": 253,
+        "finalThree": 19,
+        "gained": 11,
+        "invalid": 0,
+        "lateCorrect": 254,
+        "lost": 19,
+        "missedWhenBestCorrect": 45,
+        "n": 864,
+        "sustainedWrong": 5
+      }
+    }
+  },
+  "replies": {
+    "pick": "8967be795e6ea71a7c3a6913d79a4cf867a4547f838cf276e99daa4f598502b9",
+    "topic": "bb11ce9298a276d1008cb87fee25330e50b5370593fffcdc88af587d3d7eaeda"
+  },
+  "sealed": "15d6c65475b210299b50160e2450846e21d4a0a3b7949f02bf259d7fc4563c77",
+  "signals": "79be7c97fd084ab9144298d5dc52f8b511b49cc34801e8779f6eed8edd57b31b",
+  "snapshots": "337a6da88c068417866ccaa2fee6f1ede0ebf8dfd3f3375b1a1fc0b3b4426a40",
+  "topicCorrect": 269
+}

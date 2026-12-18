@@ -19,6 +19,7 @@
   <a href="docs/flash.md">DeepSeek comparison</a> ·
   <a href="trust/README.md">Contributor trust</a> ·
   <a href="domains/README.md">Domain expertise</a> ·
+  <a href="shift/README.md">Dynamic expertise</a> ·
   <a href="AGENTS.md">Agent guide</a>
 </p>
 
@@ -85,6 +86,8 @@ We [gave a fresh 8B a 4,096-card library](docs/retrieval.md) and asked it to fin
 
 [Domain expertise](domains/README.md) records which contributors have earned trust on each topic. On 288 new synthetic forecasts, cold Qwen3 8B chose the specialist 100 times from a full table and 279 times when it first identified the topic and then saw that row. With one Qwen topic call and a Fari lookup, Memoria selected 281 specialists and got 252 forecasts right. Run `make domains` offline or open `build/Domains.html` after `make verify`.
 
+[Dynamic expertise](shift/README.md) keeps the latest outcomes alongside lifetime counts. With the most recent 16 outcomes per source, cold Qwen3 8B needed a median of 13 resolved events to follow a specialty change, seven to leave a failing specialist for the best alternative and 16 to return after recovery. The test required three consecutive correct choices and measured false redirects on unchanged streams. Run `make shift` or build `build/Shift.html` with `make verify`.
+
 ## Reproduce the experiments
 
 For the full suite, use Node 22+, Python 3.11+, Go 1.26+, make and a sibling checkout of the [tested Fari revision](https://github.com/WillBeebe/fari/tree/2c2409cee79098c726e37701ce13e00372a159b5). From the Memoria root, if you do not already have Fari installed, run
@@ -96,6 +99,6 @@ make -C ../fari/games/tell build/faric
 make verify
 ```
 
-Alternatively, set `FARIC` to an existing compiler’s absolute path. Verification regenerates all seven runtime modules, compares them byte for byte, checks saved results and builds the interactive replay under `build/`. It requires no GPU. See [AGENTS.md](AGENTS.md) for the maintenance workflow.
+Alternatively, set `FARIC` to an existing compiler’s absolute path. Verification regenerates all eight runtime modules, compares them byte for byte, checks saved results and builds the interactive replay under `build/`. It requires no GPU. See [AGENTS.md](AGENTS.md) for the maintenance workflow.
 
 [Apache 2.0](LICENSE) · [Origin and attribution](NOTICE)

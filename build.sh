@@ -10,8 +10,9 @@ faric=${FARIC:-../fari/games/tell/build/faric}
 "$faric" game retrieve/search.fari >build/search.cjs
 "$faric" game beam/frontier.fari >build/frontier.cjs
 "$faric" game trust/trust.fari >build/trust.cjs
+"$faric" game shift/recent.fari >build/recent.cjs
 if [[ ${1:-} == --update ]]; then
-    cp build/collective.cjs build/precision.cjs build/votes.cjs build/route.cjs build/search.cjs build/frontier.cjs build/trust.cjs runtime/
+    cp build/collective.cjs build/precision.cjs build/votes.cjs build/route.cjs build/search.cjs build/frontier.cjs build/trust.cjs build/recent.cjs runtime/
 fi
 cmp runtime/collective.cjs build/collective.cjs
 cmp runtime/precision.cjs build/precision.cjs
@@ -20,3 +21,4 @@ cmp runtime/route.cjs build/route.cjs
 cmp runtime/search.cjs build/search.cjs
 cmp runtime/frontier.cjs build/frontier.cjs
 cmp runtime/trust.cjs build/trust.cjs
+cmp runtime/recent.cjs build/recent.cjs

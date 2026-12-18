@@ -1,0 +1,58 @@
+fari 4
+export game recent
+# One ordered tail per topic and contributor, newest event at age zero.
+state tail[32]
+state head = 0
+state length = 0
+fn push(hit)
+    when hit != 0 && hit != 1
+        return 0
+    end
+    set tail(head) = hit
+    set head = (head + 1) % 32
+    when length < 32
+        set length = length + 1
+    end
+    return 1
+end
+fn atAge(age)
+    when age < 0 || age >= length || age != floor(age)
+        return -1
+    end
+    return tail((head + 31 - age) % 32)
+end
+fn trials(width)
+    when width < 1 || width > 32 || width != floor(width)
+        return -1
+    end
+    return choose(length < width, length, width)
+end
+fn correct(width)
+    let n = trials(width)
+    when n < 0
+        return -1
+    end
+    var count = 0
+    repeat i 32
+        when i >= n
+            return count
+        end
+        set count = count + atAge(i)
+    end
+    return count
+end
+fn rate(width)
+    let n = trials(width)
+    when n <= 0
+        return -1
+    end
+    return (correct(width) + 1) / (n + 2)
+end
+# Displace an incumbent only on a clear lead over a full, matched window.
+fn displace(width, challengerHits, margin)
+    when trials(width) != width || margin < 1 || margin != floor(margin)
+        return 0
+    end
+    return choose(challengerHits >= correct(width) + margin, 1, 0)
+end
+end
