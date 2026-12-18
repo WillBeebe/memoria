@@ -14,6 +14,7 @@
   <a href="docs/precision.md">Precision study</a> ·
   <a href="docs/handoff.md">Numeric handoff</a> ·
   <a href="docs/composition.md">Multi-step predictions</a> ·
+  <a href="docs/retrieval.md">Memory retrieval</a> ·
   <a href="AGENTS.md">Agent guide</a>
 </p>
 
@@ -64,6 +65,10 @@ The [numeric handoff](docs/handoff.md) combines the student's first-token scores
 
 In [the route experiment](docs/composition.md), Qwen3 14B forecast only individual transitions. A fresh 8B given all three maps chose the correct final letter 33.3% of the time in one pass. Asked to complete a chain of arrows, it reached 97.4%. On a follow-up with new map structures, the 8B got every step right on **627/648 routes (96.8%)**. This measures the most likely route. Random outcomes are harder to predict. Run `make compose` to replay 1,728 original cases and both 648-case follow-ups.
 
+### Can the reader find the relevant memories?
+
+We [gave a fresh 8B a 4,096-card library](docs/retrieval.md) and asked it to find three connected records. On the final 128 searches it found 34 complete paths with the original clues and 61 when we reworded them. Given those 61 correct paths, the reader got every reasoning step right on 179 of 183 attempts. Across all searches, 179 of 384 attempts succeeded end to end. Run `make retrieve` for offline verification and `make verify` for the interactive `build/Retrieve.html`.
+
 ## Reproduce the experiments
 
 For the full suite, use Node 22+, Python 3.11+, Go 1.26+, make and a sibling checkout of the [tested Fari revision](https://github.com/WillBeebe/fari/tree/2c2409cee79098c726e37701ce13e00372a159b5). From the Memoria root, if you do not already have Fari installed, run
@@ -75,6 +80,6 @@ make -C ../fari/games/tell build/faric
 make verify
 ```
 
-Alternatively, set `FARIC` to an existing compiler’s absolute path. Verification regenerates all four runtime modules, compares them byte for byte, checks saved results and builds the interactive replay under `build/`. It requires no GPU. See [AGENTS.md](AGENTS.md) for the maintenance workflow.
+Alternatively, set `FARIC` to an existing compiler’s absolute path. Verification regenerates all five runtime modules, compares them byte for byte, checks saved results and builds the interactive replay under `build/`. It requires no GPU. See [AGENTS.md](AGENTS.md) for the maintenance workflow.
 
 [Apache 2.0](LICENSE) · [Origin and attribution](NOTICE)

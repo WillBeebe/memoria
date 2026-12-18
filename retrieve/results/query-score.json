@@ -1,0 +1,155 @@
+{
+  "extra_clues": {
+    "allStates": 24,
+    "completed": 16,
+    "endpoint": 29,
+    "exact": 8,
+    "followsOpened": 45,
+    "joint": 24,
+    "jointAllStarts": 8,
+    "linkCalls": 108,
+    "linkCorrect": 108,
+    "lookupOnOpened": 30,
+    "luckyEndpoint": 5,
+    "oppositePaths": 0,
+    "pairs": 0,
+    "prefix": [
+      54,
+      27,
+      8
+    ],
+    "queries": 236,
+    "rightPathEndpoint": 24,
+    "shiftedPaths": 0
+  },
+  "extra_names": {
+    "allStates": 366,
+    "completed": 128,
+    "endpoint": 366,
+    "exact": 128,
+    "followsOpened": 366,
+    "joint": 366,
+    "jointAllStarts": 110,
+    "linkCalls": 256,
+    "linkCorrect": 256,
+    "lookupOnOpened": 384,
+    "luckyEndpoint": 0,
+    "oppositePaths": 0,
+    "pairs": 64,
+    "prefix": [
+      128,
+      128,
+      128
+    ],
+    "queries": 384,
+    "rightPathEndpoint": 366,
+    "shiftedPaths": 0
+  },
+  "extra_oracle": {
+    "allStates": 366,
+    "completed": 128,
+    "endpoint": 366,
+    "exact": 128,
+    "followsOpened": 366,
+    "joint": 366,
+    "jointAllStarts": 110,
+    "lookupOnOpened": 384,
+    "luckyEndpoint": 0,
+    "oppositePaths": 0,
+    "pairs": 64,
+    "prefix": [
+      128,
+      128,
+      128
+    ],
+    "rightPathEndpoint": 366,
+    "shiftedPaths": 0
+  },
+  "hashes": {
+    "extra": "fa0324aa3678cc90557feee7a27f75f498c48f0413c734b5d7c32b8bb554e477",
+    "extra-targets": "30d5d073f4a557a3eb92bf1b6f9d06bef0b7c64229a242c91feb6ab08b70b555",
+    "final": "9595ac4165aba68cbd9fe0a47a884437bde40edfbd5b0dd022bf950151d36dbf",
+    "maps": "796cbd553799a070ad46eb991fac3ca52e41b11efa4bff8349f016d4802c5e9f",
+    "written": "3baa8061f0912132ae5e57c328bbeb508bdba0d30496ddbc15cfb4b73ff21f25"
+  },
+  "links": {
+    "calls": 733,
+    "hash": "3c3802ae8ce991e9c12f09a209cce61f5318949ef5500c9093bac0f631ef775b",
+    "tokens": 236,
+    "unique": 4
+  },
+  "original_clues": {
+    "allStates": 38,
+    "completed": 23,
+    "endpoint": 50,
+    "exact": 12,
+    "followsOpened": 68,
+    "joint": 35,
+    "jointAllStarts": 11,
+    "linkCalls": 113,
+    "linkCorrect": 113,
+    "lookupOnOpened": 51,
+    "luckyEndpoint": 15,
+    "oppositePaths": 0,
+    "pairs": 1,
+    "prefix": [
+      54,
+      24,
+      12
+    ],
+    "queries": 241,
+    "rightPathEndpoint": 35,
+    "shiftedPaths": 0
+  },
+  "original_names": {
+    "allStates": 369,
+    "completed": 128,
+    "endpoint": 369,
+    "exact": 128,
+    "followsOpened": 369,
+    "joint": 369,
+    "jointAllStarts": 114,
+    "linkCalls": 256,
+    "linkCorrect": 256,
+    "lookupOnOpened": 384,
+    "luckyEndpoint": 0,
+    "oppositePaths": 0,
+    "pairs": 64,
+    "prefix": [
+      128,
+      128,
+      128
+    ],
+    "queries": 384,
+    "rightPathEndpoint": 369,
+    "shiftedPaths": 0
+  },
+  "original_oracle": {
+    "allStates": 369,
+    "completed": 128,
+    "endpoint": 369,
+    "exact": 128,
+    "followsOpened": 369,
+    "joint": 369,
+    "jointAllStarts": 114,
+    "lookupOnOpened": 384,
+    "luckyEndpoint": 0,
+    "oppositePaths": 0,
+    "pairs": 64,
+    "prefix": [
+      128,
+      128,
+      128
+    ],
+    "rightPathEndpoint": 369,
+    "shiftedPaths": 0
+  },
+  "reason": {
+    "calls": 4959,
+    "hash": "dc404d0c88711f77702d39b4191616c38d8da9995105dd0ab57e050ce8a9c2c5",
+    "tokens": 219492,
+    "unique": 2412
+  },
+  "uniqueQueries": 965,
+  "words": "a855f788c3e54207b7ba8bda2fe0c153dd1add8659fa8f00caadb4c95edc2562"
+}

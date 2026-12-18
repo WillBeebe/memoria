@@ -1,0 +1,89 @@
+{
+  "fresh_clues": {
+    "allStates": 41,
+    "completed": 22,
+    "endpoint": 41,
+    "exact": 12,
+    "followsOpened": 65,
+    "joint": 35,
+    "jointAllStarts": 11,
+    "linkCalls": 118,
+    "linkCorrect": 118,
+    "lookupOnOpened": 42,
+    "luckyEndpoint": 6,
+    "oppositePaths": 0,
+    "pairs": 1,
+    "prefix": [
+      68,
+      24,
+      12
+    ],
+    "queries": 246,
+    "rightPathEndpoint": 35,
+    "shiftedPaths": 0
+  },
+  "fresh_guide": {
+    "allStates": 68,
+    "completed": 125,
+    "endpoint": 149,
+    "exact": 12,
+    "followsOpened": 362,
+    "joint": 35,
+    "jointAllStarts": 11,
+    "linkCalls": 251,
+    "linkCorrect": 251,
+    "lookupOnOpened": 150,
+    "luckyEndpoint": 114,
+    "oppositePaths": 0,
+    "pairs": 1,
+    "prefix": [
+      56,
+      28,
+      12
+    ],
+    "queries": 379,
+    "rightPathEndpoint": 35,
+    "shiftedPaths": 0
+  },
+  "fresh_oracle": {
+    "allStates": 373,
+    "completed": 128,
+    "endpoint": 373,
+    "exact": 128,
+    "followsOpened": 373,
+    "joint": 373,
+    "jointAllStarts": 117,
+    "lookupOnOpened": 384,
+    "luckyEndpoint": 0,
+    "oppositePaths": 0,
+    "pairs": 64,
+    "prefix": [
+      128,
+      128,
+      128
+    ],
+    "rightPathEndpoint": 373,
+    "shiftedPaths": 0
+  },
+  "hashes": {
+    "fresh": "fe60ce0f260ec7bdaf0f0718272dab07a6e2f571211a40f022046aa2ff572f28",
+    "fresh-targets": "1c5cea7a9c29986af826a075956058b4ace1cf570f8c0cb28098b9f139200006",
+    "guided": "5186293ea5349e2a512e444fc5b9a900151a17ac99eb59b20137ce028772f8d5",
+    "guided-final": "d4b14c01226327a0934e76f56984eff3847b0095b3b7d978efa6936c57110b25",
+    "guided-maps": "5bf417e8ba5cabc4c0c4bc4c991c88f464ed2b76d9950f091d6d4c3859a77805"
+  },
+  "links": {
+    "calls": 369,
+    "hash": "3c3802ae8ce991e9c12f09a209cce61f5318949ef5500c9093bac0f631ef775b",
+    "tokens": 236,
+    "unique": 4
+  },
+  "reason": {
+    "calls": 2475,
+    "hash": "3f15e7ebb3c948fe1eeaf119c124cf623229420ddbf0bf94e566fc282a9d29cd",
+    "tokens": 194103,
+    "unique": 2133
+  },
+  "uniqueQueries": 480,
+  "words": "b2782221a64d3c2fd57b82efb15e09df1cd95d35389e03dc3d9d95a392f62e27"
+}

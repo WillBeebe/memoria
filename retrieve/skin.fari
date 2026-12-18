@@ -1,0 +1,75 @@
+rule "h1"
+    font_size = "clamp(33px, 5.3vw, 54px)"
+end
+rule ".metrics, .chain"
+    display = "grid"
+    grid_template_columns = "repeat(3,minmax(0,1fr))"
+    gap = "12px"
+    margin = "14px 0"
+end
+rule ".metrics b"
+    font_size = "clamp(16px, 4.6vw, 30px)"
+    display = "block"
+    margin_bottom = "4px"
+end
+rule "details"
+    border_top = "1px solid #ffffff21"
+    padding = "8px 0"
+end
+rule "summary, label, input"
+    cursor = "pointer"
+end
+rule "summary"
+    padding = "9px 2px"
+    line_height = "1.6"
+end
+rule "summary span"
+    margin_right = "12px"
+    font_size = "14px"
+end
+rule "label"
+    font_size = "14px"
+end
+rule ".cases"
+    margin_top = "17px"
+end
+rule "#changed:checked ~ .cases details.same"
+    display = "none"
+end
+rule ".card"
+    padding = "16px"
+    border_radius = "14px"
+end
+rule ".chain strong"
+    display = "block"
+    margin = "5px 0"
+    font_size = "15px"
+end
+rule ".trail"
+    display = "flex"
+    flex_wrap = "wrap"
+    gap = "16px"
+    line_height = "1.6"
+    font_size = "15px"
+    margin_bottom = "15px"
+end
+rule "article"
+    padding = "12px 0 4px"
+end
+media "(max-width: 630px)"
+    rule ".chain"
+        grid_template_columns = "1fr"
+    end
+    rule ".metrics"
+        gap = "5px"
+    end
+    rule ".card"
+        padding = "11px"
+    end
+    rule "summary span"
+        margin_right = "12px"
+        display = "block"
+        margin_left = "17px"
+    end
+end
+end

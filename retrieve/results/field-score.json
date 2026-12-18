@@ -1,0 +1,130 @@
+{
+  "alternate": {
+    "correct": 44,
+    "errors": {
+      "banana": "pineapple",
+      "strawberry": "cherry",
+      "trombone": "trumpet",
+      "tuba": "trombone"
+    }
+  },
+  "correctBothPhrasings": 19,
+  "fresh": {
+    "completed": 128,
+    "endpoint": 194,
+    "exact": 24,
+    "followsOpened": 372,
+    "joint": 70,
+    "jointAllStarts": 22,
+    "linkCalls": 256,
+    "linkCorrect": 256,
+    "luckyEndpoint": 124,
+    "oppositePaths": 0,
+    "pairs": 1,
+    "prefix": [
+      70,
+      44,
+      24
+    ],
+    "shiftedPaths": 0
+  },
+  "freshOracle": {
+    "completed": 128,
+    "endpoint": 373,
+    "exact": 128,
+    "followsOpened": 373,
+    "joint": 373,
+    "jointAllStarts": 117,
+    "luckyEndpoint": 0,
+    "oppositePaths": 0,
+    "pairs": 64,
+    "prefix": [
+      128,
+      128,
+      128
+    ],
+    "shiftedPaths": 0
+  },
+  "hashes": {
+    "field-final": "95c106fb279dc5c1de1ccfe85b16322c6f1bcdf486e66d9f2eef38a76f4b6ba6",
+    "field-maps": "12fef4283837661941506fa91f853b8d604331172578f666eeefc01e2d2bdf60",
+    "last": "913b198195ca9469c3937cf7fd96ee052325486c50bfffdff717cc95c2f873de",
+    "last-targets": "28ed488464177a2484c5d410a42a4ecc39b10e701f97df708d00537f11cf392f",
+    "resolved": "10ba80e5ca9a41cce371923876922aa59a3c8b2a376760d446ae09448efeae35"
+  },
+  "inputs": "8ebff528102bace3bded6e6b4a6b1a6cf280a3bde84ec0dd6ed7c23bb6c6e169",
+  "last": {
+    "completed": 128,
+    "endpoint": 196,
+    "exact": 34,
+    "followsOpened": 370,
+    "joint": 101,
+    "jointAllStarts": 33,
+    "linkCalls": 256,
+    "linkCorrect": 256,
+    "luckyEndpoint": 95,
+    "oppositePaths": 0,
+    "pairs": 8,
+    "prefix": [
+      80,
+      56,
+      34
+    ],
+    "shiftedPaths": 0
+  },
+  "lastOracle": {
+    "completed": 128,
+    "endpoint": 372,
+    "exact": 128,
+    "followsOpened": 372,
+    "joint": 372,
+    "jointAllStarts": 116,
+    "luckyEndpoint": 0,
+    "oppositePaths": 0,
+    "pairs": 64,
+    "prefix": [
+      128,
+      128,
+      128
+    ],
+    "shiftedPaths": 0
+  },
+  "original": {
+    "correct": 41,
+    "errors": {
+      "banana": "pineapple",
+      "cello": "violin",
+      "dolphin": "shark",
+      "flute": "saxophone",
+      "harp": "violin",
+      "orange": "lemon",
+      "strawberry": "cherry"
+    }
+  },
+  "reworded": {
+    "completed": 128,
+    "endpoint": 251,
+    "exact": 61,
+    "followsOpened": 375,
+    "joint": 179,
+    "jointAllStarts": 57,
+    "linkCalls": 256,
+    "linkCorrect": 256,
+    "luckyEndpoint": 72,
+    "oppositePaths": 0,
+    "pairs": 17,
+    "prefix": [
+      106,
+      79,
+      61
+    ],
+    "shiftedPaths": 0
+  },
+  "run": {
+    "calls": 5760,
+    "hash": "4e76aa62245b7d6c9bbef9a8c76dd615bc05167becb279f7430000eb8a560799",
+    "tokens": 367731,
+    "unique": 4041
+  },
+  "words": "499c7e5a09564c52ccc211a8033b2a1a2e4b9836b4426fe65612bdc43c3761f9"
+}

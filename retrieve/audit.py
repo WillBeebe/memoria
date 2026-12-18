@@ -60,6 +60,28 @@ def trace(turns,start):
     return path
 
 
+def read_arrow(i,index,opened,answers,reason):
+    symbols=['123','PQR','XYZ','ABC']
+    orders=list(permutations(range(3)))
+    layout=(i*89+19)%216
+    lines=[]
+    for j,t in enumerate(opened):
+        perm=orders[layout//(6**j)%6]
+        pairs=[symbols[j][x]+' -> '+symbols[j+1][(x+t)%3] for x in perm]
+        lines.append('Stage '+str(j+1)+': '+', '.join(pairs))
+    for start in range(3):
+        x=symbols[0][start]
+        text=chat('Follow the maps in stage number order.\n'+'\n'.join(lines)+
+                  f'\nStart at {x}. Complete the route. Separate the symbols with arrows.')+x+' -> '
+        steps=[]
+        for alphabet in symbols[1:]:
+            v=reason.decision(text,alphabet)
+            steps.append(v)
+            text+=alphabet[v]+' -> '
+        assert steps==answers['states'][3*index+start]
+        yield start,steps
+
+
 def audit():
     library,queries,targets=map(load,('library','requests','targets'))
     cards,menus=library['cards'],library['menus']
@@ -136,8 +158,6 @@ def audit():
     turns=load('turns')
     assert len(turns)==512 and len(answers['states'])==1536
     results['oracle']=[(t,[]) for t in targets]
-    symbols=['123','PQR','XYZ','ABC']
-    orders=list(permutations(range(3)))
     summary={'search':paths['run'],'reason':answers['run']}
     for group,(mode,rows) in enumerate(results.items()):
         exact=[path==target for (path,_),target in zip(rows,targets,strict=True)]
@@ -147,23 +167,8 @@ def audit():
             intended=[cards[x]['turn'] for x in targets[i]]
             opened=[cards[x]['turn'] for x in path]
             assert turns[index]==opened
-            layout=(i*89+19)%216
-            lines=[]
-            for j,t in enumerate(opened):
-                perm=orders[layout//(6**j)%6]
-                pairs=[symbols[j][x]+' -> '+symbols[j+1][(x+t)%3] for x in perm]
-                lines.append('Stage '+str(j+1)+': '+', '.join(pairs))
             all_starts=True
-            for start in range(3):
-                x=symbols[0][start]
-                text=chat('Follow the maps in stage number order.\n'+'\n'.join(lines)+
-                          f'\nStart at {x}. Complete the route. Separate the symbols with arrows.')+x+' -> '
-                steps=[]
-                for alphabet in symbols[1:]:
-                    v=reason.decision(text,alphabet)
-                    steps.append(v)
-                    text+=alphabet[v]+' -> '
-                assert steps==answers['states'][3*index+start]
+            for start,steps in read_arrow(i,index,opened,answers,reason):
                 gold=trace(intended,start)
                 visible=trace(opened,start)
                 count['followsOpened']+=steps==visible

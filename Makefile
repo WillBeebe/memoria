@@ -1,9 +1,10 @@
 NODE ?= node
-.PHONY: compose handoff test verify runtime replay
+.PHONY: retrieve compose handoff test verify runtime replay
 test:
 	$(NODE) test.cjs
 	$(NODE) handoff/test.cjs
 	$(NODE) compose/test.cjs
+	$(NODE) retrieve/test.cjs
 verify:
 	bash verify.sh
 runtime:
@@ -14,3 +15,5 @@ handoff:
 	bash handoff/verify.sh
 compose:
 	bash compose/verify.sh
+retrieve:
+	bash retrieve/verify.sh

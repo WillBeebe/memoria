@@ -1,0 +1,16 @@
+# Replaying retrieval
+
+From the repository root run `make retrieve` with Node 22+ and Python 3.11+. It regenerates the 4,096-card index, checks every decision against its prompt digest, reconstructs every route in Fari and independently scores the traces in Python. See [the report](../docs/retrieval.md) and [frozen protocol](protocol.md). With the Fari compiler, `make verify` builds the offline `build/Retrieve.html`. Expand any of the 128 searches to compare original and reworded cues. The filter shows the 57 whose retrieval success changed.
+
+## Optional GPU recollection
+
+Use an isolated copy. Run the offline checks first so `build/retrieve/` contains regenerated inputs. The commands below use the same [Qwen3 8B Q8_0 weights and llama.cpp revision](../docs/handoff.md#reproduce-and-inspect) as the handoff. The experiment used an RTX 3090. Recollection may differ with arithmetic or batch layout. For example, on panel A the oracle got 372 endpoints in the menu run and 369 in the free query run. The scripts clear the attention cache between batches and isolate sequences within a batch. Search and reasoning run separately. The 14B does not need to run again.
+
+Use a private GPU scratch folder containing `engine/`, its CUDA `build/`, the GGUF, `runtime/search.cjs`, `retrieve/{infer,find,write,reason}.cjs`, `retrieve/decode.cpp`, `retrieve/compile.sh`, `compose/infer.sh` and `handoff/prefill.cpp` copied to the scratch root as `prefill.cpp`. From that root run `bash compose/infer.sh compile` and `bash retrieve/compile.sh`. The live commands write recording files in the current directory. Keep all answer files and scorers local.
+
+1. Send only `library.json` and `requests.json` for the first search. Run `node retrieve/find.cjs --run`. Return `find.jsonl`. Replay with `node ../../retrieve/find.cjs` from the local `build/retrieve/` folder. Run `node ../../retrieve/prepare.cjs` locally. Only now send `turns.json`, which contains anonymous maps for selected paths and the oracle. Run `node retrieve/reason.cjs --run` and return `reason.jsonl`.
+2. Add `extra.json` for the open writer. Run `node retrieve/write.cjs --run`, return `words.jsonl` and `links.jsonl`, replay locally with `write.cjs` and run `query-maps.cjs`. Send `maps.json` and run `node retrieve/reason.cjs --run --written` for `compose.jsonl`.
+3. Add `fresh.json`, repeat step 2 with `--fresh` on the writer and map preparation and in place of `--written` on the reader. Files are `terms.jsonl`, `branches.jsonl`, `guided-maps.json` and `combine.jsonl`.
+4. Send `fields.in` and run `./decode Qwen3-8B-Q8_0.gguf < fields.in > fields.jsonl`. For the isolation check, recompile this decoder with `width=1` instead of 8 and repeat as `single.jsonl`. Copy the two files back. Run `node ../../retrieve/resolve.cjs` locally. This stage uses the exact binary prompts and recorded logits from step 3. Send `field-maps.json` and run `node retrieve/reason.cjs --run --fields` for `states.jsonl`.
+
+Keep fresh logs separate from the published fixtures. The order of replay commands, checks and filenames is in [verify.sh](verify.sh). Run those commands with the new files to regenerate scores in the isolated copy. Comparisons against published scores intentionally fail if any scored output or input digest changes.
