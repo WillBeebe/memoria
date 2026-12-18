@@ -35,9 +35,10 @@ int main(int argc,char **argv) try {
         ids.resize(n);
         return ids;
     };
+    const std::string symbols="ABCPQRXYZ";
     std::vector<llama_token> choices;
-    for (auto s:{"A","B","C"}) {
-        auto ids=encode(s);
+    for (auto c:symbols) {
+        auto ids=encode(std::string(1,c));
         check(ids.size()==1,"letter token");
         choices.push_back(ids[0]);
     }
@@ -47,9 +48,13 @@ int main(int argc,char **argv) try {
         batch.n_tokens=0;
         std::vector<std::string> keys;
         std::vector<int> ends;
+        std::vector<size_t> offsets;
         std::string line;
         for (int i=0; i<width && std::getline(std::cin,line);i++) {
             auto row=json::parse(line);
+            const auto alphabet=row.size()==2?std::string("ABC"):row.at(2).get<std::string>();
+            check(alphabet=="ABC" || alphabet=="PQR" || alphabet=="XYZ","unknown alphabet");
+            offsets.push_back(symbols.find(alphabet));
             auto tokens=encode(row.at(1));
             keys.push_back(row.at(0));
             int pos=0;
@@ -70,7 +75,8 @@ int main(int argc,char **argv) try {
             auto *p=llama_get_logits_ith(ctx,ends[i]);
             check(p,"missing logits");
             json z=json::array();
-            for(auto k:choices){
+            for(size_t j=0;j<3;j++){
+                auto k=choices[offsets[i]+j];
                 check(std::isfinite(p[k]),"invalid logits");
                 z.push_back(p[k]);
             }

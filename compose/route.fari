@@ -1,0 +1,28 @@
+fari 4
+export game route
+# The controller never sees a target. At each stage, it may only use the
+# selected map and the previous output. Three rows per stage, three stages.
+state path[9]
+fn put(stage, input, output)
+    when stage < 0 || stage > 2 || stage != floor(stage) || input < 0 || input > 2 || input != floor(input) || output < 0 || output > 2 || output != floor(output)
+        return 0
+    end
+    set path(3 * stage + input) = output + 1
+    return 1
+end
+fn follow(start, hops)
+    when start < 0 || start > 2 || start != floor(start) || hops < 1 || hops > 3 || floor(hops) != hops
+        return -1
+    end
+    var here = start
+    repeat j 3
+        when j >= 3 - hops
+            set here = path(3 * j + here) - 1
+            when here < 0
+                return -1
+            end
+        end
+    end
+    return here
+end
+end
