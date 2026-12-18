@@ -39,12 +39,21 @@ function candidates(scores,k=24){
   return result
 }
 
-async function search({first,rank,open,next,hints=empty,width=12,backtrack=true,delayAll=false,accuracy=7/8}){
+async function search({first,rank,open,next,hints=empty,reports,width=12,backtrack=true,delayAll=false,accuracy=7/8}){
   const f=frontier()
   assert(Number.isInteger(width)&&width>=1&&width<=12)
   assert(f.begin(width)===1&&hints.length===3&&hints.every(v=>v===-1||validLane(v)))
   assert(Number.isFinite(accuracy)&&accuracy>=1/8&&accuracy<1)
-  const penalty=Math.round(SCALE*Math.log(7*accuracy/(1-accuracy)))
+  const sources=reports??[{id:'default',hints,accuracy}]
+  assert(Array.isArray(sources)&&sources.length<=128&&(!reports||hints===empty),'choose reports or hints')
+  assert.equal(new Set(sources.map(s=>s.id)).size,sources.length,'duplicate contributor')
+  const weights=sources.map(s=>{
+    assert(typeof s.id==='string'&&s.id.length>0&&Array.isArray(s.hints)&&s.hints.length===3&&s.hints.every(v=>v===-1||validLane(v)))
+    const p=s.accuracy, strength=s.strength??1
+    assert(Number.isFinite(p)&&p>=0&&p<1&&Number.isFinite(strength)&&strength>=0&&strength<=1)
+    const penalty=p<=1/8?0:Math.round(SCALE*strength*Math.log(7*p/(1-p)))
+    return {hints:s.hints.slice(),penalty}
+  }).filter(s=>s.penalty>0&&s.hints.some(v=>v!==-1))
   const pending=new Map(),finished=[],waves=[]
   let serial=0
   function extend(parent,key){
@@ -57,7 +66,14 @@ async function search({first,rank,open,next,hints=empty,width=12,backtrack=true,
       pending.set(item.seq,item)
     }
   }
-  const bound=(item,evidence)=>f.bound(item.prior,item.lanes[0]??-1,item.lanes[1]??-1,item.lanes[2]??-1,...evidence,penalty)
+  function bound(item,depth){
+    let value=item.prior
+    if(depth)for(const {hints,penalty} of weights){
+      value=f.bound(value,item.lanes[0]??-1,item.lanes[1]??-1,item.lanes[2]??-1,
+        hints[0],depth>1?hints[1]:-1,depth>2?hints[2]:-1,penalty)
+    }
+    return value
+  }
   function select(items,evidence,cutoff){
     f.begin(width)
     for(const item of items){
@@ -69,7 +85,7 @@ async function search({first,rank,open,next,hints=empty,width=12,backtrack=true,
     return batch
   }
   extend({ids:[],lanes:[],prior:0},first)
-  let evidence=empty
+  let evidence=0
   for(let wave=0;wave<(backtrack?6:3);wave++){
     const eligible=wave<3?[...pending.values()].filter(p=>p.ids.length===wave+1):pending.values()
     const batch=select(eligible,evidence,finished[0]?.score??-Infinity)
@@ -81,13 +97,13 @@ async function search({first,rank,open,next,hints=empty,width=12,backtrack=true,
       assert(validLane(record.lane))
       item.lanes=item.lanes.concat(record.lane)
       if(item.ids.length===3){
-        item.score=bound(item,hints)
+        item.score=bound(item,3)
         finished.push(item)
       }else extend(item,next(record))
     }
     finished.sort((a,b)=>b.score-a.score||a.seq-b.seq)
-    if(wave===1&&!delayAll)evidence=[hints[0],-1,-1]
-    if(wave>=2)evidence=hints
+    if(wave===1&&!delayAll)evidence=1
+    if(wave>=2)evidence=3
     waves.push({opened:batch.map(t=>t.ids),leader:finished[0]?.ids??null})
   }
   if(!finished.length)throw Error('no complete path')
@@ -95,7 +111,7 @@ async function search({first,rank,open,next,hints=empty,width=12,backtrack=true,
   // This bound only covers the retained candidate lists. It says nothing about
   // the rest of the 4096 keys or the calibration of the model.
   let unseen=-Infinity
-  for(const item of pending.values())unseen=Math.max(unseen,bound(item,hints))
+  for(const item of pending.values())unseen=Math.max(unseen,bound(item,3))
   const gap=winner.score-Math.max(runner?.score??-Infinity,unseen)
   return {path:winner.ids,score:winner.score/SCALE,margin:Number.isFinite(gap)?gap/SCALE:null,
     unresolved:unseen>=winner.score,waves,reads:waves.reduce((n,w)=>n+w.opened.length,0),

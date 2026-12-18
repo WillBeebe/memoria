@@ -1,0 +1,58 @@
+'use strict'
+const assert=require('node:assert/strict')
+const {ledger,restore}=require('./bank.cjs')
+const {search}=require('../beam/search.cjs')
+async function test(){
+  const b=ledger()
+  assert.equal(b.lane('a'),1/8)
+  for(const changes of [[-1,2],[1.1,0],[0,0],[0,1e9+1]])assert.throws(()=>b.record('lanes','a',0,...changes))
+  b.record('lanes','a',0,7,1)
+  assert.throws(()=>b.record('lanes','a',0,1,0))
+  assert.equal(b.lane('a'),.5)
+  assert.equal(b.prefer('r','other'),false)
+  const own=['blue','red','white']
+  b.record('term.r','other',0,2,1)
+  assert.deepEqual(b.consult('r','other',own,'red'),own)
+  b.record('term.r','other',3,1,0)
+  assert.deepEqual(b.consult('r','other',own,'red'),['red','blue','white'])
+  assert.deepEqual(b.consult('r','other',own,'green'),own)
+  assert.equal(b.prefer('other','r'),false)
+  b.record('term.r','other',4,0,1)
+  assert.equal(b.prefer('r','other'),false)
+  const scope='path.r.three'
+  for(const [i,hits] of [3,5,5,4].entries()){
+    assert.equal(b.reliance('r','three'),0)
+    b.record(scope,'level'+i,0,hits,6-hits)
+  }
+  assert.equal(b.reliance('r','three'),.25)
+  assert.equal(b.reliance('r','one'),0)
+  const list=[{id:'b',hints:[1,1,1]},{id:'a',hints:[0,0,0]}]
+  const reports=b.reports('r','three',list)
+  assert.deepEqual(reports.map(r=>r.accuracy),[1/8,.5])
+  assert.throws(()=>b.reports('r','three',[list[0],list[0]]))
+  const frozen=b.freeze()
+  assert.throws(()=>b.record('lanes','a',8,1,0))
+  const loaded=restore(JSON.parse(JSON.stringify(frozen)))
+  assert.throws(()=>loaded.record('lanes','a',8,1,0))
+  assert.deepEqual(loaded.reports('r','three',list),reports)
+  const writable=restore(frozen,{resume:true})
+  writable.record('lanes','a',8,0,1)
+  writable.record(scope,'level3',6,1,0)
+  assert.equal(writable.reliance('r','three'),0)
+  assert.deepEqual(writable.counts('lanes','a'),[7,2])
+  assert.deepEqual(loaded.counts('lanes','a'),[7,1])
+  frozen.rows[0][2]++
+  assert.throws(()=>restore(frozen))
+  const options={first:0,next:()=>0,open:async id=>({lane:id}),rank:()=>[{id:1,cost:0},{id:0,cost:-1}]}
+  const run=reports=>search({...options,reports})
+  assert.deepEqual(await run([]),await search(options))
+  assert.deepEqual(await run([reports[0]]),await run([]))
+  assert.deepEqual(await run(reports),await run(reports.slice().reverse()))
+  assert.deepEqual((await run(reports)).path,[0,0,0])
+  assert.deepEqual(await run([{...reports[1],hints:[-1,-1,-1]}]),await run([]))
+  await assert.rejects(run([reports[1],reports[1]]),/duplicate/)
+  await assert.rejects(run([{...reports[1],accuracy:1}]))
+  await assert.rejects(search({...options,reports,hints:[1,1,1]}))
+  console.log('Trust ledger, peer promotion, snapshots and weighted search verified.')
+}
+test().catch(e=>{console.error(e);process.exitCode=1})

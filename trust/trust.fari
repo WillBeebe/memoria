@@ -1,0 +1,71 @@
+fari 4
+export game trust
+# One ledger per domain. The host binds slot numbers to source and context.
+state hits[128]
+state misses[128]
+state locked = 0
+fn valid(slot)
+    return slot >= 0 && slot < 128 && slot == floor(slot)
+end
+fn total(slot)
+    when !valid(slot)
+        return -1
+    end
+    return hits(slot) + misses(slot)
+end
+fn won(slot)
+    when !valid(slot)
+        return -1
+    end
+    return hits(slot)
+end
+fn add(slot, expected, good, bad)
+    when locked || !valid(slot) || expected != total(slot)
+        return 0
+    end
+    when good < 0 || bad < 0 || floor(good) != good || floor(bad) != bad || good + bad == 0 || expected + good + bad > 1000000000
+        return 0
+    end
+    set hits(slot) = hits(slot) + good
+    set misses(slot) = misses(slot) + bad
+    return 1
+end
+fn freeze()
+    set locked = 1
+end
+# One pseudo-observation for each of eight possible lane reports.
+fn lane(slot)
+    when !valid(slot)
+        return 0
+    end
+    return (won(slot) + 1) / (total(slot) + 8)
+end
+fn prefer(slot)
+    when !valid(slot)
+        return 0
+    end
+    return choose(hits(slot) >= 3 && hits(slot) >= 2 * misses(slot), 1, 0)
+end
+fn best(a, b, c, d)
+    when !valid(a) || !valid(b) || !valid(c) || !valid(d)
+        return -1
+    end
+    when total(a) == 0 || total(a) != total(b) || total(a) != total(c) || total(a) != total(d)
+        return -1
+    end
+    var score = won(a)
+    var pick = 0
+    when won(b) > score
+        set score = won(b)
+        set pick = 1
+    end
+    when won(c) > score
+        set score = won(c)
+        set pick = 2
+    end
+    when won(d) > score
+        set pick = 3
+    end
+    return pick
+end
+end

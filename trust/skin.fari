@@ -1,0 +1,80 @@
+rule "h1"
+    font_size = "clamp(38px, 6vw, 57px)"
+end
+rule "h2"
+    font_size = "26px"
+end
+rule "label, input, summary"
+    cursor = "pointer"
+    font_size = "15px"
+end
+rule "label"
+    margin_right = "18px"
+end
+rule "summary"
+    padding = "14px 0"
+end
+rule "details"
+    border_top = "1px solid #ffffff21"
+end
+rule ".card"
+    margin = "15px 0"
+end
+rule ".ledger"
+    display = "grid"
+    grid_template_columns = "1.25fr 1fr 1fr"
+    gap = "18px"
+    padding = "11px 0"
+    align_items = "center"
+    border_top = "1px solid #ffffff12"
+    font_size = "15px"
+end
+rule ".ledger b"
+    text_align = "right"
+end
+rule ".ledger em"
+    font_style = "normal"
+    font_weight = "400"
+    color = "#b3c0cb"
+    font_size = "12px"
+end
+rule ".tiles"
+    display = "grid"
+    grid_template_columns = "repeat(32, 1fr)"
+    gap = "2px"
+    margin_top = "5px"
+end
+rule ".tiles i"
+    height = "5px"
+    background = "#ffffff19"
+    border_radius = "1px"
+end
+rule ".tiles .on"
+    background = "currentColor"
+end
+rule ".panel"
+    display = "none"
+end
+rule "#prior:not(:checked) ~ #word:not(:checked) ~ .test.reworded, #prior:not(:checked) ~ #word:checked ~ .test.original, #prior:checked ~ #word:not(:checked) ~ .previous.reworded, #prior:checked ~ #word:checked ~ .previous.original"
+    display = "block"
+end
+media "(max-width: 550px)"
+    rule ".ledger"
+        gap = "9px"
+        font_size = "13px"
+    end
+    rule ".tiles"
+        grid_template_columns = "repeat(16, 1fr)"
+    end
+    rule ".card"
+        padding = "13px"
+    end
+    rule "label"
+        margin_right = "6px"
+        font_size = "13px"
+    end
+    rule "header"
+        font_size = "11px"
+    end
+end
+end

@@ -1,0 +1,1533 @@
+{
+  "lanes": {
+    "east": 0.109694,
+    "north": 0.867347,
+    "west": 0.739796
+  },
+  "ledger": "b8d814042020edcbc47c94347452e91c5f36e29166581745917e231d3a6741a9",
+  "panels": {
+    "previous.original.deepseek": {
+      "alone": {
+        "exact": 128,
+        "joint": 384,
+        "pairs": 64,
+        "vsAlone": [
+          0,
+          0
+        ],
+        "vsFixed": [
+          19,
+          0
+        ]
+      },
+      "fixed": {
+        "exact": 109,
+        "joint": 327,
+        "pairs": 47,
+        "vsAlone": [
+          0,
+          19
+        ],
+        "vsFixed": [
+          0,
+          0
+        ]
+      },
+      "half": {
+        "exact": 128,
+        "joint": 384,
+        "pairs": 64,
+        "vsAlone": [
+          0,
+          0
+        ],
+        "vsFixed": [
+          19,
+          0
+        ]
+      },
+      "one": {
+        "exact": 128,
+        "joint": 384,
+        "pairs": 64,
+        "vsAlone": [
+          0,
+          0
+        ],
+        "vsFixed": [
+          19,
+          0
+        ]
+      },
+      "peerOnly": {
+        "exact": 36,
+        "joint": 108,
+        "pairs": 10,
+        "vsAlone": [
+          0,
+          92
+        ],
+        "vsFixed": [
+          4,
+          77
+        ]
+      },
+      "readerOnlyOne": {
+        "exact": 128,
+        "joint": 384,
+        "pairs": 64,
+        "vsAlone": [
+          0,
+          0
+        ],
+        "vsFixed": [
+          19,
+          0
+        ]
+      },
+      "readerOnlyThree": {
+        "exact": 128,
+        "joint": 384,
+        "pairs": 64,
+        "vsAlone": [
+          0,
+          0
+        ],
+        "vsFixed": [
+          19,
+          0
+        ]
+      },
+      "reversed": {
+        "exact": 128,
+        "joint": 384,
+        "pairs": 64,
+        "vsAlone": [
+          0,
+          0
+        ],
+        "vsFixed": [
+          19,
+          0
+        ]
+      },
+      "shared": {
+        "exact": 128,
+        "joint": 384,
+        "pairs": 64,
+        "vsAlone": [
+          0,
+          0
+        ],
+        "vsFixed": [
+          19,
+          0
+        ]
+      },
+      "sourceOnlyOne": {
+        "exact": 110,
+        "joint": 330,
+        "pairs": 48,
+        "vsAlone": [
+          0,
+          18
+        ],
+        "vsFixed": [
+          1,
+          0
+        ]
+      },
+      "sourceOnlyThree": {
+        "exact": 124,
+        "joint": 372,
+        "pairs": 60,
+        "vsAlone": [
+          0,
+          4
+        ],
+        "vsFixed": [
+          16,
+          1
+        ]
+      },
+      "three": {
+        "exact": 128,
+        "joint": 384,
+        "pairs": 64,
+        "vsAlone": [
+          0,
+          0
+        ],
+        "vsFixed": [
+          19,
+          0
+        ]
+      },
+      "unconditional": {
+        "exact": 77,
+        "joint": 231,
+        "pairs": 29,
+        "vsAlone": [
+          0,
+          51
+        ],
+        "vsFixed": [
+          11,
+          43
+        ]
+      },
+      "uniform": {
+        "exact": 117,
+        "joint": 351,
+        "pairs": 55,
+        "vsAlone": [
+          0,
+          11
+        ],
+        "vsFixed": [
+          13,
+          5
+        ]
+      }
+    },
+    "previous.original.qwen": {
+      "alone": {
+        "exact": 36,
+        "joint": 108,
+        "pairs": 10,
+        "vsAlone": [
+          0,
+          0
+        ],
+        "vsFixed": [
+          4,
+          46
+        ]
+      },
+      "fixed": {
+        "exact": 78,
+        "joint": 234,
+        "pairs": 26,
+        "vsAlone": [
+          46,
+          4
+        ],
+        "vsFixed": [
+          0,
+          0
+        ]
+      },
+      "half": {
+        "exact": 57,
+        "joint": 171,
+        "pairs": 18,
+        "vsAlone": [
+          21,
+          0
+        ],
+        "vsFixed": [
+          10,
+          31
+        ]
+      },
+      "one": {
+        "exact": 83,
+        "joint": 249,
+        "pairs": 29,
+        "vsAlone": [
+          49,
+          2
+        ],
+        "vsFixed": [
+          6,
+          1
+        ]
+      },
+      "peerOnly": {
+        "exact": 128,
+        "joint": 384,
+        "pairs": 64,
+        "vsAlone": [
+          92,
+          0
+        ],
+        "vsFixed": [
+          50,
+          0
+        ]
+      },
+      "readerOnlyOne": {
+        "exact": 83,
+        "joint": 249,
+        "pairs": 29,
+        "vsAlone": [
+          49,
+          2
+        ],
+        "vsFixed": [
+          6,
+          1
+        ]
+      },
+      "readerOnlyThree": {
+        "exact": 83,
+        "joint": 249,
+        "pairs": 30,
+        "vsAlone": [
+          48,
+          1
+        ],
+        "vsFixed": [
+          10,
+          5
+        ]
+      },
+      "reversed": {
+        "exact": 47,
+        "joint": 141,
+        "pairs": 12,
+        "vsAlone": [
+          22,
+          11
+        ],
+        "vsFixed": [
+          7,
+          38
+        ]
+      },
+      "shared": {
+        "exact": 104,
+        "joint": 312,
+        "pairs": 47,
+        "vsAlone": [
+          68,
+          0
+        ],
+        "vsFixed": [
+          26,
+          0
+        ]
+      },
+      "sourceOnlyOne": {
+        "exact": 78,
+        "joint": 234,
+        "pairs": 26,
+        "vsAlone": [
+          46,
+          4
+        ],
+        "vsFixed": [
+          0,
+          0
+        ]
+      },
+      "sourceOnlyThree": {
+        "exact": 89,
+        "joint": 267,
+        "pairs": 33,
+        "vsAlone": [
+          53,
+          0
+        ],
+        "vsFixed": [
+          11,
+          0
+        ]
+      },
+      "three": {
+        "exact": 89,
+        "joint": 267,
+        "pairs": 33,
+        "vsAlone": [
+          53,
+          0
+        ],
+        "vsFixed": [
+          12,
+          1
+        ]
+      },
+      "unconditional": {
+        "exact": 104,
+        "joint": 312,
+        "pairs": 47,
+        "vsAlone": [
+          68,
+          0
+        ],
+        "vsFixed": [
+          26,
+          0
+        ]
+      },
+      "uniform": {
+        "exact": 78,
+        "joint": 234,
+        "pairs": 26,
+        "vsAlone": [
+          45,
+          3
+        ],
+        "vsFixed": [
+          9,
+          9
+        ]
+      }
+    },
+    "previous.reworded.deepseek": {
+      "alone": {
+        "exact": 128,
+        "joint": 384,
+        "pairs": 64,
+        "vsAlone": [
+          0,
+          0
+        ],
+        "vsFixed": [
+          19,
+          0
+        ]
+      },
+      "fixed": {
+        "exact": 109,
+        "joint": 327,
+        "pairs": 48,
+        "vsAlone": [
+          0,
+          19
+        ],
+        "vsFixed": [
+          0,
+          0
+        ]
+      },
+      "half": {
+        "exact": 128,
+        "joint": 384,
+        "pairs": 64,
+        "vsAlone": [
+          0,
+          0
+        ],
+        "vsFixed": [
+          19,
+          0
+        ]
+      },
+      "one": {
+        "exact": 128,
+        "joint": 384,
+        "pairs": 64,
+        "vsAlone": [
+          0,
+          0
+        ],
+        "vsFixed": [
+          19,
+          0
+        ]
+      },
+      "peerOnly": {
+        "exact": 62,
+        "joint": 186,
+        "pairs": 22,
+        "vsAlone": [
+          0,
+          66
+        ],
+        "vsFixed": [
+          4,
+          51
+        ]
+      },
+      "readerOnlyOne": {
+        "exact": 128,
+        "joint": 384,
+        "pairs": 64,
+        "vsAlone": [
+          0,
+          0
+        ],
+        "vsFixed": [
+          19,
+          0
+        ]
+      },
+      "readerOnlyThree": {
+        "exact": 128,
+        "joint": 384,
+        "pairs": 64,
+        "vsAlone": [
+          0,
+          0
+        ],
+        "vsFixed": [
+          19,
+          0
+        ]
+      },
+      "reversed": {
+        "exact": 128,
+        "joint": 384,
+        "pairs": 64,
+        "vsAlone": [
+          0,
+          0
+        ],
+        "vsFixed": [
+          19,
+          0
+        ]
+      },
+      "shared": {
+        "exact": 128,
+        "joint": 384,
+        "pairs": 64,
+        "vsAlone": [
+          0,
+          0
+        ],
+        "vsFixed": [
+          19,
+          0
+        ]
+      },
+      "sourceOnlyOne": {
+        "exact": 113,
+        "joint": 339,
+        "pairs": 50,
+        "vsAlone": [
+          0,
+          15
+        ],
+        "vsFixed": [
+          4,
+          0
+        ]
+      },
+      "sourceOnlyThree": {
+        "exact": 124,
+        "joint": 372,
+        "pairs": 60,
+        "vsAlone": [
+          0,
+          4
+        ],
+        "vsFixed": [
+          16,
+          1
+        ]
+      },
+      "three": {
+        "exact": 128,
+        "joint": 384,
+        "pairs": 64,
+        "vsAlone": [
+          0,
+          0
+        ],
+        "vsFixed": [
+          19,
+          0
+        ]
+      },
+      "unconditional": {
+        "exact": 71,
+        "joint": 213,
+        "pairs": 28,
+        "vsAlone": [
+          0,
+          57
+        ],
+        "vsFixed": [
+          5,
+          43
+        ]
+      },
+      "uniform": {
+        "exact": 122,
+        "joint": 366,
+        "pairs": 58,
+        "vsAlone": [
+          0,
+          6
+        ],
+        "vsFixed": [
+          13,
+          0
+        ]
+      }
+    },
+    "previous.reworded.qwen": {
+      "alone": {
+        "exact": 62,
+        "joint": 186,
+        "pairs": 22,
+        "vsAlone": [
+          0,
+          0
+        ],
+        "vsFixed": [
+          5,
+          44
+        ]
+      },
+      "fixed": {
+        "exact": 101,
+        "joint": 303,
+        "pairs": 42,
+        "vsAlone": [
+          44,
+          5
+        ],
+        "vsFixed": [
+          0,
+          0
+        ]
+      },
+      "half": {
+        "exact": 79,
+        "joint": 237,
+        "pairs": 29,
+        "vsAlone": [
+          17,
+          0
+        ],
+        "vsFixed": [
+          12,
+          34
+        ]
+      },
+      "one": {
+        "exact": 101,
+        "joint": 303,
+        "pairs": 42,
+        "vsAlone": [
+          42,
+          3
+        ],
+        "vsFixed": [
+          2,
+          2
+        ]
+      },
+      "peerOnly": {
+        "exact": 128,
+        "joint": 384,
+        "pairs": 64,
+        "vsAlone": [
+          66,
+          0
+        ],
+        "vsFixed": [
+          27,
+          0
+        ]
+      },
+      "readerOnlyOne": {
+        "exact": 101,
+        "joint": 303,
+        "pairs": 42,
+        "vsAlone": [
+          42,
+          3
+        ],
+        "vsFixed": [
+          2,
+          2
+        ]
+      },
+      "readerOnlyThree": {
+        "exact": 106,
+        "joint": 318,
+        "pairs": 46,
+        "vsAlone": [
+          45,
+          1
+        ],
+        "vsFixed": [
+          10,
+          5
+        ]
+      },
+      "reversed": {
+        "exact": 71,
+        "joint": 213,
+        "pairs": 23,
+        "vsAlone": [
+          23,
+          14
+        ],
+        "vsFixed": [
+          9,
+          39
+        ]
+      },
+      "shared": {
+        "exact": 128,
+        "joint": 384,
+        "pairs": 64,
+        "vsAlone": [
+          66,
+          0
+        ],
+        "vsFixed": [
+          27,
+          0
+        ]
+      },
+      "sourceOnlyOne": {
+        "exact": 101,
+        "joint": 303,
+        "pairs": 42,
+        "vsAlone": [
+          44,
+          5
+        ],
+        "vsFixed": [
+          0,
+          0
+        ]
+      },
+      "sourceOnlyThree": {
+        "exact": 108,
+        "joint": 324,
+        "pairs": 47,
+        "vsAlone": [
+          47,
+          1
+        ],
+        "vsFixed": [
+          9,
+          2
+        ]
+      },
+      "three": {
+        "exact": 109,
+        "joint": 327,
+        "pairs": 47,
+        "vsAlone": [
+          48,
+          1
+        ],
+        "vsFixed": [
+          9,
+          1
+        ]
+      },
+      "unconditional": {
+        "exact": 128,
+        "joint": 384,
+        "pairs": 64,
+        "vsAlone": [
+          66,
+          0
+        ],
+        "vsFixed": [
+          27,
+          0
+        ]
+      },
+      "uniform": {
+        "exact": 99,
+        "joint": 297,
+        "pairs": 39,
+        "vsAlone": [
+          42,
+          5
+        ],
+        "vsFixed": [
+          8,
+          10
+        ]
+      }
+    },
+    "test.original.deepseek": {
+      "alone": {
+        "exact": 128,
+        "joint": 384,
+        "pairs": 64,
+        "vsAlone": [
+          0,
+          0
+        ],
+        "vsFixed": [
+          14,
+          0
+        ]
+      },
+      "fixed": {
+        "exact": 114,
+        "joint": 342,
+        "pairs": 51,
+        "vsAlone": [
+          0,
+          14
+        ],
+        "vsFixed": [
+          0,
+          0
+        ]
+      },
+      "half": {
+        "exact": 128,
+        "joint": 384,
+        "pairs": 64,
+        "vsAlone": [
+          0,
+          0
+        ],
+        "vsFixed": [
+          14,
+          0
+        ]
+      },
+      "one": {
+        "exact": 128,
+        "joint": 384,
+        "pairs": 64,
+        "vsAlone": [
+          0,
+          0
+        ],
+        "vsFixed": [
+          14,
+          0
+        ]
+      },
+      "peerOnly": {
+        "exact": 37,
+        "joint": 111,
+        "pairs": 9,
+        "vsAlone": [
+          0,
+          91
+        ],
+        "vsFixed": [
+          0,
+          77
+        ]
+      },
+      "readerOnlyOne": {
+        "exact": 128,
+        "joint": 384,
+        "pairs": 64,
+        "vsAlone": [
+          0,
+          0
+        ],
+        "vsFixed": [
+          14,
+          0
+        ]
+      },
+      "readerOnlyThree": {
+        "exact": 128,
+        "joint": 384,
+        "pairs": 64,
+        "vsAlone": [
+          0,
+          0
+        ],
+        "vsFixed": [
+          14,
+          0
+        ]
+      },
+      "reversed": {
+        "exact": 128,
+        "joint": 384,
+        "pairs": 64,
+        "vsAlone": [
+          0,
+          0
+        ],
+        "vsFixed": [
+          14,
+          0
+        ]
+      },
+      "shared": {
+        "exact": 128,
+        "joint": 384,
+        "pairs": 64,
+        "vsAlone": [
+          0,
+          0
+        ],
+        "vsFixed": [
+          14,
+          0
+        ]
+      },
+      "sourceOnlyOne": {
+        "exact": 115,
+        "joint": 345,
+        "pairs": 52,
+        "vsAlone": [
+          0,
+          13
+        ],
+        "vsFixed": [
+          1,
+          0
+        ]
+      },
+      "sourceOnlyThree": {
+        "exact": 121,
+        "joint": 363,
+        "pairs": 57,
+        "vsAlone": [
+          0,
+          7
+        ],
+        "vsFixed": [
+          9,
+          2
+        ]
+      },
+      "three": {
+        "exact": 128,
+        "joint": 384,
+        "pairs": 64,
+        "vsAlone": [
+          0,
+          0
+        ],
+        "vsFixed": [
+          14,
+          0
+        ]
+      },
+      "unconditional": {
+        "exact": 77,
+        "joint": 231,
+        "pairs": 28,
+        "vsAlone": [
+          0,
+          51
+        ],
+        "vsFixed": [
+          8,
+          45
+        ]
+      },
+      "uniform": {
+        "exact": 117,
+        "joint": 351,
+        "pairs": 53,
+        "vsAlone": [
+          0,
+          11
+        ],
+        "vsFixed": [
+          9,
+          6
+        ]
+      }
+    },
+    "test.original.qwen": {
+      "alone": {
+        "exact": 37,
+        "joint": 111,
+        "pairs": 9,
+        "vsAlone": [
+          0,
+          0
+        ],
+        "vsFixed": [
+          3,
+          41
+        ]
+      },
+      "fixed": {
+        "exact": 75,
+        "joint": 225,
+        "pairs": 24,
+        "vsAlone": [
+          41,
+          3
+        ],
+        "vsFixed": [
+          0,
+          0
+        ]
+      },
+      "half": {
+        "exact": 68,
+        "joint": 204,
+        "pairs": 25,
+        "vsAlone": [
+          31,
+          0
+        ],
+        "vsFixed": [
+          14,
+          21
+        ]
+      },
+      "one": {
+        "exact": 76,
+        "joint": 228,
+        "pairs": 25,
+        "vsAlone": [
+          40,
+          1
+        ],
+        "vsFixed": [
+          4,
+          3
+        ]
+      },
+      "peerOnly": {
+        "exact": 128,
+        "joint": 384,
+        "pairs": 64,
+        "vsAlone": [
+          91,
+          0
+        ],
+        "vsFixed": [
+          53,
+          0
+        ]
+      },
+      "readerOnlyOne": {
+        "exact": 77,
+        "joint": 231,
+        "pairs": 26,
+        "vsAlone": [
+          41,
+          1
+        ],
+        "vsFixed": [
+          4,
+          2
+        ]
+      },
+      "readerOnlyThree": {
+        "exact": 79,
+        "joint": 237,
+        "pairs": 26,
+        "vsAlone": [
+          42,
+          0
+        ],
+        "vsFixed": [
+          12,
+          8
+        ]
+      },
+      "reversed": {
+        "exact": 49,
+        "joint": 147,
+        "pairs": 10,
+        "vsAlone": [
+          20,
+          8
+        ],
+        "vsFixed": [
+          9,
+          35
+        ]
+      },
+      "shared": {
+        "exact": 101,
+        "joint": 303,
+        "pairs": 43,
+        "vsAlone": [
+          64,
+          0
+        ],
+        "vsFixed": [
+          26,
+          0
+        ]
+      },
+      "sourceOnlyOne": {
+        "exact": 75,
+        "joint": 225,
+        "pairs": 24,
+        "vsAlone": [
+          41,
+          3
+        ],
+        "vsFixed": [
+          0,
+          0
+        ]
+      },
+      "sourceOnlyThree": {
+        "exact": 84,
+        "joint": 252,
+        "pairs": 31,
+        "vsAlone": [
+          47,
+          0
+        ],
+        "vsFixed": [
+          11,
+          2
+        ]
+      },
+      "three": {
+        "exact": 84,
+        "joint": 252,
+        "pairs": 31,
+        "vsAlone": [
+          47,
+          0
+        ],
+        "vsFixed": [
+          12,
+          3
+        ]
+      },
+      "unconditional": {
+        "exact": 101,
+        "joint": 303,
+        "pairs": 43,
+        "vsAlone": [
+          64,
+          0
+        ],
+        "vsFixed": [
+          26,
+          0
+        ]
+      },
+      "uniform": {
+        "exact": 78,
+        "joint": 234,
+        "pairs": 27,
+        "vsAlone": [
+          41,
+          0
+        ],
+        "vsFixed": [
+          12,
+          9
+        ]
+      }
+    },
+    "test.reworded.deepseek": {
+      "alone": {
+        "exact": 128,
+        "joint": 384,
+        "pairs": 64,
+        "vsAlone": [
+          0,
+          0
+        ],
+        "vsFixed": [
+          17,
+          0
+        ]
+      },
+      "fixed": {
+        "exact": 111,
+        "joint": 333,
+        "pairs": 47,
+        "vsAlone": [
+          0,
+          17
+        ],
+        "vsFixed": [
+          0,
+          0
+        ]
+      },
+      "half": {
+        "exact": 128,
+        "joint": 384,
+        "pairs": 64,
+        "vsAlone": [
+          0,
+          0
+        ],
+        "vsFixed": [
+          17,
+          0
+        ]
+      },
+      "one": {
+        "exact": 128,
+        "joint": 384,
+        "pairs": 64,
+        "vsAlone": [
+          0,
+          0
+        ],
+        "vsFixed": [
+          17,
+          0
+        ]
+      },
+      "peerOnly": {
+        "exact": 63,
+        "joint": 189,
+        "pairs": 21,
+        "vsAlone": [
+          0,
+          65
+        ],
+        "vsFixed": [
+          10,
+          58
+        ]
+      },
+      "readerOnlyOne": {
+        "exact": 128,
+        "joint": 384,
+        "pairs": 64,
+        "vsAlone": [
+          0,
+          0
+        ],
+        "vsFixed": [
+          17,
+          0
+        ]
+      },
+      "readerOnlyThree": {
+        "exact": 128,
+        "joint": 384,
+        "pairs": 64,
+        "vsAlone": [
+          0,
+          0
+        ],
+        "vsFixed": [
+          17,
+          0
+        ]
+      },
+      "reversed": {
+        "exact": 128,
+        "joint": 384,
+        "pairs": 64,
+        "vsAlone": [
+          0,
+          0
+        ],
+        "vsFixed": [
+          17,
+          0
+        ]
+      },
+      "shared": {
+        "exact": 128,
+        "joint": 384,
+        "pairs": 64,
+        "vsAlone": [
+          0,
+          0
+        ],
+        "vsFixed": [
+          17,
+          0
+        ]
+      },
+      "sourceOnlyOne": {
+        "exact": 113,
+        "joint": 339,
+        "pairs": 49,
+        "vsAlone": [
+          0,
+          15
+        ],
+        "vsFixed": [
+          2,
+          0
+        ]
+      },
+      "sourceOnlyThree": {
+        "exact": 122,
+        "joint": 366,
+        "pairs": 58,
+        "vsAlone": [
+          0,
+          6
+        ],
+        "vsFixed": [
+          13,
+          2
+        ]
+      },
+      "three": {
+        "exact": 128,
+        "joint": 384,
+        "pairs": 64,
+        "vsAlone": [
+          0,
+          0
+        ],
+        "vsFixed": [
+          17,
+          0
+        ]
+      },
+      "unconditional": {
+        "exact": 74,
+        "joint": 222,
+        "pairs": 27,
+        "vsAlone": [
+          0,
+          54
+        ],
+        "vsFixed": [
+          10,
+          47
+        ]
+      },
+      "uniform": {
+        "exact": 118,
+        "joint": 354,
+        "pairs": 54,
+        "vsAlone": [
+          0,
+          10
+        ],
+        "vsFixed": [
+          13,
+          6
+        ]
+      }
+    },
+    "test.reworded.qwen": {
+      "alone": {
+        "exact": 63,
+        "joint": 189,
+        "pairs": 21,
+        "vsAlone": [
+          0,
+          0
+        ],
+        "vsFixed": [
+          10,
+          46
+        ]
+      },
+      "fixed": {
+        "exact": 99,
+        "joint": 297,
+        "pairs": 39,
+        "vsAlone": [
+          46,
+          10
+        ],
+        "vsFixed": [
+          0,
+          0
+        ]
+      },
+      "half": {
+        "exact": 79,
+        "joint": 237,
+        "pairs": 30,
+        "vsAlone": [
+          16,
+          0
+        ],
+        "vsFixed": [
+          14,
+          34
+        ]
+      },
+      "one": {
+        "exact": 107,
+        "joint": 321,
+        "pairs": 45,
+        "vsAlone": [
+          48,
+          4
+        ],
+        "vsFixed": [
+          10,
+          2
+        ]
+      },
+      "peerOnly": {
+        "exact": 128,
+        "joint": 384,
+        "pairs": 64,
+        "vsAlone": [
+          65,
+          0
+        ],
+        "vsFixed": [
+          29,
+          0
+        ]
+      },
+      "readerOnlyOne": {
+        "exact": 106,
+        "joint": 318,
+        "pairs": 44,
+        "vsAlone": [
+          48,
+          5
+        ],
+        "vsFixed": [
+          9,
+          2
+        ]
+      },
+      "readerOnlyThree": {
+        "exact": 102,
+        "joint": 306,
+        "pairs": 40,
+        "vsAlone": [
+          45,
+          6
+        ],
+        "vsFixed": [
+          14,
+          11
+        ]
+      },
+      "reversed": {
+        "exact": 73,
+        "joint": 219,
+        "pairs": 20,
+        "vsAlone": [
+          23,
+          13
+        ],
+        "vsFixed": [
+          14,
+          40
+        ]
+      },
+      "shared": {
+        "exact": 128,
+        "joint": 384,
+        "pairs": 64,
+        "vsAlone": [
+          65,
+          0
+        ],
+        "vsFixed": [
+          29,
+          0
+        ]
+      },
+      "sourceOnlyOne": {
+        "exact": 99,
+        "joint": 297,
+        "pairs": 39,
+        "vsAlone": [
+          46,
+          10
+        ],
+        "vsFixed": [
+          0,
+          0
+        ]
+      },
+      "sourceOnlyThree": {
+        "exact": 111,
+        "joint": 333,
+        "pairs": 48,
+        "vsAlone": [
+          52,
+          4
+        ],
+        "vsFixed": [
+          15,
+          3
+        ]
+      },
+      "three": {
+        "exact": 110,
+        "joint": 330,
+        "pairs": 47,
+        "vsAlone": [
+          51,
+          4
+        ],
+        "vsFixed": [
+          15,
+          4
+        ]
+      },
+      "unconditional": {
+        "exact": 128,
+        "joint": 384,
+        "pairs": 64,
+        "vsAlone": [
+          65,
+          0
+        ],
+        "vsFixed": [
+          29,
+          0
+        ]
+      },
+      "uniform": {
+        "exact": 100,
+        "joint": 300,
+        "pairs": 38,
+        "vsAlone": [
+          45,
+          8
+        ],
+        "vsFixed": [
+          14,
+          13
+        ]
+      }
+    }
+  },
+  "policy": {
+    "deepseek": {
+      "one": 0,
+      "preferPeer": false,
+      "three": 0
+    },
+    "qwen": {
+      "one": 0.5,
+      "preferPeer": true,
+      "three": 0.5
+    }
+  },
+  "sealed": "fb7e488f825dc8d3efa0fd6c50c4f3265deb014475a29a613ded7277ddbce2fa",
+  "unseen": {
+    "deepseek": {
+      "alone": {
+        "changed": 0,
+        "correct": 48
+      },
+      "half": {
+        "changed": 0,
+        "correct": 48
+      },
+      "shared": {
+        "changed": 0,
+        "correct": 48
+      },
+      "unconditional": {
+        "changed": 2,
+        "correct": 46
+      }
+    },
+    "qwen": {
+      "alone": {
+        "changed": 0,
+        "correct": 44
+      },
+      "half": {
+        "changed": 3,
+        "correct": 47
+      },
+      "shared": {
+        "changed": 3,
+        "correct": 47
+      },
+      "unconditional": {
+        "changed": 3,
+        "correct": 47
+      }
+    }
+  }
+}

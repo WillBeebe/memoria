@@ -17,6 +17,7 @@
   <a href="docs/retrieval.md">Memory retrieval</a> ·
   <a href="docs/twelve.md">Twelve paths</a> ·
   <a href="docs/flash.md">DeepSeek comparison</a> ·
+  <a href="trust/README.md">Contributor trust</a> ·
   <a href="AGENTS.md">Agent guide</a>
 </p>
 
@@ -79,6 +80,8 @@ We [gave a fresh 8B a 4,096-card library](docs/retrieval.md) and asked it to fin
 
 [DeepSeek Flash and Qwen3 8B](docs/flash.md) answered 277 matched prompts each. DeepSeek found 128/128 routes without receipts and 109/128 with simulated receipts. The controller sometimes overruled a correct prediction. Qwen was sensitive to the output format. Run `make flash` to replay the two scoring rules offline or `make verify` to build `build/Flash.html`.
 
+[Contributor trust](trust/README.md) lets each reader learn how much to rely on a source. On 128 new reworded routes with one simulated report, Qwen improved from 99 to 107 and DeepSeek from 111 to 128. DeepSeek learned to ignore the report. Separately, Qwen reached 128 with DeepSeek’s saved suggestions on those clues and 101 on the original wording. This replay uses the more permissive follow-up scoring. Run `make trust` offline, or `make verify` to build `build/Trust.html`.
+
 ## Reproduce the experiments
 
 For the full suite, use Node 22+, Python 3.11+, Go 1.26+, make and a sibling checkout of the [tested Fari revision](https://github.com/WillBeebe/fari/tree/2c2409cee79098c726e37701ce13e00372a159b5). From the Memoria root, if you do not already have Fari installed, run
@@ -90,6 +93,6 @@ make -C ../fari/games/tell build/faric
 make verify
 ```
 
-Alternatively, set `FARIC` to an existing compiler’s absolute path. Verification regenerates all six runtime modules, compares them byte for byte, checks saved results and builds the interactive replay under `build/`. It requires no GPU. See [AGENTS.md](AGENTS.md) for the maintenance workflow.
+Alternatively, set `FARIC` to an existing compiler’s absolute path. Verification regenerates all seven runtime modules, compares them byte for byte, checks saved results and builds the interactive replay under `build/`. It requires no GPU. See [AGENTS.md](AGENTS.md) for the maintenance workflow.
 
 [Apache 2.0](LICENSE) · [Origin and attribution](NOTICE)

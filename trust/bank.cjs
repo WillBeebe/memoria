@@ -1,0 +1,75 @@
+'use strict'
+const assert=require('node:assert/strict')
+const make=require('../runtime/trust.cjs')
+const {createHash}=require('node:crypto')
+const sha=b=>createHash('sha256').update(b).digest('hex')
+const kind='memoria-trust-v1'
+function ledger(){
+  const bank=make(),slots=new Map()
+  let locked=false
+  const key=(scope,source)=>{
+    for(const s of [scope,source])assert(typeof s==='string'&&/^[a-zA-Z0-9_.-]{1,64}$/.test(s),'invalid source or scope')
+    return scope+'/'+source
+  }
+  function slot(scope,source){return slots.get(key(scope,source))??-1}
+  function counts(scope,source){
+    const i=slot(scope,source)
+    if(i<0)return [0,0]
+    return [bank.won(i),bank.total(i)-bank.won(i)]
+  }
+  // expected is an optimistic cursor, not a time stamp. Only verified outcomes go here.
+  function record(scope,source,expected,wins,losses){
+    const k=key(scope,source),i=slots.get(k)??slots.size
+    assert(!locked&&i<128,'sealed or full')
+    assert([expected,wins,losses].every(Number.isSafeInteger))
+    assert.equal(bank.add(i,expected,wins,losses),1,'stale or invalid history')
+    slots.set(k,i)
+  }
+  function freeze(){
+    locked=true
+    bank.freeze()
+    const rows=[...slots.keys()].sort().map(k=>{
+      const id=k.split('/')
+      return [...id,...counts(...id)]
+    })
+    return {kind,rows,digest:sha(JSON.stringify([kind,rows]))}
+  }
+  function lane(source){
+    const i=slot('lanes',source)
+    return i<0?1/8:bank.lane(i)
+  }
+  function prefer(reader,source){
+    return reader!==source&&bank.prefer(slot('term.'+reader,source))===1
+  }
+  function reliance(reader,group){
+    assert(group==='one'||group==='three','unknown reliance group')
+    const ids=[0,1,2,3].map(n=>slot('path.'+reader+'.'+group,'level'+n))
+    return [0,.25,.5,1][bank.best(...ids)]??0
+  }
+  // IDs travel with observations, even if a contributor skips a turn.
+  function reports(reader,group,observations){
+    const strength=reliance(reader,group)
+    assert(observations.length<=(group==='one'?1:3))
+    assert.equal(new Set(observations.map(o=>o.id)).size,observations.length,'duplicate contributor')
+    return observations.map(({id,hints})=>({id,hints,accuracy:lane(id),strength}))
+  }
+  function consult(reader,source,own,vote){
+    return prefer(reader,source)?promote(own,vote):own
+  }
+  return {record,counts,freeze,lane,prefer,reliance,reports,consult}
+}
+function restore(snapshot,{resume=false}={}){
+  assert(snapshot.kind===kind&&Array.isArray(snapshot.rows))
+  const b=ledger()
+  for(const [s,id,good,bad] of snapshot.rows)b.record(s,id,0,good,bad)
+  assert.deepEqual(b.freeze(),snapshot,'invalid trust snapshot')
+  if(!resume)return b
+  const copy=ledger()
+  for(const [s,id,good,bad] of snapshot.rows)copy.record(s,id,0,good,bad)
+  return copy
+}
+function promote(own,vote){
+  const i=own.indexOf(vote)
+  return i>0?[vote,...own.slice(0,i),...own.slice(i+1)]:own
+}
+module.exports={ledger,restore,promote}
