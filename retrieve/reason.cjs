@@ -1,13 +1,14 @@
 'use strict'
 const {load,save,chat,model}=require('./infer.cjs')
+const beam=process.argv.includes('--beam')
 const fields=process.argv.includes('--fields')
 const fresh=process.argv.includes('--fresh')
 const written=process.argv.includes('--written')
-const reader=model(fields?'states':fresh?'combine':written?'compose':'reason',process.argv.includes('--run'))
+const reader=model(beam?'arrows':fields?'states':fresh?'combine':written?'compose':'reason',process.argv.includes('--run'))
 const labels=['123','PQR','XYZ','ABC']
 // Match display order across methods for a given query. Independent of cards and votes.
 const permutations=[[0,1,2],[0,2,1],[1,0,2],[1,2,0],[2,0,1],[2,1,0]]
-const inputs=load(fields?'field-maps':fresh?'guided-maps':written?'maps':'turns')
+const inputs=load(beam?'beam-maps':fields?'field-maps':fresh?'guided-maps':written?'maps':'turns')
 const answers=Array(3*inputs.length).fill(null)
 const rows=inputs.flatMap((turns,i)=>{
   if(turns===null)return []
@@ -30,4 +31,4 @@ for(const alphabet of labels.slice(1)){
   })
 }
 for(const r of rows)answers[r.index]=r.states
-save(fields?'field-final':fresh?'guided-final':written?'final':'answers',{run:reader.finish(),states:answers})
+save(beam?'beam-final':fields?'field-final':fresh?'guided-final':written?'final':'answers',{run:reader.finish(),states:answers})

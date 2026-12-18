@@ -1,0 +1,56 @@
+fari 4
+export game frontier
+# Stable top-k for one concurrent batch. Scores are integer millionths of a nat.
+state slot[12]
+state rank[12]
+state width = 0
+state length = 0
+fn begin(n)
+    set length = 0
+    set width = 0
+    when n < 1 || n > 12 || n != floor(n)
+        return 0
+    end
+    set width = n
+    return 1
+end
+fn offer(id, score)
+    when width == 0 || id < 0 || id != floor(id) || score > 0 || floor(score) != score
+        return 0
+    end
+    var key = id
+    var value = score
+    repeat i 12
+        when i >= width
+            return 0
+        end
+        when i == length
+            set slot(i) = key
+            set rank(i) = value
+            set length = length + 1
+            return 1
+        end
+        when value > rank(i) || (value == rank(i) && key < slot(i))
+            let oldKey = slot(i)
+            let oldScore = rank(i)
+            set slot(i) = key
+            set rank(i) = value
+            set key = oldKey
+            set value = oldScore
+        end
+    end
+    return 0
+end
+fn pick(i)
+    when i < 0 || i >= length || floor(i) != i
+        return -1
+    end
+    return slot(i)
+end
+fn mismatch(actual, hint)
+    return choose(actual < 0 || hint < 0 || actual == hint, 0, 1)
+end
+fn bound(prior, a, b, c, x, y, z, penalty)
+    return prior - penalty * (mismatch(a, x) + mismatch(b, y) + mismatch(c, z))
+end
+end
