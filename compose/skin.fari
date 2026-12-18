@@ -1,0 +1,60 @@
+rule ".tools"
+    grid_template_columns = "repeat(5, 1fr)"
+end
+rule ".tables"
+    display = "grid"
+    grid_template_columns = "repeat(3, 1fr)"
+    gap = "10px"
+    margin_bottom = "16px"
+end
+rule ".tables.two"
+    grid_template_columns = "repeat(2, 1fr)"
+end
+rule ".tables .card"
+    padding = "12px"
+end
+rule ".swap"
+    width = "100%"
+    padding = "10px 0"
+    margin_bottom = "8px"
+end
+rule ".pair"
+    display = "flex"
+    align_items = "center"
+    justify_content = "space-around"
+    padding = "7px 0"
+    border_radius = "8px"
+    font_size = "18px"
+    font_weight = "600"
+end
+rule ".choice"
+    display = "grid"
+    grid_template_columns = "1.6fr 0.4fr 1.2fr"
+    gap = "5px"
+    padding = "10px 0"
+end
+rule ".choice > span:last-child, .choice > b:last-child"
+    text_align = "right"
+end
+rule "footer"
+    margin_top = "16px"
+end
+rule "h1"
+    font_size = "clamp(28px, 5vw, 48px)"
+end
+media "(max-width: 500px)"
+rule ".choice, .tools button, .swap"
+    font_size = "12px"
+end
+rule ".tools button"
+    padding = "10px 0"
+end
+rule ".tables .card"
+    padding = "6px"
+    border_radius = "12px"
+end
+rule ".pair"
+    font_size = "14px"
+end
+end
+end

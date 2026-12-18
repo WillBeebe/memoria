@@ -29,8 +29,10 @@ python3 precision/zeros.py build/precision/jobs.json
 python3 precision/summarize.py
 cmp build/precision/summary.json precision/results/summary.json
 bash handoff/verify.sh
+bash compose/verify.sh
 if [[ ${1:-} != --replay ]]; then
     "${NODE:-node}" replay.cjs
     "${NODE:-node}" handoff/view.cjs --validation
+    "${NODE:-node}" compose/view.cjs
     python3 site/build.py
 fi

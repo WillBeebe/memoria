@@ -1,0 +1,30 @@
+{
+  "uniqueIgnoringOrder": 324,
+  "alsoSeenIgnoringOrder": 324,
+  "correctInAllLayouts": 303,
+  "n": 648,
+  "correct": 627,
+  "byBlock": [
+    77,
+    77,
+    81,
+    77,
+    81,
+    81,
+    77,
+    76
+  ],
+  "states": [
+    647,
+    630,
+    627
+  ],
+  "allCorrect": 627,
+  "lookup": 648,
+  "hashes": {
+    "student.in": "ec139b5a27a0443bc32d058e1b1da7626cff87db460f013afe1800a84d8dcdb2",
+    "arrow1.jsonl": "487e90b505bfe3a0f4693a212d393b3c180c59f2bae28c06162499174d359552",
+    "arrow2.jsonl": "162852c31e36a5ca36451c363143da743bd99c804290fec26ade48399d6e798c",
+    "arrow3.jsonl": "57377f8f5911462f4288c85a741d305d19ecfaf34fb630941393b0c33e24a77c"
+  }
+}

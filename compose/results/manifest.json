@@ -1,0 +1,21 @@
+{
+  "input": "e2d68a5480dba20e0b36828ef9a9236a185ce3ff9dc67041b7f739b00eec9e30",
+  "output": "25e9ece88528232b307e1b63803aca40c3b359f6e68fe709225da3c549754dff",
+  "snapshots": [
+    {
+      "file": "stage-1.json",
+      "digest": "b8a69687d8c09c3d35c93d4906c0269e91121b8b6e7979a732e01fa0900caf25",
+      "bytes": 2425
+    },
+    {
+      "file": "stage-2.json",
+      "digest": "62baf66b7b37abe189f3422767a1beb27a5e990457267b22cf8c801b6db1eb86",
+      "bytes": 2425
+    },
+    {
+      "file": "stage-3.json",
+      "digest": "cc96299a86ccde3d44183751e23823d7325d7d257f66eb16b5fda40b395ebfdf",
+      "bytes": 2425
+    }
+  ]
+}

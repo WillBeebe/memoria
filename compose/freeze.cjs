@@ -1,7 +1,6 @@
 'use strict'
 // No training labels, test questions or truth file are opened here.
-const fs=require('node:fs')
-const {save,states,outputs,top,dir}=require('./design.cjs')
+const {save,states,outputs,top}=require('./design.cjs')
 const {sha,snapshot}=require('../handoff/reader.cjs')
 const machine=require('../runtime/votes.cjs')
 const {rows,input,output}=outputs('teacher')

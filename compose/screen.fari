@@ -1,0 +1,110 @@
+scene
+    node main wrap
+        node header
+            node div brand
+                text "MEMORIA   /   ROUTES"
+            end
+            node div
+                text "Block {block + 1} of 16"
+            end
+        end
+        node h1
+            text "Can the 8B connect the dots?"
+        end
+        node p
+            text "The 14B learned one step at a time. Pick a start, then change a table to test a route it never saw."
+        end
+        node nav tools
+            repeat d 2
+                node button
+                    pressed d + 2 == depth
+                    flag selected d + 2 == depth
+                    click setdepth(d + 2)
+                    text "{d + 2} steps"
+                end
+            end
+            repeat k 3
+                node button
+                    pressed k == origin
+                    flag selected k == origin
+                    click beginAt(k)
+                    node span
+                        show depth == 3
+                        text "Start {k+1}"
+                    end
+                    # START
+                end
+            end
+        end
+        node section tables
+            flag two depth == 2
+            repeat j 3
+                node div card
+                    show j >= 3 - depth
+                    node button swap
+                        click swap(j)
+                        text "Map {j + depth - 2}  ⇄"
+                    end
+                    repeat i 3
+                        node div pair
+                            flag hit i == here(j) && revealed
+                            # FROM
+                            node span
+                                text "→"
+                            end
+                            # TO
+                        end
+                    end
+                end
+            end
+        end
+        node section card
+            node div choice
+                node b
+                    text "Reader"
+                end
+                node b
+                    text "Pick"
+                end
+                node b
+                    text "Correct overall"
+                end
+            end
+            repeat k 5
+                node div choice
+                    flag b revealed && guess(k) == here(3)
+                    # METHODS
+                    # GUESS
+                    node span
+                        text "{hits(k)} / {trials()}"
+                    end
+                end
+            end
+        end
+        node footer
+            node button
+                click change(-1)
+                text "← Back"
+            end
+            node button selected
+                click toggle()
+                node span
+                    show revealed
+                    text "Hide path"
+                end
+                node span
+                    show !revealed
+                    text "Show path"
+                end
+            end
+            node button
+                click change(1)
+                text "Next →"
+            end
+        end
+        node small
+            text "Recorded Qwen3 predictions. The tables are sorted for display. The 8B saw shuffled rows. Green follows the stored route."
+        end
+    end
+end
+end

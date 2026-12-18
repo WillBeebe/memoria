@@ -1,0 +1,735 @@
+{
+  "hashes": {
+    "teacher.in": "e2d68a5480dba20e0b36828ef9a9236a185ce3ff9dc67041b7f739b00eec9e30",
+    "teacher.jsonl": "25e9ece88528232b307e1b63803aca40c3b359f6e68fe709225da3c549754dff",
+    "student.in": "9c94ad3556a9aaf785a0e1e2a65c20d2d26be620c0197a3eee33514b7e69da84",
+    "student.jsonl": "bdbecb211be1bf3457f30693e1304c31a84c5ced98e48d61438734c70efa89c6",
+    "step1.in": "3937fff0fd90b3c58ef810dea881ee1d05751ca68accef716e2a7aea0c2c0514",
+    "step1.jsonl": "2b7953d633c69f3599bf600a4e8c619cf6a5aee3e272da8d0154326ac27a3b74",
+    "step2.in": "7af024a7b54a347aec6633c9e8a6766b4f5186aa3f3afd9e2680b6e1ee8549df",
+    "step2.jsonl": "51022fd6057094381351048af096933b6c07b6c3b92dfd0fd6135855051f2395",
+    "step3.in": "95fa475b2d61c1813e08a1ca5c5efc167b1e65f6365a500bee9bd33b35934097",
+    "step3.jsonl": "c78518f55c9a673e67ff634fae4636c3e981da82d04d9a93515d7b92557bda3b",
+    "arrow1.in": "f2928181326fac1f0e53c0c7adc855094b1084cd5f352ac32244fcbd6d96a46a",
+    "arrow1.jsonl": "e0b82e21d1784f88cf5627eea6f9d93a7f5ed296fb501797df7949eb00f51244",
+    "arrow2.in": "80c034f7ea58063cbbff66268078cf5aef05540659877adc7187a5f363a1206d",
+    "arrow2.jsonl": "c86d4c4ecc843bf239d07b1971159bce9fa1cf3f7db71672195bbabb350d5c05",
+    "arrow3.in": "62bf0b8c7385670b790dacdd8d590f5b846305e9a663a8954184877459090f2d",
+    "arrow3.jsonl": "802f44960067a0e912b41efee44437d062b84562bcff89e34a3d3806ac4d23ca",
+    "index.json": "3c3d0726422e476bc30bf05a886f6196f457781543e29db63fa723f3cc88a066",
+    "truth.json": "f52e2511314f58ec109f57a64dc0817ea533c5e7ef123a60673a7d981d2b11b0",
+    "paths.json": "318bc8d92e316d601482a23da07bce363f7604c92532c64216c07057bd795a19"
+  },
+  "nEdges": 432,
+  "ties": 1,
+  "learned": 432,
+  "oneStepRead": 427,
+  "oneStepCorrect": 427,
+  "uniqueStudentPrompts": 5064,
+  "panels": {
+    "2": {
+      "n": 432,
+      "firstTokenCounts": [
+        432,
+        0,
+        0
+      ],
+      "readouts": {
+        "bare": {
+          "correct": 144,
+          "byBlock": [
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333
+          ],
+          "block95": [
+            33.33,
+            33.33
+          ],
+          "storedMatch": 144,
+          "eventCorrect": 153
+        },
+        "omit0": {
+          "correct": 144,
+          "byBlock": [
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333
+          ],
+          "block95": [
+            33.33,
+            33.33
+          ],
+          "storedMatch": 144,
+          "eventCorrect": 129
+        },
+        "omit1": {
+          "correct": 144,
+          "byBlock": [
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333
+          ],
+          "block95": [
+            33.33,
+            33.33
+          ],
+          "storedMatch": 144,
+          "eventCorrect": 133
+        },
+        "full": {
+          "correct": 144,
+          "byBlock": [
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333
+          ],
+          "block95": [
+            33.33,
+            33.33
+          ],
+          "storedMatch": 144,
+          "eventCorrect": 133
+        },
+        "reverse": {
+          "correct": 146,
+          "byBlock": [
+            0.37037,
+            0.333333,
+            0.37037,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333
+          ],
+          "block95": [
+            33.33,
+            34.49
+          ],
+          "storedMatch": 146,
+          "eventCorrect": 133
+        },
+        "sequence": {
+          "correct": 166,
+          "byBlock": [
+            0.37037,
+            0.481481,
+            0.444444,
+            0.407407,
+            0.296296,
+            0.37037,
+            0.333333,
+            0.444444,
+            0.333333,
+            0.407407,
+            0.37037,
+            0.37037,
+            0.444444,
+            0.37037,
+            0.37037,
+            0.333333
+          ],
+          "block95": [
+            36.11,
+            40.74
+          ],
+          "storedMatch": 166,
+          "eventCorrect": 137
+        },
+        "arrow": {
+          "correct": 430,
+          "byBlock": [
+            0.925926,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "block95": [
+            98.61,
+            100.0
+          ],
+          "storedMatch": 430,
+          "eventCorrect": 268
+        },
+        "controller": {
+          "correct": 418,
+          "byBlock": [
+            0.888889,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0.888889,
+            0.814815,
+            1,
+            1,
+            1,
+            1,
+            0.888889
+          ],
+          "block95": [
+            93.75,
+            99.31
+          ],
+          "storedMatch": 418,
+          "eventCorrect": 263
+        },
+        "lookup": {
+          "correct": 432,
+          "byBlock": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "block95": [
+            100.0,
+            100.0
+          ],
+          "storedMatch": 432,
+          "eventCorrect": 270
+        }
+      },
+      "arrowsAllCorrect": 429,
+      "arrowStateMatches": [
+        429,
+        430
+      ],
+      "allStatesCorrect": 102,
+      "stateMatches": [
+        161,
+        166
+      ],
+      "cycles": {
+        "full": [
+          {
+            "groups": 144,
+            "allCorrect": 0,
+            "allDifferent": 0
+          },
+          {
+            "groups": 144,
+            "allCorrect": 0,
+            "allDifferent": 0
+          }
+        ],
+        "sequence": [
+          {
+            "groups": 144,
+            "allCorrect": 1,
+            "allDifferent": 14
+          },
+          {
+            "groups": 144,
+            "allCorrect": 21,
+            "allDifferent": 52
+          }
+        ],
+        "arrow": [
+          {
+            "groups": 144,
+            "allCorrect": 142,
+            "allDifferent": 142
+          },
+          {
+            "groups": 144,
+            "allCorrect": 143,
+            "allDifferent": 143
+          }
+        ],
+        "controller": [
+          {
+            "groups": 144,
+            "allCorrect": 130,
+            "allDifferent": 130
+          },
+          {
+            "groups": 144,
+            "allCorrect": 136,
+            "allDifferent": 139
+          }
+        ],
+        "lookup": [
+          {
+            "groups": 144,
+            "allCorrect": 144,
+            "allDifferent": 144
+          },
+          {
+            "groups": 144,
+            "allCorrect": 144,
+            "allDifferent": 144
+          }
+        ]
+      }
+    },
+    "3": {
+      "n": 1296,
+      "firstTokenCounts": [
+        1296,
+        0,
+        0
+      ],
+      "readouts": {
+        "bare": {
+          "correct": 432,
+          "byBlock": [
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333
+          ],
+          "block95": [
+            33.33,
+            33.33
+          ],
+          "storedMatch": 432,
+          "eventCorrect": 438
+        },
+        "omit0": {
+          "correct": 432,
+          "byBlock": [
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333
+          ],
+          "block95": [
+            33.33,
+            33.33
+          ],
+          "storedMatch": 432,
+          "eventCorrect": 438
+        },
+        "omit1": {
+          "correct": 432,
+          "byBlock": [
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333
+          ],
+          "block95": [
+            33.33,
+            33.33
+          ],
+          "storedMatch": 432,
+          "eventCorrect": 438
+        },
+        "omit2": {
+          "correct": 432,
+          "byBlock": [
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333
+          ],
+          "block95": [
+            33.33,
+            33.33
+          ],
+          "storedMatch": 432,
+          "eventCorrect": 438
+        },
+        "full": {
+          "correct": 432,
+          "byBlock": [
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333
+          ],
+          "block95": [
+            33.33,
+            33.33
+          ],
+          "storedMatch": 432,
+          "eventCorrect": 438
+        },
+        "reverse": {
+          "correct": 432,
+          "byBlock": [
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333,
+            0.333333
+          ],
+          "block95": [
+            33.33,
+            33.33
+          ],
+          "storedMatch": 432,
+          "eventCorrect": 438
+        },
+        "sequence": {
+          "correct": 517,
+          "byBlock": [
+            0.432099,
+            0.37037,
+            0.407407,
+            0.45679,
+            0.419753,
+            0.37037,
+            0.432099,
+            0.333333,
+            0.506173,
+            0.444444,
+            0.345679,
+            0.345679,
+            0.555556,
+            0.333333,
+            0.333333,
+            0.296296
+          ],
+          "block95": [
+            36.65,
+            43.36
+          ],
+          "storedMatch": 517,
+          "eventCorrect": 436
+        },
+        "arrow": {
+          "correct": 1262,
+          "byBlock": [
+            0.962963,
+            1,
+            0.962963,
+            1,
+            0.962963,
+            0.962963,
+            0.925926,
+            0.91358,
+            0.975309,
+            0.962963,
+            1,
+            0.950617,
+            1,
+            1,
+            1,
+            1
+          ],
+          "block95": [
+            96.06,
+            98.69
+          ],
+          "storedMatch": 1262,
+          "eventCorrect": 631
+        },
+        "controller": {
+          "correct": 1254,
+          "byBlock": [
+            0.888889,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0.888889,
+            0.814815,
+            1,
+            1,
+            1,
+            1,
+            0.888889
+          ],
+          "block95": [
+            93.75,
+            99.31
+          ],
+          "storedMatch": 1254,
+          "eventCorrect": 618
+        },
+        "lookup": {
+          "correct": 1296,
+          "byBlock": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "block95": [
+            100.0,
+            100.0
+          ],
+          "storedMatch": 1296,
+          "eventCorrect": 630
+        }
+      },
+      "arrowsAllCorrect": 1262,
+      "arrowStateMatches": [
+        1286,
+        1263,
+        1262
+      ],
+      "allStatesCorrect": 316,
+      "stateMatches": [
+        477,
+        518,
+        517
+      ],
+      "cycles": {
+        "full": [
+          {
+            "groups": 432,
+            "allCorrect": 0,
+            "allDifferent": 0
+          },
+          {
+            "groups": 432,
+            "allCorrect": 0,
+            "allDifferent": 0
+          },
+          {
+            "groups": 432,
+            "allCorrect": 0,
+            "allDifferent": 0
+          }
+        ],
+        "sequence": [
+          {
+            "groups": 432,
+            "allCorrect": 28,
+            "allDifferent": 52
+          },
+          {
+            "groups": 432,
+            "allCorrect": 109,
+            "allDifferent": 242
+          },
+          {
+            "groups": 432,
+            "allCorrect": 152,
+            "allDifferent": 372
+          }
+        ],
+        "arrow": [
+          {
+            "groups": 432,
+            "allCorrect": 398,
+            "allDifferent": 398
+          },
+          {
+            "groups": 432,
+            "allCorrect": 403,
+            "allDifferent": 405
+          },
+          {
+            "groups": 432,
+            "allCorrect": 417,
+            "allDifferent": 424
+          }
+        ],
+        "controller": [
+          {
+            "groups": 432,
+            "allCorrect": 390,
+            "allDifferent": 390
+          },
+          {
+            "groups": 432,
+            "allCorrect": 390,
+            "allDifferent": 390
+          },
+          {
+            "groups": 432,
+            "allCorrect": 408,
+            "allDifferent": 417
+          }
+        ],
+        "lookup": [
+          {
+            "groups": 432,
+            "allCorrect": 432,
+            "allDifferent": 432
+          },
+          {
+            "groups": 432,
+            "allCorrect": 432,
+            "allDifferent": 432
+          },
+          {
+            "groups": 432,
+            "allCorrect": 432,
+            "allDifferent": 432
+          }
+        ]
+      }
+    }
+  }
+}
