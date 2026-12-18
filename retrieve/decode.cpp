@@ -22,11 +22,11 @@ int main(int argc,char **argv) try {
     auto cp=llama_context_default_params();
     cp.n_ctx=256*width;
     cp.n_seq_max=width;
-    cp.n_batch=cp.n_ubatch=128*width;
+    cp.n_batch=cp.n_ubatch=224*width;
     cp.flash_attn_type=LLAMA_FLASH_ATTN_TYPE_DISABLED;
     auto ctx=llama_init_from_model(model,cp);
     check(ctx,"context");
-    auto batch=llama_batch_init(128*width,0,1);
+    auto batch=llama_batch_init(224*width,0,1);
     for(;;){
         llama_memory_clear(llama_get_memory(ctx),true);
         batch.n_tokens=0;
@@ -47,9 +47,9 @@ int main(int argc,char **argv) try {
             auto row=json::parse(line);
             keys[n]=row.at(0);
             std::string text=row.at(1);
-            llama_token input[128];
-            length[n]=llama_tokenize(vocab,text.data(),text.size(),input,128,false,true);
-            check(length[n]>0 && length[n]<=128,"input length");
+            llama_token input[224];
+            length[n]=llama_tokenize(vocab,text.data(),text.size(),input,224,false,true);
+            check(length[n]>0 && length[n]<=224,"input length");
             for(int k=0;k<length[n];k++)append(n,input[k],k+1==length[n]);
         }
         if(!n)break;

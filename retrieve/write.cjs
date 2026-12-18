@@ -4,15 +4,17 @@ const fs=require('node:fs')
 const {spawnSync}=require('node:child_process')
 const search=require('../runtime/search.cjs')
 const {model,load,save,chat,display,sha}=require('./infer.cjs')
-const prompts=load('requests').concat(load('extra'))
+const fresh=process.argv.includes('--fresh')
+const prompts=fresh?load('fresh'):load('requests').concat(load('extra'))
 const {cards,menus}=load('library')
-const live=process.argv[2]==='--run',linker=model('links',live)
-const file='words.jsonl'
+const live=process.argv[2]==='--run',linker=model(fresh?'branches':'links',live)
+const file=fresh?'terms.jsonl':'words.jsonl'
+const guide='Use only these names.\n'+[0,1,17].map(i=>menus[i].map(row=>row[0]).sort().join(', ')).join('\n')+'\n'
 const log=live?[]:fs.readFileSync(file,'utf8').trim().split('\n').map(JSON.parse)
 const seen=new Map()
 let offset=0
 function write(keys){
-  const input=keys.map(key=>chat('Identify the animal, fruit and musical instrument, in that order. Use one common English noun for each. Reply with just the three lowercase names separated by commas.\n'+key.join(' / ')))
+  const input=keys.map(([key,guided])=>chat((guided?guide:'')+'Identify the animal, fruit and musical instrument, in that order. Use one common English noun for each. Reply with just the three lowercase names separated by commas.\n'+key.join(' / ')))
   const jobs=[...new Set(input)].filter(p=>!seen.has(p)).sort().map(p=>[sha(p),p])
   if(live&&jobs.length){
     const request=jobs.map(x=>JSON.stringify(x)+'\n').join('')
@@ -25,17 +27,17 @@ function write(keys){
   for(const [id,text] of jobs){
     const [key,n,tokens,answer]=log[offset++]
     assert.equal(key,id)
-    assert(n>0&&n<=128&&tokens.length<=20&&tokens.every(Number.isInteger))
+    assert(n>0&&n<=224&&tokens.length<=20&&tokens.every(Number.isInteger))
     seen.set(text,answer)
   }
   return input.map(p=>seen.get(p))
 }
-const tasks=['clues','names'].flatMap(mode=>prompts.map(({goal,...key})=>({
+const tasks=(fresh?['clues','guide']:['clues','names']).flatMap(mode=>prompts.map(({goal,...key})=>({
   mode,goal,key,agent:search(),path:[],queries:[],links:[]
 })))
 for(let j=0;j<3;j++){
   const active=tasks.filter(t=>t.path.length===j)
-  const answers=write(active.map(t=>t.key[t.mode]))
+  const answers=write(active.map(t=>[t.key[t.mode==='names'?'names':'clues'],t.mode==='guide']))
   active.forEach((t,i)=>{
     const text=answers[i]
     t.queries.push(text)
@@ -61,5 +63,5 @@ for(let j=0;j<3;j++){
 }
 assert.equal(offset,log.length)
 if(live)fs.writeFileSync(file,log.map(x=>JSON.stringify(x)+'\n').join(''))
-save('written',{links:linker.finish(),words:sha(fs.readFileSync(file)),unique:offset,
+save(fresh?'guided':'written',{links:linker.finish(),words:sha(fs.readFileSync(file)),unique:offset,
   traces:tasks.map(({mode,path,queries,links})=>({mode,path,queries,links}))})
