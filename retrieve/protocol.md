@@ -1,0 +1,13 @@
+# Can the reader find its own evidence?
+
+Freeze before collecting 8B scores. Use the first 4,096 raw 14B choices from the published validation handoff, one per card. Shuffle them independently of the search index. Each choice is a synthetic payload, a rotation by 0, 1 or 2 of a three-state map. The teacher supplied the votes only. We create the keys, links and tasks. This tests use of stored predictions rather than truth of the original forecasts.
+
+Build a full three-level directory with 16 choices per level. Each card has one distinct animal, fruit and instrument combination. One outgoing reference describes who supplied it and one who received from it. Give the model the full three-part description and a menu of names at the current level. No search algorithm filters the menu. The reader chooses one letter per level, then picks one of both available links according to the requested direction. Repeat until three cards have opened. There are nine directory choices and two binary choices. No correct choices are fed back. A wrong turn opens the selected card and all subsequent decisions start there. This is constrained tool use with a fixed search budget. It does not test whether to search, self-correction, or unrestricted text search.
+
+Use 64 seeded distinct starting keys and both directions per key. Require five distinct reference cards across each pair. Do not filter by model choices, positions or payload. Collect the following separately with frozen Qwen3 8B Q8_0 and freshly cleared context for each decision.
+
+1. Primary search with short descriptive clues, no literal key words in those clues.
+2. The same searches with exact key names.
+3. Descriptive clues again, reversing menu positions and the two link positions at every decision.
+
+Seal the retrieval logs before constructing the oracle. Given only the three maps actually opened, test the previous arrow completion on each of three starts. Use the same procedure for an oracle giving all correct maps. Score exact ordered addresses, correct opposite-goal pairs, first errors, local menu and link choices, every intermediate state, correct endpoints, and joint success requiring the entire search and reasoning trace. Distinguish agreement with opened maps from agreement with intended answers. Compare against a constant endpoint, uniform search, opposite-goal results, shifted queries and exact lookup. Check how often the same model recovers the path after reordering. Address recovery is the primary outcome. Endpoint accuracy alone can reward lucky errors. Paths share a library, vocabulary and links. The three state starts reuse each path. Count starting keys as the paired unit. No claim about arbitrary real-world tasks or weight updates.
