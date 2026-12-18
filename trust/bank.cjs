@@ -58,6 +58,7 @@ function ledger(){
   }
   // A null topic explicitly requests pooled evidence. Never pool other tasks.
   function profile(topic,source){
+    key('domain',source)
     if(topic!==null)key(topic,source)
     const local=topic===null?-1:slot('domain.'+topic,source)
     const pooled=[0,0]
@@ -66,7 +67,6 @@ function ledger(){
       pooled[0]+=bank.won(i)
       pooled[1]+=bank.total(i)
     }
-    key('domain',source)
     const score=bank.expertise(local,...pooled)
     if(score<0)return {source,basis:'none',hits:0,total:0,rate:null}
     const [hits,total]=local<0?pooled:[bank.won(local),bank.total(local)]

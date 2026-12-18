@@ -3,13 +3,17 @@ from collections import Counter
 from hashlib import sha256
 from pathlib import Path
 import json
+import sys
 
 if not __debug__:
     raise RuntimeError("Enable assertions")
-root = Path("build/domains")
+confirm = "--confirm" in sys.argv
+root = Path("build/domains-new" if confirm else "build/domains")
 source = root/"focus.in"
-log = Path("domains/results/focus.jsonl")
-assert sha256(source.read_bytes()).hexdigest() == "d3fc88c71eaa596841c6c28a14cecf0edf455bbc9b1056bf0e3115bb74508d78"
+log = Path("domains/results/new" if confirm else "domains/results")/"focus.jsonl"
+expected_hash = ("98653c907501d09e4e85c80b9770cb7608d5d0bc3496e62af6bf85aefbaee47f" if confirm else
+                 "d3fc88c71eaa596841c6c28a14cecf0edf455bbc9b1056bf0e3115bb74508d78")
+assert sha256(source.read_bytes()).hexdigest() == expected_hash
 
 
 def load(name):
@@ -47,6 +51,23 @@ for arm in predictions[0]:
     summary[arm] = dict(specialist=sum(t["specialist"] == p[arm] for p, t in zip(predictions, truth)),
                         correct=sum(t["reports"].get(p[arm]) == t["outcome"] for p, t in zip(predictions, truth)),
                         invalid=sum(p[arm] is None for p in predictions))
+from random import Random
+
+
+def paired(metric):
+    delta = []
+    for prior, pred, t in zip(load("choices"), predictions, truth, strict=True):
+        def hit(s):
+            return (s == t["specialist"]) if metric == "specialist" else (t["reports"].get(s) == t["outcome"])
+        delta.append(hit(pred["full"])-hit(prior["choices"]["full"]))
+    groups = [sum(delta[i:i+24]) for i in range(0, 288, 24)]
+    r = Random(407816)
+    boot = sorted(sum(r.choices(groups, k=12)) for _ in range(10000))
+    return dict(gained=delta.count(1), lost=delta.count(-1), perNetwork=groups,
+                intervalPP=[round(boot[i]*100/288, 2) for i in (249, 9749)])
+
+
+summary["paired"] = {metric: paired(metric) for metric in ["specialist", "correct"]}
 summary["letters"] = dict(Counter(answers[x["full"]["key"]] for x in load("focus-keys")))
 (root/"focus-score.json").write_text(json.dumps(summary, indent=2, sort_keys=True)+"\n")
 print("Focused reader", summary)

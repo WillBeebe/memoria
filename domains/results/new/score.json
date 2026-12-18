@@ -1,0 +1,373 @@
+{
+  "domains": {
+    "Agriculture": {
+      "arms": {
+        "four": {
+          "correct": 63,
+          "invalid": 10,
+          "specialist": 23
+        },
+        "full": {
+          "correct": 70,
+          "invalid": 1,
+          "specialist": 44
+        },
+        "generalist": {
+          "correct": 69,
+          "invalid": 0,
+          "specialist": 0
+        },
+        "globalBank": {
+          "correct": 59,
+          "invalid": 0,
+          "specialist": 8
+        },
+        "hybrid": {
+          "correct": 88,
+          "invalid": 0,
+          "specialist": 96
+        },
+        "pooled": {
+          "correct": 60,
+          "invalid": 0,
+          "specialist": 7
+        },
+        "renamed": {
+          "correct": 72,
+          "invalid": 2,
+          "specialist": 48
+        },
+        "rotated": {
+          "correct": 56,
+          "invalid": 0,
+          "specialist": 13
+        },
+        "sixteen": {
+          "correct": 69,
+          "invalid": 1,
+          "specialist": 37
+        },
+        "supplied": {
+          "correct": 88,
+          "invalid": 0,
+          "specialist": 96
+        }
+      },
+      "n": 96,
+      "random": 66.5,
+      "sameSource": 31,
+      "topic": 96,
+      "vote": 71
+    },
+    "Electricity": {
+      "arms": {
+        "four": {
+          "correct": 67,
+          "invalid": 5,
+          "specialist": 27
+        },
+        "full": {
+          "correct": 70,
+          "invalid": 2,
+          "specialist": 31
+        },
+        "generalist": {
+          "correct": 69,
+          "invalid": 0,
+          "specialist": 0
+        },
+        "globalBank": {
+          "correct": 67,
+          "invalid": 0,
+          "specialist": 24
+        },
+        "hybrid": {
+          "correct": 86,
+          "invalid": 0,
+          "specialist": 96
+        },
+        "pooled": {
+          "correct": 68,
+          "invalid": 0,
+          "specialist": 22
+        },
+        "renamed": {
+          "correct": 67,
+          "invalid": 1,
+          "specialist": 33
+        },
+        "rotated": {
+          "correct": 67,
+          "invalid": 3,
+          "specialist": 18
+        },
+        "sixteen": {
+          "correct": 75,
+          "invalid": 0,
+          "specialist": 39
+        },
+        "supplied": {
+          "correct": 86,
+          "invalid": 0,
+          "specialist": 96
+        }
+      },
+      "n": 96,
+      "random": 63.5,
+      "sameSource": 15,
+      "topic": 96,
+      "vote": 69
+    },
+    "Retail": {
+      "arms": {
+        "four": {
+          "correct": 60,
+          "invalid": 11,
+          "specialist": 11
+        },
+        "full": {
+          "correct": 68,
+          "invalid": 0,
+          "specialist": 25
+        },
+        "generalist": {
+          "correct": 74,
+          "invalid": 0,
+          "specialist": 0
+        },
+        "globalBank": {
+          "correct": 74,
+          "invalid": 0,
+          "specialist": 16
+        },
+        "hybrid": {
+          "correct": 78,
+          "invalid": 0,
+          "specialist": 89
+        },
+        "pooled": {
+          "correct": 74,
+          "invalid": 0,
+          "specialist": 16
+        },
+        "renamed": {
+          "correct": 66,
+          "invalid": 2,
+          "specialist": 29
+        },
+        "rotated": {
+          "correct": 67,
+          "invalid": 3,
+          "specialist": 12
+        },
+        "sixteen": {
+          "correct": 67,
+          "invalid": 0,
+          "specialist": 26
+        },
+        "supplied": {
+          "correct": 85,
+          "invalid": 0,
+          "specialist": 96
+        }
+      },
+      "n": 96,
+      "random": 67.0,
+      "sameSource": 17,
+      "topic": 89,
+      "vote": 75
+    }
+  },
+  "hybridPermuted": [
+    48,
+    95,
+    152
+  ],
+  "letters": {
+    "four": {
+      "A": 25,
+      "B": 54,
+      "C": 66,
+      "D": 117,
+      "To determine the best forecaster for predicting shopper behavior related to batteries, we should look at the **": 1,
+      "To determine the best forecaster for predicting store energy consumption (which relates to **Electricity**),": 2,
+      "To determine the best forecaster for the question \"Will the shop in Hope sell out of bread this": 1,
+      "To determine the best forecaster for the question **\"Will customers in Hope return more items in December": 1,
+      "To determine the best forecaster for the question **\"Will the Spring market sell more seeds after the": 1,
+      "To determine the best forecaster for the question **\"Will the seedlings at Moon survive the transplant": 1,
+      "To determine the best forecaster for the question **\"Will the seedlings at Vale survive the transplant": 1,
+      "To determine the best forecaster for the question **\"Will the voltage at Moon dip below the limit": 1,
+      "To determine the best forecaster for the question about the **Vale market selling more seeds after the": 1,
+      "To determine the best forecaster for the question about the Green hydro plant delivering a megawatt by": 1,
+      "To determine which forecaster to consult for predicting the apple production at the orchard at Knoll,": 1,
+      "To determine which forecaster to consult for predicting whether the vineyard near the Vale power station will develop": 1,
+      "To determine which forecaster to consult, we need to consider the **relevant topic** of the question": 1,
+      "To determine which forecaster to consult, we need to focus on the **Agriculture** topic": 2,
+      "To determine which forecaster to consult, we need to focus on the **Retail** category, since": 1,
+      "To determine which forecaster to consult, we need to focus on the **relevant topic**, which is": 2,
+      "To determine which forecaster to consult, we need to focus on the **relevant topic**. The": 1,
+      "To determine which forecaster to consult, we need to identify the **relevant topic** for the question": 1,
+      "To determine which forecaster to consult, we need to identify the relevant topic. The question is about": 2,
+      "To determine which forecaster to consult, we need to identify which forecaster has the best record in": 1,
+      "To determine which forecaster to consult, we need to identify which topic is most relevant to the question": 2
+    },
+    "full": {
+      "A": 43,
+      "B": 10,
+      "C": 36,
+      "D": 196,
+      "To determine the best forecaster for the question **\"Will demand on the Green grid peak after sunset": 1,
+      "To determine the best forecaster for the question **\"Will the voltage at Vale dip below the limit": 1,
+      "To determine which forecaster has the best record for the relevant topic, we need to identify which of": 1
+    },
+    "pooled": {
+      "A": 56,
+      "B": 71,
+      "C": 84,
+      "D": 77
+    },
+    "renamed": {
+      "A": 36,
+      "B": 15,
+      "C": 43,
+      "D": 189,
+      "To determine the best forecaster for the question **\"Will demand on the Spring grid peak after sunset": 1,
+      "To determine which forecaster has the best record for the relevant topic, we need to identify which of": 1,
+      "To determine which forecaster to consult, we need to focus on the **Agriculture** topic": 1,
+      "To determine which forecaster to consult, we need to identify the relevant topic. The question is about": 1,
+      "To determine which forecaster to consult, we need to identify which topic is most relevant to the question": 1
+    },
+    "rotated": {
+      "A": 47,
+      "B": 22,
+      "C": 34,
+      "D": 179,
+      "To determine the best forecaster for predicting shopper behavior in Flint regarding battery purchases, we need to identify": 1,
+      "To determine the best forecaster for predicting shopper behavior related to batteries, we need to focus on the": 1,
+      "To determine the best forecaster for the question \"Will demand on the Moon grid peak after sunset?\",": 1,
+      "To determine the best forecaster for the question about **checkout traffic in Moon**, we need to identify": 1,
+      "To determine which forecaster has the best record for the relevant topic, we need to identify which fore": 1,
+      "To determine which forecaster has the best record for the relevant topic, we need to identify which of": 1
+    },
+    "sixteen": {
+      "A": 36,
+      "B": 17,
+      "C": 56,
+      "D": 178,
+      "To determine which forecaster to consult, we need to identify which forecaster has the best record in": 1
+    },
+    "topic": {
+      "A": 86,
+      "B": 91,
+      "C": 111
+    }
+  },
+  "paired": {
+    "correct": {
+      "gained": 45,
+      "intervalPP": [
+        -6.25,
+        10.07
+      ],
+      "lost": 39,
+      "perNetwork": [
+        -3,
+        5,
+        1,
+        5,
+        4,
+        -3,
+        3,
+        1,
+        -6,
+        3,
+        -3,
+        -1
+      ]
+    },
+    "specialist": {
+      "gained": 83,
+      "intervalPP": [
+        8.68,
+        29.86
+      ],
+      "lost": 28,
+      "perNetwork": [
+        0,
+        0,
+        12,
+        4,
+        9,
+        5,
+        0,
+        -2,
+        8,
+        11,
+        6,
+        2
+      ]
+    }
+  },
+  "prompts": "f837df43e5f7803778713c8e2dca01911bea7c14f8728c02546d2673d580c9cb",
+  "responses": "96564c2c107be37100269c205d2e82703fbbd51c0846aaf53ef38a01c80f92ce",
+  "sealed": "1525c557e7ccbd09371d3441724e6cd756c95cc081600079b3e354404205a7a6",
+  "total": {
+    "arms": {
+      "four": {
+        "correct": 190,
+        "invalid": 26,
+        "specialist": 61
+      },
+      "full": {
+        "correct": 208,
+        "invalid": 3,
+        "specialist": 100
+      },
+      "generalist": {
+        "correct": 212,
+        "invalid": 0,
+        "specialist": 0
+      },
+      "globalBank": {
+        "correct": 200,
+        "invalid": 0,
+        "specialist": 48
+      },
+      "hybrid": {
+        "correct": 252,
+        "invalid": 0,
+        "specialist": 281
+      },
+      "pooled": {
+        "correct": 202,
+        "invalid": 0,
+        "specialist": 45
+      },
+      "renamed": {
+        "correct": 205,
+        "invalid": 5,
+        "specialist": 110
+      },
+      "rotated": {
+        "correct": 190,
+        "invalid": 6,
+        "specialist": 43
+      },
+      "sixteen": {
+        "correct": 211,
+        "invalid": 1,
+        "specialist": 102
+      },
+      "supplied": {
+        "correct": 259,
+        "invalid": 0,
+        "specialist": 288
+      }
+    },
+    "n": 288,
+    "random": 197.0,
+    "sameSource": 63,
+    "topic": 281,
+    "vote": 215
+  }
+}

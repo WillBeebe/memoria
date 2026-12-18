@@ -1,0 +1,76 @@
+{
+  "four": {
+    "correct": 225,
+    "invalid": 0,
+    "specialist": 127
+  },
+  "full": {
+    "correct": 251,
+    "invalid": 0,
+    "specialist": 279
+  },
+  "letters": {
+    "A": 74,
+    "B": 70,
+    "C": 72,
+    "D": 72
+  },
+  "paired": {
+    "correct": {
+      "gained": 58,
+      "intervalPP": [
+        9.38,
+        21.88
+      ],
+      "lost": 15,
+      "perNetwork": [
+        6,
+        3,
+        4,
+        2,
+        1,
+        4,
+        3,
+        0,
+        4,
+        2,
+        11,
+        3
+      ]
+    },
+    "specialist": {
+      "gained": 180,
+      "intervalPP": [
+        57.29,
+        67.36
+      ],
+      "lost": 1,
+      "perNetwork": [
+        14,
+        14,
+        12,
+        13,
+        14,
+        18,
+        16,
+        18,
+        14,
+        12,
+        18,
+        16
+      ]
+    }
+  },
+  "renamed": {
+    "correct": 252,
+    "invalid": 0,
+    "specialist": 280
+  },
+  "responses": "0a1449250891f2f5a92971bc387be8fd245f32c7313ea53573170bdb2ac8bacf",
+  "sameSource": 285,
+  "sixteen": {
+    "correct": 251,
+    "invalid": 0,
+    "specialist": 273
+  }
+}

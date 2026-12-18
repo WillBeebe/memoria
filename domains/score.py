@@ -5,11 +5,13 @@ from itertools import permutations
 import json
 from pathlib import Path
 from random import Random
+import sys
 
 if not __debug__:
     raise RuntimeError("Enable assertions")
-root = Path("build/domains")
-log = Path("domains/results/qwen.jsonl")
+confirm = "--confirm" in sys.argv
+root = Path("build/domains-new" if confirm else "build/domains")
+log = Path("domains/results/new" if confirm else "domains/results")/"qwen.jsonl"
 
 
 def load(name):
@@ -26,7 +28,9 @@ sources = sorted(history[0][topics[0]][0]["reports"])
 assert len(history) == 12 and len(topics) == 3 and len(sources) == 4
 assert len(requests) == len(held) == len(choices) == len(keys) == 288
 assert len({q["question"] for q in requests}) == 288
-assert sha(root/"local.in") == "71ea00c4615c08a78b5188eba9649942fdc8cfb7b08ffe638b6e458ea832cd27"
+expected_hash = ("f837df43e5f7803778713c8e2dca01911bea7c14f8728c02546d2673d580c9cb" if confirm else
+                 "71ea00c4615c08a78b5188eba9649942fdc8cfb7b08ffe638b6e458ea832cd27")
+assert sha(root/"local.in") == expected_hash
 answers = {}
 for p, line in zip((root/"local.in").read_bytes().splitlines(), log.read_bytes().splitlines(), strict=True):
     key, prompt = json.loads(p)

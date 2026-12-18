@@ -1,0 +1,75 @@
+rule "h1"
+    font_size = "clamp(36px, 5.8vw, 58px)"
+end
+rule "h2"
+    font_size = "26px"
+end
+rule ".card"
+    margin = "18px 0"
+end
+rule ".results"
+    margin_top = "15px"
+end
+rule ".result"
+    display = "grid"
+    grid_template_columns = "1.2fr 1fr 1fr"
+    align_items = "center"
+    gap = "20px"
+    padding = "10px 0"
+    font_size = "15px"
+    border_top = "1px solid #ffffff15"
+end
+rule ".result b"
+    text_align = "right"
+end
+rule ".result svg"
+    width = "100%"
+    display = "block"
+    margin_top = "6px"
+    border_radius = "4px"
+    background = "#ffffff14"
+end
+rule "input, label, summary"
+    cursor = "pointer"
+end
+rule "summary"
+    padding = "14px 0"
+    font_weight = "600"
+end
+rule "details"
+    border_top = "1px solid #ffffff24"
+end
+rule "label"
+    margin_right = "16px"
+end
+rule ".new, #new:checked ~ .first"
+    display = "none"
+end
+rule "#new:checked ~ .new"
+    display = "block"
+end
+rule ".panel p"
+    font_size = "15px"
+end
+rule ".note"
+    color = "#aebdc8"
+    font_size = "13px"
+    line_height = "1.5"
+    margin = "10px 0"
+end
+media "(max-width: 560px)"
+    rule ".card"
+        padding = "14px"
+    end
+    rule ".result"
+        font_size = "13px"
+        gap = "9px"
+    end
+    rule "header, label"
+        font_size = "12px"
+    end
+    rule "label"
+        margin_right = "6px"
+    end
+end
+end

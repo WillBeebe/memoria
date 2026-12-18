@@ -1,5 +1,5 @@
 NODE ?= node
-.PHONY: trust flash beam retrieve compose handoff test verify runtime replay
+.PHONY: domains trust flash beam retrieve compose handoff test verify runtime replay
 test:
 	$(NODE) test.cjs
 	$(NODE) handoff/test.cjs
@@ -7,6 +7,7 @@ test:
 	$(NODE) retrieve/test.cjs
 	$(NODE) beam/test.cjs
 	$(NODE) trust/test.cjs
+	$(NODE) domains/test.cjs
 verify:
 	bash verify.sh
 runtime:
@@ -25,3 +26,5 @@ flash: beam
 	bash flash/verify.sh
 trust: flash
 	bash trust/verify.sh
+domains:
+	bash domains/verify.sh

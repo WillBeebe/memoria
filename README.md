@@ -18,6 +18,7 @@
   <a href="docs/twelve.md">Twelve paths</a> ·
   <a href="docs/flash.md">DeepSeek comparison</a> ·
   <a href="trust/README.md">Contributor trust</a> ·
+  <a href="domains/README.md">Domain expertise</a> ·
   <a href="AGENTS.md">Agent guide</a>
 </p>
 
@@ -81,6 +82,8 @@ We [gave a fresh 8B a 4,096-card library](docs/retrieval.md) and asked it to fin
 [DeepSeek Flash and Qwen3 8B](docs/flash.md) answered 277 matched prompts each. DeepSeek found 128/128 routes without receipts and 109/128 with simulated receipts. The controller sometimes overruled a correct prediction. Qwen was sensitive to the output format. Run `make flash` to replay the two scoring rules offline or `make verify` to build `build/Flash.html`.
 
 [Contributor trust](trust/README.md) lets each reader learn how much to rely on a source. On 128 new reworded routes with one simulated report, Qwen improved from 99 to 107 and DeepSeek from 111 to 128. DeepSeek learned to ignore the report. Separately, Qwen reached 128 with DeepSeek’s saved suggestions on those clues and 101 on the original wording. This replay uses the more permissive follow-up scoring. Run `make trust` offline, or `make verify` to build `build/Trust.html`.
+
+[Domain expertise](domains/README.md) records which contributors have earned trust on each topic. On 288 new synthetic forecasts, cold Qwen3 8B chose the specialist 100 times from a full table and 279 times when it first identified the topic and then saw that row. With one Qwen topic call and a Fari lookup, Memoria selected 281 specialists and got 252 forecasts right. Run `make domains` offline or open `build/Domains.html` after `make verify`.
 
 ## Reproduce the experiments
 

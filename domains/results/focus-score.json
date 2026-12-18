@@ -15,6 +15,52 @@
     "C": 67,
     "D": 71
   },
+  "paired": {
+    "correct": {
+      "gained": 87,
+      "intervalPP": [
+        19.44,
+        32.64
+      ],
+      "lost": 13,
+      "perNetwork": [
+        10,
+        4,
+        9,
+        4,
+        7,
+        10,
+        5,
+        6,
+        3,
+        3,
+        10,
+        3
+      ]
+    },
+    "specialist": {
+      "gained": 192,
+      "intervalPP": [
+        61.46,
+        68.4
+      ],
+      "lost": 5,
+      "perNetwork": [
+        17,
+        15,
+        17,
+        14,
+        13,
+        17,
+        14,
+        15,
+        15,
+        15,
+        18,
+        17
+      ]
+    }
+  },
   "renamed": {
     "correct": 252,
     "invalid": 0,
