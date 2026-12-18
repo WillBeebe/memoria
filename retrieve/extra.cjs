@@ -2,10 +2,12 @@
 const {load,save}=require('./infer.cjs')
 const {rng}=require('../compose/design.cjs')
 const {cards,menus}=load('library')
-const fresh=process.argv.includes('--fresh')
+const last=process.argv.includes('--last')
+const fresh=last||process.argv.includes('--fresh')
 const original=load('targets').concat(fresh?load('extra-targets'):[])
+if(last)original.push(...load('fresh-targets'))
 const used=new Set(original.flat())
-const ids=Array.from(cards.keys()),r=rng(fresh?655313:829035)
+const ids=Array.from(cards.keys()),r=rng(last?512983:fresh?655313:829035)
 for(let i=ids.length-1;i;i--){const j=r(i+1);[ids[i],ids[j]]=[ids[j],ids[i]]}
 const fields=[0,1,17].map(j=>Object.fromEntries(menus[j]))
 const address=names=>names.reduce((n,key,j)=>n*16+fields[j][key],0)
@@ -26,6 +28,6 @@ for(const i of ids){
   if(targets.length===128)break
 }
 require('node:assert/strict').equal(targets.length,128)
-const name=fresh?'fresh':'extra'
+const name=last?'last':fresh?'fresh':'extra'
 save(name,requests)
 save(name+'-targets',targets)
