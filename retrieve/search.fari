@@ -1,0 +1,43 @@
+fari 4
+export game search
+# Read one item from each 16-way menu. Only a complete address opens a card.
+state prefix = 0
+state depth = 0
+state opened[3]
+state size = 0
+state waiting = 0
+fn menu()
+    when waiting == 1 || size >= 3
+        return -1
+    end
+    return choose(depth == 0, 0, choose(depth == 1, 1, 17)) + prefix
+end
+fn select(value)
+    when menu() < 0 || value < 0 || value >= 16 || floor(value) != value
+        return -1
+    end
+    set prefix = 16 * prefix + value
+    set depth = depth + 1
+    when depth == 3
+        set opened(size) = prefix
+        set size = size + 1
+        set waiting = 1
+    end
+    return prefix
+end
+fn card(index)
+    when index < 0 || index != floor(index) || index >= size
+        return -1
+    end
+    return opened(index)
+end
+fn link(choice)
+    when waiting == 0 || size >= 3 || (choice != 0 && choice != 1)
+        return -1
+    end
+    set waiting = 0
+    set prefix = 0
+    set depth = 0
+    return choice
+end
+end
