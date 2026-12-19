@@ -1,0 +1,34 @@
+fari 4
+export game attention
+# The low bit is the current permission to vote. The remaining bits store
+# accumulated surprise. A raised budget is private to the requesting edge.
+fn advance(prior, contrary, adjacent, score, trigger, opening, noise, invited, joint)
+    let pressure = floor(prior / 2)
+    let linked = prior % 2
+    let busy = pressure >= trigger
+    let high = choose(busy || invited, opening, 16384)
+    let next = choose(score >= high, 1, choose(score < 4, 0, linked))
+    when next != linked
+        return next
+    end
+    # The neighborhood can sustain a probe only in the joint modes.
+    # An invitation may help this link update its vote, but may not
+    # propagate an alarm to a second hop.
+    when invited && busy == 0
+        return prior
+    end
+    var value = pressure + contrary + choose(busy && joint == 0, 0, adjacent)
+    when busy && value < trigger
+        set value = 0
+    end
+    let crossing = value >= trigger + noise
+    when busy == 0 && crossing == 1
+        set value = trigger + choose(joint, 2000, 1000)
+    end
+    when busy == 0 && crossing == 0 && value >= trigger
+        set value = trigger - 1
+    end
+    let cap = trigger + choose(joint, 10000, 2000)
+    return next + 2 * choose(value < 0, 0, choose(value > cap, cap, value))
+end
+end
