@@ -13,6 +13,7 @@ test:
 	$(NODE) budget/test.cjs
 	$(NODE) budget/horizon-test.cjs
 	$(NODE) renewal/test.cjs
+	$(NODE) intrinsic/test.cjs
 verify:
 	bash verify.sh
 runtime:
@@ -66,15 +67,27 @@ renew-score:
 .PHONY: intrinsic intrinsic-fit intrinsic-test intrinsic-audit intrinsic-score
 intrinsic: intrinsic-fit intrinsic-test
 	$(NODE) intrinsic/run.cjs
+	$(NODE) intrinsic/run.cjs --longer
 	$(MAKE) intrinsic-audit
 	$(MAKE) intrinsic-score
 intrinsic-fit:
 	$(NODE) intrinsic/train.cjs
 	cmp build/intrinsic/model.json intrinsic/results/model.json
+	$(NODE) intrinsic/train.cjs --longer
+	cmp build/intrinsic/longer.json intrinsic/results/longer.json
 intrinsic-test:
 	$(NODE) intrinsic/test.cjs
 intrinsic-audit:
 	$(NODE) intrinsic/audit.cjs
+	$(NODE) intrinsic/audit.cjs --longer
 intrinsic-score:
 	python3 intrinsic/score.py
 	cmp build/intrinsic/score.json intrinsic/results/score.json
+	python3 intrinsic/score.py --longer
+	cmp build/intrinsic-long/score.json intrinsic/results/long-score.json
+.PHONY: intrinsic-reference
+intrinsic-reference:
+	$(CXX) -O3 -std=c++17 -Wall -Wextra intrinsic/reference.cpp -o build/independent
+	python3 intrinsic/reference.py
+.PHONY: intrinsic-proof
+intrinsic-proof: intrinsic-audit intrinsic-reference

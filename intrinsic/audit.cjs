@@ -6,8 +6,10 @@ const {readFileSync,writeFileSync}=require('node:fs')
 const {availableParallelism}=require('node:os')
 const {Worker,isMainThread,workerData,parentPort}=require('node:worker_threads')
 const {scenario,replay}=require('../renewal/audit.cjs')
-const dir='build/intrinsic/',size=8*10064
-const methods=['alarm','hybrid','oldestTrial','noAgeTrial','learned']
+const follow=process.argv.includes('--longer')||Boolean(workerData?.longer)
+const dir=follow?'build/intrinsic-long/':'build/intrinsic/',size=8*10064
+const names=longer=>['alarm','hybrid','oldestTrial',longer?'learned':'noAgeTrial',longer?'lifelong':'learned']
+const methods=names(follow)
 const worlds=['stable','abrupt','gradual','silent']
 const pop=Array.from({length:256},(_,n)=>n.toString(2).replaceAll('0','').length)
 const {cells}=require('./results/model.json')
@@ -16,12 +18,14 @@ function score([n,sum,sq]){
   return Math.floor(0.5+1e6*(sum-Math.sqrt((sq-sum*sum/n)*n/(n-1)))/(n+128))
 }
 const ranked=cells.map(score)
+const earned=require('./results/longer.json').cells.map(score)
 const pooled=Array.from({length:18},(_,i)=>{
   const four=cells.slice(4*i,4*i+4)
   return score([0,1,2].map(k=>four.reduce((n,r)=>n+r[k],0)))
 })
 
 function verification(method){
+  const hits=new Int32Array(32),seen=new Int32Array(32)
   const peak=new Uint8Array(32),old=method==='oldestTrial'
   let chosen=-1,limit=0,tries=0,visits=0
   function pick(t,bits,stamp,ready,leader,interrupted){
@@ -34,7 +38,13 @@ function verification(method){
         const w=pop[bits[4*d+leader[d]]],v=pop[bits[id]]
         const group=6*((w>=5)+(w>=7))+2*((v>=3)+(v>=5))+peak[id]
         const k=4*group+(age>=128)+(age>=256)+(age>=512)
-        const value=old?1:method==='learned'?ranked[k]:pooled[group]
+        let value=old?1:method==='learned'?ranked[k]:pooled[group]
+        if(method==='lifelong'){
+          const a=4*d+leader[d],top=(hits[a]+2)/(seen[a]+4),rival=(hits[id]+2)/(seen[id]+4)
+          const x=(top>=0.62)+(top>=0.71)+(top>=0.82)
+          const y=(rival>=0.46)+(rival>=0.65)+(rival>=0.75)
+          value=earned[x*48+y*12+6*(seen[id]>=64)+3*(w>=6)+(age>=128)+(age>=512)]
+        }
         if(value<=0||value<best||value===best&&age<=oldest)continue
         best=value
         oldest=age
@@ -49,6 +59,8 @@ function verification(method){
     return chosen
   }
   function grade(id,hit,bits){
+    seen[id]++
+    hits[id]+=hit
     if(pop[bits[id]]>=7)peak[id]=1
     if(chosen!==id)return
     let promoted=true
@@ -81,12 +93,12 @@ function promotions(env,ref,log){
   }
   return rows
 }
-function network(i,data){
+function network(i,data,longer=follow){
   assert.equal(data.length,20*size)
-  const env=scenario(20000+i),out=[]
+  const env=scenario((longer?30000:20000)+i),out=[]
   for(const w of worlds){
     const ref=data.subarray(out.length*size,(out.length+1)*size)
-    for(const method of methods){
+    for(const method of names(longer)){
       const j=out.length,log=data.subarray(j*size,(j+1)*size)
       assert(log.subarray(0,1280).equals(ref.subarray(0,1280)))
       const extra=method==='alarm'||method==='hybrid'?null:verification(method)
@@ -101,7 +113,7 @@ function network(i,data){
 async function main(){
   const jobs=Math.min(availableParallelism(),4)
   const results=await Promise.all(Array.from({length:jobs},(_,id)=>new Promise((ok,fail)=>{
-    const workerData=[Math.floor(256*id/jobs),Math.floor(256*(id+1)/jobs)]
+    const workerData={longer:follow,span:[Math.floor(256*id/jobs),Math.floor(256*(id+1)/jobs)]}
     const w=new Worker(__filename,{workerData})
     w.once('error',fail)
     w.once('message',ok)
@@ -120,7 +132,7 @@ async function main(){
 if(require.main===module){
   if(isMainThread)main().catch(e=>{console.error(e);process.exitCode=1})
   else{
-    const [a,b]=workerData,out=[]
+    const [a,b]=workerData.span,out=[]
     for(let i=a;i<b;i++)out.push(network(i,readFileSync(dir+i+'.bin')))
     parentPort.postMessage(out)
   }

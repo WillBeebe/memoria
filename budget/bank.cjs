@@ -77,7 +77,7 @@ function reader({method,count,bank,votes,snapshot,interest}){
         control.seed(i,...row)
       }
     }
-    if(trial)trial.restore(data.trial)
+    if(trial)trial.restore(data.trial,turn)
     last=Array.from(data.last)
     assert(last.every(x=>Number.isInteger(x)&&(x===-1||x>=64&&x<turn)))
     for(const [i,s] of states.entries()){

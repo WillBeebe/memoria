@@ -3,15 +3,19 @@ from pathlib import Path
 from random import Random
 from statistics import median
 import json
+import sys
 
-root = Path("build/intrinsic")
+longer = "--longer" in sys.argv
+root = Path("build/intrinsic-long" if longer else "build/intrinsic")
 data = json.loads((root/"audit.json").read_bytes())
 methods, worlds, nets = (data[k] for k in ("methods", "worlds", "networks"))
 if not __debug__:
     raise RuntimeError("Assertions required")
 assert len(nets) == 256 and all(len(net) == 20 for net in nets)
 assert data["trace"] == (root/"trace.txt").read_text().strip()
-rng = Random("memoria-interest-pairs-v1")
+policy = "lifelong" if longer else "learned"
+assert methods[-1] == policy
+rng = Random("memoria-long-interest-pairs-v1" if longer else "memoria-interest-pairs-v1")
 sample = [bytes(rng.choices(range(256), k=256)) for _ in range(10000)]
 
 
@@ -29,7 +33,7 @@ def accuracy(group):
         measures[method] = {k: sum(r[k] for r in rows) for k in ("hits", "probes", "tries", "visits")}
         hits[method] = [sum(net[i]["hits"] for i in ids) for net in nets]
     for b in methods[:-1]:
-        paired[b] = interval([x-y for x, y in zip(hits["learned"], hits[b], strict=True)], [80000*len(group)]*256)
+        paired[b] = interval([x-y for x, y in zip(hits[policy], hits[b], strict=True)], [80000*len(group)]*256)
     return dict(rounds=10000*len(group)*256, metrics=measures, learnedMinus=paired)
 
 
@@ -48,7 +52,7 @@ def discovery(discarded):
         measures[method] = dict(contact=len(lags), medianIfContact=median(lags) if lags else None,
                                 adopted=sum(by_network[method]), late=sum(r[3] for r in flat))
     for b in methods[:-1]:
-        paired[b] = interval([x-y for x, y in zip(by_network["learned"], by_network[b], strict=True)], sizes)
+        paired[b] = interval([x-y for x, y in zip(by_network[policy], by_network[b], strict=True)], sizes)
     return dict(cases=sum(sizes), metrics=measures, adoptionLearnedMinus=paired)
 
 
