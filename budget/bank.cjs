@@ -6,7 +6,7 @@ const budget=require('../runtime/budget.cjs')
 const sha=v=>createHash('sha256').update(JSON.stringify(v)).digest('hex')
 const recent=Array.from({length:16},(_,i)=>i.toString(2).split('1').length-1)
 const indices=Array.from({length:8},(_,i)=>i)
-const methods=['none','cycle','random','decline','qwen','risk','valueFlat','value']
+const methods=['none','cycle','random','decline','qwen','risk','valueFlat','value','rise','riskFlat','optional','sparse']
 function sum(rows){
   return [0,1].map(a=>[0,1,2].map(k=>rows.reduce((s,row)=>s+row[a][k],0)))
 }
@@ -37,13 +37,14 @@ function learn(model){
 function reader({method,count,bank,votes,snapshot}){
   assert(methods.includes(method))
   assert(method==='none'?count===0:count===1||count===2)
-  const trained=['risk','value','valueFlat'].includes(method)
+  if(['rise','riskFlat','optional','sparse'].includes(method))assert.equal(count,1)
+  const trained=['risk','value','valueFlat','rise','riskFlat','optional'].includes(method)
   if(trained)assert(bank?.table.length===72)
   if(method==='qwen')assert(votes&&Object.isFrozen(votes))
   const identity={kind:'memoria-scheduler-v1',method,count,bank:trained?bank.id:null,
     votes:method==='qwen'?sha(votes):null}
   const states=indices.map(()=>topic()),f=budget()
-  let ticket=null,turn=0,last=indices.map(()=>-1)
+  let past=[],ticket=null,turn=0,last=indices.map(()=>-1)
   if(snapshot){
     const {digest,...data}=snapshot
     assert.equal(digest,sha(data),'corrupt snapshot')
@@ -51,6 +52,11 @@ function reader({method,count,bank,votes,snapshot}){
     turn=data.turn
     assert(Number.isSafeInteger(turn)&&turn>=0)
     assert(data.last.length===8&&data.slots.length===8)
+    assert.equal(data.past.length,method==='rise'?Math.min(4,Math.max(0,turn-64)):0)
+    past=data.past.map(row=>{
+      assert(row.length===8&&Array.from(row).every(x=>Number.isInteger(x)&&x>=0&&x<72))
+      return row.slice()
+    })
     last=Array.from(data.last)
     assert(last.every(x=>Number.isInteger(x)&&(x===-1||x>=64&&x<turn)))
     for(const [i,s] of states.entries()){
@@ -76,14 +82,18 @@ function reader({method,count,bank,votes,snapshot}){
         const a=s.leader(),b=s.alternative(),w=s.wins(a),v=s.wins(b),r=recent[s.history(a)%16]
         const cell=f.cell(w,w-v,s.age(b),r)
         cells.push(cell)
-        if(trained)score=bank.table[cell][method]
+        if(method==='rise'){
+          const current=bank.table[cell].risk
+          score=past.length<4?current:f.rise(current,bank.table[past[0][i]].risk)
+        }else if(trained)score=bank.table[cell][method==='optional'?'value':method]
         if(method==='decline')score=w-2*r
         if(method==='qwen')score=votes[[w,v,s.bucket()].join('/')]
         if(method==='random')score=Number(draw.includes(i))
       }
       f.offer(i,score,last[i])
     }
-    f.allocate(live?count:0,Number(method!=='random'&&turn%4===0))
+    const reserved=method!=='random'&&turn%4===0
+    f.allocate(live?count:0,Number(reserved),Number(method==='optional'||method==='sparse'))
     const probes=indices.map(i=>f.probe(i))
     const sources=states.map((s,i)=>s.open(0,1,probes[i]))
     ticket=Object.freeze({turn,probes:Object.freeze(probes),sources:Object.freeze(sources),cells:Object.freeze(cells)})
@@ -98,12 +108,16 @@ function reader({method,count,bank,votes,snapshot}){
       assert.equal(states[i].resolve(turn,ticket.sources[i],hits[i]),1)
       if(ticket.probes[i])last[i]=turn
     }
+    if(method==='rise'&&turn>=64){
+      past.push(ticket.cells)
+      if(past.length>4)past.shift()
+    }
     turn++
     ticket=null
   }
   function freeze(){
     assert(ticket===null,'unresolved round')
-    const data={identity:{...identity},turn,last:last.slice(),
+    const data={identity:{...identity},turn,last:last.slice(),past:past.map(row=>row.slice()),
       slots:states.map(s=>[0,1,2,3].map(i=>[s.history(i),s.stamp(i)]))}
     return {...data,digest:sha(data)}
   }

@@ -2,8 +2,8 @@
 const {createHash}=require('node:crypto')
 const {reader}=require('./bank.cjs')
 const worlds=['stable','silent','abrupt','gradual']
-const methods=['none','cycle','random','decline','qwen','risk','valueFlat','value']
-const arms=[[0,'none'],...methods.slice(1).map(m=>[1,m]),...methods.slice(1).map(m=>[2,m])]
+const {methods}=require('./bank.cjs')
+const arms=[[0,'none'],...methods.slice(1,8).map(m=>[1,m]),...methods.slice(1,8).map(m=>[2,m])]
 const topics=Array.from({length:8},(_,i)=>i)
 function environment(split,network){
   const entropy=createHash('shake256',{outputLength:4096+160*8*4*4})

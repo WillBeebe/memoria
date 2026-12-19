@@ -1,0 +1,640 @@
+{
+  "conditions": {
+    "all": {
+      "metrics": {
+        "none": {
+          "hits": 566895,
+          "total": 786432,
+          "targetProbes": 0,
+          "earlyProbes": 0,
+          "decliningProbes": 0,
+          "probes": 0,
+          "adopted": 725,
+          "targets": 2048,
+          "medianIfAdopted": 23,
+          "beforeTarget": 0,
+          "beforeProbes": 0
+        },
+        "cycle": {
+          "hits": 548166,
+          "total": 786432,
+          "targetProbes": 4096,
+          "earlyProbes": 16384,
+          "decliningProbes": 33792,
+          "probes": 98304,
+          "adopted": 1093,
+          "targets": 2048,
+          "medianIfAdopted": 27,
+          "beforeTarget": 4096,
+          "beforeProbes": 16384
+        },
+        "risk": {
+          "hits": 558612,
+          "total": 786432,
+          "targetProbes": 4955,
+          "earlyProbes": 16384,
+          "decliningProbes": 46520,
+          "probes": 98304,
+          "adopted": 1193,
+          "targets": 2048,
+          "medianIfAdopted": 28,
+          "beforeTarget": 4248,
+          "beforeProbes": 16384
+        },
+        "rise": {
+          "hits": 552152,
+          "total": 786432,
+          "targetProbes": 4389,
+          "earlyProbes": 16384,
+          "decliningProbes": 62698,
+          "probes": 98304,
+          "adopted": 1067,
+          "targets": 2048,
+          "medianIfAdopted": 29,
+          "beforeTarget": 4096,
+          "beforeProbes": 16384
+        },
+        "riskFlat": {
+          "hits": 557581,
+          "total": 786432,
+          "targetProbes": 4723,
+          "earlyProbes": 16384,
+          "decliningProbes": 35544,
+          "probes": 98304,
+          "adopted": 1147,
+          "targets": 2048,
+          "medianIfAdopted": 28,
+          "beforeTarget": 4272,
+          "beforeProbes": 16384
+        },
+        "optional": {
+          "hits": 562697,
+          "total": 786432,
+          "targetProbes": 1207,
+          "earlyProbes": 4773,
+          "decliningProbes": 10522,
+          "probes": 28692,
+          "adopted": 927,
+          "targets": 2048,
+          "medianIfAdopted": 28,
+          "beforeTarget": 1172,
+          "beforeProbes": 4520
+        },
+        "sparse": {
+          "hits": 563909,
+          "total": 786432,
+          "targetProbes": 1016,
+          "earlyProbes": 4096,
+          "decliningProbes": 8466,
+          "probes": 24576,
+          "adopted": 873,
+          "targets": 2048,
+          "medianIfAdopted": 26,
+          "beforeTarget": 1032,
+          "beforeProbes": 4096
+        }
+      },
+      "pairedPoints": {
+        "rise-risk": [
+          -0.821431,
+          -1.026154,
+          -0.616709
+        ],
+        "risk-riskFlat": [
+          0.131098,
+          -0.024033,
+          0.287755
+        ],
+        "optional-none": [
+          -0.533803,
+          -0.745265,
+          -0.320307
+        ],
+        "optional-sparse": [
+          -0.154114,
+          -0.280253,
+          -0.028229
+        ],
+        "optional-risk": [
+          0.519435,
+          0.29157,
+          0.745392
+        ],
+        "risk-cycle": [
+          1.328278,
+          1.12203,
+          1.529948
+        ]
+      }
+    },
+    "stable": {
+      "metrics": {
+        "none": {
+          "hits": 141746,
+          "total": 196608,
+          "targetProbes": 0,
+          "earlyProbes": 0,
+          "decliningProbes": 0,
+          "probes": 0,
+          "adopted": 54,
+          "targets": 512,
+          "medianIfAdopted": 26.0,
+          "beforeTarget": 0,
+          "beforeProbes": 0
+        },
+        "cycle": {
+          "hits": 135539,
+          "total": 196608,
+          "targetProbes": 1024,
+          "earlyProbes": 4096,
+          "decliningProbes": 8658,
+          "probes": 24576,
+          "adopted": 59,
+          "targets": 512,
+          "medianIfAdopted": 26,
+          "beforeTarget": 1024,
+          "beforeProbes": 4096
+        },
+        "risk": {
+          "hits": 137493,
+          "total": 196608,
+          "targetProbes": 1099,
+          "earlyProbes": 4096,
+          "decliningProbes": 11780,
+          "probes": 24576,
+          "adopted": 51,
+          "targets": 512,
+          "medianIfAdopted": 33,
+          "beforeTarget": 1062,
+          "beforeProbes": 4096
+        },
+        "rise": {
+          "hits": 136443,
+          "total": 196608,
+          "targetProbes": 1004,
+          "earlyProbes": 4096,
+          "decliningProbes": 15801,
+          "probes": 24576,
+          "adopted": 49,
+          "targets": 512,
+          "medianIfAdopted": 38,
+          "beforeTarget": 1024,
+          "beforeProbes": 4096
+        },
+        "riskFlat": {
+          "hits": 137486,
+          "total": 196608,
+          "targetProbes": 1054,
+          "earlyProbes": 4096,
+          "decliningProbes": 9021,
+          "probes": 24576,
+          "adopted": 46,
+          "targets": 512,
+          "medianIfAdopted": 27.0,
+          "beforeTarget": 1068,
+          "beforeProbes": 4096
+        },
+        "optional": {
+          "hits": 139857,
+          "total": 196608,
+          "targetProbes": 279,
+          "earlyProbes": 1168,
+          "decliningProbes": 2669,
+          "probes": 7120,
+          "adopted": 53,
+          "targets": 512,
+          "medianIfAdopted": 28,
+          "beforeTarget": 293,
+          "beforeProbes": 1130
+        },
+        "sparse": {
+          "hits": 140316,
+          "total": 196608,
+          "targetProbes": 254,
+          "earlyProbes": 1024,
+          "decliningProbes": 2151,
+          "probes": 6144,
+          "adopted": 47,
+          "targets": 512,
+          "medianIfAdopted": 26,
+          "beforeTarget": 258,
+          "beforeProbes": 1024
+        }
+      },
+      "pairedPoints": {
+        "rise-risk": [
+          -0.534058,
+          -0.758362,
+          -0.307719
+        ],
+        "risk-riskFlat": [
+          0.00356,
+          -0.200907,
+          0.20752
+        ],
+        "optional-none": [
+          -0.960795,
+          -1.163737,
+          -0.75887
+        ],
+        "optional-sparse": [
+          -0.233459,
+          -0.358073,
+          -0.109863
+        ],
+        "optional-risk": [
+          1.202393,
+          0.955709,
+          1.44755
+        ],
+        "risk-cycle": [
+          0.993856,
+          0.778707,
+          1.203918
+        ]
+      }
+    },
+    "silent": {
+      "metrics": {
+        "none": {
+          "hits": 143643,
+          "total": 196608,
+          "targetProbes": 0,
+          "earlyProbes": 0,
+          "decliningProbes": 0,
+          "probes": 0,
+          "adopted": 133,
+          "targets": 512,
+          "medianIfAdopted": 23,
+          "beforeTarget": 0,
+          "beforeProbes": 0
+        },
+        "cycle": {
+          "hits": 138726,
+          "total": 196608,
+          "targetProbes": 1024,
+          "earlyProbes": 4096,
+          "decliningProbes": 8393,
+          "probes": 24576,
+          "adopted": 206,
+          "targets": 512,
+          "medianIfAdopted": 26.5,
+          "beforeTarget": 1024,
+          "beforeProbes": 4096
+        },
+        "risk": {
+          "hits": 140918,
+          "total": 196608,
+          "targetProbes": 996,
+          "earlyProbes": 4096,
+          "decliningProbes": 11488,
+          "probes": 24576,
+          "adopted": 243,
+          "targets": 512,
+          "medianIfAdopted": 29,
+          "beforeTarget": 1062,
+          "beforeProbes": 4096
+        },
+        "rise": {
+          "hits": 139423,
+          "total": 196608,
+          "targetProbes": 968,
+          "earlyProbes": 4096,
+          "decliningProbes": 15647,
+          "probes": 24576,
+          "adopted": 218,
+          "targets": 512,
+          "medianIfAdopted": 31.5,
+          "beforeTarget": 1024,
+          "beforeProbes": 4096
+        },
+        "riskFlat": {
+          "hits": 140653,
+          "total": 196608,
+          "targetProbes": 938,
+          "earlyProbes": 4096,
+          "decliningProbes": 8892,
+          "probes": 24576,
+          "adopted": 226,
+          "targets": 512,
+          "medianIfAdopted": 28.0,
+          "beforeTarget": 1068,
+          "beforeProbes": 4096
+        },
+        "optional": {
+          "hits": 142102,
+          "total": 196608,
+          "targetProbes": 276,
+          "earlyProbes": 1164,
+          "decliningProbes": 2580,
+          "probes": 7025,
+          "adopted": 162,
+          "targets": 512,
+          "medianIfAdopted": 29.0,
+          "beforeTarget": 293,
+          "beforeProbes": 1130
+        },
+        "sparse": {
+          "hits": 142555,
+          "total": 196608,
+          "targetProbes": 254,
+          "earlyProbes": 1024,
+          "decliningProbes": 2094,
+          "probes": 6144,
+          "adopted": 156,
+          "targets": 512,
+          "medianIfAdopted": 28.0,
+          "beforeTarget": 258,
+          "beforeProbes": 1024
+        }
+      },
+      "pairedPoints": {
+        "rise-risk": [
+          -0.760396,
+          -1.012166,
+          -0.514221
+        ],
+        "risk-riskFlat": [
+          0.134786,
+          -0.058492,
+          0.326538
+        ],
+        "optional-none": [
+          -0.783793,
+          -0.999451,
+          -0.56661
+        ],
+        "optional-sparse": [
+          -0.230408,
+          -0.360107,
+          -0.103251
+        ],
+        "optional-risk": [
+          0.602214,
+          0.343831,
+          0.852966
+        ],
+        "risk-cycle": [
+          1.114909,
+          0.876872,
+          1.355489
+        ]
+      }
+    },
+    "abrupt": {
+      "metrics": {
+        "none": {
+          "hits": 140988,
+          "total": 196608,
+          "targetProbes": 0,
+          "earlyProbes": 0,
+          "decliningProbes": 0,
+          "probes": 0,
+          "adopted": 276,
+          "targets": 512,
+          "medianIfAdopted": 18.0,
+          "beforeTarget": 0,
+          "beforeProbes": 0
+        },
+        "cycle": {
+          "hits": 137479,
+          "total": 196608,
+          "targetProbes": 1024,
+          "earlyProbes": 4096,
+          "decliningProbes": 8315,
+          "probes": 24576,
+          "adopted": 428,
+          "targets": 512,
+          "medianIfAdopted": 23.0,
+          "beforeTarget": 1024,
+          "beforeProbes": 4096
+        },
+        "risk": {
+          "hits": 140599,
+          "total": 196608,
+          "targetProbes": 1514,
+          "earlyProbes": 4096,
+          "decliningProbes": 11598,
+          "probes": 24576,
+          "adopted": 464,
+          "targets": 512,
+          "medianIfAdopted": 24.0,
+          "beforeTarget": 1062,
+          "beforeProbes": 4096
+        },
+        "rise": {
+          "hits": 138576,
+          "total": 196608,
+          "targetProbes": 1217,
+          "earlyProbes": 4096,
+          "decliningProbes": 15622,
+          "probes": 24576,
+          "adopted": 426,
+          "targets": 512,
+          "medianIfAdopted": 24.0,
+          "beforeTarget": 1024,
+          "beforeProbes": 4096
+        },
+        "riskFlat": {
+          "hits": 140156,
+          "total": 196608,
+          "targetProbes": 1436,
+          "earlyProbes": 4096,
+          "decliningProbes": 8832,
+          "probes": 24576,
+          "adopted": 458,
+          "targets": 512,
+          "medianIfAdopted": 26.0,
+          "beforeTarget": 1068,
+          "beforeProbes": 4096
+        },
+        "optional": {
+          "hits": 140754,
+          "total": 196608,
+          "targetProbes": 341,
+          "earlyProbes": 1238,
+          "decliningProbes": 2615,
+          "probes": 7255,
+          "adopted": 378,
+          "targets": 512,
+          "medianIfAdopted": 24.0,
+          "beforeTarget": 293,
+          "beforeProbes": 1130
+        },
+        "sparse": {
+          "hits": 140834,
+          "total": 196608,
+          "targetProbes": 254,
+          "earlyProbes": 1024,
+          "decliningProbes": 2107,
+          "probes": 6144,
+          "adopted": 351,
+          "targets": 512,
+          "medianIfAdopted": 23,
+          "beforeTarget": 258,
+          "beforeProbes": 1024
+        }
+      },
+      "pairedPoints": {
+        "rise-risk": [
+          -1.028951,
+          -1.300557,
+          -0.761414
+        ],
+        "risk-riskFlat": [
+          0.225321,
+          0.015767,
+          0.43691
+        ],
+        "optional-none": [
+          -0.119019,
+          -0.386047,
+          0.153605
+        ],
+        "optional-sparse": [
+          -0.04069,
+          -0.19633,
+          0.117493
+        ],
+        "optional-risk": [
+          0.078837,
+          -0.194804,
+          0.35553
+        ],
+        "risk-cycle": [
+          1.586914,
+          1.324463,
+          1.844279
+        ]
+      }
+    },
+    "gradual": {
+      "metrics": {
+        "none": {
+          "hits": 140518,
+          "total": 196608,
+          "targetProbes": 0,
+          "earlyProbes": 0,
+          "decliningProbes": 0,
+          "probes": 0,
+          "adopted": 262,
+          "targets": 512,
+          "medianIfAdopted": 27.0,
+          "beforeTarget": 0,
+          "beforeProbes": 0
+        },
+        "cycle": {
+          "hits": 136422,
+          "total": 196608,
+          "targetProbes": 1024,
+          "earlyProbes": 4096,
+          "decliningProbes": 8426,
+          "probes": 24576,
+          "adopted": 400,
+          "targets": 512,
+          "medianIfAdopted": 31.0,
+          "beforeTarget": 1024,
+          "beforeProbes": 4096
+        },
+        "risk": {
+          "hits": 139602,
+          "total": 196608,
+          "targetProbes": 1346,
+          "earlyProbes": 4096,
+          "decliningProbes": 11654,
+          "probes": 24576,
+          "adopted": 435,
+          "targets": 512,
+          "medianIfAdopted": 31,
+          "beforeTarget": 1062,
+          "beforeProbes": 4096
+        },
+        "rise": {
+          "hits": 137710,
+          "total": 196608,
+          "targetProbes": 1200,
+          "earlyProbes": 4096,
+          "decliningProbes": 15628,
+          "probes": 24576,
+          "adopted": 374,
+          "targets": 512,
+          "medianIfAdopted": 30.0,
+          "beforeTarget": 1024,
+          "beforeProbes": 4096
+        },
+        "riskFlat": {
+          "hits": 139286,
+          "total": 196608,
+          "targetProbes": 1295,
+          "earlyProbes": 4096,
+          "decliningProbes": 8799,
+          "probes": 24576,
+          "adopted": 417,
+          "targets": 512,
+          "medianIfAdopted": 31,
+          "beforeTarget": 1068,
+          "beforeProbes": 4096
+        },
+        "optional": {
+          "hits": 139984,
+          "total": 196608,
+          "targetProbes": 311,
+          "earlyProbes": 1203,
+          "decliningProbes": 2658,
+          "probes": 7292,
+          "adopted": 334,
+          "targets": 512,
+          "medianIfAdopted": 30.0,
+          "beforeTarget": 293,
+          "beforeProbes": 1130
+        },
+        "sparse": {
+          "hits": 140204,
+          "total": 196608,
+          "targetProbes": 254,
+          "earlyProbes": 1024,
+          "decliningProbes": 2114,
+          "probes": 6144,
+          "adopted": 319,
+          "targets": 512,
+          "medianIfAdopted": 29,
+          "beforeTarget": 258,
+          "beforeProbes": 1024
+        }
+      },
+      "pairedPoints": {
+        "rise-risk": [
+          -0.962321,
+          -1.237488,
+          -0.691223
+        ],
+        "risk-riskFlat": [
+          0.160726,
+          -0.048828,
+          0.370789
+        ],
+        "optional-none": [
+          -0.271606,
+          -0.536092,
+          -0.013224
+        ],
+        "optional-sparse": [
+          -0.111898,
+          -0.269063,
+          0.047811
+        ],
+        "optional-risk": [
+          0.194295,
+          -0.074259,
+          0.463867
+        ],
+        "risk-cycle": [
+          1.617432,
+          1.36617,
+          1.863607
+        ]
+      }
+    }
+  },
+  "digest": "8f497b30fedc0ff62573b4c07f04abdd33b0e55b57b7c90bffd11b31cbfe1964"
+}

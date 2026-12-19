@@ -25,7 +25,10 @@ fn offer(i, score, stamp)
     set times(i) = stamp
     set selected(i) = 0
 end
-fn allocate(count, revisit)
+fn rise(current, prior)
+    return current - prior
+end
+fn allocate(count, revisit, optional)
     repeat j 2
         when j < count
             var best = -1
@@ -43,7 +46,9 @@ fn allocate(count, revisit)
                     end
                 end
             end
-            set selected(best) = 1
+            when revisit == 1 || optional == 0 || scores(best) > 0
+                set selected(best) = 1
+            end
         end
     end
 end

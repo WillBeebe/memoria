@@ -10,6 +10,7 @@ test:
 	$(NODE) domains/test.cjs
 	$(NODE) shift/test.cjs
 	$(NODE) curiosity/test.cjs
+	$(NODE) budget/test.cjs
 verify:
 	bash verify.sh
 runtime:

@@ -71,25 +71,26 @@ def estimates(cells):
         return 1-mean(rows, 0, 1), mean(rows, 1, 2)-mean(rows, 0, 2)
 
     constant = 1-totals[0][1]/totals[0][0]
-    estimates, ranks = [], dict(risk=[], value=[], valueFlat=[])
+    estimates, ranks = [], dict(risk=[], value=[], valueFlat=[], riskFlat=[])
     for i, row in enumerate(cells):
         start = i-i%3
         risk, value = score(row)
         flat_risk, flat_value = score(pool(cells[start:start+3]))
         estimates.append((constant, flat_risk, risk))
-        for key, val in zip(ranks, (risk, value, flat_value)):
+        for key, val in zip(ranks, (risk, value, flat_value, flat_risk)):
             ranks[key].append(floor(val*1_000_000+0.5))
     return estimates, ranks
 
 
 def replay(log, env, world, k, method, *, training=None, ranks=None, votes=None,
-           stable=None, observed=None):
+           stable=None, observed=None, forecast=None):
     onset, pair, roles, schedule, draws = env
     history = [[0]*4 for _ in topics]
     stamps = [[0]*4 for _ in topics]
     last = [-1]*8
     cells = []
     hits = focus = declining = 0
+    used = before = early = pre_focus = 0
     contact = False
     targets = [r.index(3) for r in roles]
     for t in range(160):
@@ -121,18 +122,31 @@ def replay(log, env, world, k, method, *, training=None, ranks=None, votes=None,
                     elif method == "qwen":
                         bucket = (age >= 4) + (age >= 8) + (age >= 16) + (age >= 32)
                         score = votes[w, v, bucket]
-                    elif method in ("value", "risk", "valueFlat"):
+                    elif method == "rise":
+                        prior = forecast[cells[-4][d]][2] if len(cells) >= 4 else 0
+                        score = floor(1_000_000*(forecast[cell][2]-prior) + 0.5)
+                    elif method == "optional":
+                        score = ranks["value"][cell]
+                    elif ranks is not None and method in ranks:
                         score = ranks[method][cell]
                 priority.append((-score, last[d], d))
-            if training is not None:
+            if training is not None or method == "rise":
                 cells.append(group)
             if method == "random":
                 selected = schedule[t-64][:k]
             else:
                 selected = [x[2] for x in sorted(priority)[:k]]
-            assert len(set(selected)) == k
+            if t % 4 and method in ("optional", "sparse") and min(priority)[0] >= 0:
+                selected = []
+            else:
+                assert len(set(selected)) == k
+            used += len(selected)
             for d in selected:
                 last[d] = t
+                if onset-16 <= t < onset:
+                    before += 1
+                    pre_focus += d in pair
+                early += onset <= t < onset+16
                 focus += d in pair and onset <= t < onset+16
                 declining += group[d] % 3 == 0
             chosen = [challengers[d] if d in selected else leaders[d] for d in topics]
@@ -176,7 +190,10 @@ def replay(log, env, world, k, method, *, training=None, ranks=None, votes=None,
         adoption = next((t for t in range(8, 57) if sum(visits[t-8:t]) >= 5), None)
         if adoption:
             latencies.append(adoption)
-    return hits, focus, declining, latencies
+    result = hits, focus, declining, latencies
+    if forecast is not None:
+        return (*result, used, pre_focus, before, early)
+    return result
 
 
 def audit_training():

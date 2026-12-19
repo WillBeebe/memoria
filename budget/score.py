@@ -31,7 +31,7 @@ def summarize(rows, k):
                 adopted=len(times), targets=len(rows)*2, medianIfAdopted=median(times) if times else None)
 
 
-def compare(sample, records, selected):
+def compare(sample, records, selected, pairs=None):
     def hits(name):
         return [sum(records[w][name][i][0] for w in selected) for i in range(256)]
 
@@ -41,6 +41,8 @@ def compare(sample, records, selected):
         def points(n):
             return round(100*n/(256*len(selected)*768), 6)
         return [points(n) for n in (sum(diff), totals[249], totals[9749])]
+    if pairs:
+        return {a+'-'+b: delta(a, b) for a, b in pairs}
     result = {}
     for k in ("1-", "2-"):
         for method in ("value", "risk", "valueFlat", "decline", "random", "qwen"):

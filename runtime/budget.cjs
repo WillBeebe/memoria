@@ -40,7 +40,11 @@ function fari_budget() {
     _selected.put(_i,0);
   return 0;
   }
-    function _allocate(_count,_revisit) { tick();
+    function _rise(_current,_prior) { tick();
+    return finite(((_current)-(_prior)));
+  return 0;
+  }
+    function _allocate(_count,_revisit,_optional) { tick();
     for(let _j=0; _j<2; _j++){ tick();
       if (((_j)<(_count)?1:0)) {
         let _best = finite((-(1)));
@@ -58,7 +62,9 @@ function fari_budget() {
             }
           }
         }
-        _selected.put(_best,1);
+        if (((((((((_revisit)===(1)?1:0))!==0||(((_optional)===(0)?1:0))!==0)?1:0))!==0||(((_scores(_best))>(0)?1:0))!==0)?1:0)) {
+          _selected.put(_best,1);
+        }
       }
     }
   return 0;
@@ -73,7 +79,8 @@ function fari_budget() {
     risk: (...a)=>{fuel=0;if(a.length!==3)throw new TypeError('arity'); return _risk(...a.map(finite));},
     value: (...a)=>{fuel=0;if(a.length!==6)throw new TypeError('arity'); return _value(...a.map(finite));},
     offer: (...a)=>{fuel=0;if(a.length!==3)throw new TypeError('arity'); return _offer(...a.map(finite));},
-    allocate: (...a)=>{fuel=0;if(a.length!==2)throw new TypeError('arity'); return _allocate(...a.map(finite));},
+    rise: (...a)=>{fuel=0;if(a.length!==2)throw new TypeError('arity'); return _rise(...a.map(finite));},
+    allocate: (...a)=>{fuel=0;if(a.length!==3)throw new TypeError('arity'); return _allocate(...a.map(finite));},
     probe: (...a)=>{fuel=0;if(a.length!==1)throw new TypeError('arity'); return _probe(...a.map(finite));},
   });
 }

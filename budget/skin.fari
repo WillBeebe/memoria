@@ -1,0 +1,85 @@
+rule "h1"
+    font_size = "clamp(37px, 6vw, 56px)"
+end
+rule "h2"
+    font_size = "26px"
+end
+rule "label, summary"
+    cursor = "pointer"
+end
+rule "input"
+    margin = "0 6px 0 0"
+end
+rule "label"
+    margin_right = "19px"
+    font_size = "15px"
+end
+rule ".panel"
+    display = "none"
+end
+rule "#abrupt:checked ~ .abrupt, #gradual:checked ~ .gradual, #silent:checked ~ .silent, #stable:checked ~ .stable"
+    display = "block"
+end
+rule ".card"
+    margin = "17px 0 9px"
+end
+rule ".plot"
+    display = "block"
+    width = "100%"
+end
+rule ".plot text"
+    font_size = "16px"
+end
+rule ".legend"
+    font_size = "14px"
+    display = "flex"
+    gap = "16px"
+    flex_wrap = "wrap"
+end
+rule "table"
+    width = "100%"
+    margin = "12px 0"
+end
+rule "td, th"
+    font_size = "14px"
+    text_align = "right"
+    padding = "9px 0"
+    border_top = "1px solid #ffffff22"
+end
+rule "th:first-child"
+    text_align = "left"
+end
+rule "th"
+    font_weight = "500"
+end
+rule "thead"
+    color = "#bec8cd"
+end
+rule "summary"
+    padding = "14px 0"
+    color = "#ffcc79"
+end
+rule ".panel p, details p"
+    font_size = "14px"
+end
+media "(max-width: 530px)"
+    rule "label, header, .legend, td, th"
+        font_size = "12px"
+    end
+    rule "label"
+        margin_right = "7px"
+    end
+    rule ".legend"
+        gap = "8px"
+    end
+    rule ".card"
+        padding = "13px"
+    end
+    rule "h2"
+        font_size = "22px"
+    end
+    rule "input"
+        margin_right = "3px"
+    end
+end
+end

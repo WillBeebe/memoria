@@ -19,6 +19,8 @@ with ZipFile(delivery/"Memoria.zip", "w", ZIP_DEFLATED) as z:
     z.write("runtime/trust.cjs")
     z.write("runtime/recent.cjs")
     z.write("runtime/curiosity.cjs")
+    z.write("runtime/budget.cjs")
+    z.write(build/"Budget.html","Budget.html")
     z.write(build/"Curiosity.html","Curiosity.html")
     z.write(build/"Shift.html","Shift.html")
     z.write(build/"Domains.html","Domains.html")
@@ -28,6 +30,8 @@ with ZipFile(delivery/"Memoria.zip", "w", ZIP_DEFLATED) as z:
     z.write(build/"Retrieve.html","Retrieve.html")
     z.write(build/"Compose.html","Compose.html")
     z.writestr("START.md", """# Shared memory in Fari
+
+Open **Budget.html** to compare the cost of exploration with the chance of finding a better source.
 
 Open **Curiosity.html** to see how a reader rediscovers a source with only one grade per round.
 
@@ -60,7 +64,7 @@ Try a different room from second00 to second31. These are read-only snapshots fr
     for p in Path('.').iterdir():
         if p.is_file() and not p.name.startswith('.'):
             z.write(p)
-    for folder in ('results','precision','docs','site','assets','handoff','compose','retrieve','beam','flash','trust','domains','shift','curiosity'):
+    for folder in ('results','precision','docs','site','assets','handoff','compose','retrieve','beam','flash','trust','domains','shift','curiosity','budget'):
         for p in Path(folder).rglob('*'):
             if p.is_file() and '__pycache__' not in p.parts:
                 z.write(p)
