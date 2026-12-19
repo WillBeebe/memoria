@@ -1,0 +1,918 @@
+{
+  "Observations": 171520,
+  "Levels": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    64,
+    992,
+    1208,
+    798,
+    494,
+    540
+  ],
+  "Memory": "35ce6502574451296ee50cd66a864ef75f51a6983bec58c5ecc68bbef9b3da79",
+  "Forecasts": "c68849a63f5ff6c48b34874819ca4a165837808885f4276b3ebb06d0da237b37",
+  "Search": [
+    {
+      "Name": "full",
+      "Peak": 2001,
+      "Scores": [
+        {
+          "Step": 12,
+          "First": 240,
+          "Top12": 998,
+          "Edges": 432000,
+          "MeanWidth": 25,
+          "Retained": 1
+        },
+        {
+          "Step": 100,
+          "First": 72,
+          "Top12": 728,
+          "Edges": 30000000,
+          "MeanWidth": 201,
+          "Retained": 1
+        },
+        {
+          "Step": 500,
+          "First": 33,
+          "Top12": 399,
+          "Edges": 750000000,
+          "MeanWidth": 1001,
+          "Retained": 1
+        },
+        {
+          "Step": 1000,
+          "First": 23,
+          "Top12": 271,
+          "Edges": 3000000000,
+          "MeanWidth": 2001,
+          "Retained": 1
+        }
+      ]
+    },
+    {
+      "Name": "adaptive",
+      "Peak": 198,
+      "Scores": [
+        {
+          "Step": 12,
+          "First": 240,
+          "Top12": 998,
+          "Edges": 395022,
+          "MeanWidth": 19.36,
+          "Retained": 0.999999797
+        },
+        {
+          "Step": 100,
+          "First": 72,
+          "Top12": 728,
+          "Edges": 10499598,
+          "MeanWidth": 51.82,
+          "Retained": 0.999994891
+        },
+        {
+          "Step": 500,
+          "First": 33,
+          "Top12": 399,
+          "Edges": 111388482,
+          "MeanWidth": 109.1,
+          "Retained": 0.999969701
+        },
+        {
+          "Step": 1000,
+          "First": 23,
+          "Top12": 271,
+          "Edges": 308870400,
+          "MeanWidth": 151.639,
+          "Retained": 0.999937524
+        }
+      ]
+    },
+    {
+      "Name": "one",
+      "Peak": 1,
+      "Scores": [
+        {
+          "Step": 12,
+          "First": 219,
+          "Top12": 219,
+          "Edges": 36000,
+          "MeanWidth": 1,
+          "Retained": 0.042145572
+        },
+        {
+          "Step": 100,
+          "First": 49,
+          "Top12": 49,
+          "Edges": 300000,
+          "MeanWidth": 1,
+          "Retained": 5e-9
+        },
+        {
+          "Step": 500,
+          "First": 8,
+          "Top12": 8,
+          "Edges": 1500000,
+          "MeanWidth": 1,
+          "Retained": 0
+        },
+        {
+          "Step": 1000,
+          "First": 11,
+          "Top12": 11,
+          "Edges": 3000000,
+          "MeanWidth": 1,
+          "Retained": 0
+        }
+      ]
+    },
+    {
+      "Name": "four",
+      "Peak": 4,
+      "Scores": [
+        {
+          "Step": 12,
+          "First": 236,
+          "Top12": 728,
+          "Edges": 132000,
+          "MeanWidth": 4,
+          "Retained": 0.635809588
+        },
+        {
+          "Step": 100,
+          "First": 65,
+          "Top12": 237,
+          "Edges": 1188000,
+          "MeanWidth": 4,
+          "Retained": 0.010358769
+        },
+        {
+          "Step": 500,
+          "First": 27,
+          "Top12": 85,
+          "Edges": 5988000,
+          "MeanWidth": 4,
+          "Retained": 0
+        },
+        {
+          "Step": 1000,
+          "First": 16,
+          "Top12": 52,
+          "Edges": 11988000,
+          "MeanWidth": 4,
+          "Retained": 0
+        }
+      ]
+    },
+    {
+      "Name": "twelve",
+      "Peak": 12,
+      "Scores": [
+        {
+          "Step": 12,
+          "First": 240,
+          "Top12": 998,
+          "Edges": 324000,
+          "MeanWidth": 12,
+          "Retained": 0.997964706
+        },
+        {
+          "Step": 100,
+          "First": 64,
+          "Top12": 708,
+          "Edges": 3492000,
+          "MeanWidth": 12,
+          "Retained": 0.547463298
+        },
+        {
+          "Step": 500,
+          "First": 25,
+          "Top12": 333,
+          "Edges": 17892000,
+          "MeanWidth": 12,
+          "Retained": 0.019627932
+        },
+        {
+          "Step": 1000,
+          "First": 17,
+          "Top12": 235,
+          "Edges": 35892000,
+          "MeanWidth": 12,
+          "Retained": 0.000288699
+        }
+      ]
+    },
+    {
+      "Name": "32",
+      "Peak": 32,
+      "Scores": [
+        {
+          "Step": 12,
+          "First": 240,
+          "Top12": 998,
+          "Edges": 432000,
+          "MeanWidth": 25,
+          "Retained": 1
+        },
+        {
+          "Step": 100,
+          "First": 72,
+          "Top12": 728,
+          "Edges": 8832000,
+          "MeanWidth": 32,
+          "Retained": 0.993742368
+        },
+        {
+          "Step": 500,
+          "First": 32,
+          "Top12": 395,
+          "Edges": 47232000,
+          "MeanWidth": 32,
+          "Retained": 0.659052398
+        },
+        {
+          "Step": 1000,
+          "First": 24,
+          "Top12": 257,
+          "Edges": 95232000,
+          "MeanWidth": 32,
+          "Retained": 0.333269412
+        }
+      ]
+    },
+    {
+      "Name": "64",
+      "Peak": 64,
+      "Scores": [
+        {
+          "Step": 12,
+          "First": 240,
+          "Top12": 998,
+          "Edges": 432000,
+          "MeanWidth": 25,
+          "Retained": 1
+        },
+        {
+          "Step": 100,
+          "First": 72,
+          "Top12": 728,
+          "Edges": 16128000,
+          "MeanWidth": 64,
+          "Retained": 0.999999855
+        },
+        {
+          "Step": 500,
+          "First": 33,
+          "Top12": 399,
+          "Edges": 92928000,
+          "MeanWidth": 64,
+          "Retained": 0.983042401
+        },
+        {
+          "Step": 1000,
+          "First": 23,
+          "Top12": 267,
+          "Edges": 188928000,
+          "MeanWidth": 64,
+          "Retained": 0.879931152
+        }
+      ]
+    },
+    {
+      "Name": "flat",
+      "Peak": 228,
+      "Scores": [
+        {
+          "Step": 12,
+          "First": 194,
+          "Top12": 997,
+          "Edges": 417999,
+          "MeanWidth": 22.44,
+          "Retained": 0.999999893
+        },
+        {
+          "Step": 100,
+          "First": 57,
+          "Top12": 648,
+          "Edges": 13503651,
+          "MeanWidth": 67.828,
+          "Retained": 0.999995394
+        },
+        {
+          "Step": 500,
+          "First": 28,
+          "Top12": 246,
+          "Edges": 145795983,
+          "MeanWidth": 142.465,
+          "Retained": 0.999972712
+        },
+        {
+          "Step": 1000,
+          "First": 18,
+          "Top12": 169,
+          "Edges": 402094746,
+          "MeanWidth": 195.953,
+          "Retained": 0.999943867
+        }
+      ]
+    },
+    {
+      "Name": "pooled",
+      "Peak": 148,
+      "Scores": [
+        {
+          "Step": 12,
+          "First": 219,
+          "Top12": 996,
+          "Edges": 402000,
+          "MeanWidth": 20,
+          "Retained": 0.999999752
+        },
+        {
+          "Step": 100,
+          "First": 48,
+          "Top12": 531,
+          "Edges": 10671000,
+          "MeanWidth": 53,
+          "Retained": 0.99999454
+        },
+        {
+          "Step": 500,
+          "First": 17,
+          "Top12": 172,
+          "Edges": 112071000,
+          "MeanWidth": 109,
+          "Retained": 0.999966433
+        },
+        {
+          "Step": 1000,
+          "First": 12,
+          "Top12": 103,
+          "Edges": 306753000,
+          "MeanWidth": 148,
+          "Retained": 0.999928589
+        }
+      ]
+    },
+    {
+      "Name": "rotated",
+      "Peak": 198,
+      "Scores": [
+        {
+          "Step": 12,
+          "First": 175,
+          "Top12": 994,
+          "Edges": 394998,
+          "MeanWidth": 19.365,
+          "Retained": 0.999999795
+        },
+        {
+          "Step": 100,
+          "First": 42,
+          "Top12": 375,
+          "Edges": 10478733,
+          "MeanWidth": 51.545,
+          "Retained": 0.999994881
+        },
+        {
+          "Step": 500,
+          "First": 4,
+          "Top12": 101,
+          "Edges": 111312444,
+          "MeanWidth": 109.128,
+          "Retained": 0.999969672
+        },
+        {
+          "Step": 1000,
+          "First": 1,
+          "Top12": 22,
+          "Edges": 308359743,
+          "MeanWidth": 150.97,
+          "Retained": 0.999937562
+        }
+      ]
+    }
+  ],
+  "Normal": [
+    {
+      "Name": "frozen",
+      "Receipts": 0,
+      "Wakes": 0,
+      "Replans": 0,
+      "Changes": 0,
+      "Observers": 0,
+      "PreChange": 0,
+      "Detected": 0,
+      "Misses": 1000,
+      "Queued": 0,
+      "MaxWait": 0,
+      "Peak": 0,
+      "MedianDelay": 200,
+      "SleepPct": 100,
+      "First": 23,
+      "Top12": 271,
+      "Gained": 0,
+      "Lost": 0
+    },
+    {
+      "Name": "every250",
+      "Receipts": 3000,
+      "Wakes": 3000,
+      "Replans": 3000,
+      "Changes": 2990,
+      "Observers": 1000,
+      "PreChange": 1000,
+      "Detected": 1000,
+      "Misses": 0,
+      "Queued": 21960,
+      "MaxWait": 15,
+      "Peak": 64,
+      "MedianDelay": 100,
+      "SleepPct": 97.504,
+      "First": 43,
+      "Top12": 514,
+      "Gained": 368,
+      "Lost": 125
+    },
+    {
+      "Name": "every25",
+      "Receipts": 30000,
+      "Wakes": 30000,
+      "Replans": 30000,
+      "Changes": 29216,
+      "Observers": 1000,
+      "PreChange": 16000,
+      "Detected": 1000,
+      "Misses": 0,
+      "Queued": 219600,
+      "MaxWait": 15,
+      "Peak": 64,
+      "MedianDelay": 25,
+      "SleepPct": 75.04,
+      "First": 43,
+      "Top12": 514,
+      "Gained": 368,
+      "Lost": 125
+    },
+    {
+      "Name": "outside90",
+      "Receipts": 30000,
+      "Wakes": 1019,
+      "Replans": 363,
+      "Changes": 363,
+      "Observers": 429,
+      "PreChange": 731,
+      "Detected": 95,
+      "Misses": 905,
+      "Queued": 59,
+      "MaxWait": 1,
+      "Peak": 64,
+      "MedianDelay": 200,
+      "SleepPct": 99.8922,
+      "First": 29,
+      "Top12": 347,
+      "Gained": 110,
+      "Lost": 34
+    },
+    {
+      "Name": "outside99",
+      "Receipts": 30000,
+      "Wakes": 110,
+      "Replans": 38,
+      "Changes": 38,
+      "Observers": 64,
+      "PreChange": 76,
+      "Detected": 10,
+      "Misses": 990,
+      "Queued": 0,
+      "MaxWait": 0,
+      "Peak": 10,
+      "MedianDelay": 200,
+      "SleepPct": 99.989,
+      "First": 23,
+      "Top12": 282,
+      "Gained": 15,
+      "Lost": 4
+    },
+    {
+      "Name": "outside999",
+      "Receipts": 30000,
+      "Wakes": 15,
+      "Replans": 6,
+      "Changes": 6,
+      "Observers": 8,
+      "PreChange": 10,
+      "Detected": 2,
+      "Misses": 998,
+      "Queued": 0,
+      "MaxWait": 0,
+      "Peak": 2,
+      "MedianDelay": 200,
+      "SleepPct": 99.9985,
+      "First": 23,
+      "Top12": 272,
+      "Gained": 2,
+      "Lost": 1
+    }
+  ],
+  "Incident": [
+    {
+      "Name": "frozen",
+      "Receipts": 0,
+      "Wakes": 0,
+      "Replans": 0,
+      "Changes": 0,
+      "Observers": 0,
+      "PreChange": 0,
+      "Detected": 0,
+      "Misses": 1000,
+      "Queued": 0,
+      "MaxWait": 0,
+      "Peak": 0,
+      "MedianDelay": 200,
+      "SleepPct": 100,
+      "First": 1,
+      "Top12": 3,
+      "Gained": 0,
+      "Lost": 0
+    },
+    {
+      "Name": "every250",
+      "Receipts": 3000,
+      "Wakes": 3000,
+      "Replans": 3000,
+      "Changes": 2995,
+      "Observers": 1000,
+      "PreChange": 1000,
+      "Detected": 1000,
+      "Misses": 0,
+      "Queued": 21960,
+      "MaxWait": 15,
+      "Peak": 64,
+      "MedianDelay": 100,
+      "SleepPct": 97.504,
+      "First": 65,
+      "Top12": 536,
+      "Gained": 536,
+      "Lost": 3
+    },
+    {
+      "Name": "every25",
+      "Receipts": 30000,
+      "Wakes": 30000,
+      "Replans": 30000,
+      "Changes": 29301,
+      "Observers": 1000,
+      "PreChange": 16000,
+      "Detected": 1000,
+      "Misses": 0,
+      "Queued": 219600,
+      "MaxWait": 15,
+      "Peak": 64,
+      "MedianDelay": 25,
+      "SleepPct": 75.04,
+      "First": 65,
+      "Top12": 536,
+      "Gained": 536,
+      "Lost": 3
+    },
+    {
+      "Name": "outside90",
+      "Receipts": 30000,
+      "Wakes": 4447,
+      "Replans": 2840,
+      "Changes": 2840,
+      "Observers": 1000,
+      "PreChange": 731,
+      "Detected": 999,
+      "Misses": 1,
+      "Queued": 19954,
+      "MaxWait": 15,
+      "Peak": 64,
+      "MedianDelay": 50,
+      "SleepPct": 97.5599,
+      "First": 45,
+      "Top12": 420,
+      "Gained": 420,
+      "Lost": 3
+    },
+    {
+      "Name": "outside99",
+      "Receipts": 30000,
+      "Wakes": 2496,
+      "Replans": 1732,
+      "Changes": 1732,
+      "Observers": 982,
+      "PreChange": 76,
+      "Detected": 976,
+      "Misses": 24,
+      "Queued": 12532,
+      "MaxWait": 14,
+      "Peak": 64,
+      "MedianDelay": 75,
+      "SleepPct": 98.4972,
+      "First": 33,
+      "Top12": 365,
+      "Gained": 363,
+      "Lost": 1
+    },
+    {
+      "Name": "outside999",
+      "Receipts": 30000,
+      "Wakes": 1880,
+      "Replans": 1199,
+      "Changes": 1199,
+      "Observers": 896,
+      "PreChange": 10,
+      "Detected": 889,
+      "Misses": 111,
+      "Queued": 7668,
+      "MaxWait": 13,
+      "Peak": 64,
+      "MedianDelay": 75,
+      "SleepPct": 99.0452,
+      "First": 27,
+      "Top12": 324,
+      "Gained": 321,
+      "Lost": 0
+    }
+  ],
+  "Example": [
+    {
+      "Time": 25,
+      "Forward": 22,
+      "Low": 17,
+      "High": 31,
+      "Target": 949,
+      "Wake": false,
+      "Revised": false
+    },
+    {
+      "Time": 50,
+      "Forward": 42,
+      "Low": 39,
+      "High": 57,
+      "Target": 949,
+      "Wake": false,
+      "Revised": false
+    },
+    {
+      "Time": 75,
+      "Forward": 63,
+      "Low": 60,
+      "High": 83,
+      "Target": 949,
+      "Wake": false,
+      "Revised": false
+    },
+    {
+      "Time": 100,
+      "Forward": 92,
+      "Low": 81,
+      "High": 109,
+      "Target": 949,
+      "Wake": false,
+      "Revised": false
+    },
+    {
+      "Time": 125,
+      "Forward": 110,
+      "Low": 104,
+      "High": 135,
+      "Target": 949,
+      "Wake": false,
+      "Revised": false
+    },
+    {
+      "Time": 150,
+      "Forward": 135,
+      "Low": 126,
+      "High": 161,
+      "Target": 949,
+      "Wake": false,
+      "Revised": false
+    },
+    {
+      "Time": 175,
+      "Forward": 160,
+      "Low": 150,
+      "High": 186,
+      "Target": 949,
+      "Wake": false,
+      "Revised": false
+    },
+    {
+      "Time": 200,
+      "Forward": 179,
+      "Low": 173,
+      "High": 211,
+      "Target": 949,
+      "Wake": false,
+      "Revised": false
+    },
+    {
+      "Time": 225,
+      "Forward": 204,
+      "Low": 195,
+      "High": 235,
+      "Target": 949,
+      "Wake": false,
+      "Revised": false
+    },
+    {
+      "Time": 250,
+      "Forward": 230,
+      "Low": 219,
+      "High": 260,
+      "Target": 949,
+      "Wake": false,
+      "Revised": false
+    },
+    {
+      "Time": 275,
+      "Forward": 256,
+      "Low": 241,
+      "High": 286,
+      "Target": 949,
+      "Wake": false,
+      "Revised": false
+    },
+    {
+      "Time": 300,
+      "Forward": 282,
+      "Low": 265,
+      "High": 311,
+      "Target": 949,
+      "Wake": false,
+      "Revised": false
+    },
+    {
+      "Time": 325,
+      "Forward": 307,
+      "Low": 289,
+      "High": 336,
+      "Target": 949,
+      "Wake": false,
+      "Revised": false
+    },
+    {
+      "Time": 350,
+      "Forward": 327,
+      "Low": 313,
+      "High": 362,
+      "Target": 949,
+      "Wake": false,
+      "Revised": false
+    },
+    {
+      "Time": 375,
+      "Forward": 354,
+      "Low": 336,
+      "High": 387,
+      "Target": 949,
+      "Wake": false,
+      "Revised": false
+    },
+    {
+      "Time": 400,
+      "Forward": 380,
+      "Low": 361,
+      "High": 412,
+      "Target": 949,
+      "Wake": false,
+      "Revised": false
+    },
+    {
+      "Time": 425,
+      "Forward": 397,
+      "Low": 384,
+      "High": 437,
+      "Target": 949,
+      "Wake": false,
+      "Revised": false
+    },
+    {
+      "Time": 450,
+      "Forward": 405,
+      "Low": 408,
+      "High": 463,
+      "Target": 949,
+      "Wake": true,
+      "Revised": false
+    },
+    {
+      "Time": 475,
+      "Forward": 417,
+      "Low": 432,
+      "High": 489,
+      "Target": 913,
+      "Wake": true,
+      "Revised": true
+    },
+    {
+      "Time": 500,
+      "Forward": 424,
+      "Low": 436,
+      "High": 447,
+      "Target": 899,
+      "Wake": true,
+      "Revised": true
+    },
+    {
+      "Time": 525,
+      "Forward": 447,
+      "Low": 443,
+      "High": 455,
+      "Target": 899,
+      "Wake": false,
+      "Revised": false
+    },
+    {
+      "Time": 550,
+      "Forward": 472,
+      "Low": 466,
+      "High": 484,
+      "Target": 899,
+      "Wake": false,
+      "Revised": false
+    },
+    {
+      "Time": 575,
+      "Forward": 501,
+      "Low": 489,
+      "High": 511,
+      "Target": 899,
+      "Wake": false,
+      "Revised": false
+    },
+    {
+      "Time": 600,
+      "Forward": 524,
+      "Low": 512,
+      "High": 538,
+      "Target": 899,
+      "Wake": false,
+      "Revised": false
+    },
+    {
+      "Time": 625,
+      "Forward": 550,
+      "Low": 535,
+      "High": 565,
+      "Target": 899,
+      "Wake": false,
+      "Revised": false
+    },
+    {
+      "Time": 650,
+      "Forward": 577,
+      "Low": 558,
+      "High": 591,
+      "Target": 899,
+      "Wake": false,
+      "Revised": false
+    },
+    {
+      "Time": 675,
+      "Forward": 597,
+      "Low": 582,
+      "High": 618,
+      "Target": 899,
+      "Wake": false,
+      "Revised": false
+    },
+    {
+      "Time": 700,
+      "Forward": 620,
+      "Low": 606,
+      "High": 645,
+      "Target": 899,
+      "Wake": false,
+      "Revised": false
+    },
+    {
+      "Time": 725,
+      "Forward": 647,
+      "Low": 630,
+      "High": 672,
+      "Target": 899,
+      "Wake": false,
+      "Revised": false
+    },
+    {
+      "Time": 750,
+      "Forward": 675,
+      "Low": 655,
+      "High": 699,
+      "Target": 899,
+      "Wake": false,
+      "Revised": false
+    }
+  ]
+}

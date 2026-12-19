@@ -1,0 +1,26 @@
+fari 4
+type Samples = Range<0,4294967295>
+type Depth = Range<0,12>
+
+export refrain use_history(depth: Depth, samples: Samples) -> Bool ! {}
+    return depth == 0 or samples >= 128
+end
+
+export refrain learn(resolved: Bool, synthetic_branch: Bool, training: Bool) -> Bool ! {}
+    return resolved and training and not synthetic_branch
+end
+
+export refrain trim(fixed: Bool, exceeds_width: Bool, within_budget: Bool) -> Bool ! {}
+    return match fixed
+        true -> exceeds_width
+        false -> within_budget
+    end
+end
+
+export refrain wake(fresh: Bool, outside: Bool) -> Bool ! {}
+    return fresh and outside
+end
+
+export refrain revise(current: Bool, outside: Bool, severe: Bool, repeated: Bool) -> Bool ! {}
+    return current and outside and (severe or repeated)
+end

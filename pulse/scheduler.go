@@ -87,6 +87,7 @@ type Scheduler struct {
 	now         int64
 	order       uint64
 	stats       Stats
+	watchUntil  int64
 }
 
 var (
@@ -170,6 +171,9 @@ func (s *Scheduler) Take(t int64) (Ticket, int64, bool, error) {
 	if err := s.advance(t); err != nil {
 		return Ticket{}, 0, false, err
 	}
+	if s.watchUntil != 0 && t >= s.watchUntil {
+		return Ticket{}, 0, false, nil
+	}
 	if len(s.live) == s.cfg.Slots || s.ready[0].at > t {
 		next := int64(math.MaxInt64)
 		if len(s.live) > 0 {
@@ -181,7 +185,10 @@ func (s *Scheduler) Take(t int64) (Ticket, int64, bool, error) {
 		return Ticket{}, next, false, nil
 	}
 	n := heap.Pop(&s.ready).(*node)
-	q := checked(rules.RequestSize(uint64(n.pressure), n.invited))
+	var q uint64
+	if s.watchUntil == 0 {
+		q = checked(rules.RequestSize(uint64(n.pressure), n.invited))
+	}
 	n.ordinal++
 	n.ticket = Ticket{n.id, int(q), t, t + s.cfg.Timeout, n.ordinal, n.invited, s}
 	n.invited = false
@@ -237,7 +244,7 @@ func (s *Scheduler) Wake(t int64, id int) error {
 func (s *Scheduler) Reply(t int64, r Ticket, agree int) (bool, error) {
 	s.mu.Lock()
 	defer s.mu.Unlock()
-	if r.owner != s || r.Node < 0 || r.Node >= len(s.nodes) {
+	if s.watchUntil != 0 || r.owner != s || r.Node < 0 || r.Node >= len(s.nodes) {
 		return false, ErrReply
 	}
 	n := &s.nodes[r.Node]
