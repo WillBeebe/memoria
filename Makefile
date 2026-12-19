@@ -63,3 +63,18 @@ renew-audit:
 renew-score:
 	python3 renewal/score.py
 	cmp build/renewal/score.json renewal/results/score.json
+.PHONY: intrinsic intrinsic-fit intrinsic-test intrinsic-audit intrinsic-score
+intrinsic: intrinsic-fit intrinsic-test
+	$(NODE) intrinsic/run.cjs
+	$(MAKE) intrinsic-audit
+	$(MAKE) intrinsic-score
+intrinsic-fit:
+	$(NODE) intrinsic/train.cjs
+	cmp build/intrinsic/model.json intrinsic/results/model.json
+intrinsic-test:
+	$(NODE) intrinsic/test.cjs
+intrinsic-audit:
+	$(NODE) intrinsic/audit.cjs
+intrinsic-score:
+	python3 intrinsic/score.py
+	cmp build/intrinsic/score.json intrinsic/results/score.json

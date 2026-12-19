@@ -87,4 +87,4 @@ if(require.main===module){
   if(isMainThread)main().catch(e=>{console.error(e);process.exitCode=1})
   else for(let i=workerData.id;i<256;i+=workerData.jobs)fs.writeFileSync(root+i+'.bin',network(i))
 }
-module.exports={network}
+module.exports={network,environment,simulate}

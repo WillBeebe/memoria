@@ -1,0 +1,64 @@
+fari 4
+export game interest
+# Four consecutive ages per history cell permit the age-pooled control.
+fn cell(top, challenger, strong, age)
+    let a = choose(top < 5, 0, choose(top < 7, 1, 2))
+    let b = choose(challenger < 3, 0, choose(challenger < 5, 1, 2))
+    let c = choose(age < 128, 0, choose(age < 256, 1, choose(age < 512, 2, 3)))
+    return ((a * 3 + b) * 2 + strong) * 4 + c
+end
+fn priority(n, total, squares)
+    when n < 64
+        return 0
+    end
+    let variance = (n * squares - total * total) / (n - 1)
+    return floor(1000000 * (total - sqrt(variance)) / (n + 128) + 0.5)
+end
+state peak[32]
+state chosen = -1
+state score = 0
+state wait = 0
+state more = 0
+fn strong(slot)
+    return peak(slot)
+end
+fn observe(slot, wins)
+    when wins >= 7
+        set peak(slot) = 1
+    end
+end
+fn begin()
+    set chosen = -1
+    set score = 0
+    set wait = 0
+end
+fn offer(slot, value, age)
+    when age >= 32 && value > 0
+        when value > score || (value == score && age > wait)
+            set chosen = slot
+            set score = value
+            set wait = age
+        end
+    end
+end
+fn target()
+    return chosen
+end
+fn remaining()
+    return more
+end
+fn resume(slot, steps)
+    set chosen = slot
+    set more = steps
+end
+fn proceed(hit, promoted)
+    when more == 0
+        set more = 8
+    end
+    set more = more - 1
+    when hit == 0 || promoted == 1 || more == 0
+        set more = 0
+        set chosen = -1
+    end
+end
+end
