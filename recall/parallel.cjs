@@ -10,7 +10,7 @@ function parallel(file,start,n,network,finish) {
   }
   const jobs=Math.min(5,availableParallelism())
   Promise.all(Array.from({length:jobs},(_,id)=>new Promise((resolve,reject)=>{
-    const w=new Worker(file,{workerData:{id,jobs}})
+    const w=new Worker(file,{workerData:{id,jobs},argv:process.argv.slice(2)})
     w.once('message',resolve).once('error',reject)
     w.once('exit',code=>{if(code)reject(Error('exit '+code))})
   }))).then(parts=>finish(parts.flat().sort((a,b)=>a.seed-b.seed)))

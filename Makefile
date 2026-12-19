@@ -16,6 +16,7 @@ test:
 	$(NODE) intrinsic/test.cjs
 	$(NODE) targeting/test.cjs
 	$(NODE) recall/test.cjs
+	$(NODE) recall/veto-test.cjs
 	$(NODE) links/test.cjs
 	$(NODE) localtrust/test.cjs
 	$(NODE) adaptive/test.cjs
@@ -162,3 +163,10 @@ recall:
 	$(NODE) recall/run.cjs
 	python3 recall/score.py
 	cmp build/recall/score.json recall/results/score.json
+
+.PHONY: recall-veto
+recall-veto:
+	$(NODE) recall/veto-test.cjs
+	$(NODE) recall/run.cjs --veto
+	python3 recall/score.py --veto
+	cmp build/recall/veto.json recall/results/veto.json

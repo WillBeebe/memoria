@@ -42,6 +42,18 @@ function panel(id){
     <p><b class="a">Nobody returns.</b> Stale partners shared during ${pct(s.staleRounds,s.stale*1000,2)} of all measured pair decisions. ${pct(s.overrideEver,s.stale)} of stale pairs were used at least once while their slow link was off.</p>
     </div></section>`
 }
+const follow=require('./results/veto.json')
+const labels2={original:'Original',add:'Add only',veto:'Veto',fresh:'Fresh only'}
+const second=`<section class="card">
+  <h2>Can fresh evidence block stale advice?</h2>
+  <p>In a second test on 128 new networks, we tightened the limit. At most 5% of stale pairs could share even once in 1,000 rounds, including when only part of the group returned.</p>
+  <table><thead><tr><th>Reader</th><th>Stable<br>by 20</th><th>Median<br>onset</th><th>Stale ever<br>Stay</th><th>Stale ever<br>Partial</th></tr></thead><tbody>${Object.keys(labels2).map(id=>{
+    const t=follow.return[id],s=follow.stay[id],p=follow.partial[id]
+    return `<tr class="${t.passed?'b':''}"><th>${labels2[id]}</th><td>${pct(t.strict,t.possible)}</td><td>${t.delay.onset}</td><td>${pct(s.staleEver,s.stale)}</td><td>${pct(p.staleEver,p.stale)}</td></tr>`
+  }).join('')}</tbody></table>
+  <p>All three new readers use 128 simulated peer tasks and a higher threshold of 16,384. Add only can reopen a link. Veto can also block an ordinary link once that pair has a history. Fresh only tests every pair without an archive.</p>
+  <p>The veto reader used ${follow.stay.veto.staleEver} of 1,024 stale pairs in the stay test and ${follow.partial.veto.staleEver} of 384 in the partial test. ${follow.return.veto.passed?'It passed both limits and the speed target.':'It fell short of the combined target.'} The fresh-only reader matched its median reconnection time without an archive. After a deceptive 19-round return, sustained withdrawal began after a median ${follow.echo.veto.withdraw.onset} decisions.</p>
+</section>`
 const html=`<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Remembering former partners · Memoria</title><style>${css}</style><main class="wrap">
 <header><span class="brand">MEMORIA</span><span>Fari · 256 simulated networks</span></header>
@@ -51,13 +63,14 @@ ${Object.keys(names).map(id=>`<input type="radio" name="reader" id="${id}" ${id=
 ${Object.keys(names).map(panel).join('')}
 <h2 class="table-head">What does memory add?</h2>
 <p>Open readers apply the fast rule to any pair. Memory readers require a history of at least 128 consecutive linked decisions.</p>
-<table class="comparison"><thead><tr><th>Reader</th><th>Stable<br>by 20</th><th>Stale<br>at 20</th><th>False<br>links</th><th>Prediction<br>accuracy</th></tr></thead><tbody>
+<table class="comparison"><thead><tr><th>Reader</th><th>Stable<br>by 20</th><th>Stale<br>at 20</th><th>False<br>links</th><th>Correct<br>picks</th></tr></thead><tbody>
 ${Object.keys(report.methods).map(id=>{
   const r=report.return[id],s=report.stay[id]
   return `<tr><th>${labels[id]}</th><td>${pct(r.strict,r.possible)}</td><td>${pct(s.stale20,s.stale)}</td><td>${pct(r.unrelatedOn,r.unrelated,2)}</td><td>${pct(r.hits,report.networks*80000,2)}</td></tr>`
 }).join('')}</tbody></table>
-<small>False links measure sharing between unrelated pairs over the entire return run. Prediction accuracy covers all 10,000 rounds of that run. Stale at 20 uses the separate world in which nobody returns.</small>
+<small>False links measure sharing between unrelated pairs over the entire return run. Correct picks cover all 10,000 rounds of that run. Stale at 20 uses the separate world in which nobody returns.</small>
 <details><summary>Read the timing rules</summary><p>At decision 20, only 19 fresh grades per domain have arrived. The strict test requires a link throughout the final 64 decisions of the first period, no link throughout the final 64 of the second and a link on decisions 20 through 83 of the third. The target requires at least 50% strict returns and at most 5% stale use at decision 20 and across the first 1,000 rounds in both stale and partial worlds.</p>
 <p>Onset is the first decision of a run of 64 correct states. We use pairs that the original reader kept apart for 64 decisions before the return. Missing that absence or failing to complete the run by 1,000 counts as 1,000. The earlier 464 rounds included confirmation and newly formed links at both changes.</p></details>
+${second}
 <small>All domains use aligned roles and known success rates. Peer tasks share a partition with the main task and have independent outcomes. These are simulated signs, with no language model inference.</small></main></html>`
 fs.writeFileSync('build/Recall.html',html)

@@ -70,8 +70,8 @@ end
 rule "table"
     font_size = "11px"
 end
-rule "th"
-    width = "25%"
+rule "th:first-child"
+    width = "24%"
 end
 rule ".card"
     padding = "13px"

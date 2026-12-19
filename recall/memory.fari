@@ -72,11 +72,11 @@ fn update(choices, grades, slow, gated, high, peers)
                 when run(k) < 128
                     set run(k) = choose(base % 2 == 1, run(k) + 1, 0)
                 end
-                when base % 2 == 1 || (gated == 1 && run(k) < 128)
+                when gated != 2 && (base % 2 == 1 || (gated == 1 && run(k) < 128))
                     set strength(k) = 1
                     set enabled(k) = 0
                 end
-                when base % 2 == 0 && (gated == 0 || run(k) == 128)
+                when gated == 2 || (base % 2 == 0 && (gated == 0 || run(k) == 128))
                     let value = strength(k) * both / (pred(i) * pred(j)) * factor(word % 256)
                     set strength(k) = choose(value < 1, 1, choose(value > 4 * high, 4 * high, value))
                     when strength(k) >= high
@@ -95,6 +95,21 @@ fn update(choices, grades, slow, gated, high, peers)
         end
     end
     return mask
+end
+# Continuous evidence has authority over remembered pairs only.
+# Slow and fast are independent bitsets in lexicographic order.
+fn veto(slow, fast)
+    var output = 0
+    var bit = 1
+    var a = slow
+    var b = fast
+    repeat k 28
+        set output = output + bit * choose(run(k) == 128, b % 2, a % 2)
+        set a = floor(a / 2)
+        set b = floor(b / 2)
+        set bit = 2 * bit
+    end
+    return output
 end
 fn belief(i)
     return single(i)

@@ -46,6 +46,7 @@ bash budget/verify.sh
 "${NODE:-node}" localtrust/test.cjs
 "${NODE:-node}" links/test.cjs
 "${NODE:-node}" recall/test.cjs
+"${NODE:-node}" recall/veto-test.cjs
 if [[ ${1:-} != --replay ]]; then
     "${NODE:-node}" replay.cjs
     "${NODE:-node}" handoff/view.cjs --validation

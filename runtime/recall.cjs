@@ -83,11 +83,11 @@ function fari_memory() {
           if (((_run(_k))<(128)?1:0)) {
             _run.put(_k,((((((_base)%(2)))===(1)?1:0))!==0?(((_run(_k))+(1))): (0)));
           }
-          if ((((((((_base)%(2)))===(1)?1:0))!==0||(((((((_gated)===(1)?1:0))!==0&&(((_run(_k))<(128)?1:0))!==0)?1:0)))!==0)?1:0)) {
+          if ((((((_gated)!==(2)?1:0))!==0&&(((((((((_base)%(2)))===(1)?1:0))!==0||(((((((_gated)===(1)?1:0))!==0&&(((_run(_k))<(128)?1:0))!==0)?1:0)))!==0)?1:0)))!==0)?1:0)) {
             _strength.put(_k,1);
             _enabled.put(_k,0);
           }
-          if ((((((((_base)%(2)))===(0)?1:0))!==0&&(((((((_gated)===(0)?1:0))!==0||(((_run(_k))===(128)?1:0))!==0)?1:0)))!==0)?1:0)) {
+          if ((((((_gated)===(2)?1:0))!==0||(((((((((_base)%(2)))===(0)?1:0))!==0&&(((((((_gated)===(0)?1:0))!==0||(((_run(_k))===(128)?1:0))!==0)?1:0)))!==0)?1:0)))!==0)?1:0)) {
             const _value = finite(((((((_strength(_k))*(_both)))/((((_pred(_i))*(_pred(_j)))))))*(_factor(((_word)%(256))))));
             _strength.put(_k,((((_value)<(1)?1:0))!==0?(1): (((((_value)>(((4)*(_high)))?1:0))!==0?(((4)*(_high))): (_value)))));
             if (((_strength(_k))>=(_high)?1:0)) {
@@ -106,6 +106,20 @@ function fari_memory() {
       }
     }
     return finite(_mask);
+  return 0;
+  }
+    function _veto(_slow,_fast) { tick();
+    let _output = finite(0);
+    let _bit = finite(1);
+    let _a = finite(_slow);
+    let _b = finite(_fast);
+    for(let _k=0; _k<28; _k++){ tick();
+      _output = finite(((_output)+(((_bit)*(((((_run(_k))===(128)?1:0))!==0?(((_b)%(2))): (((_a)%(2)))))))));
+      _a = finite(Math.floor(((_a)/(2))));
+      _b = finite(Math.floor(((_b)/(2))));
+      _bit = finite(((2)*(_bit)));
+    }
+    return finite(_output);
   return 0;
   }
     function _belief(_i) { tick();
@@ -139,6 +153,7 @@ function fari_memory() {
     init: (...a)=>{fuel=0;if(a.length!==1)throw new TypeError('arity'); return _init(...a.map(finite));},
     counts: (...a)=>{fuel=0;if(a.length!==7)throw new TypeError('arity'); return _counts(...a.map(finite));},
     update: (...a)=>{fuel=0;if(a.length!==6)throw new TypeError('arity'); return _update(...a.map(finite));},
+    veto: (...a)=>{fuel=0;if(a.length!==2)throw new TypeError('arity'); return _veto(...a.map(finite));},
     belief: (...a)=>{fuel=0;if(a.length!==1)throw new TypeError('arity'); return _belief(...a.map(finite));},
     shared: (...a)=>{fuel=0;if(a.length!==1)throw new TypeError('arity'); return _shared(...a.map(finite));},
     streak: (...a)=>{fuel=0;if(a.length!==1)throw new TypeError('arity'); return _streak(...a.map(finite));},

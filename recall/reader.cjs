@@ -22,8 +22,8 @@ function pack(words, peers, packed) {
   }
 }
 
-function reader({peers=0,high=512,gated=true}={}, saved) {
-  if (!budgets.includes(peers) || !Number.isInteger(high) || high<5 || high>1e6 || typeof gated!=='boolean')
+function reader({peers=0,high=128,gated=true,continuous=false}={}, saved) {
+  if (!budgets.includes(peers) || !Number.isInteger(high) || high<5 || high>1e6 || typeof gated!=='boolean' || typeof continuous!=='boolean')
     throw Error('invalid recall policy')
   const base = links(), bank = memory(), packed = new Uint32Array(7)
   bank.init(peers)
@@ -36,7 +36,7 @@ function reader({peers=0,high=512,gated=true}={}, saved) {
         !valid(prior,8,probability) || !valid(shared,28,probability) ||
         !valid(run,28,x=>Number.isInteger(x) && x>=0 && x<=Math.min(original.steps,128)) ||
         !valid(strength,28,x=>Number.isFinite(x) && x>=1 && x<=4*high) ||
-        strength.some((v,k)=>((overlay>>k)&1 ? v<4 : v>=high) || (gated && run[k]<128 && v!==1)))
+        strength.some((v,k)=>((overlay>>k)&1 ? v<4 : v>=high) || (!continuous && gated && run[k]<128 && v!==1)))
       throw Error('invalid memory snapshot')
     checkSlow(original)
     slow = original.mask
@@ -51,7 +51,7 @@ function reader({peers=0,high=512,gated=true}={}, saved) {
   return Object.freeze({
     decide() {
       if (pending) throw Error('unresolved ticket')
-      const mask = slow | extra
+      const mask = continuous ? (gated ? bank.veto(slow,extra) : extra) : slow | extra
       // Override the vote only. The slow graph never counts a recall as membership.
       if (mask!==slow) base.loadLinks(mask)
       const choices = base.decide(0)
@@ -67,14 +67,14 @@ function reader({peers=0,high=512,gated=true}={}, saved) {
         pack(words,peers,packed)
         bank.counts(...packed)
       } else if (words!==undefined) throw Error('unexpected peers')
-      extra = bank.update(ticket.choices,grades,slow,Number(gated),high,peers)
+      extra = bank.update(ticket.choices,grades,slow,continuous ? 2 : Number(gated),high,peers)
       slow = base.resolve(grades,1,config.horizon,config.high,config.low)
       steps++
       pending = null
     },
     snapshot() {
       if (pending) throw Error('unresolved ticket')
-      return {version:1,peers,high,gated,overlay:extra,
+      return {version:1,peers,high,gated,continuous,overlay:extra,
         original:{version:1,method:'live',...config,steps,mask:slow,
           traces:vector(8,base.localValue),scores:vector(28,base.pairValue)},
         prior:vector(8,bank.belief),shared:vector(28,bank.shared),

@@ -3,12 +3,15 @@ import hashlib
 import json
 import math
 import statistics as st
+import sys
 from pathlib import Path
 
 folder = Path('build/recall')
-data = json.loads((folder / 'audit.json').read_text())
+follow = '--veto' in sys.argv
+start, size = (170000,128) if follow else (160000,256)
+data = json.loads((folder / ('veto-audit.json' if follow else 'audit.json')).read_text())
 rows = data['rows']
-assert [r['seed'] for r in rows] == list(range(160000,160256))
+assert [r['seed'] for r in rows] == list(range(start,start+size))
 assert data['endings'] == ['return','stay','partial','echo']
 
 
@@ -32,7 +35,7 @@ def summarize(ending, method):
     group = [row[ending][method] for row in rows]
     result = {k:sum(r[k] for r in group) for k in group[0] if k not in ('delay','withdraw')}
     expected = dict(stay=0, partial=5, echo=8, **{'return':8})[ending]
-    assert result['possible'] == expected*256 and result['stale'] == (8-expected)*256
+    assert result['possible'] == expected*size and result['stale'] == (8-expected)*size
     if ending == 'echo':
         result['withdraw'] = lag([d for r in group for d in r['withdraw']])
         assert result['direct'] == sum(row['return'][method]['direct'] for row in rows)
@@ -45,6 +48,8 @@ def summarize(ending, method):
     comparisons = ['original']
     if method.startswith('memory'):
         comparisons.append(method.replace('memory','any'))
+    if method == 'veto':
+        comparisons.extend(['add','fresh'])
     for ref in comparisons:
         pairs = [(row[ending][method],row[ending][ref]) for row in rows]
         delta = result['vs'+ref] = {}
@@ -53,6 +58,8 @@ def summarize(ending, method):
         if expected and ending != 'echo':
             delta['strict'] = interval([100*(a['strict']-b['strict'])/expected for a,b in pairs])
         if expected < 8:
+            if follow:
+                delta['staleEver'] = interval([100*(a['staleEver']-b['staleEver'])/(8-expected) for a,b in pairs])
             delta['staleRounds'] = interval([100*(a['staleRounds']-b['staleRounds'])/(1000*a['stale'])
                                              for a,b in pairs])
     return result
@@ -68,5 +75,7 @@ for m, r in report['return'].items():
     r['passed'] = (2*r['strict'] >= r['possible'] and
                    all(20*x['stale20'] <= x['stale'] and
                        20*x['staleRounds'] <= 1000*x['stale'] for x in controls))
+    if follow:
+        r['passed'] = r['passed'] and all(20*x['staleEver'] <= x['stale'] for x in controls)
     print(m, r['direct'], r['strict'], r['delay'], r['passed'])
-(folder / 'score.json').write_text(json.dumps(report,indent=2)+'\n')
+(folder / ('veto.json' if follow else 'score.json')).write_text(json.dumps(report,indent=2)+'\n')
