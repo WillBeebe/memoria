@@ -3,7 +3,7 @@
 const assert=require('node:assert/strict')
 const {createHash}=require('node:crypto')
 const make=require('../runtime/interest.cjs')
-const methods=['learned','noAgeTrial','oldestTrial','lifelong']
+const methods=['learned','noAgeTrial','oldestTrial','lifelong','targeted','ageControl']
 function compileBank(model){
   const f=make(),{cells}=model
   const longer=model.kind==='memoria-lifelong-v1'
@@ -28,9 +28,11 @@ function compileBank(model){
 
 function trial(method,values){
   const f=make(),oldest=method==='oldestTrial'
-  const longer=method==='lifelong'
+  const rank=['targeted','ageControl'].includes(method)?
+    require('../targeting/reader.cjs').ranking(values,method==='ageControl'):null
+  const longer=method==='lifelong'||rank!==null
   const hits=Array(32).fill(0),seen=Array(32).fill(0)
-  const priority=oldest?null:values?.[method]
+  const priority=oldest?null:values?.[longer?'lifelong':method]
   if(!oldest)assert(priority&&Object.isFrozen(priority)&&priority.length===(longer?192:72))
   function select(t,states,alarm){
     if(alarm.oldest()>=0){
@@ -38,6 +40,7 @@ function trial(method,values){
       return -1
     }
     if(f.remaining())return f.target()
+    if(rank?.active())return rank.select(t,states,alarm,seen,f)
     if((t-160)%(oldest?64:8))return -1
     f.begin()
     for(let i=0;i<8;i++)if(t>=alarm.ready(i)){
@@ -56,15 +59,16 @@ function trial(method,values){
   }
   function observe(i,s,j,hit){
     const slot=i*4+j
-    if(longer){hits[slot]+=hit;seen[slot]++}
+    if(longer){hits[slot]+=hit;seen[slot]++;rank?.observe(slot,seen[slot],hit)}
     else f.observe(slot,s.wins(j))
     if(f.target()===slot)f.proceed(hit,Number(s.leader()===j))
   }
   function freeze(){
-    if(longer)return {slot:f.target(),remaining:f.remaining(),hits:hits.slice(),seen:seen.slice()}
+    if(longer)return {slot:f.target(),remaining:f.remaining(),hits:hits.slice(),seen:seen.slice(),
+      ...(rank?{rank:rank.freeze()}:{})}
     return {slot:f.target(),remaining:f.remaining(),peak:Array.from({length:32},(_,i)=>f.strong(i))}
   }
-  function restore({slot,remaining,peak,hits:correct,seen:visits},turn){
+  function restore({slot,remaining,peak,hits:correct,seen:visits,rank:records},turn){
     assert(Number.isInteger(remaining)&&remaining>=0&&remaining<8)
     assert(Number.isInteger(slot)&&(remaining?slot>=0&&slot<32:slot===-1))
     if(longer){
@@ -76,6 +80,7 @@ function trial(method,values){
         seen[i]=visits[i]
         if(i%4===3)assert.equal(seen[i-3]+seen[i-2]+seen[i-1]+seen[i],turn)
       }
+      if(rank)rank.restore(records,hits,seen)
     }else{
       assert(peak.length===32&&Array.from(peak).every(x=>x===0||x===1))
       for(let i=0;i<32;i++)if(peak[i])f.observe(i,7)

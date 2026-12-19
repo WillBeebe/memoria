@@ -1,0 +1,97 @@
+fari 4
+export game rank
+# Each slot sees only its own consultations. Use disjoint blocks so a
+# single streak does not count as repeated evidence of past expertise.
+state early[32]
+state partial[32]
+state peak[32]
+state proven[8]
+state anyPeak = 0
+# One vote per topic when an exceptional block first appears. A rival
+# retaining its form suggests a silent improvement rather than a collapse.
+state recentBits[32]
+state recentWins[32]
+state vote[8]
+state support = 0
+fn remember(topic, value)
+    set vote(topic) = value
+    when value > 0
+        set support = support + value - 5
+    end
+end
+fn evidence()
+    return support
+end
+fn signal(topic)
+    return vote(topic)
+end
+fn history(id)
+    return recentBits(id)
+end
+fn seed(id, first, current, high, bits)
+    set recentBits(id) = bits
+    var x = bits
+    repeat i 32
+        set recentWins(id) = recentWins(id) + x % 2
+        set x = floor(x / 2)
+    end
+    set early(id) = first
+    set partial(id) = current
+    set peak(id) = high
+    when high == 1
+        set proven(floor(id / 4)) = 1
+        set anyPeak = 1
+    end
+end
+fn observe(id, visits, hit)
+    set recentWins(id) = recentWins(id) + hit - floor(recentBits(id) / 2147483648)
+    set recentBits(id) = (recentBits(id) * 2 + hit) % 4294967296
+    when visits <= 64
+        set early(id) = early(id) + hit
+    end
+    set partial(id) = partial(id) + hit
+    when visits % 128 == 0
+        when partial(id) >= 116
+            set peak(id) = 1
+            set proven(floor(id / 4)) = 1
+            set anyPeak = 1
+        end
+        let topic = floor(id / 4)
+        when partial(id) >= 118 && vote(topic) == 0
+            var best = 0
+            repeat j 4
+                let slot = topic * 4 + j
+                when slot != id && recentWins(slot) > best
+                    set best = recentWins(slot)
+                end
+            end
+            let recorded = remember(topic, choose(best < 18, 1, choose(best > 26, 9, best - 17)))
+        end
+        set partial(id) = 0
+    end
+end
+fn active()
+    return anyPeak
+end
+fn first(id)
+    return early(id)
+end
+fn current(id)
+    return partial(id)
+end
+fn high(id)
+    return peak(id)
+end
+fn cell(id, visits, wins, age)
+    let n = choose(visits < 64, visits, 64)
+    let a = 100 * early(id)
+    let level = choose(a < 42 * n, 0, choose(a < 50 * n, 1, choose(a < 63 * n, 2, 3)))
+    let record = choose(peak(id) == 1, 4, choose(proven(floor(id / 4)) == 1, 5, level))
+    let recent = choose(wins < 3, 0, choose(wins < 5, 1, 2))
+    let gap = choose(age < 64, 0, choose(age < 96, 1, choose(age < 128, 2, choose(age < 192, 3, choose(age < 384, 4, 5)))))
+    return (record * 3 + recent) * 6 + gap
+end
+fn priority(n, positives)
+    return floor(1000000 * positives / (n + 64) + 0.5)
+end
+end
