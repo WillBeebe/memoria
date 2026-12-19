@@ -1,0 +1,19 @@
+# Before scoring · can curiosity restart?
+
+Freeze before running the repeated-change panel. Use the existing selective-feedback bank and history mechanism. All policies choose eight sources before observing one binary grade per topic. Warm up with 64 round-robin consultations, then score 10,000 rounds. During the first 96 scored rounds every policy except passive uses the prior risk scheduler with its one-in-four reservation. Only the selected grades change source history. The scheduler never receives the environment, hidden rates, event times, affected topics or unselected grades.
+
+## Matched worlds
+
+Use 256 new simulated networks, seed memoria-renew-v1. For each network reuse the same eight independent permutations of the four sources and the same draw for each slot, round and topic across policies and worlds. Baseline skills are 78%, 55%, 58% and 38%. Mark 16 events, each with two randomly selected distinct topics. The first starts in rounds 17–40. Sort 15 independent uniform offsets in the remaining space after reserving gaps of at least 256 rounds between events and a final 256-round observation window. A topic toggles when selected, so specialties can revert many times. Stable changes nothing. In abrupt, the active state sets the first and fourth skills to 40% and 94%. Gradual interpolates the same transition or reversal over 16 rounds. In silent, only the fourth source toggles between 38% and 94%. Separate quiet improvements from reversals. No adjacent transition overlaps.
+
+## Locked policies
+
+Compare passive (no forced probes), stop after 96, continuous risk, one oldest-topic check every 64 rounds after 96, alarm alone, alarm plus that periodic check when idle, and a timing control. The alarm starts empty after 96. For each topic, accumulate three points per wrong ordinary consultation, subtract two per correct one and floor at zero. At 18 points open a 12-visit burst on the next round. The oldest pending burst goes first, ties by topic index. Spend at most one probe per round, consulting that topic's least recently visited nonleader. Ignore alarm evidence during a burst and for 64 rounds after its completion. Probe outcomes still update source histories. Never treat a forced check as evidence of leader decline. Choices can change passively through ordinary grades.
+
+The timing control circularly shifts the entire alarm-only probe calendar after 96 by a random nonzero offset per network. This preserves the exact number of probes per topic. It chooses contributors from its own history. It is a retrospective diagnostic with no deployment claim and never supplies any signal to the alarm.
+
+## Outcomes
+
+Primary: alarm-only minus stop after 96 on all 10,000 forecasts per topic averaged over the three changing worlds. Also compare alarm to its shifted calendar and to continuous risk. Report complete accuracy, probes, stable cost, and the separate worlds. Paired 95% percentile intervals resample whole networks 10,000 times with a fixed seed. Never tune the rule to these results.
+
+For events 2–16 measure new alarm starts on affected topics in the 64 rounds immediately before and the first 64 from onset, and on unaffected topics at the same times. Report restarts across distinct events, time to first new burst conditional on detection, and probe fractions over 64 pre, early and late rounds (late is 192–255 after onset). An alarm already in progress does not count as a new start. Track correct forecasts and adoption of the newly best source (five choices in eight consecutive post-change rounds within 128). Stable uses matched sham windows and no new-best claim. Include counts for silent improvements and reversals. Compare all outcomes on the same schedules, independently reconstructing grades, choices, bursts, equal budgets and common prefixes. No real model inference or claim about optimal thresholds.
