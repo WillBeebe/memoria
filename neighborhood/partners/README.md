@@ -1,6 +1,6 @@
 # Learning who to ask
 
-[Explore changing relationships](https://fari.fyi/memoria/partners.html) · [First protocol](protocol.md) · [Retry comparison](retries.md) · [Recursive neighborhoods](../README.md) · [Local exploration and Consilium](balance.md)
+[Explore changing relationships](https://fari.fyi/memoria/partners.html) · [First protocol](protocol.md) · [Retry comparison](retries.md) · [Recursive neighborhoods](../README.md) · [Local exploration and Consilium](balance.md) · [When to consult](invitation.md)
 
 Each of 128 groups can contact any of 120 groups outside its district. A group asks only when it has exactly one unresolved child. Its one-bit answer says whether the selected peer also saw exactly one. The group never sees which other peers would have helped. A positive reply can corroborate one local report in the existing hierarchy.
 

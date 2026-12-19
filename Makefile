@@ -354,3 +354,11 @@ invite: balance
 	cmp build/partners/confirmation.json neighborhood/partners/results/confirmation.json
 	cmp build/partners/confirmation-sustained-final0.json neighborhood/partners/results/confirmation-sustained-final0.json
 	cmp build/partners/confirmation-interrupted-final0.json neighborhood/partners/results/confirmation-interrupted-final0.json
+
+.PHONY: invite-page
+invite-page: partners-rules
+	mkdir -p build/site
+	"$${FARIC:-faric}" css pulse/theme.fari >build/partners/invite.css
+	"$${FARIC:-faric}" css neighborhood/partners/invite.fari >>build/partners/invite.css
+	go run ./neighborhood/partners/cmd/invite >build/Invite.html
+	cp build/Invite.html build/site/invite.html

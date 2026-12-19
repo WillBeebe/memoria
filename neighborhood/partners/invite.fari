@@ -1,0 +1,62 @@
+fari 4
+export stylesheet invitations
+rule "#sustained:checked ~ .sustained, #interrupted:checked ~ .interrupted"
+    display = "block"
+end
+rule ".diagram p"
+    margin_bottom = "0"
+end
+rule ".diagram .tag"
+    color = "#9ceacc"
+end
+rule ".decision"
+    margin_top = "21px"
+end
+rule ".bar"
+    display = "flex"
+    height = "18px"
+    overflow = "hidden"
+    border_radius = "4px"
+    margin = "6px 0"
+end
+rule ".bar span"
+    background = "#9ceacc"
+end
+rule ".bar .overlap"
+    background = "#50736e"
+end
+rule ".bar .control"
+    background = "#ffcc80"
+end
+rule ".numbers"
+    display = "flex"
+    justify_content = "space-between"
+    gap = "8px"
+    font_variant_numeric = "tabular-nums"
+    font_size = "14px"
+end
+rule ".diagram small"
+    margin = "12px 0 0"
+    color = "#c1ddd4"
+end
+rule ".highlight"
+    background = "#d7f1e6"
+end
+rule ".data strong"
+    font_size = "clamp(22px,5vw,44px)"
+end
+rule "td"
+    font_variant_numeric = "tabular-nums"
+end
+media "(max-width: 500px)"
+rule ".numbers, th, td, .data"
+    font_size = "11px"
+end
+rule ".diagram p"
+    font_size = "14px"
+end
+rule ".data strong"
+    font_size = "20px"
+end
+end
+end

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When to ask for help · Memoria</title>
+<meta name="description" content="Compare solo decisions, constant consultation and two learned ways to ask for advice on 25,600 paired probes.">
+<style>{{.CSS}}</style></head><body>
+<header><div class="wrap">
+<nav><a href="https://fari.fyi/memoria/">← Memoria</a><span class="tag">Consilium / 02</span></nav>
+<h1>When is a second<br>opinion worth it?</h1>
+<p>One neighborhood, one question. A second strategist can change which peer gets asked. Can a group learn when that extra conversation helps?</p>
+{{range .Panels}}<input type="radio" name="panel" id="{{.Panel}}" {{if eq .Panel "interrupted"}}checked{{end}}><label for="{{.Panel}}">{{name .Panel}}</label>{{end}}
+{{range .Panels}}
+<div class="diagram {{.Panel}}">
+<div class="tag">Which incidents did they catch?</div>
+{{if eq .Panel "interrupted"}}<p>Partners return after 150 windows. The learner and solo reader tie at 7,443 detections. They disagree on 1,338 cases.</p>{{else}}<p>Partners change for 1,000 windows. The learner catches 35 more incidents than solo and 84 fewer than always consulting.</p>{{end}}
+{{range slice .Arms 0 2}}
+<div class="decision">
+<div class="numbers"><span class="mint">Learner only <b>{{n .Paired.LearnedOnly}}</b></span><span class="gold">{{name .Name}} only <b>{{n .Paired.OtherOnly}}</b></span></div>
+{{$either := sum .All.New .Paired.LearnedOnly}}
+<div class="bar" aria-hidden="true"><span style="{{bar .Paired.LearnedOnly $either}}"></span><span class="overlap" style="{{bar .Paired.Both $either}}"></span><span class="control" style="{{bar .Paired.OtherOnly $either}}"></span></div>
+<div class="numbers"><span>Both caught {{n .Paired.Both}}</span><span>Both missed {{n .Paired.Neither}}</span></div>
+</div>{{end}}
+<small>Each bar covers incidents caught by at least one reader. The middle shows agreement. The learner waits for full confidence before rewarding a recommendation.</small>
+</div>{{end}}</div></header>
+<main class="wrap">
+<div class="tag">01 / The largest saving</div>
+<h2>One conversation can settle a whole search.</h2>
+<p>Ask only when a second opinion could move a different peer to the front. Then keep that order until the pass ends. This preserved every choice of the always-consult strategy in both follow-up simulations.</p>
+<div class="data"><div><strong>461,439</strong>always consult</div><div><strong>16,933</strong>reuse the order</div><div><strong>7,443</strong>learn when to ask</div></div>
+<small>Logical consultations over 160,000 practice windows per policy. The learned policy follows different paths. The counts do not measure elapsed time.</small>
+<section class="line"><div class="tag">02 / Fresh evidence</div><h2>Which policy wins?</h2>
+<p>The learned gate beats solo on sustained change. On short disruptions it ties solo, with one extra ordinary alert. Neither learned strategy beats both controls consistently.</p>
+{{range .Panels}}
+<h3>{{name .Panel}}</h3>
+<table><thead><tr><th>Policy</th><th>Detections</th><th>Ordinary</th><th>Consults</th></tr></thead><tbody>
+{{range .Arms}}<tr {{if eq .Name "confirmed"}}class="highlight"{{end}}><th scope="row">{{name .Name}}</th><td>{{n .All.New}}</td><td>{{n .All.Ordinary}}</td><td>{{n .Cost.Calls}}</td></tr>{{end}}
+</tbody></table><small>12,800 paired probes. Each strategy used {{n (index .Arms 0).PracticeQuestions}} practice questions. A detection requires an alert only in the injected twin.</small>
+{{end}}
+<details><summary>How did the neighborhoods learn?</summary>
+<p>Each group learns separate preferences for periods when familiar peers rarely return and periods when they return often. Only the selected peer can supply evidence. The first rule learns from its first answer. The second waits for confidence to reach eight or fall back to zero. Every eighth opportunity in that context tries the other choice.</p>
+<p>In each of eight networks one zone alternates between two arrangements. The other zone gets sustained changes or short interruptions. The zones exchange roles at window 5,000. Probes run on separate engines. Four pending grades remained unresolved across the two follow-up panels.</p></details>
+</section>
+<section class="line"><div class="tag">03 / Inside Nectere</div><h2>Did the second swarm actually wake?</h2>
+<p>In a separate 360-window exercise the two swarms exchanged 33 proposals when always consulting, five when reusing the order and three with either learner. At window 89 the second strategist challenged the plan. At 90 the first strategist continued it alone.</p>
+<p>These are deterministic Go and Fari specialists. The scripted exercise checks message delivery. The large simulation runs the same decisions directly and measures alerts across the hierarchy.</p>
+<a href="https://github.com/WillBeebe/nectere/tree/main/experiments/consilium">Inspect the conversation ↗</a></section>
+</main><footer class="wrap"><a href="https://github.com/WillBeebe/memoria/blob/main/neighborhood/partners/invitation.md">Protocols and data ↗</a><a href="https://fari.fyi/memoria/balance.html">Earlier experiment →</a></footer>
+</body></html>
