@@ -1,0 +1,19 @@
+# Before scoring · intrinsic curiosity
+
+Can a reader learn the value of revisiting a neglected contributor and notice quiet improvements without losing accuracy? Keep the [repeated-change environment](../renewal/protocol.md), 64 warm-up and 10,000 scored rounds, 16 hidden dates, four contributors per topic, eight topics, at most one replacement probe per round and a single grade per topic. All decisions precede all current grades. Risk-directed exploration covers the first 96 scored rounds. Keep the prior error alarm unchanged and give it priority.
+
+## Training
+
+Use 256 separate networks numbered 10000–10255 from the existing generator, cycling evenly through stable, abrupt, gradual and silent worlds. Use only prior alarm-reader histories for starting states. At intervals of 64 rounds for each topic, if the topic is outside a burst and cooldown, consider each nonleader last seen at least 32 rounds ago. Require 128 rounds of follow-up. In offline simulated pairs, start two copies of this topic from the same observed grades. One follows the leader, the other tries the specified contributor until the first miss, promotion to leader or eight visits. Both continue normal leadership and error alarms through 128 rounds including the decision. Treat the topic as isolated during the comparison. Each copy only gets its own selected grades. The simulation can fork histories for training. A deployed reader cannot see either future.
+
+Keep count, sum and sum of squared differences in correct forecasts, trial minus stay. Cells depend on leader and candidate hits in the last eight (leader 0–4, 5–6, 7–8, candidate 0–2, 3–4, 5–8), whether this candidate ever had seven of eight, and age (32–127, 128–255, 256–511, 512+). Pool ages for a control. Ignore fewer than 64 pairs. Score each remaining cell as (sum minus one empirical standard error of the sum) / (count + 128), rounded to a millionth. The penalty is a heuristic, not an inferential interval. Lock the bank before opening the test panel.
+
+## Deployment and comparisons
+
+At 8-round intervals after round 96, if the alarm is idle, choose the highest strictly positive score across eligible sources outside cooldown. Break ties by older visit then topic and slot. Continue a trial on hits only, stopping as above. A queued alarm interrupts any trial. The reader uses the frozen table and its own continuing grades. Compare the learned policy, pooled-age policy, longest absent eligible candidate every 64 rounds using identical trial rules, prior alarm alone and the prior alarm plus periodic single check. Evaluation uses all four worlds of fresh networks 20000–20255. No evaluation tuning.
+
+## Decision rule
+
+Use events 2–16. The primary discovery set is every silent promotion where the previously weak source went unconsulted in the 32 rounds immediately before onset by the reference alarm. Use that same set for all comparisons. Primary discovery is adoption within 128 rounds (at least five visits in a complete eight-round post-change window). Also report first contact, conditional delay, late usage at offsets 128–255, all silent promotions, the other worlds and probe costs.
+
+Call the two goals met in changing worlds only if the paired 95% lower bounds for both discarded-source adoption and overall accuracy versus the alarm are at least zero, with positive point gains. Report silent and stable accuracy separately with the same zero-loss standard. Do not infer universal safety from an average. Resample 256 whole networks 10,000 times for each comparison, retaining futures and paired policies, and recompute ratios. Secondary comparisons are descriptive. Audit choices and selected rewards independently. Preserve the one-grade constraint and identical early histories. No inference model or external training service.
