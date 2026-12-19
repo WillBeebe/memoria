@@ -19,6 +19,15 @@ function fari_interest() {
     return finite(((((((((((((((_a)*(3)))+(_b))))*(2)))+(_strong))))*(4)))+(_c)));
   return 0;
   }
+    function _lifelong(_w,_a,_n,_b,_m,_age) { tick();
+    const _top = finite(((100)*((((_a)+(2))))));
+    const _rival = finite(((100)*((((_b)+(2))))));
+    const _x = finite(((((_top)<(((62)*((((_n)+(4))))))?1:0))!==0?(0): (((((_top)<(((71)*((((_n)+(4))))))?1:0))!==0?(1): (((((_top)<(((82)*((((_n)+(4))))))?1:0))!==0?(2): (3)))))));
+    const _y = finite(((((_rival)<(((46)*((((_m)+(4))))))?1:0))!==0?(0): (((((_rival)<(((65)*((((_m)+(4))))))?1:0))!==0?(1): (((((_rival)<(((75)*((((_m)+(4))))))?1:0))!==0?(2): (3)))))));
+    const _elapsed = finite(((((_age)<(128)?1:0))!==0?(0): (((((_age)<(512)?1:0))!==0?(1): (2)))));
+    return finite((((((((((((((((((((_x)*(4)))+(_y))))*(2)))+(((((_m)<(64)?1:0))!==0?(0): (1))))))*(2)))+(((((_w)<(6)?1:0))!==0?(0): (1))))))*(3)))+(_elapsed)));
+  return 0;
+  }
     function _priority(_n,_total,_squares) { tick();
     if (((_n)<(64)?1:0)) {
       return finite(0);
@@ -84,6 +93,7 @@ function fari_interest() {
   }
   return Object.freeze({
     cell: (...a)=>{fuel=0;if(a.length!==4)throw new TypeError('arity'); return _cell(...a.map(finite));},
+    lifelong: (...a)=>{fuel=0;if(a.length!==6)throw new TypeError('arity'); return _lifelong(...a.map(finite));},
     priority: (...a)=>{fuel=0;if(a.length!==3)throw new TypeError('arity'); return _priority(...a.map(finite));},
     strong: (...a)=>{fuel=0;if(a.length!==1)throw new TypeError('arity'); return _strong(...a.map(finite));},
     observe: (...a)=>{fuel=0;if(a.length!==2)throw new TypeError('arity'); return _observe(...a.map(finite));},
