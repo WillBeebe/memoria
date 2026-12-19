@@ -27,6 +27,7 @@
   <a href="intrinsic/README.md">Intrinsic curiosity</a> ·
   <a href="targeting/README.md">Targeted revisits</a> ·
   <a href="adaptive/README.md">Adaptive curiosity</a> ·
+  <a href="efficiency/README.md">Evidence on demand</a> ·
   <a href="recall/README.md">Remembering former partners</a> ·
   <a href="links/README.md">Learning domain links</a> ·
   <a href="localtrust/README.md">Trust by domain</a> ·
@@ -117,6 +118,8 @@ We [gave a fresh 8B a 4,096-card library](docs/retrieval.md) and asked it to fin
 [Learning domain links](links/README.md) hides which domains should exchange evidence. In a synthetic prediction task the reader connected, separated and reconnected 1,937 of 2,048 eligible pairs. It beat a frozen map by 1.273 percentage points. Strong fixed strategies won when every domain moved together or all moved independently. Run `make links` or generate `build/Links.html` with `node links/view.cjs` and the Fari compiler.
 
 [Remembering former partners](recall/README.md) tests whether fresh evidence can safely reopen a previously trusted link in 20 decisions. Compare one feedback stream with extra synthetic peer tasks, including stale, partial and short-lived returns. Run `make recall` or generate `build/Recall.html` with `node recall/view.cjs` and the Fari compiler.
+
+[Evidence on demand](efficiency/README.md) varied the number of simulated peer tasks from 32 to 96. Across three scenarios the reader requested 73% fewer tasks than fixed 128. When all partnerships returned together, both readers reconnected in a median 17 rounds. The adaptive reader was slower when just one pair returned. Run `make efficiency` or generate `build/Efficiency.html` with `node efficiency/view.cjs` and the Fari compiler.
 
 ## Reproduce the experiments
 

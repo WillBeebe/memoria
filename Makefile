@@ -15,6 +15,7 @@ test:
 	$(NODE) renewal/test.cjs
 	$(NODE) intrinsic/test.cjs
 	$(NODE) targeting/test.cjs
+	$(NODE) efficiency/test.cjs
 	$(NODE) recall/test.cjs
 	$(NODE) recall/veto-test.cjs
 	$(NODE) links/test.cjs
@@ -170,3 +171,14 @@ recall-veto:
 	$(NODE) recall/run.cjs --veto
 	python3 recall/score.py --veto
 	cmp build/recall/veto.json recall/results/veto.json
+
+.PHONY: efficiency efficiency-development
+efficiency-development:
+	mkdir -p build/efficiency
+	$(NODE) efficiency/develop.cjs >build/efficiency/dev.json
+	cmp build/efficiency/dev.json efficiency/results/dev.json
+efficiency:
+	$(NODE) efficiency/test.cjs
+	$(NODE) efficiency/run.cjs
+	python3 efficiency/score.py
+	cmp build/efficiency/score.json efficiency/results/score.json
