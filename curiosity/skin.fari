@@ -1,0 +1,70 @@
+rule "h1"
+    font_size = "clamp(39px, 6vw, 58px)"
+end
+rule "h2"
+    font_size = "26px"
+end
+rule ".card"
+    margin = "16px 0"
+end
+rule ".grid"
+    display = "grid"
+    grid_template_columns = "1.35fr 1fr 1fr 1fr"
+    gap = "9px"
+    align_items = "center"
+    border_top = "1px solid #ffffff21"
+    padding = "12px 0"
+    font_size = "15px"
+    text_align = "right"
+end
+rule ".grid span"
+    text_align = "left"
+end
+rule "summary, label, input"
+    cursor = "pointer"
+end
+rule "summary"
+    padding = "15px 0"
+end
+rule "label"
+    margin_right = "18px"
+end
+rule ".plot"
+    width = "100%"
+    display = "block"
+    margin = "12px 0"
+end
+rule ".panel"
+    display = "none"
+end
+rule "#first:checked ~ #silent:checked ~ .first.silent, #first:checked ~ #replacement:checked ~ .first.replacement, #first:checked ~ #stable:checked ~ .first.stable, #repeat:checked ~ #silent:checked ~ .repeat.silent, #repeat:checked ~ #replacement:checked ~ .repeat.replacement, #repeat:checked ~ #stable:checked ~ .repeat.stable"
+    display = "block"
+end
+rule ".legend"
+    display = "flex"
+    gap = "15px"
+    font_size = "14px"
+    font_weight = "600"
+end
+rule ".group"
+    padding = "14px 0 4px"
+    color = "#bec8cd"
+    font_size = "13px"
+end
+rule ".panel p"
+    font_size = "14px"
+end
+media "(max-width: 540px)"
+    rule "label"
+        margin_right = "5px"
+        font_size = "13px"
+    end
+    rule ".grid, .legend, header"
+        font_size = "12px"
+        gap = "6px"
+    end
+    rule ".card"
+        padding = "13px"
+    end
+end
+end

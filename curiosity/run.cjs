@@ -20,14 +20,17 @@ for(const [i,[id,n,tokens,text]] of log.entries()){
   assert(n>0&&n<=224&&tokens.length<=20)
   answers.set(id,text.trim())
 }
+const repeat=process.argv.includes('--repeat')
+const seed=repeat?'memoria-select-repeat-v1':'memoria-select-1912-v1'
 const ids=['s0','s1','s2','s3']
-const hash=(...fields)=>createHash('sha256').update(['memoria-select-1912-v1',...fields].join('/')).digest()
+const hash=(...fields)=>createHash('sha256').update([seed,...fields].join('/')).digest()
 function simulate(net){
+  const change=88+(repeat?net%16:0)
   const roles=ids.slice().sort((a,b)=>hash('role',net,a).compare(hash('role',net,b)))
   function grade(branch,{source,turn}){
     const role=roles.indexOf(source)
     let p=[78,55,58,38][role]
-    if(turn>=88&&branch!=='stable'){
+    if(turn>=change&&branch!=='stable'){
       if(role===3)p=94
       if(branch==='replacement'&&role===0)p=40
     }
@@ -45,7 +48,7 @@ function simulate(net){
     }
     const bank=reader({sources:ids,policy,snapshot,select})
     let trace=''
-    for(let i=0;i<(snapshot?96:88);i++){
+    for(let i=0;i<(snapshot?96:change);i++){
       const ticket=bank.open()
       const hit=grade(branch,ticket)
       bank.resolve(ticket,hit)
@@ -65,5 +68,5 @@ function simulate(net){
 }
 const traces=Array.from({length:256},(_,i)=>simulate(i))
 const raw=JSON.stringify(traces)+'\n'
-fs.writeFileSync(root+'traces.json',raw)
+fs.writeFileSync(root+(repeat?'repeat-traces.json':'traces.json'),raw)
 console.log('Sealed selective traces',sha(raw))

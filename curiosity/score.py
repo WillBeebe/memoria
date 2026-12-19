@@ -1,5 +1,6 @@
 """Reconstruct every choice from its own selected history before scoring."""
 import json
+import sys
 from hashlib import sha256
 from pathlib import Path
 from random import Random
@@ -8,7 +9,10 @@ if not __debug__:
     raise RuntimeError("Assertions required")
 root = Path("build/curiosity")
 log = Path("curiosity/results/policy.jsonl")
-traces = json.loads((root/"traces.json").read_bytes())
+repeat = "--repeat" in sys.argv
+seed = "memoria-select-repeat-v1" if repeat else "memoria-select-1912-v1"
+trace_file = root/("repeat-traces.json" if repeat else "traces.json")
+traces = json.loads(trace_file.read_bytes())
 keys = json.loads((root/"keys.json").read_bytes())
 prompts = (root/"policy.in").read_bytes()
 assert sha256(prompts).hexdigest() == "3db4e6ecd618fdccb71b6371ed308200c2baf220a16c9bb0edb58b0f4b0ed588"
@@ -26,7 +30,7 @@ sources = range(4)
 
 
 def draw(*parts):
-    return sha256(("/".join(map(str, ("memoria-select-1912-v1", *parts)))).encode()).digest()
+    return sha256(("/".join(map(str, (seed, *parts)))).encode()).digest()
 
 
 def roles(i):
@@ -42,7 +46,8 @@ def decode(policy, hits, age, flip):
 
 
 def audit(i, series, arm, branch, role):
-    assert len(series["before"]) == 88 and len(series[branch]) == 96
+    change = 88 + (i % 16 if repeat else 0)
+    assert len(series["before"]) == change and len(series[branch]) == 96
     last, evidence = [0]*4, [[] for _ in sources]
     remaining = 0
     previous = None
@@ -55,7 +60,7 @@ def audit(i, series, arm, branch, role):
         else:
             hits = [sum(xs[-8:]) for xs in evidence]
             best = max(sources, key=hits.__getitem__)
-            if t >= 88:
+            if t >= change:
                 leads.append(best)
             selected = best
             if remaining:
@@ -76,7 +81,7 @@ def audit(i, series, arm, branch, role):
         entry = int(digit, 16)
         assert entry % 4 == selected and bool(entry & 8) == invalid
         probability = [78, 55, 58, 38]
-        if t >= 88 and branch != "stable":
+        if t >= change and branch != "stable":
             probability[3] = 94
             if branch == "replacement":
                 probability[0] = 40
@@ -96,7 +101,8 @@ def measure(series, branch, target, leads, final):
     picks = [x % 4 == target for x in xs]
     use = [sum(picks[t-7:t+1]) >= 5 for t in range(7, 96)]
     before = [int(d, 16) % 4 for d in series["before"]]
-    return dict(first=next((t for t, hit in enumerate(picks) if hit), None),
+    preferred = sum(pick and top == target for pick, top in zip(picks[-8:], leads[-8:])) >= 5
+    return dict(preferred=preferred, first=next((t for t, hit in enumerate(picks) if hit), None),
                 adoption=next((t for t, hit in enumerate(use, 7) if hit), None),
                 dormant=target not in before[-12:], end=use[-1], leader=final == target,
                 picks=sum(picks), hits=sum(bool(x & 4) for x in xs), invalid=sum(x >> 3 for x in xs),
@@ -116,7 +122,7 @@ def summarize(rows, reference):
     diff = [a["hits"]-b["hits"] for a, b in zip(rows, reference, strict=True)]
     r = Random(755926)
     boot = sorted(sum(r.choices(diff, k=len(diff))) for _ in range(2000))
-    return dict(first=lag(rows, "first"), adoption=lag(rows, "adoption"),
+    return dict(preferred=sum(r["preferred"] for r in rows), first=lag(rows, "first"), adoption=lag(rows, "adoption"),
                 dormant=lag(dormant, "adoption"), end=sum(r["end"] for r in rows),
                 leader=sum(r["leader"] for r in rows), explore=sum(r["explore"] for r in rows),
                 hits=sum(r["hits"] for r in rows), invalid=sum(r["invalid"] for r in rows),
@@ -125,6 +131,16 @@ def summarize(rows, reference):
 
 
 def main():
+    # If only the hidden source changes, its new ability cannot affect the
+    # action prefix until that source has supplied a grade.
+    for i, run in enumerate(traces):
+        target = roles(i)[3]
+        for arm in arms:
+            for a, b in zip(run[arm]["stable"], run[arm]["silent"], strict=True):
+                assert int(a, 16) % 4 == int(b, 16) % 4
+                if int(a, 16) % 4 == target:
+                    break
+                assert a == b
     out = {}
     for b in branches:
         panel = {}
@@ -139,8 +155,8 @@ def main():
             print(b, a, v["first"]["median"], v["adoption"]["reached"], v["adoption"]["median"],
                   v["end"], v["leader"], v["hits"], v["delta"], v["dormant"])
     data = dict(branches=out, replies=sha256(log.read_bytes()).hexdigest(),
-                trace=sha256((root/"traces.json").read_bytes()).hexdigest())
-    (root/"score.json").write_text(json.dumps(data, sort_keys=True, indent=2)+"\n")
+                trace=sha256(trace_file.read_bytes()).hexdigest())
+    (root/("repeat.json" if repeat else "score.json")).write_text(json.dumps(data, sort_keys=True, indent=2)+"\n")
 
 
 if __name__ == "__main__":

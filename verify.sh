@@ -36,6 +36,7 @@ bash flash/verify.sh
 bash trust/verify.sh
 bash domains/verify.sh
 bash shift/verify.sh
+bash curiosity/verify.sh
 if [[ ${1:-} != --replay ]]; then
     "${NODE:-node}" replay.cjs
     "${NODE:-node}" handoff/view.cjs --validation
@@ -46,5 +47,6 @@ if [[ ${1:-} != --replay ]]; then
     "${NODE:-node}" trust/view.cjs
     "${NODE:-node}" domains/view.cjs
     "${NODE:-node}" shift/view.cjs
+    "${NODE:-node}" curiosity/view.cjs
     python3 site/build.py
 fi
