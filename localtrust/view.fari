@@ -1,0 +1,71 @@
+rule ".case"
+    display = "none"
+end
+rule "#simultaneous:checked ~ .simultaneous, #sparse:checked ~ .sparse, #shared:checked ~ .shared"
+    display = "block"
+end
+rule ".cell"
+    padding = "10px 2px"
+    text_align = "center"
+end
+rule ".cell span"
+    display = "block"
+    font_size = "12px"
+    color = "#bec8cd"
+end
+rule ".cell b"
+    font_size = "18px"
+end
+rule ".cell svg"
+    display = "block"
+    height = "12px"
+    margin = "5px 0 3px"
+end
+rule ".matrix thead th"
+    text_align = "center"
+end
+rule ".matrix th:first-child"
+    text_align = "left"
+    width = "22%"
+end
+rule ".count"
+    color = "#85e4d3"
+    font_size = "clamp(32px,5vw,46px)"
+    letter_spacing = "-0.04em"
+    font_family = "Georgia,serif"
+end
+rule ".card .summary"
+    margin = "5px 0 10px"
+end
+rule ".card td"
+    padding_left = "3px"
+end
+rule "details"
+    margin = "12px 0"
+    color = "#bec8cd"
+    font_size = "14px"
+    line_height = "1.5"
+end
+rule "summary"
+    cursor = "pointer"
+    color = "#85e4d3"
+end
+rule "tbody tr.emphasis"
+    font_weight = "700"
+    color = "#85e4d3"
+end
+media "(max-width: 460px)"
+rule ".cell b"
+    font_size = "14px"
+end
+rule ".cell span"
+    font_size = "11px"
+end
+rule ".matrix th:first-child"
+    width = "23%"
+end
+rule ".card"
+    padding = "13px"
+end
+end
+end

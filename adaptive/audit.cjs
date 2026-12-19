@@ -44,19 +44,24 @@ function calendar(seed,path){
   return {env,bounds}
 }
 
-function independent(method,{keep,period,floor},weights){
+function independent(method,{keep,period,floor,topics,scale=1000,reset=0},weights){
   const seen=new Uint32Array(32),hits=new Uint32Array(32),history=new Uint32Array(32)
   const early=new Uint8Array(32),block=new Uint8Array(32),mode=new Uint8Array(32)
   const rival=id=>mode.subarray(id&~3,(id&~3)+4).some((x,j)=>x&&j!==(id&3))
-  let selected=-1,left=0,belief=0,tick=0
+  const group=topics??Array(8).fill(0)
+  const belief=new Int32Array(8),mix=new Uint16Array(8)
+  let selected=-1,left=0,tick=0
   function checkWeight(t){
-    const w=method==='fixedR'?2000:method==='fixedU'?0:method==='fixedHalf'?1000:
-      Math.max(0,Math.min(2000,belief+1000))
-    assert.equal(weights[t],w)
-    return w
+    for(let d=0;d<(topics?8:1);d++){
+      const v=Math.round(belief[group[d]]*scale/1000)
+      const w=method==='fixedR'?2000:method==='fixedU'?0:method==='fixedHalf'?1000:
+        Math.max(0,Math.min(2000,v+1000))
+      assert.equal(weights[topics?8*t+d:t],w)
+      mix[d]=w
+    }
   }
   function pick(t,bits,stamp,ready,leader,interrupted){
-    const w=checkWeight(t)
+    checkWeight(t)
     if(interrupted)selected=-1
     if(interrupted||selected!==-1||(t-160)%period)return selected
     let best=floor*2000
@@ -69,6 +74,7 @@ function independent(method,{keep,period,floor},weights){
       const group=mode[id]?3:rate>=0.66?2:rival(id)?4:Number(rate>=0.46)
       const cell=24*group+8*((strength>=22)+(strength>=28))+4*(pop[bits[id]]>=4)+
         (age>=64)+(age>=128)+(age>=256)
+      const w=mix[topics?d:0]
       const v=R[cell]*w+U[cell]*(2000-w)
       if(v>best||v===best&&selected>=0&&stamp[id]<stamp[selected]){
         selected=id
@@ -87,12 +93,15 @@ function independent(method,{keep,period,floor},weights){
     if(!(seen[id]&63)){
       if(block[id]>=59&&mode[id]!==2){
         const k=4*((early[id]>7)+(early[id]>10))+2*rival(id)+mode[id]
-        belief=Math.max(-4000,Math.min(4000,belief+pulse[k]))
+        const g=group[id>>2]
+        belief[g]=Math.max(-4000,Math.min(4000,belief[g]+pulse[k]))
         mode[id]=2
       }else if(block[id]<=52&&mode[id])mode[id]=1
       block[id]=0
     }
-    if((id>>2)===7&&++tick%64===0)belief=Math.round(belief*keep/1000)
+    if(reset&&mode[id]===2&&pop[bits[id]]<=reset)mode[id]=1
+    if((id>>2)===7&&++tick%64===0)
+      for(let i=0;i<8;i++)belief[i]=Math.round(belief[i]*keep/1000)
     if(id===selected){
       const first=id&~3
       let best=first

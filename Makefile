@@ -16,6 +16,7 @@ test:
 	$(NODE) intrinsic/test.cjs
 	$(NODE) targeting/test.cjs
 	$(NODE) adaptive/test.cjs
+	$(NODE) localtrust/test.cjs
 verify:
 	bash verify.sh
 runtime:
@@ -122,3 +123,18 @@ adaptive: adaptive-fit
 	$(NODE) adaptive/run.cjs
 	python3 adaptive/score.py
 	cmp build/adaptive/score.json adaptive/results/score.json
+
+.PHONY: localtrust localtrust-development
+localtrust-development:
+	mkdir -p build/localtrust
+	$(NODE) localtrust/develop.cjs >build/localtrust/dev.json
+	cmp build/localtrust/dev.json localtrust/results/dev.json
+	$(NODE) localtrust/develop.cjs --reset >build/localtrust/reset.json
+	cmp build/localtrust/reset.json localtrust/results/reset.json
+	$(NODE) localtrust/develop.cjs --tempered >build/localtrust/tempered.json
+	cmp build/localtrust/tempered.json localtrust/results/tempered.json
+localtrust:
+	$(NODE) localtrust/test.cjs
+	$(NODE) localtrust/run.cjs
+	python3 localtrust/score.py
+	cmp build/localtrust/score.json localtrust/results/score.json

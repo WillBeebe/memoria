@@ -56,7 +56,7 @@ function replay(env,world,m,log,calendar,extra=null){
   let hits=0,probes=0,event=0,bursts=0
   for(let t=0;t<10064;t++){
     const base=t*8
-    if(event<16&&events[event].t===t){
+    if(event<events.length&&events[event].t===t){
       for(const d of events[event].pair){
         changed[d]=!changed[d]
         onset[d]=t

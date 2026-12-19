@@ -1,0 +1,1101 @@
+{
+  "trace": "3882005f648001def1a719ff846b8e5e5cd8520a82c2d8e70a8769781c6dae3d",
+  "firstTrace": "c0ca66a0f04b0e526e03d14cbe24eddd4c23d9591f2e8facd78ef799bbc384e3",
+  "options": {
+    "keep": 925,
+    "scale": 200,
+    "reset": 5
+  },
+  "simultaneous": {
+    "rounds": 2560000,
+    "counts": {
+      "alarm": {
+        "hits": 16242073,
+        "probes": 350816,
+        "cases": 4136,
+        "contacts": 752,
+        "adopted": 585
+      },
+      "fixedHalf": {
+        "hits": 16415698,
+        "probes": 569092,
+        "cases": 4136,
+        "contacts": 2712,
+        "adopted": 2232
+      },
+      "adaptive": {
+        "hits": 16409132,
+        "probes": 588686,
+        "cases": 4136,
+        "contacts": 2355,
+        "adopted": 1934
+      },
+      "pooled": {
+        "hits": 16410536,
+        "probes": 565828,
+        "cases": 4136,
+        "contacts": 2480,
+        "adopted": 2024
+      },
+      "crossed": {
+        "hits": 16411118,
+        "probes": 548733,
+        "cases": 4136,
+        "contacts": 2444,
+        "adopted": 1988
+      },
+      "originalDecay": {
+        "hits": 16420634,
+        "probes": 556869,
+        "cases": 4136,
+        "contacts": 2664,
+        "adopted": 2160
+      },
+      "local": {
+        "hits": 16423132,
+        "probes": 541115,
+        "cases": 4136,
+        "contacts": 2549,
+        "adopted": 2017
+      }
+    },
+    "accuracyDelta": {
+      "fixedHalf": [
+        0.036299,
+        -0.00043,
+        0.073306
+      ],
+      "adaptive": [
+        0.068359,
+        0.027134,
+        0.109224
+      ],
+      "pooled": [
+        0.061504,
+        0.02542,
+        0.09793
+      ],
+      "crossed": [
+        0.058662,
+        0.023452,
+        0.095073
+      ],
+      "originalDecay": [
+        0.012197,
+        -0.023716,
+        0.04873
+      ]
+    },
+    "winsTiesLosses": {
+      "fixedHalf": [
+        139,
+        1,
+        116
+      ],
+      "adaptive": [
+        151,
+        0,
+        105
+      ],
+      "pooled": [
+        148,
+        1,
+        107
+      ],
+      "crossed": [
+        151,
+        2,
+        103
+      ],
+      "originalDecay": [
+        132,
+        2,
+        122
+      ]
+    },
+    "trust": {
+      "switches": 512,
+      "byMethod": {
+        "fixedHalf": {
+          "joint": 0,
+          "strong": 0,
+          "all": 0,
+          "prior": 0,
+          "reversed": 0,
+          "jointByChange": [
+            0,
+            0
+          ],
+          "postGap": 0.0
+        },
+        "adaptive": {
+          "joint": 0,
+          "strong": 0,
+          "all": 0,
+          "prior": 0,
+          "reversed": 0,
+          "jointByChange": [
+            0,
+            0
+          ],
+          "postGap": 0.0
+        },
+        "pooled": {
+          "joint": 0,
+          "strong": 0,
+          "all": 0,
+          "prior": 0,
+          "reversed": 0,
+          "jointByChange": [
+            0,
+            0
+          ],
+          "postGap": 0.0
+        },
+        "crossed": {
+          "joint": 174,
+          "strong": 79,
+          "all": 101,
+          "prior": 143,
+          "reversed": 28,
+          "jointByChange": [
+            78,
+            96
+          ],
+          "postGap": 4.239862
+        },
+        "originalDecay": {
+          "joint": 216,
+          "strong": 46,
+          "all": 159,
+          "prior": 186,
+          "reversed": 50,
+          "jointByChange": [
+            61,
+            155
+          ],
+          "postGap": 4.389154
+        },
+        "local": {
+          "joint": 261,
+          "strong": 179,
+          "all": 185,
+          "prior": 218,
+          "reversed": 91,
+          "jointByChange": [
+            109,
+            152
+          ],
+          "postGap": 14.635616
+        }
+      },
+      "differences": {
+        "up": [
+          9.528174,
+          8.034184,
+          11.021816
+        ],
+        "down": [
+          18.599305,
+          16.839245,
+          20.299183
+        ],
+        "anchorGap": [
+          28.943742,
+          27.288782,
+          30.551081
+        ],
+        "gap": [
+          14.635616,
+          13.03207,
+          16.195686
+        ],
+        "gapOverCrossed": [
+          10.395754,
+          9.00332,
+          11.788131
+        ],
+        "jointOverCrossed": [
+          16.992188,
+          12.304688,
+          21.484375
+        ]
+      }
+    },
+    "domains": {
+      "RUR": {
+        "metrics": {
+          "fixedHalf": {
+            "hits": 4110763,
+            "probes": 146526,
+            "weights": [
+              50.0,
+              50.0,
+              50.0
+            ]
+          },
+          "adaptive": {
+            "hits": 4102642,
+            "probes": 149520,
+            "weights": [
+              48.442303,
+              40.785111,
+              48.460196
+            ]
+          },
+          "pooled": {
+            "hits": 4109818,
+            "probes": 145777,
+            "weights": [
+              69.610711,
+              60.502097,
+              57.552528
+            ]
+          },
+          "crossed": {
+            "hits": 4110016,
+            "probes": 139549,
+            "weights": [
+              60.25827,
+              50.532229,
+              54.033988
+            ]
+          },
+          "originalDecay": {
+            "hits": 4111547,
+            "probes": 142519,
+            "weights": [
+              52.513071,
+              44.008853,
+              52.918339
+            ]
+          },
+          "local": {
+            "hits": 4111921,
+            "probes": 139138,
+            "weights": [
+              67.462064,
+              44.885654,
+              59.534686
+            ]
+          }
+        },
+        "change": [
+          0.18123,
+          0.093125,
+          0.26834
+        ],
+        "vsPooled": [
+          0.041074,
+          -0.028613,
+          0.111133
+        ]
+      },
+      "URU": {
+        "metrics": {
+          "fixedHalf": {
+            "hits": 4081744,
+            "probes": 148465,
+            "weights": [
+              50.0,
+              50.0,
+              50.0
+            ]
+          },
+          "adaptive": {
+            "hits": 4093202,
+            "probes": 151534,
+            "weights": [
+              48.442303,
+              40.785111,
+              48.460196
+            ]
+          },
+          "pooled": {
+            "hits": 4083374,
+            "probes": 147212,
+            "weights": [
+              69.610711,
+              60.502097,
+              57.552528
+            ]
+          },
+          "crossed": {
+            "hits": 4081454,
+            "probes": 143252,
+            "weights": [
+              55.760838,
+              53.667476,
+              48.689512
+            ]
+          },
+          "originalDecay": {
+            "hits": 4087317,
+            "probes": 140694,
+            "weights": [
+              47.225814,
+              42.821077,
+              42.952254
+            ]
+          },
+          "local": {
+            "hits": 4087680,
+            "probes": 138445,
+            "weights": [
+              50.354916,
+              54.762233,
+              40.140033
+            ]
+          }
+        },
+        "change": [
+          -0.107852,
+          -0.203906,
+          -0.014648
+        ],
+        "vsPooled": [
+          0.084102,
+          -0.001621,
+          0.170273
+        ]
+      },
+      "RRR": {
+        "metrics": {
+          "fixedHalf": {
+            "hits": 4136680,
+            "probes": 128517,
+            "weights": [
+              50.0,
+              50.0,
+              50.0
+            ]
+          },
+          "adaptive": {
+            "hits": 4114728,
+            "probes": 138605,
+            "weights": [
+              48.442303,
+              40.785111,
+              48.460196
+            ]
+          },
+          "pooled": {
+            "hits": 4130518,
+            "probes": 129639,
+            "weights": [
+              69.610711,
+              60.502097,
+              57.552528
+            ]
+          },
+          "crossed": {
+            "hits": 4132473,
+            "probes": 128386,
+            "weights": [
+              61.543541,
+              58.691626,
+              57.902759
+            ]
+          },
+          "originalDecay": {
+            "hits": 4131256,
+            "probes": 135617,
+            "weights": [
+              51.980988,
+              54.603758,
+              57.420713
+            ]
+          },
+          "local": {
+            "hits": 4132250,
+            "probes": 132375,
+            "weights": [
+              67.876116,
+              70.712443,
+              69.340204
+            ]
+          }
+        },
+        "change": [
+          0.342227,
+          0.266816,
+          0.416309
+        ],
+        "vsPooled": [
+          0.033828,
+          -0.026523,
+          0.096348
+        ]
+      },
+      "UUU": {
+        "metrics": {
+          "fixedHalf": {
+            "hits": 4086511,
+            "probes": 145584,
+            "weights": [
+              50.0,
+              50.0,
+              50.0
+            ]
+          },
+          "adaptive": {
+            "hits": 4098560,
+            "probes": 149027,
+            "weights": [
+              48.442303,
+              40.785111,
+              48.460196
+            ]
+          },
+          "pooled": {
+            "hits": 4086826,
+            "probes": 143200,
+            "weights": [
+              69.610711,
+              60.502097,
+              57.552528
+            ]
+          },
+          "crossed": {
+            "hits": 4087175,
+            "probes": 137546,
+            "weights": [
+              56.255939,
+              49.647499,
+              47.8882
+            ]
+          },
+          "originalDecay": {
+            "hits": 4090514,
+            "probes": 138039,
+            "weights": [
+              46.323083,
+              43.7241,
+              41.280632
+            ]
+          },
+          "local": {
+            "hits": 4091281,
+            "probes": 131157,
+            "weights": [
+              50.088671,
+              42.196929,
+              39.968235
+            ]
+          }
+        },
+        "change": [
+          -0.142168,
+          -0.237578,
+          -0.049004
+        ],
+        "vsPooled": [
+          0.087012,
+          0.002637,
+          0.169277
+        ]
+      }
+    }
+  },
+  "sparse": {
+    "rounds": 2560000,
+    "counts": {
+      "alarm": {
+        "hits": 16824882,
+        "probes": 283678,
+        "cases": 3300,
+        "contacts": 688,
+        "adopted": 549
+      },
+      "fixedHalf": {
+        "hits": 16973282,
+        "probes": 447630,
+        "cases": 3300,
+        "contacts": 2237,
+        "adopted": 1849
+      },
+      "adaptive": {
+        "hits": 16980911,
+        "probes": 470929,
+        "cases": 3300,
+        "contacts": 2008,
+        "adopted": 1696
+      },
+      "pooled": {
+        "hits": 16967395,
+        "probes": 464417,
+        "cases": 3300,
+        "contacts": 2209,
+        "adopted": 1826
+      },
+      "crossed": {
+        "hits": 16977268,
+        "probes": 438925,
+        "cases": 3300,
+        "contacts": 2142,
+        "adopted": 1771
+      },
+      "originalDecay": {
+        "hits": 16976798,
+        "probes": 448863,
+        "cases": 3300,
+        "contacts": 2197,
+        "adopted": 1805
+      },
+      "local": {
+        "hits": 16977190,
+        "probes": 439165,
+        "cases": 3300,
+        "contacts": 2171,
+        "adopted": 1799
+      }
+    },
+    "accuracyDelta": {
+      "fixedHalf": [
+        0.019082,
+        -0.017578,
+        0.055693
+      ],
+      "adaptive": [
+        -0.018169,
+        -0.05981,
+        0.023057
+      ],
+      "pooled": [
+        0.047827,
+        0.007085,
+        0.088096
+      ],
+      "crossed": [
+        -0.000381,
+        -0.039702,
+        0.040264
+      ],
+      "originalDecay": [
+        0.001914,
+        -0.035767,
+        0.041372
+      ]
+    },
+    "winsTiesLosses": {
+      "fixedHalf": [
+        128,
+        1,
+        127
+      ],
+      "adaptive": [
+        125,
+        1,
+        130
+      ],
+      "pooled": [
+        153,
+        0,
+        103
+      ],
+      "crossed": [
+        123,
+        2,
+        131
+      ],
+      "originalDecay": [
+        128,
+        0,
+        128
+      ]
+    },
+    "trust": {
+      "switches": 512,
+      "byMethod": {
+        "fixedHalf": {
+          "joint": 0,
+          "strong": 0,
+          "all": 0,
+          "prior": 0,
+          "reversed": 0,
+          "jointByChange": [
+            0,
+            0
+          ],
+          "postGap": 0.0
+        },
+        "adaptive": {
+          "joint": 0,
+          "strong": 0,
+          "all": 0,
+          "prior": 0,
+          "reversed": 0,
+          "jointByChange": [
+            0,
+            0
+          ],
+          "postGap": 0.0
+        },
+        "pooled": {
+          "joint": 0,
+          "strong": 0,
+          "all": 0,
+          "prior": 0,
+          "reversed": 0,
+          "jointByChange": [
+            0,
+            0
+          ],
+          "postGap": 0.0
+        },
+        "crossed": {
+          "joint": 97,
+          "strong": 44,
+          "all": 46,
+          "prior": 95,
+          "reversed": 9,
+          "jointByChange": [
+            41,
+            56
+          ],
+          "postGap": 2.706489
+        },
+        "originalDecay": {
+          "joint": 187,
+          "strong": 40,
+          "all": 135,
+          "prior": 201,
+          "reversed": 39,
+          "jointByChange": [
+            70,
+            117
+          ],
+          "postGap": 7.406071
+        },
+        "local": {
+          "joint": 163,
+          "strong": 108,
+          "all": 97,
+          "prior": 173,
+          "reversed": 39,
+          "jointByChange": [
+            71,
+            92
+          ],
+          "postGap": 7.771679
+        }
+      },
+      "differences": {
+        "up": [
+          7.160741,
+          5.475115,
+          8.834328
+        ],
+        "down": [
+          11.917667,
+          10.245278,
+          13.587901
+        ],
+        "anchorGap": [
+          26.104903,
+          23.923849,
+          28.253084
+        ],
+        "gap": [
+          7.771679,
+          6.108661,
+          9.474728
+        ],
+        "gapOverCrossed": [
+          5.06519,
+          3.49461,
+          6.611938
+        ],
+        "jointOverCrossed": [
+          12.890625,
+          8.789062,
+          16.992188
+        ]
+      }
+    },
+    "domains": {
+      "RUR": {
+        "metrics": {
+          "fixedHalf": {
+            "hits": 4241000,
+            "probes": 113331,
+            "weights": [
+              50.0,
+              50.0,
+              50.0
+            ]
+          },
+          "adaptive": {
+            "hits": 4242437,
+            "probes": 117408,
+            "weights": [
+              55.314446,
+              45.419016,
+              50.090032
+            ]
+          },
+          "pooled": {
+            "hits": 4241851,
+            "probes": 117208,
+            "weights": [
+              71.70923,
+              64.941823,
+              66.378016
+            ]
+          },
+          "crossed": {
+            "hits": 4243790,
+            "probes": 110557,
+            "weights": [
+              62.401247,
+              55.446216,
+              57.918867
+            ]
+          },
+          "originalDecay": {
+            "hits": 4243424,
+            "probes": 112309,
+            "weights": [
+              56.29348,
+              44.937486,
+              54.350432
+            ]
+          },
+          "local": {
+            "hits": 4242215,
+            "probes": 109901,
+            "weights": [
+              68.32818,
+              51.628131,
+              60.036203
+            ]
+          }
+        },
+        "change": [
+          -0.004336,
+          -0.084961,
+          0.078281
+        ],
+        "vsPooled": [
+          0.007109,
+          -0.066113,
+          0.077695
+        ]
+      },
+      "URU": {
+        "metrics": {
+          "fixedHalf": {
+            "hits": 4235423,
+            "probes": 113787,
+            "weights": [
+              50.0,
+              50.0,
+              50.0
+            ]
+          },
+          "adaptive": {
+            "hits": 4242839,
+            "probes": 118527,
+            "weights": [
+              55.314446,
+              45.419016,
+              50.090032
+            ]
+          },
+          "pooled": {
+            "hits": 4232341,
+            "probes": 118949,
+            "weights": [
+              71.70923,
+              64.941823,
+              66.378016
+            ]
+          },
+          "crossed": {
+            "hits": 4234275,
+            "probes": 112186,
+            "weights": [
+              56.576499,
+              56.684616,
+              53.744289
+            ]
+          },
+          "originalDecay": {
+            "hits": 4235771,
+            "probes": 113970,
+            "weights": [
+              44.62794,
+              49.154512,
+              43.755316
+            ]
+          },
+          "local": {
+            "hits": 4235442,
+            "probes": 111548,
+            "weights": [
+              50.93134,
+              56.84475,
+              49.709464
+            ]
+          }
+        },
+        "change": [
+          -0.144473,
+          -0.236523,
+          -0.054844
+        ],
+        "vsPooled": [
+          0.060566,
+          -0.018242,
+          0.139629
+        ]
+      },
+      "RRR": {
+        "metrics": {
+          "fixedHalf": {
+            "hits": 4270082,
+            "probes": 106191,
+            "weights": [
+              50.0,
+              50.0,
+              50.0
+            ]
+          },
+          "adaptive": {
+            "hits": 4263542,
+            "probes": 112734,
+            "weights": [
+              55.314446,
+              45.419016,
+              50.090032
+            ]
+          },
+          "pooled": {
+            "hits": 4268276,
+            "probes": 108049,
+            "weights": [
+              71.70923,
+              64.941823,
+              66.378016
+            ]
+          },
+          "crossed": {
+            "hits": 4270105,
+            "probes": 104574,
+            "weights": [
+              64.01619,
+              61.937886,
+              63.049432
+            ]
+          },
+          "originalDecay": {
+            "hits": 4269542,
+            "probes": 108363,
+            "weights": [
+              57.755775,
+              57.999363,
+              59.670538
+            ]
+          },
+          "local": {
+            "hits": 4270004,
+            "probes": 107804,
+            "weights": [
+              69.911988,
+              70.559177,
+              71.382065
+            ]
+          }
+        },
+        "change": [
+          0.126211,
+          0.060098,
+          0.191191
+        ],
+        "vsPooled": [
+          0.03375,
+          -0.037344,
+          0.106348
+        ]
+      },
+      "UUU": {
+        "metrics": {
+          "fixedHalf": {
+            "hits": 4226777,
+            "probes": 114321,
+            "weights": [
+              50.0,
+              50.0,
+              50.0
+            ]
+          },
+          "adaptive": {
+            "hits": 4232093,
+            "probes": 122260,
+            "weights": [
+              55.314446,
+              45.419016,
+              50.090032
+            ]
+          },
+          "pooled": {
+            "hits": 4224927,
+            "probes": 120211,
+            "weights": [
+              71.70923,
+              64.941823,
+              66.378016
+            ]
+          },
+          "crossed": {
+            "hits": 4229098,
+            "probes": 111608,
+            "weights": [
+              57.921074,
+              54.206223,
+              52.804298
+            ]
+          },
+          "originalDecay": {
+            "hits": 4228061,
+            "probes": 114221,
+            "weights": [
+              45.252576,
+              42.853383,
+              42.705226
+            ]
+          },
+          "local": {
+            "hits": 4229529,
+            "probes": 109912,
+            "weights": [
+              50.13462,
+              46.375564,
+              43.355872
+            ]
+          }
+        },
+        "change": [
+          -0.050078,
+          -0.143066,
+          0.040391
+        ],
+        "vsPooled": [
+          0.089883,
+          0.004375,
+          0.176797
+        ]
+      }
+    }
+  },
+  "shared": {
+    "rounds": 2560000,
+    "counts": {
+      "alarm": {
+        "hits": 16240247,
+        "probes": 349502,
+        "cases": 4135,
+        "contacts": 745,
+        "adopted": 584
+      },
+      "fixedHalf": {
+        "hits": 16390336,
+        "probes": 581839,
+        "cases": 4135,
+        "contacts": 2574,
+        "adopted": 2095
+      },
+      "adaptive": {
+        "hits": 16439216,
+        "probes": 587190,
+        "cases": 4135,
+        "contacts": 2464,
+        "adopted": 1974
+      },
+      "pooled": {
+        "hits": 16396251,
+        "probes": 560979,
+        "cases": 4135,
+        "contacts": 2300,
+        "adopted": 1848
+      },
+      "crossed": {
+        "hits": 16396635,
+        "probes": 557885,
+        "cases": 4135,
+        "contacts": 2390,
+        "adopted": 1928
+      },
+      "originalDecay": {
+        "hits": 16402072,
+        "probes": 566568,
+        "cases": 4135,
+        "contacts": 2476,
+        "adopted": 2043
+      },
+      "local": {
+        "hits": 16395107,
+        "probes": 552600,
+        "cases": 4135,
+        "contacts": 2351,
+        "adopted": 1880
+      }
+    },
+    "accuracyDelta": {
+      "fixedHalf": [
+        0.023296,
+        -0.017671,
+        0.064604
+      ],
+      "adaptive": [
+        -0.215376,
+        -0.268267,
+        -0.16373
+      ],
+      "pooled": [
+        -0.005586,
+        -0.045376,
+        0.033037
+      ],
+      "crossed": [
+        -0.007461,
+        -0.044756,
+        0.029629
+      ],
+      "originalDecay": [
+        -0.034009,
+        -0.072437,
+        0.004053
+      ]
+    },
+    "winsTiesLosses": {
+      "fixedHalf": [
+        128,
+        1,
+        127
+      ],
+      "adaptive": [
+        84,
+        0,
+        172
+      ],
+      "pooled": [
+        126,
+        0,
+        130
+      ],
+      "crossed": [
+        115,
+        0,
+        141
+      ],
+      "originalDecay": [
+        124,
+        0,
+        132
+      ]
+    }
+  },
+  "separationPassed": true,
+  "accuracyPassed": true
+}
