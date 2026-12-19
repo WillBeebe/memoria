@@ -1,0 +1,26 @@
+[
+  {
+    "nodes": 1023,
+    "edges": 1534,
+    "bufferBytes": 145611,
+    "raisedNodes": 6,
+    "raisedEdges": 5,
+    "extraSigns": 132
+  },
+  {
+    "nodes": 16383,
+    "edges": 24574,
+    "bufferBytes": 2311371,
+    "raisedNodes": 6,
+    "raisedEdges": 5,
+    "extraSigns": 132
+  },
+  {
+    "nodes": 262143,
+    "edges": 393214,
+    "bufferBytes": 36963531,
+    "raisedNodes": 6,
+    "raisedEdges": 5,
+    "extraSigns": 132
+  }
+]

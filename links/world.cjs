@@ -23,7 +23,7 @@ function shuffle(draw) {
   return ids
 }
 function world(seed, panel, ending = 'return') {
-  if (ending !== 'return' && (panel !== 'reunion' || !['stay','partial','echo','quiet'].includes(ending)))
+  if (ending !== 'return' && (panel !== 'reunion' || !['stay','partial','echo','quiet','isolated','apart'].includes(ending)))
     throw Error('unknown ending')
   if (!panels.includes(panel)) throw Error('unknown panel')
   const schedule = random(seed), latent = random(seed ^ 0x645abb33), coin = random(seed ^ 0xad2087f3)
@@ -32,24 +32,33 @@ function world(seed, panel, ending = 'return') {
     (ids[a] === i && ids[b] === j) || (ids[a] === j && ids[b] === i)))
   const periods = []
   const potential = [new Uint8Array(rounds), new Uint8Array(rounds)]
-  function through(end, groups) {
+  function through(end, groups, previous) {
     const start = periods.at(-1)?.end ?? 0
     const truth = pairs.reduce((m,[i,j],k) => m | ((groups[i] === groups[j]) << k), 0)
     periods.push({start, end, truth})
-    const bits = Array.from({length:8}, () => latent(2))
+    const bits = previous ?? Array.from({length:8}, () => latent(2))
     for (let t = start; t < end; t++) {
-      if (t > start) for (let g = 0; g < 8; g++) if (!latent(24)) bits[g] ^= 1
+      if (previous || t > start) for (let g = 0; g < 8; g++) if (!latent(24)) bits[g] ^= 1
       for (let i = 0; i < 8; i++) {
         const best = bits[groups[i]]
         for (let r = 0; r < 2; r++) if (coin(100) < (r === best ? 70 : 40)) potential[r][t] |= 1 << i
       }
     }
+    return bits
   }
   if (panel === 'reunion') {
     const original = ids.map(i => [0,0,0,0,1,1,1,2][i])
     through(3100 + schedule(401), original)
     const changed = ids.map(i => [0,0,1,2,0,1,2,2][i])
     const shift = 6400 + schedule(401)
+    if (ending==='isolated' || ending==='apart') {
+      const middle=ids.map(i=>[0,0,1,2,0,3,4,4][i])
+      const bits=through(shift,middle)
+      const i=ids.indexOf(2), j=ids.indexOf(3)
+      if (ending==='isolated') middle[Math.max(i,j)]=middle[Math.min(i,j)]
+      through(rounds,middle,bits)
+      return {potential,periods,canonical}
+    }
     through(shift, changed)
     if (ending === 'echo') through(shift + 19, original)
     if (ending === 'quiet') through(rounds, ids.map(i => [0,0,1,1,0,2,3,3][i]))

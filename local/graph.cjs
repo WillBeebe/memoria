@@ -68,7 +68,7 @@ function core(n,edges,policy,saved){
     demand.fill(0)
     for(let i=0;i<n;i++) flash[i]=keep[i]?peak:0
     if(star) for(let k=0;k<m;k++) if((state[k]>>>1)>=trigger){
-      const amount=pilot && (state[k]>>>1)<trigger+2000?pilot:peak
+      const amount=pilot && (state[k]>>>1)<=trigger+2000?pilot:peak
       flash[left[k]]=Math.max(flash[left[k]],amount)
       flash[right[k]]=Math.max(flash[right[k]],amount)
     }
@@ -76,7 +76,7 @@ function core(n,edges,policy,saved){
       const i=left[k],j=right[k], mature=streak[k]===128
       const on=linked[k]=mature?state[k]&1:slow[k]
       if(on){votes[i]+=trace[j];votes[j]+=trace[i]}
-      const own=(state[k]>>>1)<trigger?low:pilot && (state[k]>>>1)<trigger+2000?pilot:peak
+      const own=(state[k]>>>1)<trigger?low:pilot && (state[k]>>>1)<=trigger+2000?pilot:peak
       const ask=budget[k]=mature?Math.max(own,flash[i],flash[j]):0
       if(ask>demand[i]) demand[i]=ask
       if(ask>demand[j]) demand[j]=ask
