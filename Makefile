@@ -1,5 +1,5 @@
 NODE ?= node
-.PHONY: curiosity shift domains trust flash beam retrieve compose handoff test verify runtime replay
+.PHONY: budget-fit budget curiosity shift domains trust flash beam retrieve compose handoff test verify runtime replay
 test:
 	$(NODE) test.cjs
 	$(NODE) handoff/test.cjs
@@ -34,3 +34,8 @@ shift:
 	bash shift/verify.sh
 curiosity:
 	bash curiosity/verify.sh
+budget-fit:
+	$(NODE) budget/train.cjs
+	cmp build/budget/model.json budget/results/model.json
+budget: budget-fit
+	bash budget/verify.sh --fitted

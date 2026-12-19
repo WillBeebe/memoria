@@ -1,0 +1,53 @@
+fari 4
+export game budget
+# Cell order makes it possible to pool each consecutive triple over trend.
+fn cell(wins, gap, age, recent)
+    let strength = choose(wins < 5, 0, choose(wins > 6, 3, wins - 4))
+    let margin = choose(gap < 2, 0, choose(gap < 4, 1, 2))
+    let trend = choose(2 * recent < wins, 0, choose(2 * recent == wins, 1, 2))
+    return ((strength * 3 + margin) * 2 + choose(age < 24, 0, 1)) * 3 + trend
+end
+fn estimate(total, trials, prior)
+    return (total + 64 * prior) / (trials + 64)
+end
+fn risk(hits, trials, prior)
+    return 1 - estimate(hits, trials, prior)
+end
+fn value(probe, np, priorp, stay, ns, priors)
+    return estimate(probe, np, priorp) - estimate(stay, ns, priors)
+end
+# A quarter of adaptive rounds revisit the longest-waiting topics.
+state scores[8]
+state times[8]
+state selected[8]
+fn offer(i, score, stamp)
+    set scores(i) = floor(score * 1000000 + 0.5)
+    set times(i) = stamp
+    set selected(i) = 0
+end
+fn allocate(count, revisit)
+    repeat j 2
+        when j < count
+            var best = -1
+            repeat i 8
+                when selected(i) == 0
+                    when best < 0
+                        set best = i
+                    else
+                        let higher = scores(i) > scores(best)
+                        let tied = scores(i) == scores(best)
+                        let older = times(i) < times(best)
+                        when (revisit == 0 && higher) || ((revisit == 1 || tied) && older)
+                            set best = i
+                        end
+                    end
+                end
+            end
+            set selected(best) = 1
+        end
+    end
+end
+fn probe(i)
+    return selected(i)
+end
+end
