@@ -1,0 +1,17 @@
+# Does the past still help?
+
+Commit this plan before fitting. Retain the previous [targeting](../targeting/README.md) experiment as a benchmark. Evaluate the learned selector as an opt-in reader in the same eight-topic, four-source game. No training or testing calls to a language model.
+
+## Blind changes
+
+Keep the 64 round warm-up, 10,000 scored rounds and 16 hidden events per network. Two topics toggle at each event. Only a rise changes who receives a 94% success rate. In recurring periods the recipient is the original 38% contributor. In random periods it is an independent uniform draw among the four slots, including the incumbent. Falling restores baseline rates. A period boundary changes future assignments only. Active promotions persist until their own reversal. The reader must infer a change from outcomes, potentially long after the boundary.
+
+On each held-out network run both recurring → random → recurring and the reverse. Draw concealed boundaries uniformly at scored offsets 2800–3599 and 6400–7199 from a separate deterministic stream. Reuse coins, event calendars and potential random draws between conditions, with independent reader state. Add never-switching controls in both conditions. Do not pass boundaries, labels, identities beyond local slot order, unselected grades or the simulator into the reader. Keep the alarm, common prefix, at most one exploratory substitution per round, eight-visit stopping rule and sealed batches.
+
+## Separation and measures
+
+Fit on 80000–80255 using steady histories. Learn how much trials help in each condition and what evidence observed successes give for each condition. Develop on 90000–90063 only. Freeze parameters and bank before opening 100000–100255. Compare to lifetime and targeted, fixed recurring, fixed random and constant equal mixing of the same two new tables. Always report the best fixed result too. Use an alarm-only reader to define the cohort on every schedule.
+
+For the two switching histories pooled, require the adaptive reader's accuracy difference versus **each** prior policy (lifetime and targeted) to have paired 95% lower bound ≥0. Also require movement of the recurring weight in the correct direction for **both** types of change, averaged over the last 512 ticks of each pre/post period with paired 95% lower bound >0. Test for added value of adjusting that weight separately against the three fixed controls. Never attribute the gains of the new tables to adaptation alone. Report accuracy per order, per pattern and under both constant conditions. This criterion allows local losses, which must be disclosed.
+
+Measure lag from the boundary to the first complete 128-tick window averaging more than half the weight on the new regime. Report the fraction crossing within 2000 ticks and mean elapsed time charging 2000 for misses. Include all switches, also show those initially favoring the old rule separately. Score adoption as five visits within eight consecutive rounds by tick 128 of a rise, irrespective of subsequent period switches. Restrict to events 2–16 skipped by the reference for 32 ticks beforehand. Report contacts, adoption and exploration. Use 10,000 paired percentile bootstrap samples of whole networks, keeping all histories together. This identifies behavior in a simulated population with a common rule across topics. No claim of a lossless policy on every network or in other environments.
