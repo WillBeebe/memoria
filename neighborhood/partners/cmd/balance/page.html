@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When should a neighborhood explore? · Memoria</title>
+<meta name="description" content="Watch two regions trade patterns in a 10,000-window experiment with local memory and two Nectere specialists.">
+<style>{{.CSS}}</style></head><body>
+<header><div class="wrap">
+<nav><a href="https://fari.fyi/memoria/">← Memoria</a><span class="tag">Consilium / Go + Fari</span></nav>
+<h1>Ask an old friend<br>or meet someone new?</h1>
+<p>Each neighborhood can ask one question. In one half of the network, familiar relationships keep returning. In the other, partners keep changing. Halfway through, the two sides trade places without warning.</p>
+{{range .Charts}}<input type="radio" name="strategy" id="{{.ID}}" {{if eq .ID "solo"}}checked{{end}}><label for="{{.ID}}">{{.Label}}</label>{{end}}
+{{range .Charts}}
+<div class="diagram {{.ID}}">
+<div class="keys"><span class="mint">━ Repeats → shuffles</span><span class="gold">┄ Shuffles → repeats</span></div>
+<svg viewBox="0 0 720 306" role="img" aria-label="Revisits as a share of searches, by 1,000-window interval. Repeats to shuffles moved from {{index .AtSwap 0}} at the switch to {{index .End 0}} at the end. Shuffles to repeats moved from {{index .AtSwap 1}} to {{index .End 1}}.">
+<rect x="369.5" y="40" width="315" height="214" fill="#285049" rx="6"/>
+<g font-size="19" fill="#ccdfdb" text-anchor="middle"><text x="212" y="24">Before the swap</text><text x="527" y="24">After the swap</text>
+<text x="86" y="285">1k</text><text x="212" y="285">3k</text><text x="338" y="285">5k</text><text x="464" y="285">7k</text><text x="653" y="285">10k</text></g>
+<g stroke="#527670" fill="none"><path d="M55 74H684 M55 134H684 M55 194H684 M55 254H684"/><path d="M369.5 40V254" stroke-dasharray="4 5" stroke="#e1eeed"/></g>
+<g fill="#ccdfdb" font-size="18" text-anchor="end"><text x="48" y="80">30%</text><text x="48" y="140">20%</text><text x="48" y="200">10%</text><text x="48" y="260">0%</text></g>
+<g fill="none" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+<polyline points="{{index .Lines 0}}" stroke="#98ebd0"/><polyline points="{{index .Lines 1}}" stroke="#ffcc80" stroke-dasharray="9 9"/></g>
+</svg>
+<div class="row"><span class="mint">{{index .AtSwap 0}} → {{index .End 0}}</span><span class="gold">{{index .AtSwap 1}} → {{index .End 1}}</span></div>
+<p>Revisits as a share of searches in each 1,000-window interval. The figures compare the last interval before the swap with the final one. Keeping an active contact does not count as a search.</p>
+</div>{{end}}
+</div></header>
+<main class="wrap">
+<div class="tag">01 / Every group counts</div><h2>Did they notice the switch?</h2>
+<p>We tracked each group’s preference for familiar peers, including groups that rarely searched. In all eight simulations, no group received a signal announcing the change.</p>
+<div class="data"><div><strong>645</strong>shifted as expected</div><div><strong>317</strong>kept the same score</div><div><strong>62</strong>shifted the other way</div></div>
+<p>With the revised solo policy, 337 of 512 groups facing new shuffles became less inclined to revisit. In the other direction, 308 of 512 became more inclined to revisit as patterns returned.</p>
+<section class="line"><div class="tag">02 / The follow-up</div><h2>What did the extra voice add?</h2>
+<p>A memory specialist suggests a familiar contact. A discovery specialist can challenge starting with the peer that just lost confidence. They must settle on one question before seeing a reply.</p>
+<table><thead><tr><th scope="col">Strategy</th><th scope="col">Repeats</th><th scope="col">Shuffles</th><th scope="col">Total</th><th scope="col">Rate</th></tr></thead>
+<tbody>{{range .Results}}<tr {{if eq .Name "responsive"}}class="winner"{{end}}><th scope="row">{{title .Name}}</th><td>{{.Repeating.New}}</td><td>{{.Shuffled.New}}</td><td>{{.All.New}}</td><td>{{rate .}}</td></tr>{{end}}</tbody></table>
+<small>6,309 repeating and 6,491 shuffled probes. A detection needs an alert at the root on the injected window and silence on its ordinary twin. The original pair raised one ordinary alert. All other methods raised zero in this sample.</small>
+<p class="note">The responsive solo reader caught 101 more incidents than fixed spacing. It gained 185 on shuffles and lost 84 on repeats. The second specialist cost it 74 detections overall.</p>
+<details><summary>How does the reader change its mind?</summary>
+<p>The first version learned only when a peer became firmly established. It could stay confident about the value of old contacts through many fruitless searches. The first trial favored a fixed gap of eight discoveries.</p>
+<p>The revised rule also treats an unsuccessful pass through familiar peers as evidence. A score between zero and four determines whether to try 24, 16, 8, 6 or 4 discoveries. A failed pass lowers the score by one. Establishing a familiar peer raises it by two, while a novel one lowers it by one. Both the scoring and the intervals changed.</p>
+</details></section>
+<section class="line"><div class="tag">03 / Inside Nectere</div><h2>Two swarms, one process</h2>
+<p>In a separate scripted run the two coordinators exchanged nine proposals. At window 49, the discovery specialist challenged starting with peer 84 again. They chose peer 16. Four discussions changed the question across 120 windows.</p>
+<p>The full study runs the same rules directly. These are deterministic specialists. The simulation tests local learning and a decision protocol. It cannot predict how two language models will collaborate.</p>
+<p><a href="https://github.com/WillBeebe/nectere/tree/main/experiments/consilium">Replay the conversation ↗</a></p>
+<details><summary>What was held out?</summary><p>We restored eight practice rooms, each with 128 groups. We used independent streams for new training and probes. Only chosen replies during practice entered memory. The follow-up used new shuffles and fresh observations. Each method spent 972,915 practice questions. Reloaded readers made the same choices and saved identical final evidence.</p></details>
+</section></main>
+<footer class="wrap"><a href="https://github.com/WillBeebe/memoria/blob/main/neighborhood/partners/balance.md">Methods and results ↗</a><a href="https://fari.fyi/memoria/partners.html">Earlier peer study →</a></footer>
+</body></html>

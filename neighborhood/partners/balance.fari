@@ -1,0 +1,39 @@
+fari 4
+export stylesheet balance
+rule "#solo:checked ~ .solo, #duo:checked ~ .duo"
+    display = "block"
+end
+rule ".diagram p"
+    font_size = "14px"
+    margin = "12px 0 0"
+end
+rule ".diagram svg"
+    margin_top = "16px"
+end
+rule ".keys"
+    justify_content = "space-between"
+    letter_spacing = "0.02em"
+end
+rule ".winner"
+    background = "#d7f1e6"
+end
+rule ".note"
+    padding = "20px"
+    background = "#fff0d8"
+    border_left = "4px solid #a86827"
+end
+rule "td"
+    font_variant_numeric = "tabular-nums"
+end
+media "(max-width: 500px)"
+rule "th, td"
+    font_size = "11px"
+end
+rule ".data strong"
+    font_size = "26px"
+end
+rule ".keys"
+    font_size = "10px"
+end
+end
+end

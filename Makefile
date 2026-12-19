@@ -338,3 +338,9 @@ balance: partners
 	build/partners/lab challenge
 	cmp build/partners/challenge.json neighborhood/partners/results/challenge.json
 	cmp build/partners/challenge-responsive-final0.json neighborhood/partners/results/challenge-responsive-final0.json
+balance-page: partners-rules
+	mkdir -p build/site
+	"$${FARIC:-faric}" css pulse/theme.fari >build/partners/balance.css
+	"$${FARIC:-faric}" css neighborhood/partners/balance.fari >>build/partners/balance.css
+	go run ./neighborhood/partners/cmd/balance >build/Balance.html
+	cp build/Balance.html build/site/balance.html
