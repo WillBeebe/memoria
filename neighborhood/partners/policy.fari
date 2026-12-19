@@ -116,3 +116,23 @@ end
 export refrain challenge(present: Bool, same: Bool) -> Bool ! {}
     return present and same
 end
+
+export refrain possible(first_slot: Bool, stale_lead: Bool, backup: Bool) -> Bool ! {}
+    return first_slot and stale_lead and backup
+end
+
+export refrain returning(score: Tendency) -> Bool ! {}
+    return score >= 2
+end
+
+export refrain invite(solo: Confidence, council: Confidence, prior: Bool, solo_seen: Bool, council_seen: Bool, probe: Bool) -> Bool ! {}
+    return match solo_seen | council_seen | solo == council | probe
+        false | false | _ | _ -> prior
+        false | true | _ | _ -> false
+        true | false | _ | _ -> true
+        _ | _ | true | false -> prior
+        _ | _ | true | true -> prior == false
+        _ | _ | _ | true -> council < solo
+        _ | _ | _ | _ -> council > solo
+    end
+end

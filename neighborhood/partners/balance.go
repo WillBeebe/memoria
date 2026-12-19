@@ -70,7 +70,7 @@ func (r *Reader) wait(i int) uint8 {
 	switch r.recall {
 	case Frequent:
 		score = 4
-	case Responsive, ResponsiveCouncil:
+	case Responsive, ResponsiveCouncil, CachedCouncil, AlternateCouncil, ScoreCouncil, LearnedCouncil:
 		return uint8(must(policy.Backoff(uint64(score))))
 	case Medium, FixedCouncil:
 		score = 2
@@ -153,7 +153,7 @@ func (r *Reader) council() bool {
 
 // Propose starts a read-only dialogue. A retained contact needs no search.
 func (r *Reader) Propose(group int) (Proposal, error) {
-	if !r.council() || group < 0 || group >= Groups || r.data.Rows[group].Credit != 0 {
+	if group < 0 || group >= Groups || !r.invitation(group).Consult {
 		return Proposal{}, errors.New("partners: no open discussion")
 	}
 	return r.propose(group), nil
@@ -191,7 +191,11 @@ func (r *Reader) balanced(i int) (uint8, policy.Selection) {
 	if h.Credit > 0 {
 		return h.Active, policy.SelectionKeep
 	}
-	if r.council() {
+	d := r.invitation(i)
+	if d.Cached {
+		return uint8(r.propose(i).Alternate), policy.SelectionRecall
+	}
+	if d.Consult {
 		p := r.propose(i)
 		return p.decide(p.Counter())
 	}
@@ -220,6 +224,11 @@ func (r *Reader) record(i int, peer uint8, act policy.Selection, match bool) {
 		b.Score = 2
 	}
 	if act != policy.SelectionKeep {
+		if r.recall >= CachedCouncil {
+			if d := r.invitation(i); d.Opportunity {
+				h.grade(d, match)
+			}
+		}
 		b.Searches++
 		if b.Skipped >= r.wait(i) {
 			b.Tried, b.Skipped = 0, 0
@@ -227,6 +236,9 @@ func (r *Reader) record(i int, peer uint8, act policy.Selection, match bool) {
 		if act == policy.SelectionRecall {
 			b.Tried++
 			b.Revisits++
+			if b.Tried >= h.Used {
+				h.Invitations.Rotated = false
+			}
 		} else {
 			if r.recall >= Responsive && h.Used > 0 && b.Skipped == 0 && b.Tried == h.Used {
 				b.Score = uint8(must(policy.Reconsider(uint64(b.Score), false)))
@@ -257,6 +269,7 @@ func (r *Reader) record(i int, peer uint8, act policy.Selection, match bool) {
 			b.Previous, b.Last = b.Last, peer+1
 		}
 		b.Settled = true
+		h.Invitations.Rotated = false
 		b.Tried, b.Skipped = 0, 0
 	}
 }

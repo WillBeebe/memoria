@@ -30,7 +30,7 @@ func (s *snapshot) valid() bool {
 			}
 			count += uint64(v.Questions)
 		}
-		if !h.Balance.valid(h, count) {
+		if !h.Balance.valid(h, count) || !h.Invitations.valid(h) {
 			return false
 		}
 		if count > uint64(s.Windows) || count > 0 && h.Edges[h.Active].Questions == 0 || h.Credit > 0 && h.Edges[h.Active].Matches == 0 {

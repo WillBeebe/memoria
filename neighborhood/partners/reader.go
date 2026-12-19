@@ -32,13 +32,18 @@ const (
 	FixedCouncil      // eight discoveries plus two specialists
 	Responsive        // slow retries after failed passes
 	ResponsiveCouncil // failed-pass response plus two specialists
+	CachedCouncil     // ask once on every meaningful archive pass
+	AlternateCouncil  // alternate which passes invite a challenge
+	ScoreCouncil      // ask when the local tendency is at least two
+	LearnedCouncil    // learn separately from each selected first reply
 )
 
 type Edge struct{ Questions, Matches uint32 }
 type row struct {
-	Balance                                    Balance `json:",omitzero"`
-	Tried                                      uint8   `json:",omitempty"`
-	Searched                                   uint8   `json:",omitempty"`
+	Invitations                                Invitations `json:",omitzero"`
+	Balance                                    Balance     `json:",omitzero"`
+	Tried                                      uint8       `json:",omitempty"`
+	Searched                                   uint8       `json:",omitempty"`
 	Active, Credit, Cursor, Phase, Retry, Used uint8
 	Familiar                                   [4]uint8
 	Edges                                      [Groups]Edge
@@ -65,7 +70,7 @@ func New(model *n.Model, seed uint64, recall Strategy) (*Reader, error) {
 	return open(model, &snapshot{Room: Room, Model: model.Fingerprint(), Seed: seed}, recall)
 }
 func open(model *n.Model, data *snapshot, recall Strategy) (*Reader, error) {
-	if recall > ResponsiveCouncil {
+	if recall > LearnedCouncil {
 		return nil, errors.New("partners: invalid strategy")
 	}
 	engine, err := n.New(model, n.Selective)
@@ -74,6 +79,9 @@ func open(model *n.Model, data *snapshot, recall Strategy) (*Reader, error) {
 	}
 	r := &Reader{engine: engine, data: data, recall: recall}
 	for i := range Groups {
+		if recall < CachedCouncil {
+			data.Rows[i].Invitations = Invitations{}
+		}
 		if recall >= Frequent {
 			data.Rows[i].startBalance()
 		} else {
