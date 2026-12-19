@@ -26,6 +26,8 @@ with ZipFile(delivery/"Memoria.zip", "w", ZIP_DEFLATED) as z:
     z.write("runtime/adapt.cjs")
     z.write("runtime/localtrust.cjs")
     z.write("runtime/links.cjs")
+    z.write("runtime/recall.cjs")
+    z.write(build/"Recall.html","Recall.html")
     z.write(build/"Links.html","Links.html")
     z.write(build/"DomainTrust.html","DomainTrust.html")
     z.write(build/"Adaptive.html","Adaptive.html")
@@ -43,6 +45,8 @@ with ZipFile(delivery/"Memoria.zip", "w", ZIP_DEFLATED) as z:
     z.write(build/"Retrieve.html","Retrieve.html")
     z.write(build/"Compose.html","Compose.html")
     z.writestr("START.md", """# Shared memory in Fari
+
+Open **Recall.html** to compare a returning partnership with a stale one.
 
 Open **Links.html** to see domains discover, drop and restore connections.
 
@@ -91,7 +95,7 @@ Try a different room from second00 to second31. These are read-only snapshots fr
     for p in Path('.').iterdir():
         if p.is_file() and not p.name.startswith('.'):
             z.write(p)
-    for folder in ('results','precision','docs','site','assets','handoff','compose','retrieve','beam','flash','trust','domains','shift','curiosity','budget','renewal','intrinsic','targeting','adaptive','localtrust','links'):
+    for folder in ('results','precision','docs','site','assets','handoff','compose','retrieve','beam','flash','trust','domains','shift','curiosity','budget','renewal','intrinsic','targeting','adaptive','localtrust','links','recall'):
         for p in Path(folder).rglob('*'):
             if p.is_file() and '__pycache__' not in p.parts:
                 z.write(p)

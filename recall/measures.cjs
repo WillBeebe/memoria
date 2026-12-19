@@ -28,7 +28,7 @@ function measure({periods},path,baseline) {
     hits, earlyHits:0, afterHits:0, unrelated:0, unrelatedOn:0,
     possible:pop(targets), initial:pop(targets&active), apart:pop(targets&active&absent),
     direct:pop(targets&at20), strict:pop(targets&active&absent&lasting),
-    stale:pop(stale), stale20:pop(stale&at20), staleEver:0, staleRounds:0
+    stale:pop(stale), stale20:pop(stale&at20), staleEver:0, staleRounds:0, overrideEver:0, overrideRounds:0
   }
   if (!echo) result.delay=delays(masks,start,cohort,true,absent)
   else {
@@ -37,15 +37,19 @@ function measure({periods},path,baseline) {
     result.echoCost=0
     for(let t=start+19;t<start+1019;t++) result.echoCost+=pop(masks[t]&targets)
   }
-  let seen=0
+  let seen=0, added=0
   for(let t=start;t<start+1000;t++){
     const n=pop(grades[t])
     result.afterHits+=n
     if(t<20) result.earlyHits+=n
+    const override=path.slow ? stale & masks[t] & ~path.slow[t] : 0
+    added |= override
+    result.overrideRounds+=pop(override)
     seen |= stale&masks[t]
     result.staleRounds+=pop(stale&masks[t])
   }
   result.staleEver=pop(seen)
+  result.overrideEver=pop(added)
   for(const {start:s,end,truth} of periods) {
     result.unrelated+=(28-pop(truth))*(end-s)
     for(let t=s;t<end;t++) result.unrelatedOn+=pop(masks[t]&~truth)

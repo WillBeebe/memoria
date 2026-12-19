@@ -27,6 +27,7 @@
   <a href="intrinsic/README.md">Intrinsic curiosity</a> ·
   <a href="targeting/README.md">Targeted revisits</a> ·
   <a href="adaptive/README.md">Adaptive curiosity</a> ·
+  <a href="recall/README.md">Remembering former partners</a> ·
   <a href="links/README.md">Learning domain links</a> ·
   <a href="localtrust/README.md">Trust by domain</a> ·
   <a href="AGENTS.md">Agent guide</a>
@@ -114,6 +115,8 @@ We [gave a fresh 8B a 4,096-card library](docs/retrieval.md) and asked it to fin
 [Trust by domain](localtrust/README.md) lets related topics share evidence when other domains change in the opposite direction. In simulation both changing domains favored their correct rules together in 261 of 512 cases. Accuracy improved over the earlier global reader under opposite shifts, but fell when all domains changed together. Run `make localtrust` or generate `build/DomainTrust.html` with `node localtrust/view.cjs` and the Fari compiler.
 
 [Learning domain links](links/README.md) hides which domains should exchange evidence. In a synthetic prediction task the reader connected, separated and reconnected 1,937 of 2,048 eligible pairs. It beat a frozen map by 1.273 percentage points. Strong fixed strategies won when every domain moved together or all moved independently. Run `make links` or generate `build/Links.html` with `node links/view.cjs` and the Fari compiler.
+
+[Remembering former partners](recall/README.md) tests whether fresh evidence can safely reopen a previously trusted link in 20 decisions. Compare one feedback stream with extra synthetic peer tasks, including stale, partial and short-lived returns. Run `make recall` or generate `build/Recall.html` with `node recall/view.cjs` and the Fari compiler.
 
 ## Reproduce the experiments
 

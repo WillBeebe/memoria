@@ -45,6 +45,7 @@ bash budget/verify.sh
 "${NODE:-node}" adaptive/test.cjs
 "${NODE:-node}" localtrust/test.cjs
 "${NODE:-node}" links/test.cjs
+"${NODE:-node}" recall/test.cjs
 if [[ ${1:-} != --replay ]]; then
     "${NODE:-node}" replay.cjs
     "${NODE:-node}" handoff/view.cjs --validation
@@ -64,5 +65,6 @@ if [[ ${1:-} != --replay ]]; then
     "${NODE:-node}" adaptive/view.cjs
     "${NODE:-node}" localtrust/view.cjs
     "${NODE:-node}" links/view.cjs
+    "${NODE:-node}" recall/view.cjs
     python3 site/build.py
 fi

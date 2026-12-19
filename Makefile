@@ -15,6 +15,7 @@ test:
 	$(NODE) renewal/test.cjs
 	$(NODE) intrinsic/test.cjs
 	$(NODE) targeting/test.cjs
+	$(NODE) recall/test.cjs
 	$(NODE) links/test.cjs
 	$(NODE) localtrust/test.cjs
 	$(NODE) adaptive/test.cjs
@@ -150,3 +151,14 @@ links:
 	$(NODE) links/run.cjs
 	python3 links/score.py
 	cmp build/links/score.json links/results/score.json
+
+.PHONY: recall recall-development
+recall-development:
+	mkdir -p build/recall
+	$(NODE) recall/develop.cjs >build/recall/dev.json
+	cmp build/recall/dev.json recall/results/dev.json
+recall:
+	$(NODE) recall/test.cjs
+	$(NODE) recall/run.cjs
+	python3 recall/score.py
+	cmp build/recall/score.json recall/results/score.json

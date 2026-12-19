@@ -1,0 +1,80 @@
+rule ".scenario"
+    display = "none"
+end
+rule "#original:checked ~ .original, #memory0:checked ~ .memory0, #memory32:checked ~ .memory32, #memory128:checked ~ .memory128, #cautious:checked ~ .cautious"
+    display = "block"
+end
+rule ".scoreboard"
+    display = "grid"
+    grid_template_columns = "repeat(3,1fr)"
+    gap = "8px"
+    margin = "12px 0"
+end
+rule ".scoreboard div"
+    padding = "15px"
+    border_radius = "16px"
+    background = "#ffffff09"
+    color = "#c1cdd3"
+    font_size = "14px"
+end
+rule ".scoreboard strong"
+    display = "block"
+    font = "clamp(26px, 4.5vw, 40px) Georgia, serif"
+    margin = "0 0 4px"
+end
+rule ".scenario svg"
+    height = "10px"
+    border_radius = "5px"
+    margin = "3px 0 2px"
+end
+rule ".scenario h2"
+    margin_bottom = "14px"
+end
+rule ".scenario .data"
+    margin_top = "10px"
+end
+rule ".scenario .card p"
+    margin_bottom = "0"
+end
+rule ".caption"
+    border_top = "1px solid #ffffff1d"
+    padding_top = "12px"
+    margin_top = "18px"
+    font_size = "14px"
+end
+rule ".comparison"
+    padding_top = "10px"
+end
+rule "details"
+    margin = "15px 0"
+    font_size = "14px"
+end
+rule "summary"
+    cursor = "pointer"
+    color = "#85e4d3"
+end
+rule ".wrap"
+    padding_bottom = "46px"
+end
+rule ".table-head"
+    margin_top = "28px"
+end
+media "(max-width: 510px)"
+rule ".scoreboard div"
+    padding = "10px 6px"
+    font_size = "12px"
+end
+rule ".scoreboard"
+    gap = "4px"
+end
+rule "table"
+    font_size = "11px"
+end
+rule "th"
+    width = "25%"
+end
+rule ".card"
+    padding = "13px"
+end
+end
+end

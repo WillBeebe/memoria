@@ -1,0 +1,1867 @@
+{
+  "first": "52a0ee8c5f36f72f1986c1d4053c2f32f602a7da080b99d937291810a52997f8",
+  "networks": 256,
+  "methods": {
+    "original": null,
+    "memory0": {
+      "peers": 0,
+      "gated": true,
+      "high": 128
+    },
+    "any0": {
+      "peers": 0,
+      "gated": false,
+      "high": 128
+    },
+    "memory32": {
+      "peers": 32,
+      "gated": true,
+      "high": 128
+    },
+    "any32": {
+      "peers": 32,
+      "gated": false,
+      "high": 128
+    },
+    "memory128": {
+      "peers": 128,
+      "gated": true,
+      "high": 128
+    },
+    "any128": {
+      "peers": 128,
+      "gated": false,
+      "high": 128
+    },
+    "cautious": {
+      "peers": 128,
+      "gated": true,
+      "high": 2048
+    }
+  },
+  "trace": "1105ecdb7572571110665aac94361df2864651d0d72086e6d07e98d1aaad5541",
+  "return": {
+    "original": {
+      "hits": 13099227,
+      "earlyHits": 0,
+      "afterHits": 1286755,
+      "unrelated": 50331518,
+      "unrelatedOn": 1656593,
+      "possible": 2048,
+      "initial": 1992,
+      "apart": 1951,
+      "direct": 30,
+      "strict": 3,
+      "stale": 0,
+      "stale20": 0,
+      "staleEver": 0,
+      "staleRounds": 0,
+      "overrideEver": 0,
+      "overrideRounds": 0,
+      "delay": {
+        "n": 2007,
+        "missed": 59,
+        "onset": 401,
+        "meanOnset": 432.281,
+        "confirmed": 464
+      },
+      "strictCI": [
+        0.146484,
+        -0.018627,
+        0.311596
+      ],
+      "vsoriginal": {
+        "hits": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "afterHits": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "unrelatedOn": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "strict": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "passed": false
+    },
+    "memory0": {
+      "hits": 13105167,
+      "earlyHits": 0,
+      "afterHits": 1296099,
+      "unrelated": 50331518,
+      "unrelatedOn": 1896910,
+      "possible": 2048,
+      "initial": 1999,
+      "apart": 1919,
+      "direct": 71,
+      "strict": 10,
+      "stale": 0,
+      "stale20": 0,
+      "staleEver": 0,
+      "staleRounds": 0,
+      "overrideEver": 0,
+      "overrideRounds": 0,
+      "delay": {
+        "n": 2007,
+        "missed": 51,
+        "onset": 224,
+        "meanOnset": 267.196,
+        "confirmed": 287
+      },
+      "strictCI": [
+        0.488281,
+        0.19103,
+        0.785532
+      ],
+      "vsoriginal": {
+        "hits": [
+          0.029004,
+          0.023118,
+          0.03489
+        ],
+        "afterHits": [
+          0.45625,
+          0.4148,
+          0.4977
+        ],
+        "unrelatedOn": [
+          0.47748,
+          0.428768,
+          0.526192
+        ],
+        "strict": [
+          0.341797,
+          0.057201,
+          0.626393
+        ]
+      },
+      "vsany0": {
+        "hits": [
+          -0.026606,
+          -0.034976,
+          -0.018237
+        ],
+        "afterHits": [
+          0.056201,
+          0.027173,
+          0.085229
+        ],
+        "unrelatedOn": [
+          -1.14112,
+          -1.214372,
+          -1.067869
+        ],
+        "strict": [
+          -0.146484,
+          -0.433594,
+          0.140625
+        ]
+      },
+      "passed": false
+    },
+    "any0": {
+      "hits": 13110616,
+      "earlyHits": 0,
+      "afterHits": 1294948,
+      "unrelated": 50331518,
+      "unrelatedOn": 2471278,
+      "possible": 2048,
+      "initial": 2001,
+      "apart": 1929,
+      "direct": 69,
+      "strict": 13,
+      "stale": 0,
+      "stale20": 0,
+      "staleEver": 0,
+      "staleRounds": 0,
+      "overrideEver": 0,
+      "overrideRounds": 0,
+      "delay": {
+        "n": 2007,
+        "missed": 48,
+        "onset": 224,
+        "meanOnset": 265.171,
+        "confirmed": 287
+      },
+      "strictCI": [
+        0.634766,
+        0.29792,
+        0.971611
+      ],
+      "vsoriginal": {
+        "hits": [
+          0.05561,
+          0.045962,
+          0.065259
+        ],
+        "afterHits": [
+          0.400049,
+          0.355946,
+          0.444151
+        ],
+        "unrelatedOn": [
+          1.6186,
+          1.538064,
+          1.699137
+        ],
+        "strict": [
+          0.488281,
+          0.161558,
+          0.815005
+        ]
+      },
+      "passed": false
+    },
+    "memory32": {
+      "hits": 13125979,
+      "earlyHits": 0,
+      "afterHits": 1309171,
+      "unrelated": 50331518,
+      "unrelatedOn": 1907483,
+      "possible": 2048,
+      "initial": 2029,
+      "apart": 1878,
+      "direct": 788,
+      "strict": 663,
+      "stale": 0,
+      "stale20": 0,
+      "staleEver": 0,
+      "staleRounds": 0,
+      "overrideEver": 0,
+      "overrideRounds": 0,
+      "delay": {
+        "n": 2007,
+        "missed": 120,
+        "onset": 26,
+        "meanOnset": 88.365,
+        "confirmed": 89
+      },
+      "strictCI": [
+        32.373047,
+        30.233303,
+        34.51279
+      ],
+      "vsoriginal": {
+        "hits": [
+          0.130625,
+          0.121721,
+          0.139529
+        ],
+        "afterHits": [
+          1.094531,
+          1.042354,
+          1.146708
+        ],
+        "unrelatedOn": [
+          0.498474,
+          0.451602,
+          0.545346
+        ],
+        "strict": [
+          32.226562,
+          30.068625,
+          34.3845
+        ]
+      },
+      "vsany32": {
+        "hits": [
+          -0.144951,
+          -0.153794,
+          -0.136108
+        ],
+        "afterHits": [
+          0.023242,
+          0.000521,
+          0.045963
+        ],
+        "unrelatedOn": [
+          -1.09867,
+          -1.149842,
+          -1.047498
+        ],
+        "strict": [
+          0.195312,
+          -0.363307,
+          0.753932
+        ]
+      },
+      "passed": false
+    },
+    "any32": {
+      "hits": 13155665,
+      "earlyHits": 0,
+      "afterHits": 1308695,
+      "unrelated": 50331518,
+      "unrelatedOn": 2460476,
+      "possible": 2048,
+      "initial": 2025,
+      "apart": 1876,
+      "direct": 786,
+      "strict": 659,
+      "stale": 0,
+      "stale20": 0,
+      "staleEver": 0,
+      "staleRounds": 0,
+      "overrideEver": 0,
+      "overrideRounds": 0,
+      "delay": {
+        "n": 2007,
+        "missed": 121,
+        "onset": 27,
+        "meanOnset": 88.764,
+        "confirmed": 90
+      },
+      "strictCI": [
+        32.177734,
+        30.015216,
+        34.340253
+      ],
+      "vsoriginal": {
+        "hits": [
+          0.275576,
+          0.263871,
+          0.287281
+        ],
+        "afterHits": [
+          1.071289,
+          1.019297,
+          1.123281
+        ],
+        "unrelatedOn": [
+          1.597144,
+          1.538395,
+          1.655893
+        ],
+        "strict": [
+          32.03125,
+          29.850925,
+          34.211575
+        ]
+      },
+      "passed": false
+    },
+    "memory128": {
+      "hits": 13130801,
+      "earlyHits": 0,
+      "afterHits": 1310824,
+      "unrelated": 50331518,
+      "unrelatedOn": 1811575,
+      "possible": 2048,
+      "initial": 2034,
+      "apart": 1814,
+      "direct": 1926,
+      "strict": 1570,
+      "stale": 0,
+      "stale20": 0,
+      "staleEver": 0,
+      "staleRounds": 0,
+      "overrideEver": 0,
+      "overrideRounds": 0,
+      "delay": {
+        "n": 2007,
+        "missed": 189,
+        "onset": 10,
+        "meanOnset": 106.051,
+        "confirmed": 73
+      },
+      "strictCI": [
+        76.660156,
+        74.826954,
+        78.493359
+      ],
+      "vsoriginal": {
+        "hits": [
+          0.15417,
+          0.14565,
+          0.16269
+        ],
+        "afterHits": [
+          1.175244,
+          1.124078,
+          1.22641
+        ],
+        "unrelatedOn": [
+          0.307852,
+          0.264241,
+          0.351464
+        ],
+        "strict": [
+          76.513672,
+          74.661106,
+          78.366238
+        ]
+      },
+      "vsany128": {
+        "hits": [
+          -0.176655,
+          -0.18485,
+          -0.16846
+        ],
+        "afterHits": [
+          0.007764,
+          -0.011702,
+          0.02723
+        ],
+        "unrelatedOn": [
+          -0.679077,
+          -0.72649,
+          -0.631663
+        ],
+        "strict": [
+          0.146484,
+          -0.271106,
+          0.564075
+        ]
+      },
+      "passed": true
+    },
+    "any128": {
+      "hits": 13166980,
+      "earlyHits": 0,
+      "afterHits": 1310665,
+      "unrelated": 50331518,
+      "unrelatedOn": 2153348,
+      "possible": 2048,
+      "initial": 2030,
+      "apart": 1814,
+      "direct": 1924,
+      "strict": 1567,
+      "stale": 0,
+      "stale20": 0,
+      "staleEver": 0,
+      "staleRounds": 0,
+      "overrideEver": 0,
+      "overrideRounds": 0,
+      "delay": {
+        "n": 2007,
+        "missed": 189,
+        "onset": 10,
+        "meanOnset": 106.017,
+        "confirmed": 73
+      },
+      "strictCI": [
+        76.513672,
+        74.681067,
+        78.346277
+      ],
+      "vsoriginal": {
+        "hits": [
+          0.330825,
+          0.31972,
+          0.341931
+        ],
+        "afterHits": [
+          1.16748,
+          1.116629,
+          1.218332
+        ],
+        "unrelatedOn": [
+          0.986929,
+          0.934071,
+          1.039788
+        ],
+        "strict": [
+          76.367188,
+          74.515388,
+          78.218987
+        ]
+      },
+      "passed": true
+    },
+    "cautious": {
+      "hits": 13132730,
+      "earlyHits": 0,
+      "afterHits": 1310946,
+      "unrelated": 50331518,
+      "unrelatedOn": 1668826,
+      "possible": 2048,
+      "initial": 2032,
+      "apart": 1981,
+      "direct": 1672,
+      "strict": 1607,
+      "stale": 0,
+      "stale20": 0,
+      "staleEver": 0,
+      "staleRounds": 0,
+      "overrideEver": 0,
+      "overrideRounds": 0,
+      "delay": {
+        "n": 2007,
+        "missed": 16,
+        "onset": 14,
+        "meanOnset": 23.238,
+        "confirmed": 77
+      },
+      "strictCI": [
+        78.466797,
+        76.669498,
+        80.264096
+      ],
+      "vsoriginal": {
+        "hits": [
+          0.163589,
+          0.155385,
+          0.171792
+        ],
+        "afterHits": [
+          1.181201,
+          1.130839,
+          1.231564
+        ],
+        "unrelatedOn": [
+          0.024268,
+          -0.01797,
+          0.066507
+        ],
+        "strict": [
+          78.320312,
+          76.506136,
+          80.134489
+        ]
+      },
+      "passed": true
+    }
+  },
+  "stay": {
+    "original": {
+      "hits": 13118611,
+      "earlyHits": 0,
+      "afterHits": 1314871,
+      "unrelated": 52074642,
+      "unrelatedOn": 1207351,
+      "possible": 0,
+      "initial": 0,
+      "apart": 0,
+      "direct": 0,
+      "strict": 0,
+      "stale": 2048,
+      "stale20": 27,
+      "staleEver": 138,
+      "staleRounds": 24270,
+      "overrideEver": 0,
+      "overrideRounds": 0,
+      "vsoriginal": {
+        "hits": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "afterHits": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "unrelatedOn": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "staleRounds": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "memory0": {
+      "hits": 13113387,
+      "earlyHits": 0,
+      "afterHits": 1313933,
+      "unrelated": 52074642,
+      "unrelatedOn": 1493546,
+      "possible": 0,
+      "initial": 0,
+      "apart": 0,
+      "direct": 0,
+      "strict": 0,
+      "stale": 2048,
+      "stale20": 62,
+      "staleEver": 353,
+      "staleRounds": 58698,
+      "overrideEver": 265,
+      "overrideRounds": 35133,
+      "vsoriginal": {
+        "hits": [
+          -0.025508,
+          -0.031,
+          -0.020016
+        ],
+        "afterHits": [
+          -0.045801,
+          -0.067421,
+          -0.02418
+        ],
+        "unrelatedOn": [
+          0.549609,
+          0.502548,
+          0.596671
+        ],
+        "staleRounds": [
+          1.681055,
+          1.412046,
+          1.950063
+        ]
+      },
+      "vsany0": {
+        "hits": [
+          -0.022651,
+          -0.031586,
+          -0.013717
+        ],
+        "afterHits": [
+          0.036084,
+          0.017076,
+          0.055092
+        ],
+        "unrelatedOn": [
+          -1.091082,
+          -1.162876,
+          -1.019288
+        ],
+        "staleRounds": [
+          0.00127,
+          -0.183632,
+          0.186171
+        ]
+      }
+    },
+    "any0": {
+      "hits": 13118026,
+      "earlyHits": 0,
+      "afterHits": 1313194,
+      "unrelated": 52074642,
+      "unrelatedOn": 2061740,
+      "possible": 0,
+      "initial": 0,
+      "apart": 0,
+      "direct": 0,
+      "strict": 0,
+      "stale": 2048,
+      "stale20": 60,
+      "staleEver": 363,
+      "staleRounds": 58672,
+      "overrideEver": 278,
+      "overrideRounds": 37520,
+      "vsoriginal": {
+        "hits": [
+          -0.002856,
+          -0.012041,
+          0.006329
+        ],
+        "afterHits": [
+          -0.081885,
+          -0.103988,
+          -0.059781
+        ],
+        "unrelatedOn": [
+          1.640691,
+          1.559566,
+          1.721816
+        ],
+        "staleRounds": [
+          1.679785,
+          1.387608,
+          1.971963
+        ]
+      }
+    },
+    "memory32": {
+      "hits": 13122321,
+      "earlyHits": 0,
+      "afterHits": 1315021,
+      "unrelated": 52074642,
+      "unrelatedOn": 1495267,
+      "possible": 0,
+      "initial": 0,
+      "apart": 0,
+      "direct": 0,
+      "strict": 0,
+      "stale": 2048,
+      "stale20": 67,
+      "staleEver": 1064,
+      "staleRounds": 59244,
+      "overrideEver": 988,
+      "overrideRounds": 34248,
+      "vsoriginal": {
+        "hits": [
+          0.018115,
+          0.010991,
+          0.02524
+        ],
+        "afterHits": [
+          0.007324,
+          -0.014164,
+          0.028812
+        ],
+        "unrelatedOn": [
+          0.552866,
+          0.514584,
+          0.591147
+        ],
+        "staleRounds": [
+          1.707715,
+          1.531895,
+          1.883535
+        ]
+      },
+      "vsany32": {
+        "hits": [
+          -0.143008,
+          -0.151743,
+          -0.134273
+        ],
+        "afterHits": [
+          0.043848,
+          0.027878,
+          0.059817
+        ],
+        "unrelatedOn": [
+          -1.069509,
+          -1.115174,
+          -1.023844
+        ],
+        "staleRounds": [
+          -0.020117,
+          -0.187554,
+          0.14732
+        ]
+      }
+    },
+    "any32": {
+      "hits": 13151609,
+      "earlyHits": 0,
+      "afterHits": 1314123,
+      "unrelated": 52074642,
+      "unrelatedOn": 2052210,
+      "possible": 0,
+      "initial": 0,
+      "apart": 0,
+      "direct": 0,
+      "strict": 0,
+      "stale": 2048,
+      "stale20": 66,
+      "staleEver": 1062,
+      "staleRounds": 59656,
+      "overrideEver": 983,
+      "overrideRounds": 34553,
+      "vsoriginal": {
+        "hits": [
+          0.161123,
+          0.150892,
+          0.171354
+        ],
+        "afterHits": [
+          -0.036523,
+          -0.06141,
+          -0.011636
+        ],
+        "unrelatedOn": [
+          1.622375,
+          1.571607,
+          1.673143
+        ],
+        "staleRounds": [
+          1.727832,
+          1.531416,
+          1.924248
+        ]
+      }
+    },
+    "memory128": {
+      "hits": 13126268,
+      "earlyHits": 0,
+      "afterHits": 1315129,
+      "unrelated": 52074642,
+      "unrelatedOn": 1385445,
+      "possible": 0,
+      "initial": 0,
+      "apart": 0,
+      "direct": 0,
+      "strict": 0,
+      "stale": 2048,
+      "stale20": 48,
+      "staleEver": 1516,
+      "staleRounds": 43465,
+      "overrideEver": 1472,
+      "overrideRounds": 21263,
+      "vsoriginal": {
+        "hits": [
+          0.037388,
+          0.030175,
+          0.0446
+        ],
+        "afterHits": [
+          0.012598,
+          -0.00783,
+          0.033025
+        ],
+        "unrelatedOn": [
+          0.341974,
+          0.307,
+          0.376947
+        ],
+        "staleRounds": [
+          0.937256,
+          0.790805,
+          1.083707
+        ]
+      },
+      "vsany128": {
+        "hits": [
+          -0.174658,
+          -0.182994,
+          -0.166322
+        ],
+        "afterHits": [
+          0.022754,
+          0.008217,
+          0.037291
+        ],
+        "unrelatedOn": [
+          -0.659189,
+          -0.700582,
+          -0.617796
+        ],
+        "staleRounds": [
+          -0.031543,
+          -0.146308,
+          0.083222
+        ]
+      }
+    },
+    "any128": {
+      "hits": 13162038,
+      "earlyHits": 0,
+      "afterHits": 1314663,
+      "unrelated": 52074642,
+      "unrelatedOn": 1728715,
+      "possible": 0,
+      "initial": 0,
+      "apart": 0,
+      "direct": 0,
+      "strict": 0,
+      "stale": 2048,
+      "stale20": 51,
+      "staleEver": 1516,
+      "staleRounds": 44111,
+      "overrideEver": 1464,
+      "overrideRounds": 21135,
+      "vsoriginal": {
+        "hits": [
+          0.212046,
+          0.202243,
+          0.221849
+        ],
+        "afterHits": [
+          -0.010156,
+          -0.033093,
+          0.01278
+        ],
+        "unrelatedOn": [
+          1.001162,
+          0.956947,
+          1.045377
+        ],
+        "staleRounds": [
+          0.968799,
+          0.816375,
+          1.121222
+        ]
+      }
+    },
+    "cautious": {
+      "hits": 13129229,
+      "earlyHits": 0,
+      "afterHits": 1315694,
+      "unrelated": 52074642,
+      "unrelatedOn": 1227726,
+      "possible": 0,
+      "initial": 0,
+      "apart": 0,
+      "direct": 0,
+      "strict": 0,
+      "stale": 2048,
+      "stale20": 34,
+      "staleEver": 288,
+      "staleRounds": 26802,
+      "overrideEver": 163,
+      "overrideRounds": 2153,
+      "vsoriginal": {
+        "hits": [
+          0.051846,
+          0.04563,
+          0.058062
+        ],
+        "afterHits": [
+          0.040186,
+          0.022956,
+          0.057415
+        ],
+        "unrelatedOn": [
+          0.039099,
+          0.007554,
+          0.070645
+        ],
+        "staleRounds": [
+          0.123633,
+          0.04508,
+          0.202185
+        ]
+      }
+    }
+  },
+  "partial": {
+    "original": {
+      "hits": 13032799,
+      "earlyHits": 0,
+      "afterHits": 1273009,
+      "unrelated": 52946204,
+      "unrelatedOn": 1728124,
+      "possible": 1280,
+      "initial": 1251,
+      "apart": 1224,
+      "direct": 18,
+      "strict": 2,
+      "stale": 768,
+      "stale20": 11,
+      "staleEver": 56,
+      "staleRounds": 9591,
+      "overrideEver": 0,
+      "overrideRounds": 0,
+      "delay": {
+        "n": 1253,
+        "missed": 46,
+        "onset": 399,
+        "meanOnset": 430.101,
+        "confirmed": 462
+      },
+      "strictCI": [
+        0.15625,
+        -0.059876,
+        0.372376
+      ],
+      "vsoriginal": {
+        "hits": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "afterHits": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "unrelatedOn": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "strict": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "staleRounds": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "memory0": {
+      "hits": 13031688,
+      "earlyHits": 0,
+      "afterHits": 1277087,
+      "unrelated": 52946204,
+      "unrelatedOn": 2012213,
+      "possible": 1280,
+      "initial": 1255,
+      "apart": 1202,
+      "direct": 44,
+      "strict": 7,
+      "stale": 768,
+      "stale20": 27,
+      "staleEver": 145,
+      "staleRounds": 21835,
+      "overrideEver": 107,
+      "overrideRounds": 12689,
+      "delay": {
+        "n": 1253,
+        "missed": 30,
+        "onset": 221,
+        "meanOnset": 263.293,
+        "confirmed": 284
+      },
+      "strictCI": [
+        0.546875,
+        0.146539,
+        0.947211
+      ],
+      "vsoriginal": {
+        "hits": [
+          -0.005425,
+          -0.011364,
+          0.000515
+        ],
+        "afterHits": [
+          0.199121,
+          0.162708,
+          0.235534
+        ],
+        "unrelatedOn": [
+          0.536548,
+          0.489486,
+          0.58361
+        ],
+        "strict": [
+          0.390625,
+          0.050923,
+          0.730327
+        ],
+        "staleRounds": [
+          1.594271,
+          1.182192,
+          2.00635
+        ]
+      },
+      "vsany0": {
+        "hits": [
+          -0.024097,
+          -0.032578,
+          -0.015616
+        ],
+        "afterHits": [
+          0.037256,
+          0.013403,
+          0.061109
+        ],
+        "unrelatedOn": [
+          -1.110348,
+          -1.189986,
+          -1.030709
+        ],
+        "strict": [
+          0.0,
+          -0.30685,
+          0.30685
+        ],
+        "staleRounds": [
+          0.185286,
+          -0.220065,
+          0.590638
+        ]
+      }
+    },
+    "any0": {
+      "hits": 13036623,
+      "earlyHits": 0,
+      "afterHits": 1276324,
+      "unrelated": 52946204,
+      "unrelatedOn": 2600112,
+      "possible": 1280,
+      "initial": 1257,
+      "apart": 1208,
+      "direct": 44,
+      "strict": 7,
+      "stale": 768,
+      "stale20": 23,
+      "staleEver": 137,
+      "staleRounds": 20412,
+      "overrideEver": 110,
+      "overrideRounds": 12322,
+      "delay": {
+        "n": 1253,
+        "missed": 28,
+        "onset": 223,
+        "meanOnset": 261.709,
+        "confirmed": 286
+      },
+      "strictCI": [
+        0.546875,
+        0.146539,
+        0.947211
+      ],
+      "vsoriginal": {
+        "hits": [
+          0.018672,
+          0.00907,
+          0.028274
+        ],
+        "afterHits": [
+          0.161865,
+          0.12396,
+          0.19977
+        ],
+        "unrelatedOn": [
+          1.646896,
+          1.562723,
+          1.731069
+        ],
+        "strict": [
+          0.390625,
+          0.050923,
+          0.730327
+        ],
+        "staleRounds": [
+          1.408984,
+          0.966328,
+          1.851641
+        ]
+      }
+    },
+    "memory32": {
+      "hits": 13046441,
+      "earlyHits": 0,
+      "afterHits": 1284464,
+      "unrelated": 52946204,
+      "unrelatedOn": 2025109,
+      "possible": 1280,
+      "initial": 1269,
+      "apart": 1176,
+      "direct": 491,
+      "strict": 411,
+      "stale": 768,
+      "stale20": 22,
+      "staleEver": 398,
+      "staleRounds": 20823,
+      "overrideEver": 372,
+      "overrideRounds": 12597,
+      "delay": {
+        "n": 1253,
+        "missed": 72,
+        "onset": 26,
+        "meanOnset": 86.329,
+        "confirmed": 89
+      },
+      "strictCI": [
+        32.109375,
+        29.385694,
+        34.833056
+      ],
+      "vsoriginal": {
+        "hits": [
+          0.066611,
+          0.058154,
+          0.075069
+        ],
+        "afterHits": [
+          0.559326,
+          0.517765,
+          0.600888
+        ],
+        "unrelatedOn": [
+          0.560874,
+          0.51566,
+          0.606087
+        ],
+        "strict": [
+          31.953125,
+          29.21047,
+          34.69578
+        ],
+        "staleRounds": [
+          1.4625,
+          1.105867,
+          1.819133
+        ]
+      },
+      "vsany32": {
+        "hits": [
+          -0.142412,
+          -0.15118,
+          -0.133645
+        ],
+        "afterHits": [
+          0.04668,
+          0.023306,
+          0.070053
+        ],
+        "unrelatedOn": [
+          -1.031377,
+          -1.081168,
+          -0.981586
+        ],
+        "strict": [
+          -0.3125,
+          -1.206291,
+          0.581291
+        ],
+        "staleRounds": [
+          -0.02526,
+          -0.333589,
+          0.283068
+        ]
+      }
+    },
+    "any32": {
+      "hits": 13075607,
+      "earlyHits": 0,
+      "afterHits": 1283508,
+      "unrelated": 52946204,
+      "unrelatedOn": 2571190,
+      "possible": 1280,
+      "initial": 1268,
+      "apart": 1175,
+      "direct": 496,
+      "strict": 415,
+      "stale": 768,
+      "stale20": 22,
+      "staleEver": 398,
+      "staleRounds": 21017,
+      "overrideEver": 370,
+      "overrideRounds": 12174,
+      "delay": {
+        "n": 1253,
+        "missed": 74,
+        "onset": 26,
+        "meanOnset": 88.022,
+        "confirmed": 89
+      },
+      "strictCI": [
+        32.421875,
+        29.719478,
+        35.124272
+      ],
+      "vsoriginal": {
+        "hits": [
+          0.209023,
+          0.197958,
+          0.220089
+        ],
+        "afterHits": [
+          0.512646,
+          0.469567,
+          0.555726
+        ],
+        "unrelatedOn": [
+          1.592251,
+          1.537961,
+          1.646541
+        ],
+        "strict": [
+          32.265625,
+          29.5352,
+          34.99605
+        ],
+        "staleRounds": [
+          1.48776,
+          1.12403,
+          1.851491
+        ]
+      }
+    },
+    "memory128": {
+      "hits": 13051165,
+      "earlyHits": 0,
+      "afterHits": 1285430,
+      "unrelated": 52946204,
+      "unrelatedOn": 1906868,
+      "possible": 1280,
+      "initial": 1273,
+      "apart": 1131,
+      "direct": 1199,
+      "strict": 960,
+      "stale": 768,
+      "stale20": 14,
+      "staleEver": 577,
+      "staleRounds": 16908,
+      "overrideEver": 559,
+      "overrideRounds": 7986,
+      "delay": {
+        "n": 1253,
+        "missed": 121,
+        "onset": 10,
+        "meanOnset": 109.01,
+        "confirmed": 73
+      },
+      "strictCI": [
+        75.0,
+        72.545201,
+        77.454799
+      ],
+      "vsoriginal": {
+        "hits": [
+          0.089678,
+          0.081828,
+          0.097528
+        ],
+        "afterHits": [
+          0.606494,
+          0.566664,
+          0.646324
+        ],
+        "unrelatedOn": [
+          0.337557,
+          0.294864,
+          0.38025
+        ],
+        "strict": [
+          74.84375,
+          72.374684,
+          77.312816
+        ],
+        "staleRounds": [
+          0.952734,
+          0.630961,
+          1.274508
+        ]
+      },
+      "vsany128": {
+        "hits": [
+          -0.176348,
+          -0.185103,
+          -0.167592
+        ],
+        "afterHits": [
+          0.020654,
+          0.00094,
+          0.040369
+        ],
+        "unrelatedOn": [
+          -0.658679,
+          -0.703219,
+          -0.614139
+        ],
+        "strict": [
+          0.15625,
+          -0.328543,
+          0.641043
+        ],
+        "staleRounds": [
+          0.067448,
+          -0.187182,
+          0.322077
+        ]
+      }
+    },
+    "any128": {
+      "hits": 13087281,
+      "earlyHits": 0,
+      "afterHits": 1285007,
+      "unrelated": 52946204,
+      "unrelatedOn": 2255607,
+      "possible": 1280,
+      "initial": 1270,
+      "apart": 1130,
+      "direct": 1200,
+      "strict": 958,
+      "stale": 768,
+      "stale20": 14,
+      "staleEver": 578,
+      "staleRounds": 16390,
+      "overrideEver": 557,
+      "overrideRounds": 7956,
+      "delay": {
+        "n": 1253,
+        "missed": 122,
+        "onset": 10,
+        "meanOnset": 109.81,
+        "confirmed": 73
+      },
+      "strictCI": [
+        74.84375,
+        72.384236,
+        77.303264
+      ],
+      "vsoriginal": {
+        "hits": [
+          0.266025,
+          0.255078,
+          0.276973
+        ],
+        "afterHits": [
+          0.58584,
+          0.544434,
+          0.627245
+        ],
+        "unrelatedOn": [
+          0.996236,
+          0.945076,
+          1.047396
+        ],
+        "strict": [
+          74.6875,
+          72.213894,
+          77.161106
+        ],
+        "staleRounds": [
+          0.885286,
+          0.596964,
+          1.173608
+        ]
+      }
+    },
+    "cautious": {
+      "hits": 13053753,
+      "earlyHits": 0,
+      "afterHits": 1285563,
+      "unrelated": 52946204,
+      "unrelatedOn": 1737514,
+      "possible": 1280,
+      "initial": 1270,
+      "apart": 1235,
+      "direct": 1038,
+      "strict": 995,
+      "stale": 768,
+      "stale20": 12,
+      "staleEver": 118,
+      "staleRounds": 10817,
+      "overrideEver": 67,
+      "overrideRounds": 813,
+      "delay": {
+        "n": 1253,
+        "missed": 12,
+        "onset": 14,
+        "meanOnset": 24.911,
+        "confirmed": 77
+      },
+      "strictCI": [
+        77.734375,
+        75.290557,
+        80.178193
+      ],
+      "vsoriginal": {
+        "hits": [
+          0.102314,
+          0.094855,
+          0.109774
+        ],
+        "afterHits": [
+          0.612988,
+          0.572211,
+          0.653766
+        ],
+        "unrelatedOn": [
+          0.017695,
+          -0.01986,
+          0.055251
+        ],
+        "strict": [
+          77.578125,
+          75.136565,
+          80.019685
+        ],
+        "staleRounds": [
+          0.159635,
+          -0.133695,
+          0.452966
+        ]
+      }
+    }
+  },
+  "echo": {
+    "original": {
+      "hits": 13118723,
+      "earlyHits": 0,
+      "afterHits": 1313840,
+      "unrelated": 52064914,
+      "unrelatedOn": 1262045,
+      "possible": 2048,
+      "initial": 1992,
+      "apart": 1951,
+      "direct": 30,
+      "strict": 3,
+      "stale": 0,
+      "stale20": 0,
+      "staleEver": 0,
+      "staleRounds": 0,
+      "overrideEver": 0,
+      "overrideRounds": 0,
+      "echo100": 16,
+      "echoCost": 25478,
+      "withdraw": {
+        "n": 30,
+        "missed": 0,
+        "onset": 120.0,
+        "meanOnset": 154.067,
+        "confirmed": 183.0
+      },
+      "vsoriginal": {
+        "hits": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "afterHits": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "unrelatedOn": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "memory0": {
+      "hits": 13112913,
+      "earlyHits": 0,
+      "afterHits": 1312877,
+      "unrelated": 52064914,
+      "unrelatedOn": 1552274,
+      "possible": 2048,
+      "initial": 1999,
+      "apart": 1919,
+      "direct": 71,
+      "strict": 8,
+      "stale": 0,
+      "stale20": 0,
+      "staleEver": 0,
+      "staleRounds": 0,
+      "overrideEver": 0,
+      "overrideRounds": 0,
+      "echo100": 40,
+      "echoCost": 66045,
+      "withdraw": {
+        "n": 71,
+        "missed": 0,
+        "onset": 122,
+        "meanOnset": 147.592,
+        "confirmed": 185
+      },
+      "vsoriginal": {
+        "hits": [
+          -0.028369,
+          -0.033581,
+          -0.023157
+        ],
+        "afterHits": [
+          -0.047021,
+          -0.068643,
+          -0.0254
+        ],
+        "unrelatedOn": [
+          0.557444,
+          0.511883,
+          0.603005
+        ]
+      },
+      "vsany0": {
+        "hits": [
+          -0.022637,
+          -0.030812,
+          -0.014461
+        ],
+        "afterHits": [
+          0.046387,
+          0.025668,
+          0.067105
+        ],
+        "unrelatedOn": [
+          -1.129551,
+          -1.206561,
+          -1.052542
+        ]
+      }
+    },
+    "any0": {
+      "hits": 13117549,
+      "earlyHits": 0,
+      "afterHits": 1311927,
+      "unrelated": 52064914,
+      "unrelatedOn": 2140373,
+      "possible": 2048,
+      "initial": 2001,
+      "apart": 1929,
+      "direct": 69,
+      "strict": 12,
+      "stale": 0,
+      "stale20": 0,
+      "staleEver": 0,
+      "staleRounds": 0,
+      "overrideEver": 0,
+      "overrideRounds": 0,
+      "echo100": 44,
+      "echoCost": 70243,
+      "withdraw": {
+        "n": 69,
+        "missed": 0,
+        "onset": 145,
+        "meanOnset": 161.058,
+        "confirmed": 208
+      },
+      "vsoriginal": {
+        "hits": [
+          -0.005732,
+          -0.014506,
+          0.003042
+        ],
+        "afterHits": [
+          -0.093408,
+          -0.118198,
+          -0.068618
+        ],
+        "unrelatedOn": [
+          1.686995,
+          1.604968,
+          1.769023
+        ]
+      }
+    },
+    "memory32": {
+      "hits": 13122002,
+      "earlyHits": 0,
+      "afterHits": 1313444,
+      "unrelated": 52064914,
+      "unrelatedOn": 1583364,
+      "possible": 2048,
+      "initial": 2029,
+      "apart": 1878,
+      "direct": 788,
+      "strict": 30,
+      "stale": 0,
+      "stale20": 0,
+      "staleEver": 0,
+      "staleRounds": 0,
+      "overrideEver": 0,
+      "overrideRounds": 0,
+      "echo100": 42,
+      "echoCost": 86417,
+      "withdraw": {
+        "n": 788,
+        "missed": 0,
+        "onset": 26.0,
+        "meanOnset": 37.192,
+        "confirmed": 89.0
+      },
+      "vsoriginal": {
+        "hits": [
+          0.016011,
+          0.008641,
+          0.02338
+        ],
+        "afterHits": [
+          -0.019336,
+          -0.0445,
+          0.005829
+        ],
+        "unrelatedOn": [
+          0.617142,
+          0.57781,
+          0.656473
+        ]
+      },
+      "vsany32": {
+        "hits": [
+          -0.142202,
+          -0.151256,
+          -0.133148
+        ],
+        "afterHits": [
+          0.045068,
+          0.029076,
+          0.06106
+        ],
+        "unrelatedOn": [
+          -1.064397,
+          -1.113028,
+          -1.015766
+        ]
+      }
+    },
+    "any32": {
+      "hits": 13151125,
+      "earlyHits": 0,
+      "afterHits": 1312521,
+      "unrelated": 52064914,
+      "unrelatedOn": 2137547,
+      "possible": 2048,
+      "initial": 2025,
+      "apart": 1876,
+      "direct": 786,
+      "strict": 32,
+      "stale": 0,
+      "stale20": 0,
+      "staleEver": 0,
+      "staleRounds": 0,
+      "overrideEver": 0,
+      "overrideRounds": 0,
+      "echo100": 45,
+      "echoCost": 85601,
+      "withdraw": {
+        "n": 786,
+        "missed": 0,
+        "onset": 26.0,
+        "meanOnset": 37.228,
+        "confirmed": 89.0
+      },
+      "vsoriginal": {
+        "hits": [
+          0.158213,
+          0.148044,
+          0.168382
+        ],
+        "afterHits": [
+          -0.064404,
+          -0.091042,
+          -0.037766
+        ],
+        "unrelatedOn": [
+          1.681539,
+          1.628804,
+          1.734274
+        ]
+      }
+    },
+    "memory128": {
+      "hits": 13126516,
+      "earlyHits": 0,
+      "afterHits": 1314238,
+      "unrelated": 52064914,
+      "unrelatedOn": 1458214,
+      "possible": 2048,
+      "initial": 2034,
+      "apart": 1814,
+      "direct": 1926,
+      "strict": 2,
+      "stale": 0,
+      "stale20": 0,
+      "staleEver": 0,
+      "staleRounds": 0,
+      "overrideEver": 0,
+      "overrideRounds": 0,
+      "echo100": 48,
+      "echoCost": 64879,
+      "withdraw": {
+        "n": 1926,
+        "missed": 0,
+        "onset": 9.0,
+        "meanOnset": 16.389,
+        "confirmed": 72.0
+      },
+      "vsoriginal": {
+        "hits": [
+          0.038052,
+          0.031067,
+          0.045037
+        ],
+        "afterHits": [
+          0.019434,
+          -0.003181,
+          0.042048
+        ],
+        "unrelatedOn": [
+          0.376753,
+          0.340825,
+          0.41268
+        ]
+      },
+      "vsany128": {
+        "hits": [
+          -0.174189,
+          -0.182715,
+          -0.165664
+        ],
+        "afterHits": [
+          0.023096,
+          0.007411,
+          0.03878
+        ],
+        "unrelatedOn": [
+          -0.661952,
+          -0.70421,
+          -0.619694
+        ]
+      }
+    },
+    "any128": {
+      "hits": 13162190,
+      "earlyHits": 0,
+      "afterHits": 1313765,
+      "unrelated": 52064914,
+      "unrelatedOn": 1802858,
+      "possible": 2048,
+      "initial": 2030,
+      "apart": 1814,
+      "direct": 1924,
+      "strict": 3,
+      "stale": 0,
+      "stale20": 0,
+      "staleEver": 0,
+      "staleRounds": 0,
+      "overrideEver": 0,
+      "overrideRounds": 0,
+      "echo100": 46,
+      "echoCost": 66297,
+      "withdraw": {
+        "n": 1924,
+        "missed": 0,
+        "onset": 9.0,
+        "meanOnset": 16.824,
+        "confirmed": 72.0
+      },
+      "vsoriginal": {
+        "hits": [
+          0.212241,
+          0.202828,
+          0.221654
+        ],
+        "afterHits": [
+          -0.003662,
+          -0.029309,
+          0.021985
+        ],
+        "unrelatedOn": [
+          1.038705,
+          0.992267,
+          1.085143
+        ]
+      }
+    },
+    "cautious": {
+      "hits": 13129167,
+      "earlyHits": 0,
+      "afterHits": 1314769,
+      "unrelated": 52064914,
+      "unrelatedOn": 1302558,
+      "possible": 2048,
+      "initial": 2032,
+      "apart": 1981,
+      "direct": 1672,
+      "strict": 4,
+      "stale": 0,
+      "stale20": 0,
+      "staleEver": 0,
+      "staleRounds": 0,
+      "overrideEver": 0,
+      "overrideRounds": 0,
+      "echo100": 35,
+      "echoCost": 52439,
+      "withdraw": {
+        "n": 1672,
+        "missed": 0,
+        "onset": 14.0,
+        "meanOnset": 18.944,
+        "confirmed": 77.0
+      },
+      "vsoriginal": {
+        "hits": [
+          0.050996,
+          0.044919,
+          0.057073
+        ],
+        "afterHits": [
+          0.045361,
+          0.025966,
+          0.064757
+        ],
+        "unrelatedOn": [
+          0.07779,
+          0.04599,
+          0.109589
+        ]
+      }
+    }
+  }
+}
