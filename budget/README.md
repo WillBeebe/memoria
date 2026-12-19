@@ -2,6 +2,8 @@
 
 When the reader has to explore, **check the topic whose leader is most likely to be wrong now**. In a fresh simulation this beat both rotation and chasing the fastest increase in risk. If discovery has no value beyond the next 96 rounds of accuracy, the reader did best with no forced probes.
 
+The [10,000-round continuation](long-run.md) also tests what happens when the reader stops forcing visits after round 96.
+
 Run `make budget` offline with Node 22+ and Python 3.10+. Run `make verify` with the Fari compiler to generate `build/Budget.html`. The [original plan](protocol.md) and [follow-up plan](followup.md) were each committed before scoring their respective test networks.
 
 ## What the reader actually learns
@@ -42,7 +44,7 @@ After seeing the first panel we froze a second test with 256 new networks. Risin
 | Rising risk | 100% | 70.21% | 218 | 426 | 374 | 49 |
 | Risk without trend | 100% | 70.90% | 226 | 458 | 417 | 46 |
 | Optional | 29.19% | 71.55% | 162 | 378 | 334 | 53 |
-| Every fourth | 25% | 71.71% | 156 | 351 | 319 | 47 |
+| Every fourth | 25% | 71.70% | 156 | 351 | 319 | 47 |
 | No probes | 0% | 72.08% | 133 | 276 | 262 | 54 |
 
 Current risk beat rotation by 1.33 points (+1.12 to +1.53) and rising risk by 0.82 (+0.62 to +1.03). Its 0.13-point advantage over risk without trend was uncertain (−0.02 to +0.29). Optional trailed every fourth by 0.15 points (−0.28 to −0.03) and no probes by 0.53 (−0.75 to −0.32). It beat mandatory risk probing by 0.52 (+0.29 to +0.75).

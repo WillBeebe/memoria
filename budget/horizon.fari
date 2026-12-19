@@ -1,0 +1,95 @@
+rule "h1"
+    font_size = "clamp(32px, 5.4vw, 54px)"
+end
+rule ".card"
+    margin = "19px 0 12px"
+end
+rule "input, label, summary"
+    cursor = "pointer"
+end
+rule "input"
+    margin = "0 5px 0 0"
+end
+rule "label"
+    margin_right = "14px"
+end
+rule ".study"
+    display = "none"
+end
+rule "#all:checked ~ .all, #silent:checked ~ .silent, #abrupt:checked ~ .abrupt, #gradual:checked ~ .gradual, #stable:checked ~ .stable"
+    display = "block"
+end
+rule ".stats"
+    display = "grid"
+    grid_template_columns = "1fr 1fr 1fr"
+    gap = "8px"
+    color = "#bec8cd"
+    font_size = "13px"
+end
+rule ".stats b"
+    display = "block"
+    font_size = "clamp(19px,4.8vw,33px)"
+    letter_spacing = "-0.04em"
+end
+rule ".plot"
+    width = "100%"
+    display = "block"
+    margin = "8px 0 18px"
+end
+rule ".legend"
+    display = "flex"
+    gap = "15px"
+    flex_wrap = "wrap"
+    font_size = "13px"
+    margin_top = "16px"
+    padding_top = "14px"
+    border_top = "1px solid #ffffff20"
+end
+rule ".lineitem"
+    display = "grid"
+    grid_template_columns = "1.45fr 1fr 1fr 1fr"
+    gap = "4px"
+    font_size = "15px"
+    padding = "10px 0"
+    text_align = "right"
+    border_bottom = "1px solid #ffffff20"
+end
+rule ".lineitem span"
+    text_align = "left"
+end
+rule ".key"
+    color = "#bec8cd"
+    font_size = "13px"
+end
+rule ".study p"
+    font_size = "14px"
+    margin_bottom = "8px"
+end
+rule "summary"
+    padding = "12px 0"
+    color = "#ffcc79"
+end
+media "(max-width: 560px)"
+    rule ".card"
+        padding = "12px"
+    end
+    rule ".lineitem, .key, header, .stats, .legend, label"
+        font_size = "12px"
+    end
+    rule "input"
+        margin_right = "2px"
+    end
+    rule "label"
+        margin_right = "6px"
+    end
+    rule ".legend"
+        gap = "8px"
+    end
+    rule ".stats"
+        letter_spacing = "-0.025em"
+    end
+    rule ".study p"
+        font_size = "13px"
+    end
+end
+end

@@ -22,6 +22,7 @@
   <a href="shift/README.md">Dynamic expertise</a> ·
   <a href="curiosity/README.md">Selective feedback</a> ·
   <a href="budget/README.md">Exploration budgets</a> ·
+  <a href="budget/long-run.md">10,000 rounds</a> ·
   <a href="AGENTS.md">Agent guide</a>
 </p>
 
@@ -93,6 +94,8 @@ We [gave a fresh 8B a 4,096-card library](docs/retrieval.md) and asked it to fin
 [Selective feedback](curiosity/README.md) lets a reader grade just the contributor it consulted. On 256 new networks where the incumbent stayed reliable, a Fari trial every eight rounds rediscovered an improved outsider in 255. A greedy reader did so in 67. Exploration cost accuracy when skills stayed fixed. Run `make curiosity` offline or open `build/Curiosity.html` after `make verify`.
 
 [Exploration budgets](budget/README.md) lets eight topics share one probe per round. On a fresh simulation, prioritizing the highest predicted error risk beat rotation by 1.33 percentage points. For a silent improvement, this strategy adopted the better source in 243 of 512 cases versus 133 without probes. Skipping probes still gave the best average accuracy over 96 rounds. Run `make budget` offline or open `build/Budget.html` after `make verify`.
+
+[Continuing to 10,000 rounds](budget/long-run.md) reversed that ranking for one strategy. A reader that stopped forcing visits after 96 rounds overtook the no-probe reader at round 150 and stayed ahead through the end, 78.73% to 78.50%. Continuous risk-directed exploration reached 74.48%. All changes happened early and persisted. Run `make horizon` for the full experiment or open `build/Horizon.html` after `make verify`.
 
 ## Reproduce the experiments
 

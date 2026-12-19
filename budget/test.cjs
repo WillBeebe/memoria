@@ -32,22 +32,22 @@ assert.throws(()=>r.resolve(token,hits))
 assert.equal(r.freeze().turn,1)
 assert.throws(()=>reader({...opts,count:2}))
 assert.throws(()=>reader({...opts,method:'qwen'}))
-const env=environment('test',1)
+const env=environment('test',1,101)
 for(const method of methods.filter(m=>m!=='qwen')){
   const count=method==='none'?0:1
   const options={method,count,bank}
   let agent=reader(options),original
-  for(let t=0;t<160;t++){
-    if([3,64,67,80].includes(t)){
+  for(let t=0;t<165;t++){
+    if([3,64,67,80,160].includes(t)){
       const snapshot=JSON.parse(JSON.stringify(agent.freeze()))
       original=agent
       agent=reader({...options,snapshot})
       assert.throws(()=>reader({...options,snapshot:{...snapshot,turn:t+1}}))
       if(method==='rise')assert.throws(()=>reader({...options,method:'risk',snapshot}))
     }
-    const draw=t>=64?env.schedule[t-64].slice(0,count):undefined
+    const draw=method==='random'&&t>=64?env.schedule[t-64].slice(0,count):undefined
     const batch=agent.open(draw),n=batch.probes.reduce((a,b)=>a+b)
-    if(t<64)assert.equal(n,0)
+    if(t<64||method==='stop96'&&t>=160)assert.equal(n,0)
     else if(method==='optional'&&t%4)assert(n<=1)
     else assert.equal(n,method==='sparse'&&t%4?0:count)
     const grades=batch.sources.map((s,d)=>env.grade('abrupt',t,d,s))

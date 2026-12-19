@@ -20,6 +20,7 @@ with ZipFile(delivery/"Memoria.zip", "w", ZIP_DEFLATED) as z:
     z.write("runtime/recent.cjs")
     z.write("runtime/curiosity.cjs")
     z.write("runtime/budget.cjs")
+    z.write(build/"Horizon.html","Horizon.html")
     z.write(build/"Budget.html","Budget.html")
     z.write(build/"Curiosity.html","Curiosity.html")
     z.write(build/"Shift.html","Shift.html")
@@ -30,6 +31,8 @@ with ZipFile(delivery/"Memoria.zip", "w", ZIP_DEFLATED) as z:
     z.write(build/"Retrieve.html","Retrieve.html")
     z.write(build/"Compose.html","Compose.html")
     z.writestr("START.md", """# Shared memory in Fari
+
+Open **Horizon.html** to follow the cost and payoff of early exploration across 10,000 rounds.
 
 Open **Budget.html** to compare the cost of exploration with the chance of finding a better source.
 

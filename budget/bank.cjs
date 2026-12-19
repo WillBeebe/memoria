@@ -6,7 +6,7 @@ const budget=require('../runtime/budget.cjs')
 const sha=v=>createHash('sha256').update(JSON.stringify(v)).digest('hex')
 const recent=Array.from({length:16},(_,i)=>i.toString(2).split('1').length-1)
 const indices=Array.from({length:8},(_,i)=>i)
-const methods=['none','cycle','random','decline','qwen','risk','valueFlat','value','rise','riskFlat','optional','sparse']
+const methods=['none','cycle','random','decline','qwen','risk','valueFlat','value','rise','riskFlat','optional','sparse','stop96']
 function sum(rows){
   return [0,1].map(a=>[0,1,2].map(k=>rows.reduce((s,row)=>s+row[a][k],0)))
 }
@@ -36,9 +36,11 @@ function learn(model){
 // must be resolved as a unit. No grade enters a routing call.
 function reader({method,count,bank,votes,snapshot}){
   assert(methods.includes(method))
+  const stop=method==='stop96'
+  const scoreKey=stop?'risk':method==='optional'?'value':method
   assert(method==='none'?count===0:count===1||count===2)
-  if(['rise','riskFlat','optional','sparse'].includes(method))assert.equal(count,1)
-  const trained=['risk','value','valueFlat','rise','riskFlat','optional'].includes(method)
+  if(['rise','riskFlat','optional','sparse','stop96'].includes(method))assert.equal(count,1)
+  const trained=['risk','value','valueFlat','rise','riskFlat'].includes(scoreKey)
   if(trained)assert(bank?.table.length===72)
   if(method==='qwen')assert(votes&&Object.isFrozen(votes))
   const identity={kind:'memoria-scheduler-v1',method,count,bank:trained?bank.id:null,
@@ -85,7 +87,7 @@ function reader({method,count,bank,votes,snapshot}){
         if(method==='rise'){
           const current=bank.table[cell].risk
           score=past.length<4?current:f.rise(current,bank.table[past[0][i]].risk)
-        }else if(trained)score=bank.table[cell][method==='optional'?'value':method]
+        }else if(trained)score=bank.table[cell][scoreKey]
         if(method==='decline')score=w-2*r
         if(method==='qwen')score=votes[[w,v,s.bucket()].join('/')]
         if(method==='random')score=Number(draw.includes(i))
@@ -93,7 +95,8 @@ function reader({method,count,bank,votes,snapshot}){
       f.offer(i,score,last[i])
     }
     const reserved=method!=='random'&&turn%4===0
-    f.allocate(live?count:0,Number(reserved),Number(method==='optional'||method==='sparse'))
+    const allowed=live&&(!stop||turn<64+96)
+    f.allocate(allowed?count:0,Number(reserved),Number(method==='optional'||method==='sparse'))
     const probes=indices.map(i=>f.probe(i))
     const sources=states.map((s,i)=>s.open(0,1,probes[i]))
     ticket=Object.freeze({turn,probes:Object.freeze(probes),sources:Object.freeze(sources),cells:Object.freeze(cells)})

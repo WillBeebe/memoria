@@ -11,6 +11,7 @@ test:
 	$(NODE) shift/test.cjs
 	$(NODE) curiosity/test.cjs
 	$(NODE) budget/test.cjs
+	$(NODE) budget/horizon-test.cjs
 verify:
 	bash verify.sh
 runtime:
@@ -40,3 +41,12 @@ budget-fit:
 	cmp build/budget/model.json budget/results/model.json
 budget: budget-fit
 	bash budget/verify.sh --fitted
+.PHONY: horizon horizon-audit horizon-check
+horizon:
+	$(NODE) budget/horizon.cjs
+	$(MAKE) horizon-check
+horizon-audit:
+	$(NODE) budget/horizon-audit.cjs
+horizon-check: horizon-audit
+	python3 budget/horizon.py
+	cmp build/horizon/score.json budget/results/horizon.json
