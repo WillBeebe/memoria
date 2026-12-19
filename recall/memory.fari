@@ -11,6 +11,37 @@ state strength[28]
 state enabled[28]
 state observations[7]
 state factor[129]
+state larger[129]
+state peak = 0
+state easy = 0
+state drift = 0
+state remaining = 0
+# A decision buys exactly one batch, before any current sign is seen.
+fn plan(size, opening, saved, left)
+    set peak = size
+    set easy = opening
+    set drift = saved
+    set remaining = left
+    var base = 1
+    repeat j 128
+        when j < size
+            set base = base * 0.91
+        end
+    end
+    repeat n 129
+        set larger(n) = base
+        set base = base * 1.09 / 0.91
+    end
+end
+fn demand(quiet)
+    return choose(remaining > 0, peak, quiet)
+end
+fn surprise()
+    return drift
+end
+fn left()
+    return remaining
+end
 fn init(peers)
     repeat i 8
         set single(i) = 0.5
@@ -41,6 +72,8 @@ fn counts(a,b,c,d,e,f,g)
     set observations(6) = g
 end
 fn update(choices, grades, slow, gated, high, peers)
+    var change = 0
+    let opening = choose(remaining > 0, easy, high)
     var picks = choices
     var hits = grades
     repeat i 8
@@ -68,6 +101,12 @@ fn update(choices, grades, slow, gated, high, peers)
                 let yes = joint(k) * one(i) * one(j)
                 let both = yes + (1 - joint(k)) * zero(i) * zero(j)
                 set joint(k) = (1 + 22 * yes / both) / 24
+                # Score the previous state. The average agreement of unrelated
+                # and related pairs is 0.5225. A positive sum favors a change.
+                when peak > 0 && remaining == 0 && run(k) == 128
+                    let delta = 2000 * (word % 256) - 1045 * peers
+                    set change = change + choose(enabled(k) == 1, -delta, delta)
+                end
                 # Saturation is the durable archive bit. Only slow decisions count.
                 when run(k) < 128
                     set run(k) = choose(base % 2 == 1, run(k) + 1, 0)
@@ -77,9 +116,9 @@ fn update(choices, grades, slow, gated, high, peers)
                     set enabled(k) = 0
                 end
                 when gated == 2 || (base % 2 == 0 && (gated == 0 || run(k) == 128))
-                    let value = strength(k) * both / (pred(i) * pred(j)) * factor(word % 256)
+                    let value = strength(k) * both / (pred(i) * pred(j)) * choose(remaining > 0, larger(word % 256), factor(word % 256))
                     set strength(k) = choose(value < 1, 1, choose(value > 4 * high, 4 * high, value))
-                    when strength(k) >= high
+                    when strength(k) >= opening
                         set enabled(k) = 1
                     end
                     when strength(k) < 4
@@ -92,6 +131,18 @@ fn update(choices, grades, slow, gated, high, peers)
                 set word = floor(word / 256)
                 set base = floor(base / 2)
             end
+        end
+    end
+    when peak > 0
+        when remaining == 0
+            set drift = choose(drift + change > 0, drift + change, 0)
+            when drift >= 70000
+                set remaining = 49
+                set drift = 0
+            end
+        end
+        when remaining > 0
+            set remaining = remaining - 1
         end
     end
     return mask

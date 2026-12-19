@@ -23,7 +23,7 @@ function shuffle(draw) {
   return ids
 }
 function world(seed, panel, ending = 'return') {
-  if (ending !== 'return' && (panel !== 'reunion' || !['stay','partial','echo'].includes(ending)))
+  if (ending !== 'return' && (panel !== 'reunion' || !['stay','partial','echo','quiet'].includes(ending)))
     throw Error('unknown ending')
   if (!panels.includes(panel)) throw Error('unknown panel')
   const schedule = random(seed), latent = random(seed ^ 0x645abb33), coin = random(seed ^ 0xad2087f3)
@@ -52,7 +52,8 @@ function world(seed, panel, ending = 'return') {
     const shift = 6400 + schedule(401)
     through(shift, changed)
     if (ending === 'echo') through(shift + 19, original)
-    if (ending === 'partial') through(rounds, ids.map(i => i < 4 ? 0 : i))
+    if (ending === 'quiet') through(rounds, ids.map(i => [0,0,1,1,0,2,3,3][i]))
+    else if (ending === 'partial') through(rounds, ids.map(i => i < 4 ? 0 : i))
     else through(rounds, ending === 'return' ? original : changed)
   }
   if (panel === 'common') through(rounds, ids.map(() => 0))

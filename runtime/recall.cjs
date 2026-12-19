@@ -22,6 +22,40 @@ function fari_memory() {
   const _enabled = vector(28);
   const _observations = vector(7);
   const _factor = vector(129);
+  const _larger = vector(129);
+  let _peak = finite(0);
+  let _easy = finite(0);
+  let _drift = finite(0);
+  let _remaining = finite(0);
+    function _plan(_size,_opening,_saved,_left) { tick();
+    _peak = finite(_size);
+    _easy = finite(_opening);
+    _drift = finite(_saved);
+    _remaining = finite(_left);
+    let _base = finite(1);
+    for(let _j=0; _j<128; _j++){ tick();
+      if (((_j)<(_size)?1:0)) {
+        _base = finite(((_base)*(0.91)));
+      }
+    }
+    for(let _n=0; _n<129; _n++){ tick();
+      _larger.put(_n,_base);
+      _base = finite(((((_base)*(1.09)))/(0.91)));
+    }
+  return 0;
+  }
+    function _demand(_quiet) { tick();
+    return finite(((((_remaining)>(0)?1:0))!==0?(_peak): (_quiet)));
+  return 0;
+  }
+    function _surprise() { tick();
+    return finite(_drift);
+  return 0;
+  }
+    function _left() { tick();
+    return finite(_remaining);
+  return 0;
+  }
     function _init(_peers) { tick();
     for(let _i=0; _i<8; _i++){ tick();
       _single.put(_i,0.5);
@@ -53,6 +87,8 @@ function fari_memory() {
   return 0;
   }
     function _update(_choices,_grades,_slow,_gated,_high,_peers) { tick();
+    let _change = finite(0);
+    const _opening = finite(((((_remaining)>(0)?1:0))!==0?(_easy): (_high)));
     let _picks = finite(_choices);
     let _hits = finite(_grades);
     for(let _i=0; _i<8; _i++){ tick();
@@ -80,6 +116,10 @@ function fari_memory() {
           const _yes = finite(((((_joint(_k))*(_one(_i))))*(_one(_j))));
           const _both = finite(((_yes)+((((((((1)-(_joint(_k)))))*(_zero(_i))))*(_zero(_j))))));
           _joint.put(_k,(((((1)+(((((22)*(_yes)))/(_both))))))/(24)));
+          if (((((((((_peak)>(0)?1:0))!==0&&(((_remaining)===(0)?1:0))!==0)?1:0))!==0&&(((_run(_k))===(128)?1:0))!==0)?1:0)) {
+            const _delta = finite(((((2000)*((((_word)%(256))))))-(((1045)*(_peers)))));
+            _change = finite(((_change)+(((((_enabled(_k))===(1)?1:0))!==0?((-(_delta))): (_delta)))));
+          }
           if (((_run(_k))<(128)?1:0)) {
             _run.put(_k,((((((_base)%(2)))===(1)?1:0))!==0?(((_run(_k))+(1))): (0)));
           }
@@ -88,9 +128,9 @@ function fari_memory() {
             _enabled.put(_k,0);
           }
           if ((((((_gated)===(2)?1:0))!==0||(((((((((_base)%(2)))===(0)?1:0))!==0&&(((((((_gated)===(0)?1:0))!==0||(((_run(_k))===(128)?1:0))!==0)?1:0)))!==0)?1:0)))!==0)?1:0)) {
-            const _value = finite(((((((_strength(_k))*(_both)))/((((_pred(_i))*(_pred(_j)))))))*(_factor(((_word)%(256))))));
+            const _value = finite(((((((_strength(_k))*(_both)))/((((_pred(_i))*(_pred(_j)))))))*(((((_remaining)>(0)?1:0))!==0?(_larger(((_word)%(256)))): (_factor(((_word)%(256))))))));
             _strength.put(_k,((((_value)<(1)?1:0))!==0?(1): (((((_value)>(((4)*(_high)))?1:0))!==0?(((4)*(_high))): (_value)))));
-            if (((_strength(_k))>=(_high)?1:0)) {
+            if (((_strength(_k))>=(_opening)?1:0)) {
               _enabled.put(_k,1);
             }
             if (((_strength(_k))<(4)?1:0)) {
@@ -103,6 +143,18 @@ function fari_memory() {
           _word = finite(Math.floor(((_word)/(256))));
           _base = finite(Math.floor(((_base)/(2))));
         }
+      }
+    }
+    if (((_peak)>(0)?1:0)) {
+      if (((_remaining)===(0)?1:0)) {
+        _drift = finite(((((((_drift)+(_change)))>(0)?1:0))!==0?(((_drift)+(_change))): (0)));
+        if (((_drift)>=(70000)?1:0)) {
+          _remaining = finite(49);
+          _drift = finite(0);
+        }
+      }
+      if (((_remaining)>(0)?1:0)) {
+        _remaining = finite(((_remaining)-(1)));
       }
     }
     return finite(_mask);
@@ -150,6 +202,10 @@ function fari_memory() {
   return 0;
   }
   return Object.freeze({
+    plan: (...a)=>{fuel=0;if(a.length!==4)throw new TypeError('arity'); return _plan(...a.map(finite));},
+    demand: (...a)=>{fuel=0;if(a.length!==1)throw new TypeError('arity'); return _demand(...a.map(finite));},
+    surprise: (...a)=>{fuel=0;if(a.length!==0)throw new TypeError('arity'); return _surprise(...a.map(finite));},
+    left: (...a)=>{fuel=0;if(a.length!==0)throw new TypeError('arity'); return _left(...a.map(finite));},
     init: (...a)=>{fuel=0;if(a.length!==1)throw new TypeError('arity'); return _init(...a.map(finite));},
     counts: (...a)=>{fuel=0;if(a.length!==7)throw new TypeError('arity'); return _counts(...a.map(finite));},
     update: (...a)=>{fuel=0;if(a.length!==6)throw new TypeError('arity'); return _update(...a.map(finite));},

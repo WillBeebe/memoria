@@ -1,0 +1,7 @@
+# Frozen before evaluating 190000–190127
+
+The [18 development settings](results/dev.json) used 24 networks. Two cleared the predeclared point criteria. Both used 32 quiet tasks and 96 in a burst. **Choose the opening threshold of 512** during a burst. Its mean cost across three endings was 34.3053 tasks per round. The remaining qualifying setting, threshold 2,048, averaged 34.3123. The difference is tiny. Keep that runner-up as a labeled sensitivity check. No test data informed selection.
+
+Evaluate fixed 16, 32, 64, 96, 128; the chosen 32→96 rule; bursts with the normal 16,384 threshold throughout; threshold switching alone at fixed 40 (34.3053 rounded up to the next multiple of eight); and the 2,048 sensitivity setting. The original slow reader is used to fix the timing cohort. Count decisions through confirmation, but date onset to the first decision in a confirmed run. Bootstrap paired networks 4,000 times with seed 2027 for intervals on the median onset gap and the strict-rate difference.
+
+Include an exploratory compute control with 96 tasks throughout but the same 512 threshold switch, to distinguish whether a large permanent budget is helpful. Use the first 19 observations beginning at the second hidden boundary as the change window (19 of 10,000 rounds) and report its complement. Give measured averages by ending including the 19-round deception and one-pair case, separately from the three-ending development objective.
