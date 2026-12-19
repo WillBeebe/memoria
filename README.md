@@ -3,43 +3,32 @@
 <h1 align="center">Memoria</h1>
 
 <p align="center">
-  <strong>Shared predictive memory for Fari agents.</strong><br>
+  <em>me·mo·ri·a</em> (Lat. “memory”) — <strong>Shared predictive memory for Fari agents.</strong><br />
   Let a new agent make its first forecast from what other agents have observed.
 </p>
 
 <p align="center">
   <a href="https://fari.fyi/memoria/">Website</a> ·
-  <a href="https://fari.fyi/memoria/replay.html">Interactive replay</a> ·
-  <a href="docs/usage.md">Reader and publisher guide</a> ·
-  <a href="docs/precision.md">Precision study</a> ·
-  <a href="docs/handoff.md">Numeric handoff</a> ·
-  <a href="docs/composition.md">Multi-step predictions</a> ·
-  <a href="docs/retrieval.md">Memory retrieval</a> ·
-  <a href="docs/twelve.md">Twelve paths</a> ·
-  <a href="docs/flash.md">DeepSeek comparison</a> ·
-  <a href="trust/README.md">Contributor trust</a> ·
-  <a href="domains/README.md">Domain expertise</a> ·
-  <a href="shift/README.md">Dynamic expertise</a> ·
-  <a href="curiosity/README.md">Selective feedback</a> ·
-  <a href="budget/README.md">Exploration budgets</a> ·
-  <a href="budget/long-run.md">10,000 rounds</a> ·
-  <a href="renewal/README.md">Repeated changes</a> ·
-  <a href="intrinsic/README.md">Intrinsic curiosity</a> ·
-  <a href="targeting/README.md">Targeted revisits</a> ·
-  <a href="adaptive/README.md">Adaptive curiosity</a> ·
-  <a href="neighborhood/partners/README.md">Learning who to ask</a> ·
-  <a href="neighborhood/partners/balance.md">Local exploration and Consilium</a> ·
-  <a href="neighborhood/partners/invitation.md">Selective consultation</a> ·
-  <a href="neighborhood/README.md">Recursive neighborhoods</a> ·
-  <a href="speculate/README.md">Sleeping neighborhoods</a> ·
-  <a href="pulse/README.md">Asynchronous curiosity</a> ·
-  <a href="local/README.md">Local curiosity</a> ·
-  <a href="efficiency/README.md">Evidence on demand</a> ·
-  <a href="recall/README.md">Remembering former partners</a> ·
-  <a href="links/README.md">Learning domain links</a> ·
-  <a href="localtrust/README.md">Trust by domain</a> ·
-  <a href="AGENTS.md">Agent guide</a>
+  <a href="https://fari.fyi/memoria/replay.html">Interactive Replay</a> ·
+  <a href="docs/usage.md">Usage Guide</a> ·
+  <a href="https://catena.fyi/engineering.html">Blueprints</a> ·
+  <a href="https://catena.fyi/">Catena</a> ·
+  <a href="https://fari.fyi/">Fari</a> ·
+  <a href="https://github.com/WillBeebe/catena/blob/main/ROADMAP.md">Roadmap</a> ·
+  <a href="AGENTS.md">Agent Guide</a>
 </p>
+
+> [!NOTE]
+> **Research Satellite** · **[Apache-2.0](LICENSE)** · Offline verification uses Go `1.26+`, Python `3.11+`, and `make` without external network access or GPU inference. Models stay frozen; experimental predictions have not received an independent third-party audit.
+
+<details>
+<summary><strong>Studies & Experiment Index (28 guides & replays)</strong></summary>
+
+- **Core guides & transfer:** [Reader and publisher guide](docs/usage.md) · [Precision study](docs/precision.md) · [Numeric handoff](docs/handoff.md) · [Multi-step predictions](docs/composition.md) · [Memory retrieval](docs/retrieval.md) · [Twelve paths](docs/twelve.md) · [DeepSeek comparison](docs/flash.md)
+- **Trust, domain links & curiosity:** [Contributor trust](trust/README.md) · [Domain expertise](domains/README.md) · [Dynamic expertise](shift/README.md) · [Selective feedback](curiosity/README.md) · [Exploration budgets](budget/README.md) · [10,000 rounds](budget/long-run.md) · [Repeated changes](renewal/README.md) · [Intrinsic curiosity](intrinsic/README.md) · [Targeted revisits](targeting/README.md) · [Adaptive curiosity](adaptive/README.md) · [Trust by domain](localtrust/README.md) · [Learning domain links](links/README.md) · [Remembering former partners](recall/README.md)
+- **Neighborhoods & selective consultation:** [Learning who to ask](neighborhood/partners/README.md) · [Local exploration and Consilium](neighborhood/partners/balance.md) · [Selective consultation](neighborhood/partners/invitation.md) · [Recursive neighborhoods](neighborhood/README.md) · [Sleeping neighborhoods](speculate/README.md) · [Asynchronous curiosity](pulse/README.md) · [Local curiosity](local/README.md) · [Evidence on demand](efficiency/README.md)
+
+</details>
 
 Memoria is Latin for *memory* or *remembrance*. An agent records outcomes, a publisher combines them into a versioned snapshot, and another agent can read it in a fresh process. The durable record contains counts. A small reader can request whole percentages while a second reader uses five decimals from the same snapshot.
 
@@ -159,6 +148,12 @@ make -C ../fari/games/tell build/faric
 make legacy-verify
 ```
 
-Alternatively, set `FARIC` to an existing compiler’s absolute path. Verification regenerates all twelve runtime modules, compares them byte for byte, checks saved results and builds the interactive replay under `build/`. It requires no GPU. See [AGENTS.md](AGENTS.md) for the maintenance workflow.
+Alternatively, set `FARIC` to an existing compiler’s absolute path. Verification regenerates all 18 runtime modules, compares them byte for byte, checks saved results and builds the interactive replay under `build/`. It requires no GPU. See [AGENTS.md](AGENTS.md) for the maintenance workflow.
 
 [Apache 2.0](LICENSE) · [Origin and attribution](NOTICE)
+
+---
+
+## Part of the Catena Ecosystem
+
+[00 · Catena](https://catena.fyi/) · [01 · Comlink](https://comlink.fyi/) · [02 · Nexum](https://nexum.fyi/) · [03 · Fari / faric](https://fari.fyi/) · [04 · Nectere](https://nectere.fyi/) · [Engineering](https://catena.fyi/engineering.html) · [Collection](https://catena.fyi/#collection) · [Roadmap](https://github.com/WillBeebe/catena/blob/main/ROADMAP.md)
