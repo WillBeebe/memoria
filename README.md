@@ -27,6 +27,7 @@
   <a href="intrinsic/README.md">Intrinsic curiosity</a> ·
   <a href="targeting/README.md">Targeted revisits</a> ·
   <a href="adaptive/README.md">Adaptive curiosity</a> ·
+  <a href="links/README.md">Learning domain links</a> ·
   <a href="localtrust/README.md">Trust by domain</a> ·
   <a href="AGENTS.md">Agent guide</a>
 </p>
@@ -111,6 +112,8 @@ We [gave a fresh 8B a 4,096-card library](docs/retrieval.md) and asked it to fin
 [Adaptive curiosity](adaptive/README.md) changes how much prior expertise matters when the pattern shifts. In 256 simulated networks with two hidden switches, the adaptive reader made 47,305 more correct forecasts than the best fixed blend tested across both orders. The equal blend did slightly better when the same contributors always improved. Run `make adaptive` or open `build/Adaptive.html` after `make verify`.
 
 [Trust by domain](localtrust/README.md) lets related topics share evidence when other domains change in the opposite direction. In simulation both changing domains favored their correct rules together in 261 of 512 cases. Accuracy improved over the earlier global reader under opposite shifts, but fell when all domains changed together. Run `make localtrust` or generate `build/DomainTrust.html` with `node localtrust/view.cjs` and the Fari compiler.
+
+[Learning domain links](links/README.md) hides which domains should exchange evidence. In a synthetic prediction task the reader connected, separated and reconnected 1,937 of 2,048 eligible pairs. It beat a frozen map by 1.273 percentage points. Strong fixed strategies won when every domain moved together or all moved independently. Run `make links` or generate `build/Links.html` with `node links/view.cjs` and the Fari compiler.
 
 ## Reproduce the experiments
 

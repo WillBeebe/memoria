@@ -15,6 +15,7 @@ test:
 	$(NODE) renewal/test.cjs
 	$(NODE) intrinsic/test.cjs
 	$(NODE) targeting/test.cjs
+	$(NODE) links/test.cjs
 	$(NODE) localtrust/test.cjs
 	$(NODE) adaptive/test.cjs
 verify:
@@ -138,3 +139,14 @@ localtrust:
 	$(NODE) localtrust/run.cjs
 	python3 localtrust/score.py
 	cmp build/localtrust/score.json localtrust/results/score.json
+
+.PHONY: links links-development
+links-development:
+	mkdir -p build/links
+	$(NODE) links/develop.cjs >build/links/dev.json
+	cmp build/links/dev.json links/results/dev.json
+links:
+	$(NODE) links/test.cjs
+	$(NODE) links/run.cjs
+	python3 links/score.py
+	cmp build/links/score.json links/results/score.json

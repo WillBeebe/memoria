@@ -74,4 +74,26 @@ fn resolve(grades, learn, horizon, high, low)
     end
     return mask
 end
+# Only these fields survive between tickets. Hysteresis requires both
+# the scores and the current mask, including links in the dead band.
+fn localValue(i)
+    return trace(i)
+end
+fn pairValue(k)
+    return edge(k)
+end
+fn loadLocal(i, value)
+    set trace(i) = value
+end
+fn loadPair(k, value)
+    set edge(k) = value
+end
+fn loadLinks(value)
+    set mask = value
+    var bits = value
+    repeat k 28
+        set active(k) = bits % 2
+        set bits = floor(bits / 2)
+    end
+end
 end

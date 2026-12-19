@@ -85,9 +85,39 @@ function fari_links() {
     return finite(_mask);
   return 0;
   }
+    function _localValue(_i) { tick();
+    return finite(_trace(_i));
+  return 0;
+  }
+    function _pairValue(_k) { tick();
+    return finite(_edge(_k));
+  return 0;
+  }
+    function _loadLocal(_i,_value) { tick();
+    _trace.put(_i,_value);
+  return 0;
+  }
+    function _loadPair(_k,_value) { tick();
+    _edge.put(_k,_value);
+  return 0;
+  }
+    function _loadLinks(_value) { tick();
+    _mask = finite(_value);
+    let _bits = finite(_value);
+    for(let _k=0; _k<28; _k++){ tick();
+      _active.put(_k,((_bits)%(2)));
+      _bits = finite(Math.floor(((_bits)/(2))));
+    }
+  return 0;
+  }
   return Object.freeze({
     decide: (...a)=>{fuel=0;if(a.length!==1)throw new TypeError('arity'); return _decide(...a.map(finite));},
     resolve: (...a)=>{fuel=0;if(a.length!==5)throw new TypeError('arity'); return _resolve(...a.map(finite));},
+    localValue: (...a)=>{fuel=0;if(a.length!==1)throw new TypeError('arity'); return _localValue(...a.map(finite));},
+    pairValue: (...a)=>{fuel=0;if(a.length!==1)throw new TypeError('arity'); return _pairValue(...a.map(finite));},
+    loadLocal: (...a)=>{fuel=0;if(a.length!==2)throw new TypeError('arity'); return _loadLocal(...a.map(finite));},
+    loadPair: (...a)=>{fuel=0;if(a.length!==2)throw new TypeError('arity'); return _loadPair(...a.map(finite));},
+    loadLinks: (...a)=>{fuel=0;if(a.length!==1)throw new TypeError('arity'); return _loadLinks(...a.map(finite));},
   });
 }
 if(typeof module!=='undefined' && module.exports) module.exports=fari_links;

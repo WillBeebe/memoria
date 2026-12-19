@@ -1,0 +1,84 @@
+rule ".phase"
+    display = "none"
+    grid_template_columns = "0.95fr 1fr"
+    align_items = "center"
+    gap = "22px"
+end
+rule "#first:checked ~ .first, #split:checked ~ .split, #back:checked ~ .back"
+    display = "grid"
+end
+rule ".phase svg"
+    height = "auto"
+    max_width = "340px"
+    margin = "auto"
+end
+rule ".phase p"
+    margin_bottom = "6px"
+end
+rule ".phase h2"
+    color = "#90ead9"
+end
+rule ".cards"
+    display = "grid"
+    grid_template_columns = "repeat(3, 1fr)"
+    gap = "8px"
+    margin = "17px 0 10px"
+end
+rule ".cards div"
+    padding = "14px"
+    background = "#ffffff08"
+    border_radius = "14px"
+    color = "#bec8cd"
+    font_size = "13px"
+end
+rule ".cards b"
+    display = "block"
+    margin_bottom = "5px"
+    color = "#ffcf8c"
+    font = "clamp(23px, 4vw, 33px) Georgia, serif"
+end
+rule "td, th"
+    padding_right = "3px"
+end
+rule ".mode"
+    display = "none"
+end
+rule "#reunion:checked ~ .reunion, #rapid:checked ~ .rapid, #independent:checked ~ .independent, #common:checked ~ .common"
+    display = "block"
+end
+rule "summary"
+    color = "#85e4d3"
+    cursor = "pointer"
+    font_size = "14px"
+    padding = "10px 0 6px"
+end
+rule "details"
+    margin_bottom = "16px"
+end
+rule ".winner"
+    color = "#85e4d3"
+    font_weight = "700"
+end
+rule ".wrap"
+    padding_bottom = "50px"
+end
+media "(max-width: 660px)"
+rule ".phase"
+    grid_template_columns = "1fr"
+    gap = "6px"
+end
+rule ".phase svg"
+    max_width = "256px"
+end
+rule ".cards div"
+    font_size = "12px"
+    padding = "10px 6px"
+end
+rule ".card"
+    padding = "12px"
+end
+rule ".cards"
+    gap = "5px"
+end
+end
+end
