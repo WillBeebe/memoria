@@ -1,0 +1,44 @@
+fari 4
+export stylesheet peer
+rule "#isolated:checked ~ .isolated, #within:checked ~ .within, #across:checked ~ .across, #spread:checked ~ .spread"
+    display = "block"
+end
+rule ".diagram strong"
+    color = "#9deed4"
+end
+rule ".diagram p"
+    margin = "0"
+end
+rule ".diagram svg"
+    margin = "6px 0 0"
+end
+rule ".diagram .tag"
+    color = "#ffcf84"
+end
+rule ".diagram .data"
+    color = "#d6e4df"
+end
+rule ".highlight"
+    background = "#dcefe1"
+    font_weight = "bold"
+end
+rule ".example"
+    padding = "16px 18px"
+    border_left = "4px solid #c27a31"
+    background = "#fff2d9"
+end
+media "(max-width: 500px)"
+rule ".diagram .data strong"
+    font_size = "26px"
+end
+rule ".diagram .data"
+    font_size = "12px"
+end
+rule ".diagram p"
+    font_size = "14px"
+end
+rule "th, td"
+    font_size = "11px"
+end
+end
+end

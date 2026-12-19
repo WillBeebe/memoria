@@ -31,3 +31,16 @@ end
 export refrain corroborate(own: Count, distant: Count) -> Bool ! {}
     return own == 1 and distant == 1
 end
+
+type Slot = Range<0,3>
+type Mask = Range<0,64>
+
+# Each low slot chooses a reciprocal pairing in a different district.
+export refrain district_mask(slot: Slot) -> Mask ! {}
+    return match slot
+        0 -> 32
+        1 -> 40
+        2 -> 48
+        _ -> 56
+    end
+end

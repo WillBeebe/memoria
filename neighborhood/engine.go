@@ -21,7 +21,9 @@ type Lookup func(tick uint64, subject Address) (scheduled, current bool)
 type Event struct {
 	Tick                                   uint64
 	Subject, Observer                      Address
-	Corroborated                           bool
+	Corroborated                           bool `json:",omitempty"`
+	AskedPeer                              bool `json:",omitempty"`
+	PeerGroup                              int  `json:",omitempty"`
 	Bounds                                 Bounds
 	Count                                  int
 	Asked, Confirmed, Explained, Forwarded bool
@@ -66,6 +68,7 @@ func (r *Result) SameDecisions(other *Result) bool { return r.forwarded == other
 // complete tick. A subject has exactly one slot, preventing duplicate votes.
 type Engine struct {
 	pairing Pairing
+	peers   [Leaves / Branch]uint8
 	model   *Model
 	mode    Mode
 	last    uint64
@@ -119,7 +122,9 @@ func (s *Engine) Step(tick uint64, late []uint8, ask Lookup, trace func(Event)) 
 			}
 			if level == 1 && value == 1 && s.pairing != Isolated {
 				out.PeerQuestions++
-				peer := i ^ int(s.pairing)
+				peer := int(s.peers[i])
+				e.AskedPeer = true
+				e.PeerGroup = peer
 				e.Corroborated, err = policy.Corroborate(uint64(value), uint64(values[start[1]+peer]))
 				if err != nil {
 					return Result{}, err
@@ -136,7 +141,7 @@ func (s *Engine) Step(tick uint64, late []uint8, ask Lookup, trace func(Event)) 
 			if e.Explained {
 				stat.Explained++
 			}
-			if trace != nil && (e.Forwarded || e.Explained || e.Asked) {
+			if trace != nil && (e.Forwarded || e.Explained || e.Asked || e.AskedPeer) {
 				trace(e)
 			}
 			if !e.Forwarded {
@@ -167,10 +172,11 @@ const (
 	Isolated    Pairing = 0
 	WithinZone  Pairing = 32
 	AcrossZones Pairing = 64
+	Spread      Pairing = 1
 )
 
 func NewWithPeers(m *Model, mode Mode, p Pairing) (*Engine, error) {
-	if p != Isolated && p != WithinZone && p != AcrossZones {
+	if p != Isolated && p != WithinZone && p != AcrossZones && p != Spread {
 		return nil, errors.New("neighborhood: invalid peer topology")
 	}
 	s, err := New(m, mode)
@@ -178,5 +184,15 @@ func NewWithPeers(m *Model, mode Mode, p Pairing) (*Engine, error) {
 		return nil, err
 	}
 	s.pairing = p
+	for i := range s.peers {
+		mask := uint64(p)
+		if p == Spread {
+			mask, err = policy.DistrictMask(uint64(i & 3))
+			if err != nil {
+				return nil, err
+			}
+		}
+		s.peers[i] = uint8(i) ^ uint8(mask)
+	}
 	return s, nil
 }

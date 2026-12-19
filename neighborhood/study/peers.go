@@ -49,13 +49,15 @@ func count(after *n.Result, before bool) Tally {
 }
 
 type Trial struct {
+	Overlap           *Paired `json:",omitempty"`
 	Reader            string
 	Ordinary, Planned Tally
 	Cases             [10]Tally
 }
+type Paired struct{ Both, WithinOnly, SpreadOnly, Neither int }
 type Followup struct {
 	Names [10]string
-	Run   [3]Trial
+	Run   []Trial
 }
 
 func change(r *rand.Rand, f *frame, k, zone int) [n.Leaves]uint8 {
@@ -88,9 +90,9 @@ func change(r *rand.Rand, f *frame, k, zone int) [n.Leaves]uint8 {
 	return counts
 }
 
-func trial(m *n.Model, seed int) [3]Trial {
-	var out [3]Trial
-	var control, experiment [3]*n.Engine
+func trial(m *n.Model, seed int, pairings []n.Pairing) []Trial {
+	out := make([]Trial, len(pairings))
+	control, experiment := make([]*n.Engine, len(pairings)), make([]*n.Engine, len(pairings))
 	for j, p := range pairings {
 		control[j] = must(n.NewWithPeers(m, n.Selective, p))
 		experiment[j] = must(n.NewWithPeers(m, n.Selective, p))
@@ -105,9 +107,29 @@ func trial(m *n.Model, seed int) [3]Trial {
 		}
 		f.draw(r, t, n.Levels, false, zone)
 		counts := change(r, &f, k, zone)
+		var within bool
 		for j := range pairings {
 			a := must(control[j].Step(f.tick, f.normal[:], f.lookup, nil))
 			b := must(experiment[j].Step(f.tick, counts[:], f.lookup, nil))
+			if pairings[j] == n.WithinZone {
+				within = a.Root()
+			}
+			if pairings[j] == n.Spread && k != 8 {
+				if out[j].Overlap == nil {
+					out[j].Overlap = new(Paired)
+				}
+				p := out[j].Overlap
+				switch {
+				case within && a.Root():
+					p.Both++
+				case within:
+					p.WithinOnly++
+				case a.Root():
+					p.SpreadOnly++
+				default:
+					p.Neither++
+				}
+			}
 			if k == 9 && !b.SameDecisions(&a) {
 				panic("untouched control changed")
 			}
@@ -123,19 +145,34 @@ func trial(m *n.Model, seed int) [3]Trial {
 	return out
 }
 
-func Peers(m *n.Model) Followup {
-	var data [panels][3]Trial
+func Peers(m *n.Model, spread bool) Followup {
+	seed := 60000
+	selected := pairings[:]
+	if spread {
+		seed = 70000
+		selected = append(selected, n.Spread)
+	}
+	var data [panels][]Trial
 	var wg sync.WaitGroup
 	for i := range panels {
-		wg.Go(func() { data[i] = trial(m, 60000+i) })
+		wg.Go(func() { data[i] = trial(m, seed+i, selected) })
 	}
 	wg.Wait()
-	out := Followup{Names: scenarios}
-	for i, name := range []string{"isolated", "within", "across"} {
+	out := Followup{Names: scenarios, Run: make([]Trial, len(selected))}
+	for i, name := range []string{"isolated", "within", "across", "spread"}[:len(selected)] {
 		v := &out.Run[i]
 		v.Reader = name
 		for _, panel := range data {
 			a := panel[i]
+			if x := a.Overlap; x != nil {
+				if v.Overlap == nil {
+					v.Overlap = new(Paired)
+				}
+				v.Overlap.Both += x.Both
+				v.Overlap.WithinOnly += x.WithinOnly
+				v.Overlap.SpreadOnly += x.SpreadOnly
+				v.Overlap.Neither += x.Neither
+			}
 			v.Ordinary.add(a.Ordinary)
 			v.Planned.add(a.Planned)
 			for j, x := range a.Cases {

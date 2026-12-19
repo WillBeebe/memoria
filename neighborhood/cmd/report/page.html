@@ -1,0 +1,52 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Recursive neighborhoods · Memoria</title>
+<meta name="description" content="Explore how a local observer explains a surprise, checks a distant peer and decides when to wake the wider network.">
+<style>{{.CSS}}</style></head><body>
+<header><div class="wrap">
+<nav><a href="https://fari.fyi/memoria/">← Memoria</a><span class="tag">Go + Fari · 16,384 nodes</span></nav>
+<h1>Who else saw it?</h1>
+<p>One neighborhood slows down in each of 128 groups. Each group sees just one exception. Choose who it can ask before deciding whether to pass the news up the graph.</p>
+{{range .Routes}}<input type="radio" name="route" id="{{.Study.Reader}}" {{if eq .Study.Reader "spread"}}checked{{end}}><label for="{{.Study.Reader}}">{{.Title}}</label> {{end}}
+{{range $r:=.Routes}}
+<div class="diagram {{.Study.Reader}}">
+<div class="tag">One district’s questions</div>
+<svg viewBox="0 0 604 146" role="img" aria-label="{{.Note}}">
+<path d="M302 8V110" stroke="#8baea2" stroke-dasharray="3 4"/>
+{{range $i,$t:=.Targets}}<path d="M20 87 Q20 {{top $i}} {{x $t}} 87" fill="none" stroke="#ffcc80" stroke-width="2.8"/>{{end}}
+{{range $i,$v:=$.Dots}}<circle cx="{{x $i}}" cy="87" r="12" fill="{{if eq $i 0}}#ffcc80{{else if lit $i $r.Targets}}#98ebd0{{else}}#466c65{{end}}"/>{{end}}
+<g font-size="20" text-anchor="middle" fill="#c4ded7"><text x="146" y="131">Zone A</text><text x="458" y="131">Zone B</text></g></svg>
+<p>{{.Note}}</p>
+<div class="data">
+<div><strong>{{(index .Study.Cases 4).RootWakes}}</strong>Both zones</div>
+<div><strong>{{(index .Study.Cases 5).RootWakes}}</strong>One zone</div>
+<div><strong>{{.Study.Ordinary.RootWakes}}</strong>False wakes</div>
+</div>
+<div class="keys">Root wakes in 3,200 trials per pattern · False wakes in 28,800 ordinary windows</div>
+</div>{{end}}
+</div></header>
+<main class="wrap">
+<div class="tag">01 / Follow a surprise</div>
+<h2>Start with a neighbor’s prediction</h2>
+<p>Each of 1,024 observers predicts how many of its neighbor’s 16 nodes will be late. Eight neighborhoods make a group. Eight groups make a district. Eight districts make a zone. At each level a sibling predicts the number of children that will report an unexplained change.</p>
+<p class="example">In the first test window, observer 22 saw six late nodes next door. Its usual upper limit was four. Scheduled work could explain up to eleven. The observer checked the schedule, confirmed the work and stopped there.</p>
+<p>A reading above both learned limits goes straight up. A report that reaches the next level gets a new local decision. The root wakes only if a zone still has an unexplained pattern.</p>
+<section class="line"><div class="tag">02 / What escaped detection?</div>
+<h2>When the same number of faults looks different</h2>
+<p>These are root wakes out of 3,200 fresh trials per column. The first two columns place one slowdown per group in both zones or one zone. The last two place the same number of slowdowns at random.</p>
+<table><thead><tr><th>Who to ask</th><th>Both<br>128</th><th>One<br>64</th><th>Random<br>128</th><th>Random<br>64</th></tr></thead><tbody>
+{{range .Routes}}<tr {{if eq .Study.Reader "spread"}}class="highlight"{{end}}><th>{{.Title}}</th><td>{{(index .Study.Cases 4).RootWakes}}</td><td>{{(index .Study.Cases 5).RootWakes}}</td><td>{{(index .Study.Cases 6).RootWakes}}</td><td>{{(index .Study.Cases 7).RootWakes}}</td></tr>{{end}}
+</tbody></table>
+<p>Random placement lets faults cluster. A group can then see two or more exceptions on its own. Scattering them evenly hides that clue.</p>
+<p>The four-district policy raised 5 ordinary alarms compared with 19 for one district. Both alerted twice, the one-district policy alone alerted 17 times and the four-district policy alone alerted 3 times. Both asked 148,685 peer questions in ordinary windows.</p>
+</section>
+<section class="line"><div class="tag">03 / Cost and limits</div>
+<h2>Where does the work go?</h2>
+<p>With four-district routing, observers checked 29,491,200 leaf readings in ordinary windows. The upper levels processed 226,603 of 4,204,800 possible group checks. A peer question can still interrupt a quiet neighbor.</p>
+<p>Scheduled work can hide a real fault. The same policy missed 30 of 3,200 zone disruptions that coincided with planned work. Two matched controls already triggered a wake.</p>
+<details><summary>What was learned, and what was fixed?</summary>
+<p>The Memoria room holds 1,497,600 resolved counts from calibration, including quiet windows. Go fits a 99th percentile for ordinary and scheduled activity at each address. Fari decides when to ask, escalate or seek corroboration. We chose the routing patterns and compared them on unseen windows. The peers did not learn the topology.</p>
+<p>In a separate first test without sideways checks, selective schedule queries produced the same forwarding decisions as asking at every address while saving 54,904,365 questions. All simulations used the same underlying landscape. The checks are counts of work. They do not measure energy, network delays or processor sleep.</p></details>
+</section>
+<footer><a href="https://github.com/WillBeebe/memoria/tree/main/neighborhood">Methods, results and code →</a><a href="./speculate.html">Sleeping neighborhoods</a></footer>
+</main></body></html>

@@ -274,3 +274,31 @@ speculate-page: speculate-rules
 	"$${FARIC:-faric}" css speculate/view.fari >>build/speculate/theme.css
 	go run ./speculate/cmd/report >build/Speculate.html
 	cp build/Speculate.html build/site/speculate.html
+
+.PHONY: neighborhood neighborhood-test neighborhood-rules neighborhood-page
+neighborhood-test:
+	go test ./neighborhood/...
+	go vet ./neighborhood/...
+	go test -race ./neighborhood/...
+neighborhood-rules:
+	mkdir -p build/neighborhood
+	"$${FARIC:-faric}" go -package policy neighborhood/policy.fari >build/neighborhood/policy.txt
+	cmp build/neighborhood/policy.txt neighborhood/internal/policy/policy_gen.go
+neighborhood: neighborhood-test
+	mkdir -p build/neighborhood
+	go build -o build/neighborhood/lab ./neighborhood/cmd/experiment
+	build/neighborhood/lab train
+	cmp build/neighborhood/room.json neighborhood/results/room.json
+	cmp build/neighborhood/calibration.json neighborhood/results/calibration.json
+	build/neighborhood/lab score
+	cmp build/neighborhood/score.json neighborhood/results/score.json
+	build/neighborhood/lab peers
+	cmp build/neighborhood/peers.json neighborhood/results/peers.json
+	build/neighborhood/lab spread
+	cmp build/neighborhood/spread.json neighborhood/results/spread.json
+neighborhood-page: neighborhood-rules
+	mkdir -p build/site
+	"$${FARIC:-faric}" css pulse/theme.fari >build/neighborhood/style.css
+	"$${FARIC:-faric}" css neighborhood/view.fari >>build/neighborhood/style.css
+	go run ./neighborhood/cmd/report >build/Neighborhood.html
+	cp build/Neighborhood.html build/site/neighborhood.html

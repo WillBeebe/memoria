@@ -1,9 +1,9 @@
 name: Asynchronous evidence
 on:
   push:
-    paths: ['pulse/**', 'speculate/**', 'go.mod', 'Makefile', '.github/workflows/pulse.yml']
+    paths: ['pulse/**', 'speculate/**', 'neighborhood/**', 'go.mod', 'Makefile', '.github/workflows/pulse.yml']
   pull_request:
-    paths: ['pulse/**', 'speculate/**', 'go.mod', 'Makefile', '.github/workflows/pulse.yml']
+    paths: ['pulse/**', 'speculate/**', 'neighborhood/**', 'go.mod', 'Makefile', '.github/workflows/pulse.yml']
 permissions:
   contents: read
 jobs:
@@ -17,3 +17,4 @@ jobs:
           cache: false
       - run: make pulse
       - run: make speculate
+      - run: make neighborhood
