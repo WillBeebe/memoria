@@ -41,7 +41,7 @@ function measure({periods},path,baseline) {
   for(let t=start;t<start+1000;t++){
     const n=pop(grades[t])
     result.afterHits+=n
-    if(t<20) result.earlyHits+=n
+    if(t<start+20) result.earlyHits+=n
     const override=path.slow ? stale & masks[t] & ~path.slow[t] : 0
     added |= override
     result.overrideRounds+=pop(override)

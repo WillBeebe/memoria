@@ -25,7 +25,7 @@
   "return": {
     "original": {
       "hits": 6547387,
-      "earlyHits": 0,
+      "earlyHits": 12091,
       "afterHits": 644119,
       "unrelated": 25163310,
       "unrelatedOn": 842552,
@@ -78,7 +78,7 @@
     },
     "add": {
       "hits": 6563824,
-      "earlyHits": 0,
+      "earlyHits": 12302,
       "afterHits": 656340,
       "unrelated": 25163310,
       "unrelatedOn": 838816,
@@ -131,7 +131,7 @@
     },
     "veto": {
       "hits": 6580643,
-      "earlyHits": 0,
+      "earlyHits": 12396,
       "afterHits": 661173,
       "unrelated": 25163310,
       "unrelatedOn": 133251,
@@ -228,7 +228,7 @@
     },
     "fresh": {
       "hits": 6601304,
-      "earlyHits": 0,
+      "earlyHits": 12390,
       "afterHits": 661276,
       "unrelated": 25163310,
       "unrelatedOn": 35437,
@@ -283,7 +283,7 @@
   "stay": {
     "original": {
       "hits": 6558736,
-      "earlyHits": 0,
+      "earlyHits": 12946,
       "afterHits": 658896,
       "unrelated": 26035234,
       "unrelatedOn": 630095,
@@ -328,7 +328,7 @@
     },
     "add": {
       "hits": 6562461,
-      "earlyHits": 0,
+      "earlyHits": 12952,
       "afterHits": 659173,
       "unrelated": 26035234,
       "unrelatedOn": 628432,
@@ -373,7 +373,7 @@
     },
     "veto": {
       "hits": 6575229,
-      "earlyHits": 0,
+      "earlyHits": 12944,
       "afterHits": 659620,
       "unrelated": 26035234,
       "unrelatedOn": 123270,
@@ -472,7 +472,7 @@
     },
     "fresh": {
       "hits": 6596126,
-      "earlyHits": 0,
+      "earlyHits": 12938,
       "afterHits": 659867,
       "unrelated": 26035234,
       "unrelatedOn": 22081,
@@ -519,7 +519,7 @@
   "partial": {
     "original": {
       "hits": 6515252,
-      "earlyHits": 0,
+      "earlyHits": 12065,
       "afterHits": 636449,
       "unrelated": 26471196,
       "unrelatedOn": 869266,
@@ -581,7 +581,7 @@
     },
     "add": {
       "hits": 6524794,
-      "earlyHits": 0,
+      "earlyHits": 12182,
       "afterHits": 643020,
       "unrelated": 26471196,
       "unrelatedOn": 877293,
@@ -643,7 +643,7 @@
     },
     "veto": {
       "hits": 6544690,
-      "earlyHits": 0,
+      "earlyHits": 12271,
       "afterHits": 649491,
       "unrelated": 26471196,
       "unrelatedOn": 137135,
@@ -769,7 +769,7 @@
     },
     "fresh": {
       "hits": 6565543,
-      "earlyHits": 0,
+      "earlyHits": 12278,
       "afterHits": 649641,
       "unrelated": 26471196,
       "unrelatedOn": 36125,
@@ -833,7 +833,7 @@
   "echo": {
     "original": {
       "hits": 6558395,
-      "earlyHits": 0,
+      "earlyHits": 12043,
       "afterHits": 658095,
       "unrelated": 26030370,
       "unrelatedOn": 648746,
@@ -877,7 +877,7 @@
     },
     "add": {
       "hits": 6562314,
-      "earlyHits": 0,
+      "earlyHits": 12235,
       "afterHits": 658278,
       "unrelated": 26030370,
       "unrelatedOn": 665186,
@@ -921,7 +921,7 @@
     },
     "veto": {
       "hits": 6575370,
-      "earlyHits": 0,
+      "earlyHits": 12316,
       "afterHits": 658824,
       "unrelated": 26030370,
       "unrelatedOn": 148260,
@@ -999,7 +999,7 @@
     },
     "fresh": {
       "hits": 6596058,
-      "earlyHits": 0,
+      "earlyHits": 12310,
       "afterHits": 658997,
       "unrelated": 26030370,
       "unrelatedOn": 46415,
