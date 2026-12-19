@@ -1,0 +1,30 @@
+fari 4
+export game domains
+# Only the group containing a selected topic receives its evidence.
+# A clock tick is shared across all groups. Never decay once per topic.
+state group[8]
+state balance[8]
+fn assign(topic, domain)
+    set group(topic) = domain
+end
+fn learn(topic, delta)
+    let i = group(topic)
+    let value = balance(i) + delta
+    set balance(i) = choose(value < -4000, -4000, choose(value > 4000, 4000, value))
+end
+fn fade(keep)
+    repeat i 8
+        set balance(i) = floor(balance(i) * keep / 1000 + 0.5)
+    end
+end
+fn weight(topic, scale)
+    let value = floor(balance(group(topic)) * scale / 1000 + 0.5)
+    return 500 + choose(value < -1000, -500, choose(value > 1000, 500, value / 2))
+end
+fn signal(domain)
+    return balance(domain)
+end
+fn restore(domain, value)
+    set balance(domain) = value
+end
+end

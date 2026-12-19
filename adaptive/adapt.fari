@@ -40,6 +40,13 @@ fn observe(id, n, hit)
     set record(id) = 2
     return cell
 end
+# Optional early reset of the exceptional-run latch. It contributes no
+# evidence by itself. A new signal still needs a qualifying 64-visit block.
+fn rearm(id)
+    when record(id) == 2
+        set record(id) = 1
+    end
+end
 # Coarsened training features for the expected return from a bounded trial.
 fn cell(id, leader, hits, visits, wins, age)
     let rate = 100 * (hits + 2)

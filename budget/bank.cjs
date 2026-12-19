@@ -137,7 +137,8 @@ function reader({method,count,bank,votes,snapshot,interest}){
     }
     const sources=states.map((s,i)=>slot>=0&&probes[i]?s.revisit(slot%4):s.open(0,1,probes[i]))
     if(trial)assert(sources.every(x=>x>=0))
-    ticket=Object.freeze({turn,...(trial?.weight?{recurring:trial.weight()/1000}:{}),probes:Object.freeze(probes),sources:Object.freeze(sources),cells:Object.freeze(cells)})
+    const mix=trial?.weights?{recurringByTopic:trial.weights()}:trial?.weight?{recurring:trial.weight()/1000}:{}
+    ticket=Object.freeze({turn,...mix,probes:Object.freeze(probes),sources:Object.freeze(sources),cells:Object.freeze(cells)})
     return ticket
   }
   function resolve(token,grades){

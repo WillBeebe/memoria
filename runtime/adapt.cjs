@@ -52,6 +52,12 @@ function fari_adapt() {
     return finite(_cell);
   return 0;
   }
+    function _rearm(_id) { tick();
+    if (((_record(_id))===(2)?1:0)) {
+      _record.put(_id,1);
+    }
+  return 0;
+  }
     function _cell(_id,_leader,_hits,_visits,_wins,_age) { tick();
     const _rate = finite(((100)*((((_hits)+(2))))));
     const _base = finite(((((_rate)<(((46)*((((_visits)+(4))))))?1:0))!==0?(0): (((((_rate)<(((66)*((((_visits)+(4))))))?1:0))!==0?(1): (2)))));
@@ -113,6 +119,7 @@ function fari_adapt() {
   return Object.freeze({
     context: (...a)=>{fuel=0;if(a.length!==1)throw new TypeError('arity'); return _context(...a.map(finite));},
     observe: (...a)=>{fuel=0;if(a.length!==3)throw new TypeError('arity'); return _observe(...a.map(finite));},
+    rearm: (...a)=>{fuel=0;if(a.length!==1)throw new TypeError('arity'); return _rearm(...a.map(finite));},
     cell: (...a)=>{fuel=0;if(a.length!==6)throw new TypeError('arity'); return _cell(...a.map(finite));},
     update: (...a)=>{fuel=0;if(a.length!==1)throw new TypeError('arity'); return _update(...a.map(finite));},
     fade: (...a)=>{fuel=0;if(a.length!==1)throw new TypeError('arity'); return _fade(...a.map(finite));},

@@ -3,7 +3,7 @@ const assert=require('node:assert/strict')
 const {createHash}=require('node:crypto')
 const make=require('../runtime/adapt.cjs')
 const trial=require('../runtime/interest.cjs')
-const methods=['adaptive','fixedR','fixedU','fixedHalf']
+const methods=['adaptive','domainAdaptive','fixedR','fixedU','fixedHalf']
 function compile(model,{keep=850,period=8,floor=500000}={}){
   assert.equal(model.kind,'memoria-adapt-v1')
   assert(Number.isInteger(keep)&&keep>=0&&keep<=1000)
@@ -30,8 +30,10 @@ function compile(model,{keep=850,period=8,floor=500000}={}){
 function create(method,bank){
   assert(methods.includes(method)&&bank?.evidence?.length===12&&Object.isFrozen(bank))
   const f=make(),control=trial(),seen=Array(32).fill(0),hits=Array(32).fill(0)
+  assert.equal(Boolean(bank.topics),method==='domainAdaptive','domain map and policy must agree')
+  const domains=bank.topics?require('../localtrust/reader.cjs').local(bank):null
   const fixed={fixedR:1000,fixedU:0,fixedHalf:500}[method]
-  const weight=()=>fixed??f.weight()
+  const weight=topic=>domains?domains.weight(topic):fixed??f.weight()
   function select(t,states,alarm){
     if(alarm.oldest()>=0){
       control.resume(-1,0)
@@ -39,10 +41,9 @@ function create(method,bank){
     }
     if(control.remaining())return control.target()
     if((t-160)%bank.period)return -1
-    const w=weight()
     control.begin()
     for(let d=0;d<8;d++)if(t>=alarm.ready(d)){
-      const s=states[d],a=s.leader()
+      const s=states[d],a=s.leader(),w=weight(d)
       for(let j=0;j<4;j++)if(j!==a&&s.age(j)>=32){
         const i=d*4+j,k=f.cell(i,d*4+a,hits[i],seen[i],s.wins(j),s.age(j))
         const value=f.score(bank.r[k],bank.u[k],w)
@@ -55,18 +56,26 @@ function create(method,bank){
     const i=d*4+j
     hits[i]+=hit
     const event=f.observe(i,++seen[i],hit)
-    if(event>=0)f.update(bank.evidence[event])
-    if(d===7&&s.clock()%64===0)f.fade(bank.keep)
+    if(domains&&bank.reset&&s.wins(j)<=bank.reset)f.rearm(i)
+    if(event>=0){
+      if(domains)domains.update(d,bank.evidence[event])
+      else f.update(bank.evidence[event])
+    }
+    if(d===7&&s.clock()%64===0){
+      if(domains)domains.fade()
+      else f.fade(bank.keep)
+    }
     if(control.target()===i)control.proceed(hit,Number(s.leader()===j))
   }
   function freeze(){
     const slots=seen.map((n,i)=>[n,hits[i],f.opening(i),f.partial(i),f.stage(i),f.history(i)])
-    return {slot:control.target(),remaining:control.remaining(),signal:f.signal(),slots}
+    return {slot:control.target(),remaining:control.remaining(),signal:domains?domains.freeze():f.signal(),slots}
   }
   function restore({slot,remaining,signal,slots},turn){
     assert(Number.isInteger(remaining)&&remaining>=0&&remaining<8)
     assert(Number.isInteger(slot)&&(remaining?slot>=0&&slot<32:slot===-1))
-    assert(Number.isInteger(signal)&&Math.abs(signal)<=4000)
+    if(domains)domains.restore(signal)
+    else assert(Number.isInteger(signal)&&Math.abs(signal)<=4000)
     assert.equal(slots.length,32)
     for(const [i,row] of slots.entries()){
       const [n,h,a,b,c,bits]=row
@@ -84,9 +93,9 @@ function create(method,bank){
       if(i%4===3)assert.equal(seen[i-3]+seen[i-2]+seen[i-1]+seen[i],turn)
       f.restore(i,a,b,c,bits)
     }
-    f.update(signal)
+    if(!domains)f.update(signal)
     control.resume(slot,remaining)
   }
-  return {select,observe,freeze,restore,weight}
+  return domains?{select,observe,freeze,restore,weights:domains.current}:{select,observe,freeze,restore,weight}
 }
 module.exports={methods,compile,create}
