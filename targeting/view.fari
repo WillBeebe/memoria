@@ -1,0 +1,94 @@
+rule "h1"
+    font_size = "clamp(36px, 6vw, 58px)"
+end
+rule "h2"
+    font_size = "clamp(23px, 4vw, 31px)"
+end
+rule "input"
+    position = "absolute"
+    opacity = "0"
+    width = "1px"
+end
+rule "label"
+    cursor = "pointer"
+    border_radius = "9px"
+    padding = "8px 12px"
+    font_size = "14px"
+    display = "inline-block"
+    color = "#ccd7db"
+    background = "#ffffff0c"
+    margin = "0 3px 6px 0"
+end
+rule "input:checked + label"
+    background = "#85e4d3"
+    color = "#0c181e"
+end
+rule "input:focus-visible + label"
+    outline = "2px solid #ffcc79"
+    outline_offset = "2px"
+end
+rule ".panel, .bars"
+    display = "none"
+end
+rule "#same:checked ~ .same, #new:checked ~ .new, input[value=t32]:checked ~ .t32, input[value=t64]:checked ~ .t64, input[value=t128]:checked ~ .t128"
+    display = "block"
+end
+rule ".card"
+    margin = "12px 0"
+end
+rule ".data"
+    display = "flex"
+    justify_content = "space-between"
+    align_items = "baseline"
+    gap = "6px"
+    font_size = "14px"
+    margin_top = "14px"
+end
+rule ".data strong"
+    font_size = "21px"
+end
+rule "svg"
+    width = "100%"
+    height = "12px"
+end
+rule ".bars"
+    padding_bottom = "6px"
+    margin_bottom = "12px"
+    border_bottom = "1px solid #ffffff21"
+end
+rule "table"
+    width = "100%"
+    font_size = "14px"
+end
+rule "th, td"
+    text_align = "right"
+    border_bottom = "1px solid #ffffff14"
+    padding = "9px 0"
+end
+rule "th:first-child"
+    text_align = "left"
+end
+rule "small"
+    text_align = "left"
+    margin = "12px 0 0"
+end
+rule ".note"
+    padding = "0 5px"
+    font_size = "14px"
+end
+media "(max-width: 460px)"
+rule "label"
+    font_size = "13px"
+    padding = "8px 9px"
+end
+rule "table, .data"
+    font_size = "12px"
+end
+rule ".data strong"
+    font_size = "17px"
+end
+rule "header"
+    font_size = "11px"
+end
+end
+end

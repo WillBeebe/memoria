@@ -11,6 +11,7 @@ function compileRank(lifetime,model,period=8,minimum=60000,gate=4){
   assert(Number.isSafeInteger(minimum)&&minimum>=0&&minimum<=1000000)
   assert(Number.isSafeInteger(gate)&&gate>=-32&&gate<=32)
   const f=make(),rank=Array.from(model.cells,row=>{
+    assert(Array.isArray(row))
     const [n,h]=row
     assert(row.length===2&&Number.isSafeInteger(n)&&Number.isSafeInteger(h)&&h>=0&&h<=n&&n<=1e9)
     return f.priority(n,h)
@@ -50,6 +51,10 @@ function ranking(values,oldest){
       assert(partial>=0&&partial<=Math.min(h,n%128)&&h-partial<=n-n%128)
       assert(peak===0||peak===1&&n>=128&&h-partial>=116)
       assert(bits>=0&&bits<2**Math.min(n,32))
+      const recent=bits.toString(2).split('1').length-1
+      assert(recent<=h&&h-recent<=Math.max(0,n-32))
+      if(n%128>=32)assert(partial>=recent&&partial-recent<=n%128-32)
+      if(n<=128)assert.equal(peak,Number(n===128&&h>=116))
       f.seed(i,...row)
     }
     assert.equal(votes.length,8)

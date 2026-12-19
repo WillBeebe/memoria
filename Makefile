@@ -14,6 +14,7 @@ test:
 	$(NODE) budget/horizon-test.cjs
 	$(NODE) renewal/test.cjs
 	$(NODE) intrinsic/test.cjs
+	$(NODE) targeting/test.cjs
 verify:
 	bash verify.sh
 runtime:
@@ -91,3 +92,19 @@ intrinsic-reference:
 	python3 intrinsic/reference.py
 .PHONY: intrinsic-proof
 intrinsic-proof: intrinsic-audit intrinsic-reference
+
+.PHONY: targeting targeting-fit targeting-development
+targeting-fit:
+	$(NODE) targeting/train.cjs
+	cmp build/targeting/model.json targeting/results/model.json
+targeting-development: targeting-fit
+	$(NODE) targeting/develop.cjs >build/targeting/development.json
+	cmp build/targeting/development.json targeting/results/development.json
+	$(NODE) targeting/develop.cjs --gated >build/targeting/gated.json
+	cmp build/targeting/gated.json targeting/results/gated.json
+targeting: targeting-fit
+	$(NODE) targeting/test.cjs
+	$(NODE) targeting/run.cjs
+	$(NODE) targeting/transfer.cjs
+	python3 targeting/score.py
+	cmp build/targeting/score.json targeting/results/score.json

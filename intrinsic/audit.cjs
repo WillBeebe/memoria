@@ -137,4 +137,4 @@ if(require.main===module){
     parentPort.postMessage(out)
   }
 }
-module.exports={network,promotions}
+module.exports={network,promotions,verification}

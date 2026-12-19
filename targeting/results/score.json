@@ -1,0 +1,374 @@
+{
+  "trace": "a9c18a56b9e239323fdc8c99c7d50b7349fb7123a3b5ed444ca640aa1466eeea",
+  "firstTrace": "c830b57554d7ff368bb922cb9cabfe9e18fe1cfb5509ab96d5bda83cacfdfb42",
+  "spec": {
+    "period": 8,
+    "minimum": 60000,
+    "gate": 4
+  },
+  "discarded": {
+    "cases": 3740,
+    "metrics": {
+      "alarm": {
+        "contacts": 749,
+        "adopted": [
+          101,
+          278,
+          594
+        ],
+        "contactDelay": 114.09893,
+        "adoptionDelay": 118.653209
+      },
+      "lifelong": {
+        "contacts": 1344,
+        "adopted": [
+          278,
+          569,
+          1105
+        ],
+        "contactDelay": 102.43369,
+        "adoptionDelay": 108.535561
+      },
+      "ageControl": {
+        "contacts": 2300,
+        "adopted": [
+          419,
+          927,
+          1851
+        ],
+        "contactDelay": 84.902674,
+        "adoptionDelay": 96.374599
+      },
+      "targeted": {
+        "contacts": 2579,
+        "adopted": [
+          651,
+          1250,
+          2227
+        ],
+        "contactDelay": 74.660963,
+        "adoptionDelay": 86.602139
+      }
+    },
+    "rescued": 1258,
+    "lost": 136,
+    "change": {
+      "adoption": [
+        30.0,
+        27.124532,
+        32.876712
+      ],
+      "contactDelay": [
+        -27.772727,
+        -30.407427,
+        -25.123387
+      ],
+      "adoptionDelay": [
+        -21.933422,
+        -24.257188,
+        -19.676463
+      ]
+    }
+  },
+  "allPromotions": {
+    "cases": 4106,
+    "metrics": {
+      "alarm": {
+        "contacts": 949,
+        "adopted": [
+          176,
+          383,
+          749
+        ],
+        "contactDelay": 110.529226,
+        "adoptionDelay": 116.351193
+      },
+      "lifelong": {
+        "contacts": 1496,
+        "adopted": [
+          328,
+          649,
+          1230
+        ],
+        "contactDelay": 101.387482,
+        "adoptionDelay": 107.867511
+      },
+      "ageControl": {
+        "contacts": 2519,
+        "adopted": [
+          485,
+          1032,
+          2028
+        ],
+        "contactDelay": 84.338773,
+        "adoptionDelay": 96.023137
+      },
+      "targeted": {
+        "contacts": 2836,
+        "adopted": [
+          713,
+          1363,
+          2443
+        ],
+        "contactDelay": 74.523137,
+        "adoptionDelay": 86.724793
+      }
+    },
+    "rescued": 1359,
+    "lost": 146,
+    "change": {
+      "adoption": [
+        29.542133,
+        26.746167,
+        32.322738
+      ],
+      "contactDelay": [
+        -26.864345,
+        -29.393954,
+        -24.346051
+      ],
+      "adoptionDelay": [
+        -21.142718,
+        -23.34826,
+        -19.024152
+      ]
+    }
+  },
+  "ranking": {
+    "starts": 155613,
+    "available": 66045,
+    "unseenAvailable": 19348,
+    "picks": 30703,
+    "oldest": 1626,
+    "uniform": 3804.875327,
+    "unseenPicks": 6188,
+    "unseenOldest": 73,
+    "unseenUniform": 1127.052436,
+    "picksVsUniform": [
+      17.285268,
+      15.898286,
+      18.74
+    ],
+    "picksVsOldest": [
+      18.685457,
+      17.024809,
+      20.348706
+    ],
+    "unseenPicksVsUnseenUniform": [
+      3.252265,
+      2.961564,
+      3.551667
+    ]
+  },
+  "changing": {
+    "rounds": 7680000,
+    "metrics": {
+      "alarm": {
+        "hits": 51054758,
+        "probes": 928158
+      },
+      "lifelong": {
+        "hits": 51279286,
+        "probes": 1072589
+      },
+      "ageControl": {
+        "hits": 51120157,
+        "probes": 1458909
+      },
+      "targeted": {
+        "hits": 51309829,
+        "probes": 1159251
+      }
+    },
+    "change": [
+      0.049712,
+      0.036022,
+      0.063503
+    ]
+  },
+  "silent": {
+    "rounds": 2560000,
+    "metrics": {
+      "alarm": {
+        "hits": 16784010,
+        "probes": 291560
+      },
+      "lifelong": {
+        "hits": 16988586,
+        "probes": 339516
+      },
+      "ageControl": {
+        "hits": 16837166,
+        "probes": 714513
+      },
+      "targeted": {
+        "hits": 17024221,
+        "probes": 419346
+      }
+    },
+    "change": [
+      0.173999,
+      0.135708,
+      0.212432
+    ]
+  },
+  "abrupt": {
+    "rounds": 2560000,
+    "metrics": {
+      "alarm": {
+        "hits": 17139315,
+        "probes": 318655
+      },
+      "lifelong": {
+        "hits": 17149611,
+        "probes": 365676
+      },
+      "ageControl": {
+        "hits": 17144474,
+        "probes": 373049
+      },
+      "targeted": {
+        "hits": 17146821,
+        "probes": 369329
+      }
+    },
+    "change": [
+      -0.013623,
+      -0.023169,
+      -0.00499
+    ]
+  },
+  "gradual": {
+    "rounds": 2560000,
+    "metrics": {
+      "alarm": {
+        "hits": 17131433,
+        "probes": 317943
+      },
+      "lifelong": {
+        "hits": 17141089,
+        "probes": 367397
+      },
+      "ageControl": {
+        "hits": 17138517,
+        "probes": 371347
+      },
+      "targeted": {
+        "hits": 17138787,
+        "probes": 370576
+      }
+    },
+    "change": [
+      -0.01124,
+      -0.021069,
+      -0.002754
+    ]
+  },
+  "stable": {
+    "rounds": 2560000,
+    "metrics": {
+      "alarm": {
+        "hits": 15531091,
+        "probes": 408978
+      },
+      "lifelong": {
+        "hits": 15557189,
+        "probes": 437303
+      },
+      "ageControl": {
+        "hits": 15557189,
+        "probes": 437303
+      },
+      "targeted": {
+        "hits": 15557189,
+        "probes": 437303
+      }
+    },
+    "change": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "transfer": {
+    "trace": "3828a9f4b9afbc87f0162cbcf023e3686c144ca7fb080cb26d5fb2ba8d84824a",
+    "firstTrace": "a6e225bc1a364ae4d9c98fd4651cbf522711da7ffff2c54044a103834de6f25f",
+    "discarded": {
+      "cases": 2782,
+      "metrics": {
+        "alarm": {
+          "contacts": 534,
+          "adopted": [
+            90,
+            217,
+            449
+          ],
+          "contactDelay": 114.40762,
+          "adoptionDelay": 118.002157
+        },
+        "lifelong": {
+          "contacts": 768,
+          "adopted": [
+            194,
+            361,
+            652
+          ],
+          "contactDelay": 107.014738,
+          "adoptionDelay": 111.905464
+        },
+        "targeted": {
+          "contacts": 911,
+          "adopted": [
+            254,
+            448,
+            786
+          ],
+          "contactDelay": 102.815241,
+          "adoptionDelay": 107.953271
+        }
+      },
+      "rescued": 197,
+      "lost": 63,
+      "change": {
+        "adoption": [
+          4.816679,
+          3.41394,
+          6.323268
+        ],
+        "contactDelay": [
+          -4.199497,
+          -5.652758,
+          -2.818345
+        ],
+        "adoptionDelay": [
+          -3.952193,
+          -5.276673,
+          -2.681834
+        ]
+      }
+    },
+    "accuracy": {
+      "rounds": 2560000,
+      "metrics": {
+        "alarm": {
+          "hits": 16861836,
+          "probes": 273370
+        },
+        "lifelong": {
+          "hits": 16928672,
+          "probes": 342278
+        },
+        "targeted": {
+          "hits": 16915283,
+          "probes": 394942
+        }
+      },
+      "change": [
+        -0.065376,
+        -0.103027,
+        -0.029634
+      ]
+    }
+  },
+  "passed": true
+}
