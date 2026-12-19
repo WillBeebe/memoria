@@ -1,0 +1,29 @@
+fari 4
+
+type Count = Range<0,16>
+choice Request
+    Sleep
+    Inspect
+    Forward
+end
+
+export refrain learn(training: Bool, resolved: Bool, complete: Bool, forecast: Bool) -> Bool ! {}
+    return training and resolved and complete and not forecast
+end
+
+export refrain decide(leaf: Bool, value: Count, routine: Count, scheduled: Count) -> Request ! {}
+    return match value <= routine | leaf or value >= 2 | value <= scheduled
+        true | _ | _ -> Sleep
+        _ | false | _ -> Sleep
+        _ | _ | true -> Inspect
+        _ | _ | _ -> Forward
+    end
+end
+
+export refrain escalate(requested: Request, verified_schedule: Bool) -> Bool ! {}
+    return match requested
+        Forward -> true
+        Inspect -> not verified_schedule
+        Sleep -> false
+    end
+end

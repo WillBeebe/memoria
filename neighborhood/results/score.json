@@ -1,0 +1,430 @@
+{
+  "Calibration": {
+    "Digest": "56bb98c89952caeb71c4b163e645f9be23fa56637c112d97018ded79e333ae76",
+    "CentralLimit": 163,
+    "Windows": 1497600
+  },
+  "Panels": 32,
+  "Ticks": 1000,
+  "EquivalenceWindows": 51200,
+  "AlwaysQuestions": 59904000,
+  "Ordinary": {
+    "Windows": 28800,
+    "RootWakes": 0,
+    "CentralWakes": 223,
+    "CentralMessages": 448656,
+    "WithoutContext": 1047,
+    "Activity": [
+      {
+        "Checks": 29491200,
+        "Questions": 915490,
+        "Explained": 495878,
+        "Sent": 448656
+      },
+      {
+        "Checks": 213692,
+        "Questions": 49721,
+        "Explained": 38846,
+        "Sent": 25357
+      },
+      {
+        "Checks": 7959,
+        "Questions": 3743,
+        "Explained": 3591,
+        "Sent": 1129
+      },
+      {
+        "Checks": 383,
+        "Questions": 331,
+        "Explained": 331,
+        "Sent": 0
+      }
+    ]
+  },
+  "Interventions": {
+    "Windows": 19200,
+    "RootWakes": 6485,
+    "CentralWakes": 6594,
+    "CentralMessages": 4037669,
+    "WithoutContext": 10312,
+    "Activity": [
+      {
+        "Checks": 19660800,
+        "Questions": 3294778,
+        "Explained": 269304,
+        "Sent": 4037669
+      },
+      {
+        "Checks": 929684,
+        "Questions": 101355,
+        "Explained": 22467,
+        "Sent": 465097
+      },
+      {
+        "Checks": 73695,
+        "Questions": 10400,
+        "Explained": 2015,
+        "Sent": 56439
+      },
+      {
+        "Checks": 11139,
+        "Questions": 370,
+        "Explained": 217,
+        "Sent": 6487
+      }
+    ]
+  },
+  "PlannedControl": {
+    "Windows": 3200,
+    "RootWakes": 2,
+    "CentralWakes": 2036,
+    "CentralMessages": 600408,
+    "WithoutContext": 2829,
+    "Activity": [
+      {
+        "Checks": 3276800,
+        "Questions": 590264,
+        "Explained": 47521,
+        "Sent": 600408
+      },
+      {
+        "Checks": 97130,
+        "Questions": 28694,
+        "Explained": 3739,
+        "Sent": 79889
+      },
+      {
+        "Checks": 10434,
+        "Questions": 1699,
+        "Explained": 324,
+        "Sent": 9825
+      },
+      {
+        "Checks": 3147,
+        "Questions": 2790,
+        "Explained": 2790,
+        "Sent": 2
+      }
+    ]
+  },
+  "Cases": [
+    {
+      "Scenario": "single",
+      "Cases": 3200,
+      "MatchedWakes": 0,
+      "TargetReports": 3066,
+      "NewTargetReports": 3013,
+      "RootWakes": 0,
+      "NewRootWakes": 0,
+      "LostRootWakes": 0,
+      "CentralWakes": 24,
+      "NewCentralWakes": 0,
+      "WithoutContext": 125
+    },
+    {
+      "Scenario": "group",
+      "Cases": 3200,
+      "MatchedWakes": 0,
+      "TargetReports": 3196,
+      "NewTargetReports": 3171,
+      "RootWakes": 0,
+      "NewRootWakes": 0,
+      "LostRootWakes": 0,
+      "CentralWakes": 31,
+      "NewCentralWakes": 3,
+      "WithoutContext": 172
+    },
+    {
+      "Scenario": "district",
+      "Cases": 3200,
+      "MatchedWakes": 0,
+      "TargetReports": 3199,
+      "NewTargetReports": 3190,
+      "RootWakes": 0,
+      "NewRootWakes": 0,
+      "LostRootWakes": 0,
+      "CentralWakes": 26,
+      "NewCentralWakes": 9,
+      "WithoutContext": 510
+    },
+    {
+      "Scenario": "zone",
+      "Cases": 3200,
+      "MatchedWakes": 0,
+      "TargetReports": 3200,
+      "NewTargetReports": 3200,
+      "RootWakes": 3200,
+      "NewRootWakes": 3200,
+      "LostRootWakes": 0,
+      "CentralWakes": 3200,
+      "NewCentralWakes": 3174,
+      "WithoutContext": 3200
+    },
+    {
+      "Scenario": "scattered",
+      "Cases": 3200,
+      "MatchedWakes": 0,
+      "TargetReports": 0,
+      "NewTargetReports": 0,
+      "RootWakes": 118,
+      "NewRootWakes": 118,
+      "LostRootWakes": 0,
+      "CentralWakes": 113,
+      "NewCentralWakes": 91,
+      "WithoutContext": 3105
+    },
+    {
+      "Scenario": "scheduled zone",
+      "Cases": 3200,
+      "MatchedWakes": 2,
+      "TargetReports": 3167,
+      "NewTargetReports": 3165,
+      "RootWakes": 3167,
+      "NewRootWakes": 3165,
+      "LostRootWakes": 0,
+      "CentralWakes": 3200,
+      "NewCentralWakes": 1164,
+      "WithoutContext": 3200
+    }
+  ],
+  "Examples": [
+    [
+      {
+        "Checks": 1024,
+        "Questions": 48,
+        "Explained": 15,
+        "Sent": 35
+      },
+      {
+        "Checks": 14,
+        "Questions": 1,
+        "Explained": 1,
+        "Sent": 3
+      },
+      {
+        "Checks": 1,
+        "Questions": 1,
+        "Explained": 1,
+        "Sent": 0
+      },
+      {
+        "Checks": 0,
+        "Questions": 0,
+        "Explained": 0,
+        "Sent": 0
+      }
+    ],
+    [
+      {
+        "Checks": 1024,
+        "Questions": 41,
+        "Explained": 27,
+        "Sent": 15
+      },
+      {
+        "Checks": 7,
+        "Questions": 1,
+        "Explained": 0,
+        "Sent": 2
+      },
+      {
+        "Checks": 2,
+        "Questions": 0,
+        "Explained": 0,
+        "Sent": 0
+      },
+      {
+        "Checks": 0,
+        "Questions": 0,
+        "Explained": 0,
+        "Sent": 0
+      }
+    ],
+    [
+      {
+        "Checks": 1024,
+        "Questions": 80,
+        "Explained": 15,
+        "Sent": 74
+      },
+      {
+        "Checks": 15,
+        "Questions": 4,
+        "Explained": 1,
+        "Sent": 9
+      },
+      {
+        "Checks": 2,
+        "Questions": 1,
+        "Explained": 0,
+        "Sent": 1
+      },
+      {
+        "Checks": 1,
+        "Questions": 0,
+        "Explained": 0,
+        "Sent": 0
+      }
+    ],
+    [
+      {
+        "Checks": 1024,
+        "Questions": 447,
+        "Explained": 7,
+        "Sent": 504
+      },
+      {
+        "Checks": 66,
+        "Questions": 6,
+        "Explained": 1,
+        "Sent": 64
+      },
+      {
+        "Checks": 8,
+        "Questions": 2,
+        "Explained": 0,
+        "Sent": 8
+      },
+      {
+        "Checks": 1,
+        "Questions": 0,
+        "Explained": 0,
+        "Sent": 1
+      }
+    ],
+    [
+      {
+        "Checks": 1024,
+        "Questions": 129,
+        "Explained": 23,
+        "Sent": 122
+      },
+      {
+        "Checks": 119,
+        "Questions": 3,
+        "Explained": 2,
+        "Sent": 1
+      },
+      {
+        "Checks": 1,
+        "Questions": 0,
+        "Explained": 0,
+        "Sent": 0
+      },
+      {
+        "Checks": 0,
+        "Questions": 0,
+        "Explained": 0,
+        "Sent": 0
+      }
+    ],
+    [
+      {
+        "Checks": 1024,
+        "Questions": 313,
+        "Explained": 12,
+        "Sent": 499
+      },
+      {
+        "Checks": 65,
+        "Questions": 8,
+        "Explained": 1,
+        "Sent": 64
+      },
+      {
+        "Checks": 8,
+        "Questions": 2,
+        "Explained": 0,
+        "Sent": 8
+      },
+      {
+        "Checks": 1,
+        "Questions": 0,
+        "Explained": 0,
+        "Sent": 1
+      }
+    ]
+  ],
+  "FirstExplanation": [
+    {
+      "Tick": 1,
+      "Subject": {
+        "Level": 0,
+        "Index": 23
+      },
+      "Observer": {
+        "Level": 0,
+        "Index": 22
+      },
+      "Bounds": {
+        "Routine": 4,
+        "Scheduled": 11
+      },
+      "Count": 6,
+      "Asked": true,
+      "Confirmed": true,
+      "Explained": true,
+      "Forwarded": false
+    },
+    {
+      "Tick": 1,
+      "Subject": {
+        "Level": 1,
+        "Index": 101
+      },
+      "Observer": {
+        "Level": 1,
+        "Index": 100
+      },
+      "Bounds": {
+        "Routine": 1,
+        "Scheduled": 6
+      },
+      "Count": 2,
+      "Asked": true,
+      "Confirmed": true,
+      "Explained": true,
+      "Forwarded": false
+    },
+    {
+      "Tick": 1,
+      "Subject": {
+        "Level": 2,
+        "Index": 14
+      },
+      "Observer": {
+        "Level": 2,
+        "Index": 13
+      },
+      "Bounds": {
+        "Routine": 0,
+        "Scheduled": 5
+      },
+      "Count": 3,
+      "Asked": true,
+      "Confirmed": true,
+      "Explained": true,
+      "Forwarded": false
+    },
+    {
+      "Tick": 6,
+      "Subject": {
+        "Level": 3,
+        "Index": 1
+      },
+      "Observer": {
+        "Level": 3,
+        "Index": 0
+      },
+      "Bounds": {
+        "Routine": 0,
+        "Scheduled": 7
+      },
+      "Count": 3,
+      "Asked": true,
+      "Confirmed": true,
+      "Explained": true,
+      "Forwarded": false
+    }
+  ]
+}
