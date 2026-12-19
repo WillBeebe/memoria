@@ -8,8 +8,8 @@ import (
 	p "github.com/WillBeebe/memoria/neighborhood/partners"
 )
 
-var inviteModes = [...]p.Strategy{p.Responsive, p.ResponsiveCouncil, p.CachedCouncil, p.AlternateCouncil, p.ScoreCouncil, p.LearnedCouncil}
-var inviteNames = [len(inviteModes)]string{"solo", "always", "cached", "alternating", "score", "learned"}
+var inviteModes = []p.Strategy{p.Responsive, p.ResponsiveCouncil, p.CachedCouncil, p.AlternateCouncil, p.ScoreCouncil, p.LearnedCouncil}
+var inviteNames = []string{"solo", "always", "cached", "alternating", "score", "learned"}
 
 type Cost struct {
 	Searches, Opportunities, Calls int
@@ -20,6 +20,7 @@ type DetectionPairs struct {
 	LearnedOnly, OtherOnly, Both, Neither int
 }
 type InvitationArm struct {
+	Pending                         int `json:",omitempty"`
 	Name                            string
 	All, AlternatingZone, OtherZone PanelCount
 	PracticeQuestions               int
@@ -32,7 +33,7 @@ type InvitationArm struct {
 }
 type InvitationStudy struct {
 	Panel string
-	Arms  [len(inviteModes)]InvitationArm
+	Arms  []InvitationArm
 	Pins  [networks]string
 }
 
@@ -95,19 +96,29 @@ func (c *DetectionPairs) pair(learned, other bool) {
 	}
 }
 
-func invitationPanel(m *n.Model, dir string, hist Histories, short bool) (z InvitationStudy) {
+func invitationPanel(m *n.Model, dir string, hist Histories, short, confirmed bool) (z InvitationStudy) {
 	seed := 101000
 	z.Panel = "sustained"
 	if short {
 		seed = 104000
 		z.Panel = "interrupted"
 	}
-	var runs [networks][len(inviteModes)]InvitationArm
-	var detections [networks][len(inviteModes)][]bool
+	modes, names, prefix := inviteModes, inviteNames, "invite-"
+	if confirmed {
+		seed += 6000
+		prefix = "confirmation-"
+		modes = append(inviteModes[:len(inviteModes):len(inviteModes)], p.ConfirmedCouncil)
+		names = append(inviteNames[:len(inviteNames):len(inviteNames)], "confirmed")
+	}
+	z.Arms = make([]InvitationArm, len(modes))
+	var runs [networks][]InvitationArm
+	var detections [networks][][]bool
 	parallel(func(i int) {
-		var tests [len(inviteModes)]runner
+		runs[i] = make([]InvitationArm, len(modes))
+		detections[i] = make([][]bool, len(modes))
+		tests := make([]runner, len(modes))
 		seq, lengths := schedule(i, seed, short)
-		for j, mode := range inviteModes {
+		for j, mode := range modes {
 			tests[j] = runner{control: must(n.New(m, n.Selective)), probe: must(n.New(m, n.Selective)), learn: must(p.Load(m, contactPath(dir, i), hist[i].Digest, mode))}
 			v := &runs[i][j]
 			tests[j].scoreZone = func(k, zone int, x PanelCount) {
@@ -124,7 +135,7 @@ func invitationPanel(m *n.Model, dir string, hist Histories, short bool) (z Invi
 		}
 		var continuous *p.Reader
 		path := func(stage string) string {
-			return filepath.Join(dir, fmt.Sprintf("invite-%s-%s%d.json", z.Panel, stage, i))
+			return filepath.Join(dir, fmt.Sprintf(prefix+"%s-%s%d.json", z.Panel, stage, i))
 		}
 		check := func(t uint64, counts []uint8, ask n.Lookup, s *runner) {
 			if tests[1].routes() != tests[2].routes() {
@@ -132,7 +143,7 @@ func invitationPanel(m *n.Model, dir string, hist Histories, short bool) (z Invi
 			}
 			if t == 15000 || t == 20000 {
 				half := int(t/5000) - 3
-				for j, mode := range inviteModes {
+				for j, mode := range modes {
 					v := &runs[i][j]
 					v.Half[half] = practiceCost(tests[j].learn, i, mode)
 					if half == 1 {
@@ -144,7 +155,7 @@ func invitationPanel(m *n.Model, dir string, hist Histories, short bool) (z Invi
 			}
 			if t == 15000 {
 				continuous = s.learn
-				s.learn = must(p.Load(m, path("half"), must(continuous.Save(path("half"))), p.LearnedCouncil))
+				s.learn = must(p.Load(m, path("half"), must(continuous.Save(path("half"))), modes[len(modes)-1]))
 			} else if t > 15000 {
 				must(continuous.Practice(t, counts, ask))
 			}
@@ -156,6 +167,15 @@ func invitationPanel(m *n.Model, dir string, hist Histories, short bool) (z Invi
 		for j, x := range raw {
 			v := &runs[i][j]
 			v.PracticeQuestions = x.PracticeQuestions
+			for g := range p.Groups {
+				_, a, err := tests[j].learn.Advice(g)
+				if err != nil {
+					panic(err)
+				}
+				if a.Pending {
+					v.Pending++
+				}
+			}
 			for _, phase := range x.Phases {
 				v.All.add(phase.All)
 			}
@@ -168,7 +188,7 @@ func invitationPanel(m *n.Model, dir string, hist Histories, short bool) (z Invi
 			panic("invitation snapshot diverged")
 		}
 	})
-	for j, name := range inviteNames {
+	for j, name := range names {
 		a := &z.Arms[j]
 		a.Name = name
 		for i := range networks {
@@ -177,6 +197,7 @@ func invitationPanel(m *n.Model, dir string, hist Histories, short bool) (z Invi
 			a.All.add(v.All)
 			a.AlternatingZone.add(v.AlternatingZone)
 			a.OtherZone.add(v.OtherZone)
+			a.Pending += v.Pending
 			a.PracticeQuestions += v.PracticeQuestions
 			for half := range 2 {
 				for zone := range 2 {
@@ -185,7 +206,7 @@ func invitationPanel(m *n.Model, dir string, hist Histories, short bool) (z Invi
 				}
 			}
 			for k, hit := range detections[i][j] {
-				a.Paired.pair(detections[i][len(inviteModes)-1][k], hit)
+				a.Paired.pair(detections[i][len(modes)-1][k], hit)
 			}
 		}
 		fmt.Printf("%s %s %d new %d ordinary, calls %d/%d searches, %d opportunities\n", z.Panel, a.Name, a.All.New, a.All.Ordinary, a.Cost.Calls, a.Cost.Searches, a.Cost.Opportunities)
@@ -193,6 +214,6 @@ func invitationPanel(m *n.Model, dir string, hist Histories, short bool) (z Invi
 	return
 }
 
-func Invitations(m *n.Model, dir string, h Histories) [2]InvitationStudy {
-	return [2]InvitationStudy{invitationPanel(m, dir, h, false), invitationPanel(m, dir, h, true)}
+func Invitations(m *n.Model, dir string, h Histories, confirmed bool) [2]InvitationStudy {
+	return [2]InvitationStudy{invitationPanel(m, dir, h, false, confirmed), invitationPanel(m, dir, h, true, confirmed)}
 }

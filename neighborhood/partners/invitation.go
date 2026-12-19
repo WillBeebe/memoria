@@ -6,7 +6,7 @@ import (
 	"github.com/WillBeebe/memoria/neighborhood/partners/internal/policy"
 )
 
-// Arm summarizes only first replies to questions actually asked. Untried
+// Arm summarizes only selected first candidates with a resolved outcome. Untried
 // arms have an implicit prior of two. Points are a preference, not a probability.
 type Arm struct {
 	Replies Edge
@@ -27,11 +27,19 @@ type Context struct{ Solo, Council Arm }
 type Invitations struct {
 	New, Returning Context
 	Rotated        bool
+	Pending        bool `json:",omitempty"`
 }
 
 func (g Invitations) Totals() (opportunities, calls uint32) {
 	calls = g.New.Council.Replies.Questions + g.Returning.Council.Replies.Questions
-	return calls + g.New.Solo.Replies.Questions + g.Returning.Solo.Replies.Questions, calls
+	opportunities = calls + g.New.Solo.Replies.Questions + g.Returning.Solo.Replies.Questions
+	if g.Pending {
+		opportunities++
+		if g.Rotated {
+			calls++
+		}
+	}
+	return
 }
 
 func (g Invitations) valid(h *row) bool {
@@ -46,6 +54,20 @@ func (g Invitations) valid(h *row) bool {
 		calls += uint64(c.Council.Replies.Questions)
 	}
 	b := h.Balance
+	if g.Pending {
+		if b.Tried != 1 || b.Skipped != 0 || h.Credit == 0 || h.Credit == 8 || !h.hasAlternative() {
+			return false
+		}
+		expected := b.Last
+		if g.Rotated {
+			calls++
+			expected = b.Previous
+		}
+		if h.Active+1 != expected {
+			return false
+		}
+		count++
+	}
 	if count > uint64(b.Revisits) {
 		return false
 	}
@@ -84,7 +106,7 @@ func (r *Reader) invitation(i int) Invitation {
 	case AlternateCouncil:
 		total, _ := g.Totals()
 		call = total%2 == 0
-	case LearnedCouncil:
+	case LearnedCouncil, ConfirmedCouncil:
 		c := g.New
 		if returning {
 			c = g.Returning

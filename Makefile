@@ -344,3 +344,13 @@ balance-page: partners-rules
 	"$${FARIC:-faric}" css neighborhood/partners/balance.fari >>build/partners/balance.css
 	go run ./neighborhood/partners/cmd/balance >build/Balance.html
 	cp build/Balance.html build/site/balance.html
+
+.PHONY: invite
+invite: balance
+	build/partners/lab invite
+	cmp build/partners/invite.json neighborhood/partners/results/invite.json
+	cmp build/partners/invite-sustained-final0.json neighborhood/partners/results/invite-sustained-final0.json
+	build/partners/lab confirmation
+	cmp build/partners/confirmation.json neighborhood/partners/results/confirmation.json
+	cmp build/partners/confirmation-sustained-final0.json neighborhood/partners/results/confirmation-sustained-final0.json
+	cmp build/partners/confirmation-interrupted-final0.json neighborhood/partners/results/confirmation-interrupted-final0.json

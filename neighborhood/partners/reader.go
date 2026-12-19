@@ -36,6 +36,7 @@ const (
 	AlternateCouncil  // alternate which passes invite a challenge
 	ScoreCouncil      // ask when the local tendency is at least two
 	LearnedCouncil    // learn separately from each selected first reply
+	ConfirmedCouncil  // wait until the first candidate is established or lost
 )
 
 type Edge struct{ Questions, Matches uint32 }
@@ -49,6 +50,7 @@ type row struct {
 	Edges                                      [Groups]Edge
 }
 type snapshot struct {
+	Delayed     bool `json:",omitempty"`
 	Room, Model string
 	Seed, Last  uint64
 	Windows     uint32
@@ -70,8 +72,19 @@ func New(model *n.Model, seed uint64, recall Strategy) (*Reader, error) {
 	return open(model, &snapshot{Room: Room, Model: model.Fingerprint(), Seed: seed}, recall)
 }
 func open(model *n.Model, data *snapshot, recall Strategy) (*Reader, error) {
-	if recall > LearnedCouncil {
+	if recall > ConfirmedCouncil {
 		return nil, errors.New("partners: invalid strategy")
+	}
+	if data.Delayed && recall != ConfirmedCouncil {
+		return nil, errors.New("partners: delayed invitation room requires confirmed strategy")
+	}
+	if !data.Delayed && recall == ConfirmedCouncil {
+		for i := range data.Rows {
+			if data.Rows[i].Invitations != (Invitations{}) {
+				return nil, errors.New("partners: incompatible first-reply evidence")
+			}
+		}
+		data.Delayed = true
 	}
 	engine, err := n.New(model, n.Selective)
 	if err != nil {

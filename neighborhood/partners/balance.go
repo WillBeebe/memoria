@@ -70,7 +70,7 @@ func (r *Reader) wait(i int) uint8 {
 	switch r.recall {
 	case Frequent:
 		score = 4
-	case Responsive, ResponsiveCouncil, CachedCouncil, AlternateCouncil, ScoreCouncil, LearnedCouncil:
+	case Responsive, ResponsiveCouncil, CachedCouncil, AlternateCouncil, ScoreCouncil, LearnedCouncil, ConfirmedCouncil:
 		return uint8(must(policy.Backoff(uint64(score))))
 	case Medium, FixedCouncil:
 		score = 2
@@ -226,7 +226,12 @@ func (r *Reader) record(i int, peer uint8, act policy.Selection, match bool) {
 	if act != policy.SelectionKeep {
 		if r.recall >= CachedCouncil {
 			if d := r.invitation(i); d.Opportunity {
-				h.grade(d, match)
+				if r.recall == ConfirmedCouncil {
+					h.Invitations.Rotated = d.Consult
+					h.Invitations.Pending = true
+				} else {
+					h.grade(d, match)
+				}
 			}
 		}
 		b.Searches++
@@ -249,6 +254,10 @@ func (r *Reader) record(i int, peer uint8, act policy.Selection, match bool) {
 	}
 	familiar := h.archived(peer)
 	h.resolve(peer, act, match, r.recall)
+	if h.Invitations.Pending && must(policy.Resolved(uint64(h.Credit))) {
+		h.grade(Invitation{Consult: h.Invitations.Rotated}, h.Credit == 8)
+		h.Invitations.Pending = false
+	}
 	if h.Credit == 0 {
 		b.Settled = false
 	}

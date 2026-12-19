@@ -136,3 +136,7 @@ export refrain invite(solo: Confidence, council: Confidence, prior: Bool, solo_s
         _ | _ | _ | _ -> council > solo
     end
 end
+
+export refrain resolved(credit: Confidence) -> Bool ! {}
+    return credit == 0 or credit == 8
+end
