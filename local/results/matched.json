@@ -1,0 +1,81 @@
+{
+  "cfg": {
+    "low": 10,
+    "peak": 128,
+    "trigger": 4200,
+    "opening": 2048,
+    "neighbors": false,
+    "star": false,
+    "hold": 0,
+    "region": 1,
+    "discount": 0,
+    "pilot": 32,
+    "jitter": 0,
+    "seed": 1
+  },
+  "networks": 128,
+  "return": {
+    "max": 128,
+    "mean": 14.6426671875,
+    "median": 63,
+    "strict": 42,
+    "possible": 1024,
+    "stale": 0,
+    "staleEver": 0
+  },
+  "stay": {
+    "max": 128,
+    "mean": 13.8937953125,
+    "median": null,
+    "strict": 0,
+    "possible": 0,
+    "stale": 1024,
+    "staleEver": 17
+  },
+  "partial": {
+    "max": 128,
+    "mean": 14.6408484375,
+    "median": 61,
+    "strict": 28,
+    "possible": 640,
+    "stale": 384,
+    "staleEver": 5
+  },
+  "echo": {
+    "max": 128,
+    "mean": 13.987265625,
+    "median": null,
+    "strict": 17,
+    "possible": 1024,
+    "stale": 0,
+    "staleEver": 0
+  },
+  "quiet": {
+    "max": 128,
+    "mean": 14.2443828125,
+    "median": 63.5,
+    "strict": 5,
+    "possible": 128,
+    "stale": 896,
+    "staleEver": 8
+  },
+  "isolated": {
+    "max": 128,
+    "mean": 13.6519859375,
+    "median": 63,
+    "strict": 2,
+    "possible": 128,
+    "stale": 896,
+    "staleEver": 14
+  },
+  "apart": {
+    "max": 128,
+    "mean": 13.603975,
+    "median": null,
+    "strict": 0,
+    "possible": 0,
+    "stale": 1024,
+    "staleEver": 21
+  },
+  "cost": 14.392436979166666
+}

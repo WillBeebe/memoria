@@ -15,6 +15,7 @@ test:
 	$(NODE) renewal/test.cjs
 	$(NODE) intrinsic/test.cjs
 	$(NODE) targeting/test.cjs
+	$(NODE) local/test.cjs
 	$(NODE) efficiency/test.cjs
 	$(NODE) recall/test.cjs
 	$(NODE) recall/veto-test.cjs
@@ -182,3 +183,36 @@ efficiency:
 	$(NODE) efficiency/run.cjs
 	python3 efficiency/score.py
 	cmp build/efficiency/score.json efficiency/results/score.json
+
+.PHONY: local local-scale local-development
+local-scale:
+	mkdir -p build/local
+	$(NODE) local/scale.cjs >build/local/scale.json
+	cmp build/local/scale.json local/results/scale.json
+local-development:
+	mkdir -p build/local
+	$(NODE) local/develop.cjs >build/local/dev.json
+	cmp build/local/dev.json local/results/dev.json
+	$(NODE) local/develop.cjs --star >build/local/star.json
+	cmp build/local/star.json local/results/star.json
+	$(NODE) local/develop.cjs --region >build/local/region.json
+	cmp build/local/region.json local/results/region.json
+	$(NODE) local/develop.cjs --support >build/local/support.json
+	cmp build/local/support.json local/results/support.json
+	$(NODE) local/develop.cjs --pilot >build/local/pilot.json
+	cmp build/local/pilot.json local/results/pilot.json
+local: local-scale
+	$(NODE) local/test.cjs
+	$(NODE) local/run.cjs
+	python3 local/score.py
+	cmp build/local/score.json local/results/score.json
+
+.PHONY: local-background local-direct
+local-background:
+	mkdir -p build/local
+	$(NODE) local/background.cjs >build/local/background.json
+	cmp build/local/background.json local/results/background.json
+local-direct:
+	mkdir -p build/local
+	$(NODE) local/direct.cjs >build/local/matched.json
+	cmp build/local/matched.json local/results/matched.json

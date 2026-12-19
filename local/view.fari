@@ -1,0 +1,81 @@
+rule ".map, .scenario"
+    display = "none"
+end
+rule "#one:checked ~ .one, #near:checked ~ .near, #every:checked ~ .every, #full:checked ~ .full, #quiet:checked ~ .quiet, #isolated:checked ~ .isolated, #part:checked ~ .part"
+    display = "block"
+end
+rule ".map svg"
+    display = "block"
+    height = "auto"
+    margin_top = "13px"
+end
+rule ".map small"
+    margin_top = "6px"
+end
+rule ".map strong"
+    font = "23px Georgia, serif"
+end
+rule ".legend"
+    font_size = "13px"
+    display = "flex"
+    flex_wrap = "wrap"
+    gap = "6px 15px"
+    color = "#adbfca"
+    margin = "12px 0"
+end
+rule ".caption"
+    margin_top = "28px"
+end
+rule ".scenario h2"
+    margin = "3px 0 4px"
+end
+rule ".meter"
+    display = "grid"
+    grid_template_columns = "104px 1fr 44px"
+    align_items = "center"
+    font_size = "14px"
+    margin = "12px 0"
+    gap = "10px"
+end
+rule ".meter strong"
+    text_align = "right"
+end
+rule ".meter svg"
+    height = "15px"
+    border_radius = "3px"
+end
+rule ".sub"
+    font_size = "12px"
+    color = "#bec8cd"
+    text_transform = "uppercase"
+    letter_spacing = "0.08em"
+    margin = "16px 0 12px"
+end
+rule "summary"
+    cursor = "pointer"
+    margin = "24px 0 8px"
+    color = "#8be8d2"
+end
+rule ".key"
+    font_weight = "700"
+end
+rule ".wrap"
+    padding_bottom = "50px"
+end
+media "(max-width: 480px)"
+rule ".meter"
+    grid_template_columns = "78px 1fr 34px"
+    font_size = "12px"
+    gap = "6px"
+end
+rule ".card"
+    padding = "13px"
+end
+rule "table"
+    font_size = "11px"
+end
+rule ".map strong"
+    font_size = "19px"
+end
+end
+end

@@ -48,6 +48,7 @@ bash budget/verify.sh
 "${NODE:-node}" recall/test.cjs
 "${NODE:-node}" recall/veto-test.cjs
 "${NODE:-node}" efficiency/test.cjs
+"${NODE:-node}" local/test.cjs
 if [[ ${1:-} != --replay ]]; then
     "${NODE:-node}" replay.cjs
     "${NODE:-node}" handoff/view.cjs --validation
@@ -69,5 +70,6 @@ if [[ ${1:-} != --replay ]]; then
     "${NODE:-node}" links/view.cjs
     "${NODE:-node}" recall/view.cjs
     "${NODE:-node}" efficiency/view.cjs
+    "${NODE:-node}" local/view.cjs
     python3 site/build.py
 fi

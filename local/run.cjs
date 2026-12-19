@@ -38,11 +38,11 @@ function isolation(seed) {
   audit(a.potential,'live',config,base)
   return {cases,names:extra,base,split}
 }
-function network(seed,extraCheck){
+function network(seed,extraCheck,readers=policies){
   assert(Number.isInteger(seed)&&seed>=210000&&seed<210128)
   const row={seed}, digest=createHash('sha256')
   for(const w of [worlds(seed,primary),isolation(seed)]){
-    for(const [id,p] of Object.entries(policies)){
+    for(const [id,p] of Object.entries(readers)){
       const sparse=p.low!==undefined
       function inspect(world,path,name){
         if(sparse){

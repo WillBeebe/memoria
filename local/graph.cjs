@@ -5,8 +5,11 @@ const integer=(n,lo,hi)=>Number.isSafeInteger(n)&&n>=lo&&n<=hi
 const rates=n=>Float64Array.from({length:n+1},(_,i)=>1.09**i*.91**(n-i))
 function options(o){
   const cfg={low:8,peak:128,trigger:4000,opening:512,neighbors:true,star:false,hold:0,region:0,discount:0,pilot:0,jitter:0,seed:1,...o}
+  // Region 1 with both neighbor channels off is the matched direct
+  // control. It keeps the higher pressure cap with zero adjacent input.
+  const directControl=cfg.region===1 && !cfg.star && !cfg.neighbors
   if(!integer(cfg.low,0,128)||!integer(cfg.peak,cfg.low+1,128)||
-     !integer(cfg.trigger,1000,50000)||!integer(cfg.pilot,0,cfg.peak)||cfg.pilot>0&&cfg.pilot<=cfg.low||!integer(cfg.discount,0,16384)||!integer(cfg.region,0,3)||(cfg.region && (!cfg.star || !cfg.neighbors))||typeof cfg.star!=='boolean'||!integer(cfg.hold,0,64)||!integer(cfg.jitter,0,cfg.trigger-1)||
+     !integer(cfg.trigger,1000,50000)||!integer(cfg.pilot,0,cfg.peak)||cfg.pilot>0&&cfg.pilot<=cfg.low||!integer(cfg.discount,0,16384)||!integer(cfg.region,0,3)||(cfg.region && !directControl && (!cfg.star || !cfg.neighbors))||typeof cfg.star!=='boolean'||!integer(cfg.hold,0,64)||!integer(cfg.jitter,0,cfg.trigger-1)||
      !integer(cfg.opening,5,16384)||typeof cfg.neighbors!=='boolean'||!integer(cfg.seed,0,0xffffffff))
     throw Error('invalid sampling policy')
   return Object.freeze(cfg)
