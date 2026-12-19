@@ -29,7 +29,3 @@ end
 export refrain notify_peers(before: Pressure, after: Pressure, invited: Bool) -> Bool ! {}
     return not invited and before < 30000 and after >= 30000
 end
-
-export refrain accept_reply(current: Bool, in_time: Bool, valid: Bool) -> Bool ! {}
-    return current and in_time and valid
-end

@@ -1,0 +1,74 @@
+{
+  "abi": "fari.table/1",
+  "source_sha256": "6c9d3383c98827c48215dfb8ae6b2ea253b91f9061471f3ad2d85142c475d725",
+  "tables": [
+    {
+      "name": "wake_action",
+      "inputs": [
+        {
+          "name": "pending",
+          "type": "Bool",
+          "values": [
+            "false",
+            "true"
+          ]
+        },
+        {
+          "name": "sleeping",
+          "type": "Bool",
+          "values": [
+            "false",
+            "true"
+          ]
+        }
+      ],
+      "result": "Wake",
+      "rows": [
+        "Coalesce",
+        "Advance",
+        "Latch",
+        "Latch"
+      ]
+    },
+    {
+      "name": "accept_reply",
+      "inputs": [
+        {
+          "name": "current",
+          "type": "Bool",
+          "values": [
+            "false",
+            "true"
+          ]
+        },
+        {
+          "name": "in_time",
+          "type": "Bool",
+          "values": [
+            "false",
+            "true"
+          ]
+        },
+        {
+          "name": "valid",
+          "type": "Bool",
+          "values": [
+            "false",
+            "true"
+          ]
+        }
+      ],
+      "result": "Bool",
+      "rows": [
+        "false",
+        "false",
+        "false",
+        "false",
+        "false",
+        "false",
+        "false",
+        "true"
+      ]
+    }
+  ]
+}

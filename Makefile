@@ -216,3 +216,29 @@ local-direct:
 	mkdir -p build/local
 	$(NODE) local/direct.cjs >build/local/matched.json
 	cmp build/local/matched.json local/results/matched.json
+
+.PHONY: pulse pulse-test pulse-rules
+pulse-test:
+	go test ./pulse/...
+	go vet ./pulse/...
+	go test -race -short ./pulse/...
+pulse-rules:
+	mkdir -p build
+	"$${FARIC:-faric}" go -package rules pulse/policy.fari >build/pulse-rules.txt
+	cmp build/pulse-rules.txt pulse/rules/policy_gen.go
+	"$${FARIC:-faric}" go -package receipts pulse/receipts.fari >build/pulse-receipts.txt
+	cmp build/pulse-receipts.txt pulse/receipts/rules_gen.go
+	"$${FARIC:-faric}" table pulse/receipts.fari >build/pulse-table.json
+	cmp build/pulse-table.json pulse/receipts/table.json
+pulse: pulse-test
+	mkdir -p build
+	go run ./pulse/cmd/replay
+	go run ./pulse/cmd/replay -score build/pulse-score.json
+	cmp build/pulse-score.json pulse/results/score.json
+
+.PHONY: pulse-page
+pulse-page: pulse-rules
+	"$${FARIC:-faric}" css pulse/theme.fari >build/pulse.css
+	go run ./pulse/cmd/report >build/Pulse.html
+	mkdir -p build/site
+	cp build/Pulse.html build/site/pulse.html

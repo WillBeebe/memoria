@@ -1,0 +1,384 @@
+{
+  "Networks": 128,
+  "Neighborhoods": 64,
+  "Horizon": 10000,
+  "Digest": "4cc3e772f7de670b2d8be35c4485c1eb3aee75e39f4be90438967189bb4b4d69",
+  "Arms": [
+    {
+      "Name": "uniform-barrier",
+      "TasksPerTick": 14.38119,
+      "SleepPct": 0,
+      "BlockedPct": 0,
+      "WrongPct": 0.0073,
+      "Cluster": {
+        "N": 3072,
+        "Misses": 0,
+        "Within17": 192,
+        "Median": 39,
+        "P95": 94
+      },
+      "Isolated": {
+        "N": 384,
+        "Misses": 0,
+        "Within17": 19,
+        "Median": 41,
+        "P95": 94
+      },
+      "Withdrawal": {
+        "N": 3456,
+        "Misses": 0,
+        "Within17": 189,
+        "Median": 40,
+        "P95": 96
+      },
+      "Stats": {
+        "Requests": 81920000,
+        "Tasks": 1178106772,
+        "Replies": 81911808,
+        "Expired": 0,
+        "Alerts": 319218,
+        "Invitations": 638436,
+        "Advanced": 0,
+        "SleepTicks": 0,
+        "MaxGap": 1,
+        "InFlight": 8192,
+        "Peak": 64
+      },
+      "FalsePairs": 96,
+      "FalseStarts": 97
+    },
+    {
+      "Name": "uniform-independent",
+      "TasksPerTick": 14.38119,
+      "SleepPct": 0,
+      "BlockedPct": 0,
+      "WrongPct": 0.0073,
+      "Cluster": {
+        "N": 3072,
+        "Misses": 0,
+        "Within17": 192,
+        "Median": 39,
+        "P95": 94
+      },
+      "Isolated": {
+        "N": 384,
+        "Misses": 0,
+        "Within17": 19,
+        "Median": 41,
+        "P95": 94
+      },
+      "Withdrawal": {
+        "N": 3456,
+        "Misses": 0,
+        "Within17": 189,
+        "Median": 40,
+        "P95": 96
+      },
+      "Stats": {
+        "Requests": 81920000,
+        "Tasks": 1178106772,
+        "Replies": 81911808,
+        "Expired": 0,
+        "Alerts": 319218,
+        "Invitations": 638436,
+        "Advanced": 0,
+        "SleepTicks": 0,
+        "MaxGap": 1,
+        "InFlight": 8192,
+        "Peak": 64
+      },
+      "FalsePairs": 96,
+      "FalseStarts": 97
+    },
+    {
+      "Name": "barrier",
+      "TasksPerTick": 3.01241,
+      "SleepPct": 0,
+      "BlockedPct": 77.927,
+      "WrongPct": 0.00529,
+      "Cluster": {
+        "N": 3072,
+        "Misses": 3,
+        "Within17": 0,
+        "Median": 194.5,
+        "P95": 490
+      },
+      "Isolated": {
+        "N": 384,
+        "Misses": 1,
+        "Within17": 0,
+        "Median": 208,
+        "P95": 539
+      },
+      "Withdrawal": {
+        "N": 3456,
+        "Misses": 6,
+        "Within17": 0,
+        "Median": 195,
+        "P95": 496
+      },
+      "Stats": {
+        "Requests": 16528192,
+        "Tasks": 246776410,
+        "Replies": 16510197,
+        "Expired": 16440,
+        "Alerts": 71156,
+        "Invitations": 142312,
+        "Advanced": 0,
+        "SleepTicks": 0,
+        "MaxGap": 12,
+        "InFlight": 1555,
+        "Peak": 64
+      },
+      "FalsePairs": 16,
+      "FalseStarts": 16
+    },
+    {
+      "Name": "independent",
+      "TasksPerTick": 13.15458,
+      "SleepPct": 0,
+      "BlockedPct": 0,
+      "WrongPct": 0.00797,
+      "Cluster": {
+        "N": 3072,
+        "Misses": 0,
+        "Within17": 146,
+        "Median": 44,
+        "P95": 106
+      },
+      "Isolated": {
+        "N": 384,
+        "Misses": 0,
+        "Within17": 13,
+        "Median": 44,
+        "P95": 108
+      },
+      "Withdrawal": {
+        "N": 3456,
+        "Misses": 0,
+        "Within17": 155,
+        "Median": 44,
+        "P95": 106
+      },
+      "Stats": {
+        "Requests": 74868324,
+        "Tasks": 1077623530,
+        "Replies": 74785322,
+        "Expired": 74822,
+        "Alerts": 292041,
+        "Invitations": 584082,
+        "Advanced": 0,
+        "SleepTicks": 0,
+        "MaxGap": 12,
+        "InFlight": 8180,
+        "Peak": 64
+      },
+      "FalsePairs": 98,
+      "FalseStarts": 98
+    },
+    {
+      "Name": "fixed-rest",
+      "TasksPerTick": 3.57188,
+      "SleepPct": 73.27496,
+      "BlockedPct": 0,
+      "WrongPct": 0.0067,
+      "Cluster": {
+        "N": 3072,
+        "Misses": 3,
+        "Within17": 1,
+        "Median": 160,
+        "P95": 415
+      },
+      "Isolated": {
+        "N": 384,
+        "Misses": 0,
+        "Within17": 0,
+        "Median": 170.5,
+        "P95": 414
+      },
+      "Withdrawal": {
+        "N": 3456,
+        "Misses": 2,
+        "Within17": 1,
+        "Median": 158,
+        "P95": 413
+      },
+      "Stats": {
+        "Requests": 20013098,
+        "Tasks": 292608134,
+        "Replies": 19991041,
+        "Expired": 19912,
+        "Alerts": 84756,
+        "Invitations": 0,
+        "Advanced": 0,
+        "SleepTicks": 60026851,
+        "MaxGap": 15,
+        "InFlight": 2145,
+        "Peak": 64
+      },
+      "FalsePairs": 23,
+      "FalseStarts": 23
+    },
+    {
+      "Name": "adaptive-solo",
+      "TasksPerTick": 4.01401,
+      "SleepPct": 69.88199,
+      "BlockedPct": 0,
+      "WrongPct": 0.00505,
+      "Cluster": {
+        "N": 3072,
+        "Misses": 0,
+        "Within17": 51,
+        "Median": 86,
+        "P95": 283
+      },
+      "Isolated": {
+        "N": 384,
+        "Misses": 0,
+        "Within17": 3,
+        "Median": 90.5,
+        "P95": 302
+      },
+      "Withdrawal": {
+        "N": 3456,
+        "Misses": 0,
+        "Within17": 44,
+        "Median": 86,
+        "P95": 296
+      },
+      "Stats": {
+        "Requests": 22554376,
+        "Tasks": 328828084,
+        "Replies": 22529530,
+        "Expired": 22406,
+        "Alerts": 94240,
+        "Invitations": 0,
+        "Advanced": 0,
+        "SleepTicks": 57247327,
+        "MaxGap": 15,
+        "InFlight": 2440,
+        "Peak": 64
+      },
+      "FalsePairs": 29,
+      "FalseStarts": 29
+    },
+    {
+      "Name": "adaptive",
+      "TasksPerTick": 4.08809,
+      "SleepPct": 69.754,
+      "BlockedPct": 0,
+      "WrongPct": 0.00629,
+      "Cluster": {
+        "N": 3072,
+        "Misses": 0,
+        "Within17": 42,
+        "Median": 79,
+        "P95": 272
+      },
+      "Isolated": {
+        "N": 384,
+        "Misses": 0,
+        "Within17": 5,
+        "Median": 88.5,
+        "P95": 300
+      },
+      "Withdrawal": {
+        "N": 3456,
+        "Misses": 0,
+        "Within17": 55,
+        "Median": 83,
+        "P95": 275
+      },
+      "Stats": {
+        "Requests": 22650562,
+        "Tasks": 334896406,
+        "Replies": 22625559,
+        "Expired": 22512,
+        "Alerts": 95126,
+        "Invitations": 190252,
+        "Advanced": 129726,
+        "SleepTicks": 57142473,
+        "MaxGap": 15,
+        "InFlight": 2491,
+        "Peak": 64
+      },
+      "FalsePairs": 27,
+      "FalseStarts": 27
+    },
+    {
+      "Name": "adaptive-16",
+      "TasksPerTick": 3.40074,
+      "SleepPct": 57.61161,
+      "BlockedPct": 17.38839,
+      "WrongPct": 0.00476,
+      "Cluster": {
+        "N": 3072,
+        "Misses": 2,
+        "Within17": 3,
+        "Median": 127,
+        "P95": 368
+      },
+      "Isolated": {
+        "N": 384,
+        "Misses": 0,
+        "Within17": 0,
+        "Median": 142.5,
+        "P95": 391
+      },
+      "Withdrawal": {
+        "N": 3456,
+        "Misses": 1,
+        "Within17": 2,
+        "Median": 124,
+        "P95": 360
+      },
+      "Stats": {
+        "Requests": 18720331,
+        "Tasks": 278588494,
+        "Replies": 18699650,
+        "Expired": 18633,
+        "Alerts": 80218,
+        "Invitations": 160436,
+        "Advanced": 76962,
+        "SleepTicks": 47195428,
+        "MaxGap": 17,
+        "InFlight": 2048,
+        "Peak": 16
+      },
+      "FalsePairs": 16,
+      "FalseStarts": 16
+    }
+  ],
+  "Work": {
+    "Jobs": 4194304,
+    "Tasks": 59411478,
+    "Timeouts": 4153,
+    "Barrier": 2536.578125,
+    "Independent": 604.921875,
+    "SavingPct": 76.15205,
+    "SavingCI": [
+      76.04475,
+      76.25724
+    ],
+    "IsolatedGapCI": [
+      -138,
+      -105
+    ]
+  },
+  "Uniform": {
+    "Jobs": 4194304,
+    "Tasks": 59277284,
+    "Timeouts": 0,
+    "Barrier": 512,
+    "Independent": 512,
+    "SavingPct": 0,
+    "SavingCI": [
+      0,
+      0
+    ],
+    "IsolatedGapCI": [
+      0,
+      0
+    ]
+  }
+}

@@ -2,7 +2,9 @@
 // the clock and transport. The scheduler never polls the graph for work.
 package pulse
 
-//go:generate sh -c "faric go -package rules policy.fari >internal/rules/policy_gen.go"
+//go:generate sh -c "faric go -package rules policy.fari >rules/policy_gen.go"
+//go:generate sh -c "faric go -package receipts receipts.fari >receipts/rules_gen.go"
+//go:generate sh -c "faric table receipts.fari >receipts/table.json"
 
 import (
 	"container/heap"
@@ -10,7 +12,8 @@ import (
 	"math"
 	"sync"
 
-	"github.com/WillBeebe/memoria/pulse/internal/rules"
+	"github.com/WillBeebe/memoria/pulse/receipts"
+	"github.com/WillBeebe/memoria/pulse/rules"
 )
 
 type Mode uint8
@@ -48,7 +51,7 @@ type Stats struct {
 
 type node struct {
 	id, index, pressure              int
-	at, last                         int64
+	at, last, restAt                 int64
 	order, ordinal                   uint64
 	linked, pending, urgent, invited bool
 	ticket                           Ticket
@@ -138,6 +141,7 @@ func (s *Scheduler) enqueue(n *node, t int64) {
 	gap := int64(checked(rules.RestTicks(uint64(s.cfg.Mode), uint64(n.pressure), n.urgent || n.invited)))
 	n.urgent = false
 	s.stats.SleepTicks += gap
+	n.restAt = t
 	n.at = t + gap
 	n.order = s.order
 	s.order++
@@ -199,14 +203,14 @@ func (s *Scheduler) wake(n *node, invitation bool) {
 		n.invited = true
 		s.stats.Invitations++
 	}
-	if n.pending {
+	earliest := max(s.now, n.restAt)
+	switch checked(receipts.WakeAction(n.pending, n.at > earliest)) {
+	case receipts.WakeLatch:
 		n.urgent = true
-		return
-	}
-	if n.at > s.now {
-		s.stats.SleepTicks -= n.at - s.now
+	case receipts.WakeAdvance:
+		s.stats.SleepTicks -= n.at - earliest
 		s.stats.Advanced++
-		n.at = s.now
+		n.at = earliest
 		n.order = s.order
 		s.order++
 		heap.Fix(&s.ready, n.index)
@@ -243,7 +247,7 @@ func (s *Scheduler) Reply(t int64, r Ticket, agree int) (bool, error) {
 	if err := s.advance(t); err != nil {
 		return false, err
 	}
-	ok := checked(rules.AcceptReply(n.pending && n.ticket == r, t < r.Deadline, agree >= 0 && agree <= r.Tasks))
+	ok := checked(receipts.AcceptReply(n.pending && n.ticket == r, t < r.Deadline, agree >= 0 && agree <= r.Tasks))
 	if !ok {
 		if t >= r.Deadline {
 			return false, ErrReply
@@ -271,7 +275,7 @@ func (s *Scheduler) Reply(t int64, r Ticket, agree int) (bool, error) {
 		n.linked = !n.linked
 		n.pressure = 0
 	}
-	s.enqueue(n, t)
+	s.enqueue(n, max(t, r.Sent+1))
 	return n.linked, nil
 }
 
@@ -291,7 +295,7 @@ func (s *Scheduler) Snapshot(t int64) (Stats, []bool, error) {
 		votes[i] = n.linked
 		z.MaxGap = max(z.MaxGap, t-n.last)
 		if !n.pending && n.at > t {
-			z.SleepTicks -= n.at - t
+			z.SleepTicks -= n.at - max(t, n.restAt)
 		}
 	}
 	return z, votes, nil

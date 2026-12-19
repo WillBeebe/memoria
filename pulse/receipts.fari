@@ -1,0 +1,19 @@
+fari 4
+# Portable decisions for event loops, independent of the evidence scale.
+choice Wake
+    Latch
+    Advance
+    Coalesce
+end
+
+export refrain wake_action(pending: Bool, sleeping: Bool) -> Wake ! {}
+    return match pending | sleeping
+        true | _ -> Latch
+        _ | true -> Advance
+        _ | _ -> Coalesce
+    end
+end
+
+export refrain accept_reply(current: Bool, in_time: Bool, valid: Bool) -> Bool ! {}
+    return current and in_time and valid
+end
