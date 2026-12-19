@@ -1,0 +1,188 @@
+[
+  {
+    "method": "lifelong",
+    "cases": 1627,
+    "adopted": 421,
+    "R": 4224258,
+    "U": 4235085,
+    "probes": 177046,
+    "aligned": 0
+  },
+  {
+    "method": "targeted",
+    "cases": 1627,
+    "adopted": 601,
+    "R": 4223998,
+    "U": 4229353,
+    "probes": 215630,
+    "aligned": 0
+  },
+  {
+    "method": "adaptive",
+    "config": {
+      "period": 8,
+      "floor": 0,
+      "keep": 950
+    },
+    "cases": 1627,
+    "adopted": 912,
+    "R": 4225456,
+    "U": 4234885,
+    "probes": 298207,
+    "aligned": 1560952457
+  },
+  {
+    "method": "adaptive",
+    "config": {
+      "period": 8,
+      "floor": 250000,
+      "keep": 950
+    },
+    "cases": 1627,
+    "adopted": 889,
+    "R": 4229216,
+    "U": 4236886,
+    "probes": 272764,
+    "aligned": 1565485071
+  },
+  {
+    "method": "adaptive",
+    "config": {
+      "period": 8,
+      "floor": 500000,
+      "keep": 950
+    },
+    "cases": 1627,
+    "adopted": 815,
+    "R": 4230607,
+    "U": 4238561,
+    "probes": 247941,
+    "aligned": 1560673055
+  },
+  {
+    "method": "adaptive",
+    "config": {
+      "period": 8,
+      "floor": 750000,
+      "keep": 950
+    },
+    "cases": 1627,
+    "adopted": 682,
+    "R": 4227621,
+    "U": 4238284,
+    "probes": 201567,
+    "aligned": 1584922807
+  },
+  {
+    "method": "adaptive",
+    "config": {
+      "period": 16,
+      "floor": 0,
+      "keep": 950
+    },
+    "cases": 1627,
+    "adopted": 856,
+    "R": 4232099,
+    "U": 4239110,
+    "probes": 260563,
+    "aligned": 1575334919
+  },
+  {
+    "method": "adaptive",
+    "config": {
+      "period": 16,
+      "floor": 250000,
+      "keep": 950
+    },
+    "cases": 1627,
+    "adopted": 804,
+    "R": 4231768,
+    "U": 4239858,
+    "probes": 249239,
+    "aligned": 1569204293
+  },
+  {
+    "method": "adaptive",
+    "config": {
+      "period": 16,
+      "floor": 500000,
+      "keep": 950
+    },
+    "cases": 1627,
+    "adopted": 736,
+    "R": 4234601,
+    "U": 4240359,
+    "probes": 231502,
+    "aligned": 1574344520
+  },
+  {
+    "method": "adaptive",
+    "config": {
+      "period": 8,
+      "floor": 250000,
+      "keep": 850
+    },
+    "cases": 1627,
+    "adopted": 872,
+    "R": 4234036,
+    "U": 4240093,
+    "probes": 261117,
+    "aligned": 1546632417
+  },
+  {
+    "method": "adaptive",
+    "config": {
+      "period": 8,
+      "floor": 500000,
+      "keep": 850
+    },
+    "cases": 1627,
+    "adopted": 812,
+    "R": 4238863,
+    "U": 4242377,
+    "probes": 237122,
+    "aligned": 1540521377
+  },
+  {
+    "method": "adaptive",
+    "config": {
+      "period": 8,
+      "floor": 750000,
+      "keep": 850
+    },
+    "cases": 1627,
+    "adopted": 647,
+    "R": 4233016,
+    "U": 4239881,
+    "probes": 205111,
+    "aligned": 1522700916
+  },
+  {
+    "method": "adaptive",
+    "config": {
+      "period": 8,
+      "floor": 250000,
+      "keep": 990
+    },
+    "cases": 1627,
+    "adopted": 853,
+    "R": 4226970,
+    "U": 4236608,
+    "probes": 276925,
+    "aligned": 1456197416
+  },
+  {
+    "method": "adaptive",
+    "config": {
+      "period": 8,
+      "floor": 500000,
+      "keep": 990
+    },
+    "cases": 1627,
+    "adopted": 818,
+    "R": 4227741,
+    "U": 4237606,
+    "probes": 251543,
+    "aligned": 1462448374
+  }
+]

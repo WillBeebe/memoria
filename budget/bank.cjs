@@ -8,6 +8,7 @@ const recent=Array.from({length:16},(_,i)=>i.toString(2).split('1').length-1)
 const indices=Array.from({length:8},(_,i)=>i)
 const methods=['none','cycle','random','decline','qwen','risk','valueFlat','value','rise','riskFlat','optional','sparse','stop96']
 const intrinsic=require('../intrinsic/reader.cjs')
+const adaptive=require('../adaptive/reader.cjs')
 const extensions=['alarm','hybrid','periodic','shifted']
 function sum(rows){
   return [0,1].map(a=>[0,1,2].map(k=>rows.reduce((s,row)=>s+row[a][k],0)))
@@ -37,7 +38,8 @@ function learn(model){
 // Source slots and topic indices are stable within a network. A sealed batch
 // must be resolved as a unit. No grade enters a routing call.
 function reader({method,count,bank,votes,snapshot,interest}){
-  const trial=intrinsic.methods.includes(method)?intrinsic.trial(method,interest):null
+  const trial=adaptive.methods.includes(method)?adaptive.create(method,interest):
+    intrinsic.methods.includes(method)?intrinsic.trial(method,interest):null
   const extension=trial!==null||extensions.includes(method)
   assert(methods.includes(method)||extension)
   if(extension)assert.equal(count,1)
@@ -135,7 +137,7 @@ function reader({method,count,bank,votes,snapshot,interest}){
     }
     const sources=states.map((s,i)=>slot>=0&&probes[i]?s.revisit(slot%4):s.open(0,1,probes[i]))
     if(trial)assert(sources.every(x=>x>=0))
-    ticket=Object.freeze({turn,probes:Object.freeze(probes),sources:Object.freeze(sources),cells:Object.freeze(cells)})
+    ticket=Object.freeze({turn,...(trial?.weight?{recurring:trial.weight()/1000}:{}),probes:Object.freeze(probes),sources:Object.freeze(sources),cells:Object.freeze(cells)})
     return ticket
   }
   function resolve(token,grades){

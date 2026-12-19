@@ -7,36 +7,7 @@ const policy=require('../runtime/interest.cjs')()
 const pop=Array.from({length:256},(_,i)=>i.toString(2).split('1').length-1)
 const longer=process.argv.includes('--longer'),windowSize=longer?512:128
 const cells=Array.from({length:longer?192:72},()=>[0,0,0])
-function leader(bits){
-  let a=0
-  for(let j=1;j<4;j++)if(pop[bits[j]]>pop[bits[a]])a=j
-  return a
-}
-function forecast(env,world,d,start,history,stamps,loss,candidate){
-  const bits=history.slice(),last=stamps.slice()
-  let total=0,left=0,resume=0,trial=candidate>=0?8:0
-  for(let t=start;t<start+windowSize;t++){
-    const a=leader(bits)
-    let s=a
-    if(left){
-      s=a===0?1:0
-      for(let j=0;j<4;j++)if(j!==a&&last[j]<last[s])s=j
-      if(!--left)resume=t+65
-    }else if(trial)s=candidate
-    const hit=env.grade(world,8*t+d,s)
-    total+=hit
-    bits[s]=(2*bits[s]+hit)&255
-    last[s]=t
-    if(trial){
-      trial--
-      if(!hit||leader(bits)===s)trial=0
-    }else if(s===a&&t>=resume){
-      loss=Math.max(0,loss+3-5*hit)
-      if(loss>=18){left=12;loss=0}
-    }
-  }
-  return total
-}
+const {leader,forecast}=require('./forecast.cjs')
 function collect(env,world,log,d){
   const bits=[0,0,0,0],last=[0,0,0,0],peak=[0,0,0,0]
   const successes=[0,0,0,0],visits=[0,0,0,0]
@@ -48,8 +19,8 @@ function collect(env,world,log,d){
       for(let j=0;j<4;j++)if(j!==a&&t-last[j]>=32){
         const k=longer?policy.lifelong(pop[bits[a]],successes[a],visits[a],successes[j],visits[j],t-last[j]):
           policy.cell(pop[bits[a]],pop[bits[j]],peak[j],t-last[j])
-        if(stay===undefined)stay=forecast(env,world,d,t,bits,last,alarm.debt(d),-1)
-        const diff=forecast(env,world,d,t,bits,last,alarm.debt(d),j)-stay
+        if(stay===undefined)stay=forecast(env,world,d,t,bits,last,alarm.debt(d),-1,windowSize)
+        const diff=forecast(env,world,d,t,bits,last,alarm.debt(d),j,windowSize)-stay
         cells[k][0]++
         cells[k][1]+=diff
         cells[k][2]+=diff*diff

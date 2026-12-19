@@ -1,0 +1,91 @@
+fari 4
+export game adapt
+# A source's first 16 grades all precede the first opportunity for change.
+# Disjoint 64-visit blocks keep a long exceptional run from voting every tick.
+state early[32]
+state block[32]
+state record[32]
+state last[32]
+state recent[32]
+state belief = 0
+fn context(id)
+    let base = floor(id / 4) * 4
+    repeat j 4
+        when base + j != id && record(base + j) > 0
+            return 1
+        end
+    end
+    return 0
+end
+fn observe(id, n, hit)
+    set recent(id) = recent(id) + hit - floor(last(id) / 2147483648)
+    set last(id) = (last(id) * 2 + hit) % 4294967296
+    when n <= 16
+        set early(id) = early(id) + hit
+    end
+    set block(id) = block(id) + hit
+    when n % 64 != 0
+        return -1
+    end
+    let h = block(id)
+    set block(id) = 0
+    when h <= 52 && record(id) == 2
+        set record(id) = 1
+    end
+    when h < 59 || record(id) == 2
+        return -1
+    end
+    let prior = choose(early(id) <= 7, 0, choose(early(id) <= 10, 1, 2))
+    let cell = prior * 4 + context(id) * 2 + record(id)
+    set record(id) = 2
+    return cell
+end
+# Coarsened training features for the expected return from a bounded trial.
+fn cell(id, leader, hits, visits, wins, age)
+    let rate = 100 * (hits + 2)
+    let base = choose(rate < 46 * (visits + 4), 0, choose(rate < 66 * (visits + 4), 1, 2))
+    let group = choose(record(id) > 0, 3, choose(base < 2 && context(id) == 1, 4, base))
+    let top = choose(recent(leader) < 22, 0, choose(recent(leader) < 28, 1, 2))
+    let gap = choose(age < 64, 0, choose(age < 128, 1, choose(age < 256, 2, 3)))
+    return ((group * 3 + top) * 2 + choose(wins < 4, 0, 1)) * 4 + gap
+end
+fn update(delta)
+    let v = belief + delta
+    set belief = choose(v < -4000, -4000, choose(v > 4000, 4000, v))
+end
+fn fade(keep)
+    set belief = floor(belief * keep / 1000 + 0.5)
+end
+fn weight()
+    return 500 + choose(belief < -1000, -500, choose(belief > 1000, 500, belief / 2))
+end
+fn score(a, b, w)
+    return a * w + b * (1000 - w)
+end
+fn signal()
+    return belief
+end
+fn opening(i)
+    return early(i)
+end
+fn partial(i)
+    return block(i)
+end
+fn stage(i)
+    return record(i)
+end
+fn history(i)
+    return last(i)
+end
+fn restore(i, a, b, c, bits)
+    set early(i) = a
+    set block(i) = b
+    set record(i) = c
+    set last(i) = bits
+    var x = bits
+    repeat j 32
+        set recent(i) = recent(i) + x % 2
+        set x = floor(x / 2)
+    end
+end
+end
