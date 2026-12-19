@@ -1,0 +1,7 @@
+# Locked before evaluation
+
+The [development results](results/dev.json) select 128 for the opening threshold for both the solo and the shared peer settings. At 128, the original stream achieved 3/256 stable returns on decision 20. The 32- and 128-peer variants achieved 79/256 and 201/256. Both stale criteria cleared the 5% limit in development. The lower cutoff of 32 failed on some controls.
+
+Evaluate the original reader, the archived rule and its otherwise identical ungated counterpart at 0, 32 and 128 extra peer streams. A separate sensitivity analysis uses the highest pre-existing threshold of 2,048 with 128 peers and the archive. In development this traded some immediate coverage for fewer early mistakes and a lower mean capped delay. Keep this diagnostic distinct from the primary rule. Report stale use of any kind, including the unmodified slow graph's errors. Include the proportion of stale pairs ever used by the override when the underlying graph was off. This last measure distinguishes occasional costly false starts from prolonged exposure.
+
+We will compare readiness, real return, partial return, rejection, withdrawal and prediction accuracy. Use the original reader's last 64 consecutive off decisions as the common timing cohort, including pairs it never connected initially. Missing that stable absence in another reader is a timing failure. The stricter deadline metric also requires initial connection. End-of-period counts use the final 64 decisions. All results are synthetic.

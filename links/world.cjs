@@ -22,7 +22,9 @@ function shuffle(draw) {
   }
   return ids
 }
-function world(seed, panel) {
+function world(seed, panel, ending = 'return') {
+  if (ending !== 'return' && (panel !== 'reunion' || !['stay','partial','echo'].includes(ending)))
+    throw Error('unknown ending')
   if (!panels.includes(panel)) throw Error('unknown panel')
   const schedule = random(seed), latent = random(seed ^ 0x645abb33), coin = random(seed ^ 0xad2087f3)
   const ids = shuffle(schedule) // public index -> hidden letter
@@ -46,8 +48,12 @@ function world(seed, panel) {
   if (panel === 'reunion') {
     const original = ids.map(i => [0,0,0,0,1,1,1,2][i])
     through(3100 + schedule(401), original)
-    through(6400 + schedule(401), ids.map(i => [0,0,1,2,0,1,2,2][i]))
-    through(rounds, original)
+    const changed = ids.map(i => [0,0,1,2,0,1,2,2][i])
+    const shift = 6400 + schedule(401)
+    through(shift, changed)
+    if (ending === 'echo') through(shift + 19, original)
+    if (ending === 'partial') through(rounds, ids.map(i => i < 4 ? 0 : i))
+    else through(rounds, ending === 'return' ? original : changed)
   }
   if (panel === 'common') through(rounds, ids.map(() => 0))
   if (panel === 'independent') through(rounds, ids)
@@ -55,4 +61,4 @@ function world(seed, panel) {
     through(end, shuffle(schedule).map(i => i % 2))
   return { potential, periods, canonical }
 }
-module.exports = { pairs, panels, world, rounds }
+module.exports = { pairs, panels, world, rounds, random }

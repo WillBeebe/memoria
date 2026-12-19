@@ -1,0 +1,120 @@
+fari 4
+export game memory
+# Forecast the next latent bit under the independent and shared hypotheses.
+state single[8]
+state joint[28]
+state one[8]
+state zero[8]
+state pred[8]
+state run[28]
+state strength[28]
+state enabled[28]
+state observations[7]
+state factor[129]
+fn init(peers)
+    repeat i 8
+        set single(i) = 0.5
+    end
+    repeat k 28
+        set joint(k) = 0.5
+        set strength(k) = 1
+    end
+    var base = 1
+    repeat j 128
+        when j < peers
+            set base = base * 0.91
+        end
+    end
+    repeat n 129
+        set factor(n) = base
+        set base = base * 1.09 / 0.91
+    end
+end
+# Four agreement counts per word, in the same pair order as the slow graph.
+fn counts(a,b,c,d,e,f,g)
+    set observations(0) = a
+    set observations(1) = b
+    set observations(2) = c
+    set observations(3) = d
+    set observations(4) = e
+    set observations(5) = f
+    set observations(6) = g
+end
+fn update(choices, grades, slow, gated, high, peers)
+    var picks = choices
+    var hits = grades
+    repeat i 8
+        let a = choose(picks % 2 == 1, 70, 40)
+        let b = 110 - a
+        set one(i) = choose(hits % 2 == 1, a, 100 - a)
+        set zero(i) = choose(hits % 2 == 1, b, 100 - b)
+        let yes = single(i) * one(i)
+        set pred(i) = yes + (1 - single(i)) * zero(i)
+        set single(i) = (1 + 22 * yes / pred(i)) / 24
+        set picks = floor(picks / 2)
+        set hits = floor(hits / 2)
+    end
+    var k = 0
+    var mask = 0
+    var bit = 1
+    var base = slow
+    var word = 0
+    repeat i 8
+        repeat j 8
+            when j > i
+                when peers > 0 && k % 4 == 0
+                    set word = observations(floor(k / 4))
+                end
+                let yes = joint(k) * one(i) * one(j)
+                let both = yes + (1 - joint(k)) * zero(i) * zero(j)
+                set joint(k) = (1 + 22 * yes / both) / 24
+                # Saturation is the durable archive bit. Only slow decisions count.
+                when run(k) < 128
+                    set run(k) = choose(base % 2 == 1, run(k) + 1, 0)
+                end
+                when base % 2 == 1 || (gated == 1 && run(k) < 128)
+                    set strength(k) = 1
+                    set enabled(k) = 0
+                end
+                when base % 2 == 0 && (gated == 0 || run(k) == 128)
+                    let value = strength(k) * both / (pred(i) * pred(j)) * factor(word % 256)
+                    set strength(k) = choose(value < 1, 1, choose(value > 4 * high, 4 * high, value))
+                    when strength(k) >= high
+                        set enabled(k) = 1
+                    end
+                    when strength(k) < 4
+                        set enabled(k) = 0
+                    end
+                    set mask = mask + bit * enabled(k)
+                end
+                set k = k + 1
+                set bit = 2 * bit
+                set word = floor(word / 256)
+                set base = floor(base / 2)
+            end
+        end
+    end
+    return mask
+end
+fn belief(i)
+    return single(i)
+end
+fn shared(k)
+    return joint(k)
+end
+fn streak(k)
+    return run(k)
+end
+fn evidence(k)
+    return strength(k)
+end
+fn restoreSingle(i,p)
+    set single(i) = p
+end
+fn restorePair(k,p,n,v,on)
+    set joint(k) = p
+    set run(k) = n
+    set strength(k) = v
+    set enabled(k) = on
+end
+end

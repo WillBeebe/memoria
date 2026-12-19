@@ -19,8 +19,9 @@ faric=${FARIC:-../fari/games/tell/build/faric}
 "$faric" game adaptive/adapt.fari >build/adapt.cjs
 "$faric" game localtrust/domains.fari >build/localtrust.cjs
 "$faric" game links/links.fari >build/links.cjs
+"$faric" game recall/memory.fari >build/recall.cjs
 if [[ ${1:-} == --update ]]; then
-    cp build/collective.cjs build/precision.cjs build/votes.cjs build/route.cjs build/search.cjs build/frontier.cjs build/trust.cjs build/recent.cjs build/curiosity.cjs build/budget.cjs build/renewal.cjs build/interest.cjs build/rank.cjs build/adapt.cjs build/localtrust.cjs build/links.cjs runtime/
+    cp build/collective.cjs build/precision.cjs build/votes.cjs build/route.cjs build/search.cjs build/frontier.cjs build/trust.cjs build/recent.cjs build/curiosity.cjs build/budget.cjs build/renewal.cjs build/interest.cjs build/rank.cjs build/adapt.cjs build/localtrust.cjs build/links.cjs build/recall.cjs runtime/
 fi
 cmp runtime/collective.cjs build/collective.cjs
 cmp runtime/precision.cjs build/precision.cjs
@@ -38,3 +39,4 @@ cmp runtime/rank.cjs build/rank.cjs
 cmp runtime/adapt.cjs build/adapt.cjs
 cmp runtime/localtrust.cjs build/localtrust.cjs
 cmp runtime/links.cjs build/links.cjs
+cmp runtime/recall.cjs build/recall.cjs
