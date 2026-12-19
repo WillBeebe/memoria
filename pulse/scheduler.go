@@ -172,7 +172,7 @@ func (s *Scheduler) Take(t int64) (Ticket, int64, bool, error) {
 		return Ticket{}, 0, false, err
 	}
 	if s.watchUntil != 0 && t >= s.watchUntil {
-		return Ticket{}, 0, false, nil
+		return Ticket{}, s.watchUntil, false, nil
 	}
 	if len(s.live) == s.cfg.Slots || s.ready[0].at > t {
 		next := int64(math.MaxInt64)
@@ -229,6 +229,9 @@ func (s *Scheduler) wake(n *node, invitation bool) {
 func (s *Scheduler) Wake(t int64, id int) error {
 	s.mu.Lock()
 	defer s.mu.Unlock()
+	if s.watchUntil != 0 && t >= s.watchUntil {
+		return ErrTime
+	}
 	if id < 0 || id >= len(s.nodes) {
 		return errors.New("unknown neighborhood")
 	}

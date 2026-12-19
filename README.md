@@ -27,6 +27,7 @@
   <a href="intrinsic/README.md">Intrinsic curiosity</a> ·
   <a href="targeting/README.md">Targeted revisits</a> ·
   <a href="adaptive/README.md">Adaptive curiosity</a> ·
+  <a href="speculate/README.md">Sleeping neighborhoods</a> ·
   <a href="pulse/README.md">Asynchronous curiosity</a> ·
   <a href="local/README.md">Local curiosity</a> ·
   <a href="efficiency/README.md">Evidence on demand</a> ·
@@ -120,6 +121,8 @@ We [gave a fresh 8B a 4,096-card library](docs/retrieval.md) and asked it to fin
 [Learning domain links](links/README.md) hides which domains should exchange evidence. In a synthetic prediction task the reader connected, separated and reconnected 1,937 of 2,048 eligible pairs. It beat a frozen map by 1.273 percentage points. Strong fixed strategies won when every domain moved together or all moved independently. Run `make links` or generate `build/Links.html` with `node links/view.cjs` and the Fari compiler.
 
 [Remembering former partners](recall/README.md) tests whether fresh evidence can safely reopen a previously trusted link in 20 decisions. Compare one feedback stream with extra synthetic peer tasks, including stale, partial and short-lived returns. Run `make recall` or generate `build/Recall.html` with `node recall/view.cjs` and the Fari compiler.
+
+[Sleeping neighborhoods](speculate/README.md) follows 1,000 signals for 1,000 steps each. An observer compares its neighbor’s progress with a prediction stored in Memoria. Across 100 sparse simulations, the short forecast flagged 999 of 1,000 slowdowns and raised 529 alerts in 99,000 unchanged cases. [Trace a wake event](https://fari.fyi/memoria/speculate.html) or run `make speculate` with Go 1.26+.
 
 [Asynchronous curiosity](pulse/README.md) gives each neighborhood its own evidence clock. In a replay with delayed service, independent clocks finished the same 4,194,304 jobs in 76.15% less simulated time. The adaptive reader slept 69.75% of the time and spent 4.09 tasks per neighborhood per tick. [Try the interactive comparison](https://fari.fyi/memoria/pulse.html) or run `make pulse` with Go 1.26+.
 

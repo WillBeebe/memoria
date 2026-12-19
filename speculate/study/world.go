@@ -52,11 +52,16 @@ func Monitors() []int { return rand.New(rand.NewPCG(420000, 1)).Perm(s.Nodes)[:s
 
 type path [s.Horizon + 1]int
 
-func outcomes(incident bool) []path {
+func outcomes(incident bool, seed int) []path {
+	return panel(seed, func(int) bool { return incident })
+}
+
+func panel(seed int, affected func(int) bool) []path {
 	w := landscape()
 	paths := make([]path, s.Roots)
 	for i, id := range Monitors() {
-		r := rand.New(rand.NewPCG(uint64(430000+i), 1))
+		incident := affected(i)
+		r := rand.New(rand.NewPCG(uint64(seed+i), 1))
 		position := (id + 1) % s.Nodes
 		paths[i][0] = position
 		for t := 1; t <= s.Horizon; t++ {

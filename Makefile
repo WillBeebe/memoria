@@ -242,3 +242,35 @@ pulse-page: pulse-rules
 	go run ./pulse/cmd/report >build/Pulse.html
 	mkdir -p build/site
 	cp build/Pulse.html build/site/pulse.html
+
+.PHONY: speculate speculate-test speculate-rules
+speculate-test:
+	go test ./pulse/... ./speculate/...
+	go vet ./pulse/... ./speculate/...
+	go test -race -short ./pulse/... ./speculate/...
+speculate-rules:
+	mkdir -p build
+	"$${FARIC:-faric}" go -package rules speculate/policy.fari >build/speculation-rules.txt
+	cmp build/speculation-rules.txt speculate/rules/policy_gen.go
+speculate: speculate-test
+	mkdir -p build/speculate
+	go build -o build/speculate/lab ./speculate/cmd/lab
+	build/speculate/lab train
+	cmp build/speculate/memory.json speculate/results/memory.json
+	build/speculate/lab forecast
+	build/speculate/lab near
+	cmp build/speculate/near.json speculate/results/near.json
+	build/speculate/lab score
+	cmp build/speculate/score.json speculate/results/score.json
+	build/speculate/lab follow
+	cmp build/speculate/follow.json speculate/results/follow.json
+	build/speculate/lab replicate
+	cmp build/speculate/replication.json speculate/results/replication.json
+
+.PHONY: speculate-page
+speculate-page: speculate-rules
+	mkdir -p build/speculate build/site
+	"$${FARIC:-faric}" css pulse/theme.fari >build/speculate/theme.css
+	"$${FARIC:-faric}" css speculate/view.fari >>build/speculate/theme.css
+	go run ./speculate/cmd/report >build/Speculate.html
+	cp build/Speculate.html build/site/speculate.html

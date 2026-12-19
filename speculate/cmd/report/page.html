@@ -1,0 +1,73 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sleeping neighborhoods · Memoria</title>
+<meta name="description" content="Walk a thousand futures in Memoria. Follow the receipt that wakes a neighbor and see what a new prediction costs.">
+<style>{{.CSS}}</style></head><body>
+<header><div class="wrap">
+<nav><a href="https://fari.fyi/memoria/">← Memoria</a><span class="tag">Go + Fari · 1,000 futures</span></nav>
+<h1>What wakes a neighborhood?</h1>
+<p>A signal slows down. Its neighbor has already stored a prediction for the next 1,000 steps. Follow one observer as the first surprising receipts arrive.</p>
+{{range .Events}}<input type="radio" name="receipt" id="t{{.Time}}" {{if eq .Time 475}}checked{{end}}><label for="t{{.Time}}">{{.Time}}</label>{{end}}
+{{range .Events}}
+<div class="diagram t{{.Time}}">
+<div class="keys"><span class="mint">■ Expected range</span><span class="gold">● Observed progress</span></div>
+<svg role="img" aria-label="Delay relative to one relay per step. More delay is lower on the plot. The selected receipt is marked at step {{.Time}}." viewBox="0 0 640 246">
+<rect x="336" y="1" width="80" height="203" fill="#f9b75815"/>
+<polygon points="{{$.Band}}" fill="#75dfbb" fill-opacity=".36"/>
+<polyline points="{{$.Line}}" fill="none" stroke="#ffca78" stroke-width="3.5" stroke-linejoin="round"/>
+<line x1="{{x .Time}}" y1="2" x2="{{x .Time}}" y2="204" stroke="#f9fff3" stroke-width="1.5" stroke-dasharray="3 5"/>
+<circle cx="{{x .Time}}" cy="{{y .Time .Forward}}" r="8" fill="#ffca78" stroke="#102e2b" stroke-width="3"/>
+<path d="M36 205H616" stroke="#a0bdb8" stroke-width="1"/>
+<g font-size="20" fill="#d9e7dc" text-anchor="middle"><text x="36" y="233">25</text><text x="216" y="233">250</text><text x="416" y="233">500</text><text x="613" y="233">750</text></g></svg>
+<div class="row"><h3>{{if .Revised}}Revise the route{{else if .Wake}}Wake and check{{else}}Stay asleep{{end}}</h3><span class="tag">Step {{.Time}}</span></div>
+<p>The signal moved {{.Forward}} relays. The stored 99% range was {{.Low}}–{{.High}}. {{if .Revised}}New evidence moved the leading destination to relay offset <b class="gold">{{.Target}}</b>.{{else if .Wake}}One mild exception kept the leading destination at {{.Target}}.{{else}}The leading destination stays at {{.Target}}.{{end}}</p></div>
+{{end}}
+<div class="keys">Lower means further behind · Slowdown from 400 to 500</div>
+</div></header>
+<main class="wrap">
+<div class="tag">01 / A graph that can sleep</div>
+<h2>One thousand observers. Ten slow signals.</h2>
+<p>Each observer checks a neighbor’s receipt every 25 steps. A lookup can wake the engine. Only an extreme surprise or two consecutive misses in the same direction cause it to walk the graph again.</p>
+<input type="radio" name="case" id="sparse" checked><label for="sparse">10 slow signals</label>
+<input type="radio" name="case" id="widespread"><label for="widespread">All 1,000 slow</label>
+{{range $scenario:=.Panels}}
+<div class="panel {{$scenario}}">
+{{range $.Trials}}{{if and (eq .Scenario $scenario) (eq .Gate "short999")}}
+<h3>Short-range memory</h3>
+<div class="data"><div><strong>{{.Detected}}</strong>Changes flagged</div><div><strong>{{.Delay}}</strong>Median ticks to wake</div><div><strong>{{idle .Observers}}</strong>Never woke</div></div>
+{{if .Unchanged}}<p>{{.False}} of {{.Unchanged}} unchanged signals also triggered an alert during the 200-tick detection window. Ten actual changes are a small sample.</p>{{else}}<p>Every signal changed. The short forecast caught them faster, with more revisions than either long forecast.</p>{{end}}
+{{end}}{{end}}
+<table><thead><tr><th>Memory</th><th>Flagged</th><th>Delay</th><th>Wakes</th><th>Replans</th></tr></thead><tbody>
+{{range $.Trials}}{{if eq .Scenario $scenario}}
+<tr {{if eq .Gate "short999"}}class="result"{{end}}><th>{{title .Gate}}</th><td>{{.Detected}}</td><td>{{.Delay}}</td><td>{{.Wakes}}</td><td>{{.Replans}}</td></tr>
+{{end}}{{end}}</tbody></table>
+<small>Flagged counts affected observers that woke by step 600. Delay is the median in ticks, counting misses as 200. Wakes and replans count all events over the full run, including repeated ones.</small></div>
+{{end}}
+<p>The short forecast uses a shared 25-step lookup for every relay. The long forecast starts at the last full revision. Percentages are prediction bands under the learned model.</p>
+<h3>Would ten out of ten hold up?</h3>
+<p>We ran 100 fresh simulations on the same graph. Each time, ten different signals slowed. Each observer faced one slowdown and 99 ordinary trips.</p>
+<table><thead><tr><th>Memory</th><th>Flagged<br>of 1,000</th><th>First<br>receipt</th><th>False<br>alerts</th><th>Never<br>woke</th></tr></thead><tbody>
+{{range .Repeat}}<tr {{if eq .Gate "short999"}}class="result"{{end}}><th>{{title .Gate}}</th><td>{{.Total.Detected}}</td><td>{{.Total.FirstReceipt}}</td><td>{{.Total.False}}</td><td>{{.Total.NeverWoke}}</td></tr>{{end}}</tbody></table>
+<small>False alerts count distinct unchanged observers per run during the 200-step detection window, out of 99,000 cases. Never woke covers all 100,000 observer runs across all 1,000 steps.</small>
+<p>The short forecast caught 101 more slowdowns and raised 346 more false alerts. The typical delay fell from 75 steps to 25. Across three million checks it prompted 5,580 wakes and 3,421 new forecasts. The long forecast prompted 3,247 wakes and 1,634 new forecasts.</p>
+<section class="line"><div class="tag">02 / Decisions after a slowdown</div>
+<h2>How often did we find the destination?</h2>
+<p>In the original test, every signal slowed. We hid the final 250 steps and asked whether the actual destination was among each observer’s 12 leading predictions.</p>
+{{range .R.Incident}}
+<div class="meter"><span>{{if eq .Name "frozen"}}Never revise{{else if eq .Name "every250"}}Every 250{{else if eq .Name "every25"}}Every 25{{else if eq .Name "outside90"}}90% band{{else if eq .Name "outside99"}}99% band{{else}}99.9% band{{end}}</span>
+<svg viewBox="0 0 1000 12" preserveAspectRatio="none" aria-hidden="true"><rect width="1000" height="12" fill="#dbe7df"/><rect width="{{.Top12}}" height="12" fill="{{if eq .Name "outside99"}}#ac6a11{{else}}#176756{{end}}"/></svg><b>{{pct .Top12}}</b></div>
+{{end}}
+<div class="strip">The 99% band improved coverage from 0.3% to 36.5% with 1,732 revisions. Updating every 250 steps reached 53.6% with 3,000 revisions. Both periodic schedules saw the same final receipt.</div>
+<p>On normal routes the 99% reader made only 38 revisions. Of 1,000 observers, 936 never woke. Every lightweight receipt check still costs work.</p>
+</section>
+<section class="line"><div class="tag">03 / Pruning the future</div><h2>Keep the probability you can account for.</h2>
+<p>Each step can hold, advance or skip. Paths meeting at the same relay and time merge. Adaptive pruning cut the number of edges explored by 89.704% while matching the unpruned top-12 hit count.</p>
+<table><thead><tr><th>Search</th><th>Edges<br>millions</th><th>Mass kept</th><th>Top 12</th></tr></thead><tbody>
+{{range .R.Search}}{{if not (or (eq .Name "flat") (eq .Name "pooled") (eq .Name "rotated"))}}
+<tr {{if eq .Name "adaptive"}}class="result"{{end}}><th>{{title .Name}}</th>{{with index .Scores 3}}<td>{{million .Edges}}</td><td>{{mass .Retained}}</td><td>{{pct .Top12}}</td>{{end}}</tr>
+{{end}}{{end}}</tbody></table>
+<small>Normal routes at step 1,000. A narrow search can guess the right area while losing most of the original probability. We charge the missing mass to each tail before allowing a surprise to wake a monitor.</small>
+<details><summary>What did the shared graph teach a fresh reader?</summary><p>Memoria stored 171,520 observed transitions across a 12-level hierarchy of 4,096 relay addresses. The fresh reader found 27.1% of destinations in its top 12. A leaf-only reader found 16.9%, pooled history found 10.3%, and history from the wrong region found 2.2%. No imagined path entered training.</p></details>
+<small>All signals and service times were simulated. The first observer above comes from the original incident panel. The short-range comparison used fresh trajectories. Sleep is measured on a logical clock with 64 service slots. It does not measure power or CPU use.</small>
+</section><footer><a href="https://github.com/WillBeebe/memoria/tree/main/speculate">Methods, results and code →</a><a href="https://fari.fyi/memoria/pulse.html">Asynchronous curiosity</a></footer>
+</main></body></html>

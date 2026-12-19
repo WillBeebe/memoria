@@ -3,13 +3,14 @@ package pulse
 import (
 	"container/heap"
 	"errors"
+	"math"
 )
 
 // NewWatchers parks every observer until Wake or the exclusive end of the
 // session. Watch tickets carry no pair evidence. A timeout requeues the
 // unresolved event instead of counting it as evidence.
 func NewWatchers(nodes, slots int, timeout, until int64) (*Scheduler, error) {
-	if until <= 0 {
+	if until <= 0 || until > math.MaxInt64-timeout-3 || timeout < 1 {
 		return nil, errors.New("invalid watch horizon")
 	}
 	s, err := New(Config{Nodes: nodes, Slots: slots, Timeout: timeout, Start: until}, nil)

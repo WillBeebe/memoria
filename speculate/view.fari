@@ -1,0 +1,74 @@
+fari 4
+export stylesheet speculation
+rule "#t425:checked ~ .t425, #t450:checked ~ .t450, #t475:checked ~ .t475, #t500:checked ~ .t500, #t525:checked ~ .t525, #sparse:checked ~ .sparse, #widespread:checked ~ .widespread"
+    display = "block"
+end
+rule ".diagram svg"
+    margin = "4px auto 0"
+end
+rule ".diagram p"
+    margin_bottom = "0"
+end
+rule ".diagram .row"
+    margin_top = "16px"
+end
+rule ".diagram h3"
+    margin = "0"
+end
+rule ".diagram .keys"
+    justify_content = "space-between"
+end
+rule "table"
+    font_variant_numeric = "tabular-nums"
+end
+rule ".result"
+    color = "#076049"
+    background = "#d7ede4"
+end
+rule ".meter"
+    display = "grid"
+    grid_template_columns = "128px 1fr 64px"
+    gap = "10px"
+    align_items = "center"
+    margin = "12px 0"
+    font_size = "14px"
+end
+rule ".meter svg"
+    height = "17px"
+    border_radius = "4px"
+end
+rule ".meter b"
+    text_align = "right"
+    font_variant_numeric = "tabular-nums"
+end
+rule ".strip"
+    margin = "20px 0"
+    padding = "18px"
+    border_left = "4px solid #35866d"
+    background = "#eaede4"
+end
+rule "label"
+    font_variant_numeric = "tabular-nums"
+end
+media "(max-width: 500px)"
+rule ".meter"
+    grid_template_columns = "93px 1fr 50px"
+    font_size = "12px"
+    gap = "6px"
+end
+rule ".diagram .keys, .diagram .tag"
+    font_size = "10px"
+    letter_spacing = "0"
+end
+rule ".diagram p"
+    font_size = "14px"
+end
+rule "header label"
+    padding = "8px 10px"
+    margin_right = "2px"
+end
+rule "th, td"
+    font_size = "11px"
+end
+end
+end

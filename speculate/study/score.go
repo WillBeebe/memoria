@@ -72,7 +72,7 @@ func compare(b *s.Batch, paths []path) []Search {
 
 var names = []string{"frozen", "every250", "every25", "outside90", "outside99", "outside999"}
 
-func evaluate(b *s.Batch, g *s.Graph, paths []path, policy s.Policy, example bool) (Trial, []Example) {
+func evaluate(b *s.Batch, g *s.Graph, paths []path, policy s.Policy, example bool, extra *diagnostic) (Trial, []Example) {
 	const slots = 64
 	queue, err := pulse.NewWatchers(s.Roots, slots, 24, s.Horizon)
 	if err != nil {
@@ -87,6 +87,9 @@ func evaluate(b *s.Batch, g *s.Graph, paths []path, policy s.Policy, example boo
 			panic("wrong monitor order")
 		}
 		m[i], err = s.Install(r.Plan, policy)
+		if extra != nil && extra.near != nil {
+			m[i], err = s.InstallNear(r.Plan, extra.near)
+		}
 		if err != nil {
 			panic(err)
 		}
@@ -123,6 +126,9 @@ func evaluate(b *s.Batch, g *s.Graph, paths []path, policy s.Policy, example boo
 				pending++
 				if i == 0 {
 					sample.Wake = true
+				}
+				if extra != nil {
+					extra.record(i, t)
 				}
 				if !ever[i] {
 					ever[i] = true
@@ -201,6 +207,9 @@ func evaluate(b *s.Batch, g *s.Graph, paths []path, policy s.Policy, example boo
 	slices.Sort(delays)
 	v.MedianDelay = float64(delays[s.Roots/2-1]+delays[s.Roots/2]) / 2
 	for i, monitor := range m {
+		if extra != nil {
+			extra.Edges += monitor.Expansions()
+		}
 		actual := paths[i][s.Horizon]
 		target := monitor.Targets()
 		if target[0] == actual {
@@ -229,7 +238,7 @@ func Score(bank *s.Bank, id, source, out string) error {
 	if err != nil {
 		return err
 	}
-	normal, incident := outcomes(false), outcomes(true)
+	normal, incident := outcomes(false, 430000), outcomes(true, 430000)
 	for i := range normal {
 		if !slices.Equal(normal[i][:401], incident[i][:401]) {
 			panic("different histories")
@@ -240,8 +249,8 @@ func Score(bank *s.Bank, id, source, out string) error {
 		fmt.Printf("%-10s peak %4d final %+v\n", r.Name, r.Peak, r.Scores[3])
 	}
 	for p := s.Frozen; p <= s.Strict; p++ {
-		a, _ := evaluate(b, g, normal, p, false)
-		c, tr := evaluate(b, g, incident, p, p == s.Selective)
+		a, _ := evaluate(b, g, normal, p, false, nil)
+		c, tr := evaluate(b, g, incident, p, p == s.Selective, nil)
 		if a.PreChange != c.PreChange {
 			panic("future influenced wake")
 		}

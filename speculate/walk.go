@@ -100,14 +100,7 @@ func (g *Graph) walk(origin, at, width int, w *Walk, final *[2*Horizon + 1]float
 	for t := at + 1; t <= Horizon; t++ {
 		edges += 3 * int64(hi-lo+1)
 		// Merge every path reaching a destination before dropping any states.
-		q[lo], q[lo+1] = 0, 0
-		for j := lo; j <= hi; j++ {
-			e := &g.transitions[(origin+j)&(Nodes-1)]
-			x := p[j]
-			q[j] += x * e[0]
-			q[j+1] += x * e[1]
-			q[j+2] = x * e[2]
-		}
+		g.expand(origin, lo, hi, p[:], q[:])
 		p, q = q, p
 		hi += 2
 		if width != Full {
@@ -132,7 +125,7 @@ func (g *Graph) walk(origin, at, width int, w *Walk, final *[2*Horizon + 1]float
 		}
 		span := p[lo : hi+1]
 		w.MaxWidth = max(w.MaxWidth, len(span))
-		if width == Adaptive && t%Every == 0 && t <= Last {
+		if t%Every == 0 && t <= Last {
 			w.Plan.Bands[t/Every-1] = intervals(span, lo, 2*(t-at), lost)
 		}
 		if t == Horizon || (at == 0 && (t == 12 || t == 100 || t == 500)) {
@@ -160,5 +153,17 @@ func (g *Graph) walk(origin, at, width int, w *Walk, final *[2*Horizon + 1]float
 	}
 	if final != nil {
 		copy(final[lo:hi+1], p[lo:hi+1])
+	}
+}
+
+// Force separate rounding so a fused multiply-add cannot change a saved forecast.
+func (g *Graph) expand(origin, lo, hi int, p, q []float64) {
+	q[lo], q[lo+1] = 0, 0
+	for j := lo; j <= hi; j++ {
+		e := &g.transitions[(origin+j)&(Nodes-1)]
+		x := p[j]
+		q[j] += float64(x * e[0])
+		q[j+1] += float64(x * e[1])
+		q[j+2] = x * e[2]
 	}
 }
