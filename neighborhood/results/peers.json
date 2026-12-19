@@ -1,0 +1,463 @@
+{
+  "Names": [
+    "single",
+    "group",
+    "district",
+    "zone",
+    "scattered",
+    "half",
+    "random128",
+    "random64",
+    "scheduled zone",
+    "ordinary"
+  ],
+  "Run": [
+    {
+      "Reader": "isolated",
+      "Ordinary": {
+        "Windows": 28800,
+        "RootWakes": 0,
+        "RootMessages": 0,
+        "NewWakes": 0,
+        "LostWakes": 0,
+        "Checks": 220075,
+        "Questions": 959800,
+        "PeerQuestions": 0,
+        "Promotions": 0,
+        "Reports": 460697
+      },
+      "Planned": {
+        "Windows": 3200,
+        "RootWakes": 13,
+        "RootMessages": 13,
+        "NewWakes": 0,
+        "LostWakes": 0,
+        "Checks": 112660,
+        "Questions": 634470,
+        "PeerQuestions": 0,
+        "Promotions": 0,
+        "Reports": 704287
+      },
+      "Cases": [
+        {
+          "Windows": 3200,
+          "RootWakes": 0,
+          "RootMessages": 0,
+          "NewWakes": 0,
+          "LostWakes": 0,
+          "Checks": 27740,
+          "Questions": 111137,
+          "PeerQuestions": 0,
+          "Promotions": 0,
+          "Reports": 56082
+        },
+        {
+          "Windows": 3200,
+          "RootWakes": 0,
+          "RootMessages": 0,
+          "NewWakes": 0,
+          "LostWakes": 0,
+          "Checks": 30454,
+          "Questions": 127131,
+          "PeerQuestions": 0,
+          "Promotions": 0,
+          "Reports": 78062
+        },
+        {
+          "Windows": 3200,
+          "RootWakes": 2,
+          "RootMessages": 2,
+          "NewWakes": 2,
+          "LostWakes": 0,
+          "Checks": 54870,
+          "Questions": 275312,
+          "PeerQuestions": 0,
+          "Promotions": 0,
+          "Reports": 273812
+        },
+        {
+          "Windows": 3200,
+          "RootWakes": 3200,
+          "RootMessages": 3200,
+          "NewWakes": 3200,
+          "LostWakes": 0,
+          "Checks": 245711,
+          "Questions": 1453724,
+          "PeerQuestions": 0,
+          "Promotions": 0,
+          "Reports": 1835823
+        },
+        {
+          "Windows": 3200,
+          "RootWakes": 126,
+          "RootMessages": 126,
+          "NewWakes": 126,
+          "LostWakes": 0,
+          "Checks": 409406,
+          "Questions": 452442,
+          "PeerQuestions": 0,
+          "Promotions": 0,
+          "Reports": 455561
+        },
+        {
+          "Windows": 3200,
+          "RootWakes": 63,
+          "RootMessages": 63,
+          "NewWakes": 63,
+          "LostWakes": 0,
+          "Checks": 217068,
+          "Questions": 279028,
+          "PeerQuestions": 0,
+          "Promotions": 0,
+          "Reports": 253204
+        },
+        {
+          "Windows": 3200,
+          "RootWakes": 3200,
+          "RootMessages": 6363,
+          "NewWakes": 3200,
+          "LostWakes": 0,
+          "Checks": 324990,
+          "Questions": 581687,
+          "PeerQuestions": 0,
+          "Promotions": 0,
+          "Reports": 586080
+        },
+        {
+          "Windows": 3200,
+          "RootWakes": 1914,
+          "RootMessages": 2220,
+          "NewWakes": 1914,
+          "LostWakes": 0,
+          "Checks": 207206,
+          "Questions": 316418,
+          "PeerQuestions": 0,
+          "Promotions": 0,
+          "Reports": 290200
+        },
+        {
+          "Windows": 3200,
+          "RootWakes": 3171,
+          "RootMessages": 3171,
+          "NewWakes": 3158,
+          "LostWakes": 0,
+          "Checks": 246030,
+          "Questions": 970882,
+          "PeerQuestions": 0,
+          "Promotions": 0,
+          "Reports": 1860414
+        },
+        {
+          "Windows": 3200,
+          "RootWakes": 0,
+          "RootMessages": 0,
+          "NewWakes": 0,
+          "LostWakes": 0,
+          "Checks": 24307,
+          "Questions": 105937,
+          "PeerQuestions": 0,
+          "Promotions": 0,
+          "Reports": 50667
+        }
+      ]
+    },
+    {
+      "Reader": "within",
+      "Ordinary": {
+        "Windows": 28800,
+        "RootWakes": 17,
+        "RootMessages": 17,
+        "NewWakes": 0,
+        "LostWakes": 0,
+        "Checks": 226102,
+        "Questions": 959886,
+        "PeerQuestions": 149501,
+        "Promotions": 6070,
+        "Reports": 466853
+      },
+      "Planned": {
+        "Windows": 3200,
+        "RootWakes": 13,
+        "RootMessages": 13,
+        "NewWakes": 0,
+        "LostWakes": 0,
+        "Checks": 113156,
+        "Questions": 634470,
+        "PeerQuestions": 13535,
+        "Promotions": 498,
+        "Reports": 704785
+      },
+      "Cases": [
+        {
+          "Windows": 3200,
+          "RootWakes": 4,
+          "RootMessages": 4,
+          "NewWakes": 2,
+          "LostWakes": 0,
+          "Checks": 28627,
+          "Questions": 111153,
+          "PeerQuestions": 19446,
+          "Promotions": 894,
+          "Reports": 56994
+        },
+        {
+          "Windows": 3200,
+          "RootWakes": 0,
+          "RootMessages": 0,
+          "NewWakes": 0,
+          "LostWakes": 0,
+          "Checks": 31081,
+          "Questions": 127163,
+          "PeerQuestions": 16303,
+          "Promotions": 630,
+          "Reports": 78724
+        },
+        {
+          "Windows": 3200,
+          "RootWakes": 6,
+          "RootMessages": 6,
+          "NewWakes": 4,
+          "LostWakes": 0,
+          "Checks": 55427,
+          "Questions": 275324,
+          "PeerQuestions": 15607,
+          "Promotions": 566,
+          "Reports": 274389
+        },
+        {
+          "Windows": 3200,
+          "RootWakes": 3200,
+          "RootMessages": 3200,
+          "NewWakes": 3200,
+          "LostWakes": 0,
+          "Checks": 246067,
+          "Questions": 1453724,
+          "PeerQuestions": 8313,
+          "Promotions": 358,
+          "Reports": 1836181
+        },
+        {
+          "Windows": 3200,
+          "RootWakes": 3200,
+          "RootMessages": 6371,
+          "NewWakes": 3198,
+          "LostWakes": 0,
+          "Checks": 452889,
+          "Questions": 471598,
+          "PeerQuestions": 374219,
+          "Promotions": 342234,
+          "Reports": 853427
+        },
+        {
+          "Windows": 3200,
+          "RootWakes": 3186,
+          "RootMessages": 3188,
+          "NewWakes": 3184,
+          "LostWakes": 0,
+          "Checks": 239144,
+          "Questions": 288673,
+          "PeerQuestions": 195603,
+          "Promotions": 171566,
+          "Reports": 452659
+        },
+        {
+          "Windows": 3200,
+          "RootWakes": 3200,
+          "RootMessages": 6382,
+          "NewWakes": 3195,
+          "LostWakes": 0,
+          "Checks": 328667,
+          "Questions": 590124,
+          "PeerQuestions": 158631,
+          "Promotions": 61490,
+          "Reports": 660130
+        },
+        {
+          "Windows": 3200,
+          "RootWakes": 3194,
+          "RootMessages": 5999,
+          "NewWakes": 3191,
+          "LostWakes": 0,
+          "Checks": 223670,
+          "Questions": 336611,
+          "PeerQuestions": 131906,
+          "Promotions": 42376,
+          "Reports": 352906
+        },
+        {
+          "Windows": 3200,
+          "RootWakes": 3171,
+          "RootMessages": 3171,
+          "NewWakes": 3158,
+          "LostWakes": 0,
+          "Checks": 246359,
+          "Questions": 970882,
+          "PeerQuestions": 8434,
+          "Promotions": 330,
+          "Reports": 1860744
+        },
+        {
+          "Windows": 3200,
+          "RootWakes": 1,
+          "RootMessages": 1,
+          "NewWakes": 0,
+          "LostWakes": 0,
+          "Checks": 24993,
+          "Questions": 105946,
+          "PeerQuestions": 16581,
+          "Promotions": 690,
+          "Reports": 51366
+        }
+      ]
+    },
+    {
+      "Reader": "across",
+      "Ordinary": {
+        "Windows": 28800,
+        "RootWakes": 0,
+        "RootMessages": 0,
+        "NewWakes": 0,
+        "LostWakes": 0,
+        "Checks": 226090,
+        "Questions": 959876,
+        "PeerQuestions": 149501,
+        "Promotions": 6048,
+        "Reports": 466814
+      },
+      "Planned": {
+        "Windows": 3200,
+        "RootWakes": 13,
+        "RootMessages": 13,
+        "NewWakes": 0,
+        "LostWakes": 0,
+        "Checks": 113081,
+        "Questions": 634479,
+        "PeerQuestions": 13535,
+        "Promotions": 426,
+        "Reports": 704720
+      },
+      "Cases": [
+        {
+          "Windows": 3200,
+          "RootWakes": 0,
+          "RootMessages": 0,
+          "NewWakes": 0,
+          "LostWakes": 0,
+          "Checks": 28605,
+          "Questions": 111153,
+          "PeerQuestions": 19446,
+          "Promotions": 874,
+          "Reports": 56972
+        },
+        {
+          "Windows": 3200,
+          "RootWakes": 0,
+          "RootMessages": 0,
+          "NewWakes": 0,
+          "LostWakes": 0,
+          "Checks": 31134,
+          "Questions": 127181,
+          "PeerQuestions": 16303,
+          "Promotions": 684,
+          "Reports": 78796
+        },
+        {
+          "Windows": 3200,
+          "RootWakes": 5,
+          "RootMessages": 5,
+          "NewWakes": 5,
+          "LostWakes": 0,
+          "Checks": 55445,
+          "Questions": 275322,
+          "PeerQuestions": 15607,
+          "Promotions": 582,
+          "Reports": 274404
+        },
+        {
+          "Windows": 3200,
+          "RootWakes": 3200,
+          "RootMessages": 3200,
+          "NewWakes": 3200,
+          "LostWakes": 0,
+          "Checks": 245711,
+          "Questions": 1453724,
+          "PeerQuestions": 8313,
+          "Promotions": 0,
+          "Reports": 1835823
+        },
+        {
+          "Windows": 3200,
+          "RootWakes": 3200,
+          "RootMessages": 6400,
+          "NewWakes": 3200,
+          "LostWakes": 0,
+          "Checks": 452855,
+          "Questions": 471612,
+          "PeerQuestions": 374219,
+          "Promotions": 341788,
+          "Reports": 852949
+        },
+        {
+          "Windows": 3200,
+          "RootWakes": 657,
+          "RootMessages": 751,
+          "NewWakes": 657,
+          "LostWakes": 0,
+          "Checks": 231054,
+          "Questions": 282647,
+          "PeerQuestions": 195603,
+          "Promotions": 15358,
+          "Reports": 272175
+        },
+        {
+          "Windows": 3200,
+          "RootWakes": 3200,
+          "RootMessages": 6387,
+          "NewWakes": 3200,
+          "LostWakes": 0,
+          "Checks": 328605,
+          "Questions": 590069,
+          "PeerQuestions": 158631,
+          "Promotions": 60952,
+          "Reports": 659476
+        },
+        {
+          "Windows": 3200,
+          "RootWakes": 3191,
+          "RootMessages": 6194,
+          "NewWakes": 3191,
+          "LostWakes": 0,
+          "Checks": 223697,
+          "Questions": 336947,
+          "PeerQuestions": 131906,
+          "Promotions": 42620,
+          "Reports": 353411
+        },
+        {
+          "Windows": 3200,
+          "RootWakes": 3171,
+          "RootMessages": 3171,
+          "NewWakes": 3158,
+          "LostWakes": 0,
+          "Checks": 246030,
+          "Questions": 970882,
+          "PeerQuestions": 8434,
+          "Promotions": 0,
+          "Reports": 1860414
+        },
+        {
+          "Windows": 3200,
+          "RootWakes": 0,
+          "RootMessages": 0,
+          "NewWakes": 0,
+          "LostWakes": 0,
+          "Checks": 24954,
+          "Questions": 105945,
+          "PeerQuestions": 16581,
+          "Promotions": 648,
+          "Reports": 51323
+        }
+      ]
+    }
+  ]
+}

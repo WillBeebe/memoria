@@ -27,3 +27,7 @@ export refrain escalate(requested: Request, verified_schedule: Bool) -> Bool ! {
         Sleep -> false
     end
 end
+
+export refrain corroborate(own: Count, distant: Count) -> Bool ! {}
+    return own == 1 and distant == 1
+end

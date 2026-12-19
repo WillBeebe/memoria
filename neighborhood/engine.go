@@ -21,6 +21,7 @@ type Lookup func(tick uint64, subject Address) (scheduled, current bool)
 type Event struct {
 	Tick                                   uint64
 	Subject, Observer                      Address
+	Corroborated                           bool
 	Bounds                                 Bounds
 	Count                                  int
 	Asked, Confirmed, Explained, Forwarded bool
@@ -52,8 +53,9 @@ func (b Bounds) Assess(tick uint64, a Address, value int, mode Mode, ask Lookup)
 
 type Activity struct{ Checks, Questions, Explained, Sent int }
 type Result struct {
-	ByLevel   [Levels]Activity
-	forwarded [Subjects]bool
+	PeerQuestions, Promotions int
+	ByLevel                   [Levels]Activity
+	forwarded                 [Subjects]bool
 }
 
 func (r *Result) Sent(a Address) bool              { return a.Valid() && r.forwarded[a.id()] }
@@ -63,9 +65,10 @@ func (r *Result) SameDecisions(other *Result) bool { return r.forwarded == other
 // Engine belongs to a single event loop. Each input frame represents one
 // complete tick. A subject has exactly one slot, preventing duplicate votes.
 type Engine struct {
-	model *Model
-	mode  Mode
-	last  uint64
+	pairing Pairing
+	model   *Model
+	mode    Mode
+	last    uint64
 }
 
 func New(m *Model, mode Mode) (*Engine, error) {
@@ -114,6 +117,18 @@ func (s *Engine) Step(tick uint64, late []uint8, ask Lookup, trace func(Event)) 
 			if err != nil {
 				return Result{}, err
 			}
+			if level == 1 && value == 1 && s.pairing != Isolated {
+				out.PeerQuestions++
+				peer := i ^ int(s.pairing)
+				e.Corroborated, err = policy.Corroborate(uint64(value), uint64(values[start[1]+peer]))
+				if err != nil {
+					return Result{}, err
+				}
+				if e.Corroborated {
+					e.Forwarded = true
+					out.Promotions++
+				}
+			}
 			stat.Checks++
 			if e.Asked {
 				stat.Questions++
@@ -141,4 +156,27 @@ func (s *Engine) Step(tick uint64, late []uint8, ask Lookup, trace func(Event)) 
 		}
 	}
 	return out, nil
+}
+
+// Pairing chooses a fixed peer in another district. The two observations
+// come from disjoint subtrees in the same window. A positive reply allows
+// one local report. A peer's evidence is never copied into the local count.
+type Pairing uint8
+
+const (
+	Isolated    Pairing = 0
+	WithinZone  Pairing = 32
+	AcrossZones Pairing = 64
+)
+
+func NewWithPeers(m *Model, mode Mode, p Pairing) (*Engine, error) {
+	if p != Isolated && p != WithinZone && p != AcrossZones {
+		return nil, errors.New("neighborhood: invalid peer topology")
+	}
+	s, err := New(m, mode)
+	if err != nil {
+		return nil, err
+	}
+	s.pairing = p
+	return s, nil
 }
