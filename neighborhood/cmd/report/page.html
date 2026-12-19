@@ -7,7 +7,7 @@
 <nav><a href="https://fari.fyi/memoria/">← Memoria</a><span class="tag">Go + Fari · 16,384 nodes</span></nav>
 <h1>Who else saw it?</h1>
 <p>One neighborhood slows down in each of 128 groups. Each group sees just one exception. Choose who it can ask before deciding whether to pass the news up the graph.</p>
-{{range .Routes}}<input type="radio" name="route" id="{{.Study.Reader}}" {{if eq .Study.Reader "spread"}}checked{{end}}><label for="{{.Study.Reader}}">{{.Title}}</label> {{end}}
+{{range .Routes}} <input type="radio" name="route" id="{{.Study.Reader}}" {{if eq .Study.Reader "spread"}}checked{{end}}><label for="{{.Study.Reader}}">{{.Title}}</label>{{end}}
 {{range $r:=.Routes}}
 <div class="diagram {{.Study.Reader}}">
 <div class="tag">One district’s questions</div>
