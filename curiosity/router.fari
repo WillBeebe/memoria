@@ -1,0 +1,125 @@
+fari 4
+export game curiosity
+# One topic and four stable contributor slots. The only update is the
+# consulted source's binary grade. Keep exactly eight observations per slot.
+state bits[4]
+state counts[4]
+state latest[4]
+state now = 0
+state follow = -1
+state left = 0
+state pending = -1
+state budget = 0
+fn clock()
+    return now
+end
+fn wins(i)
+    return counts(i)
+end
+fn age(i)
+    return now - latest(i)
+end
+fn leader()
+    var first = 0
+    repeat i 4
+        when counts(i) > counts(first)
+            set first = i
+        end
+    end
+    return first
+end
+fn alternative()
+    let first = leader()
+    var stale = (first + 1) % 4
+    repeat i 4
+        when i != first && latest(i) < latest(stale)
+            set stale = i
+        end
+    end
+    return stale
+end
+fn bucket()
+    let n = age(alternative())
+    when n < 4
+        return 0
+    end
+    when n < 8
+        return 1
+    end
+    when n < 16
+        return 2
+    end
+    when n < 32
+        return 3
+    end
+    return 4
+end
+# Schedule trials only after 16 single-source consultations per slot.
+# period zero lets a reader decide whether to consult the challenger.
+fn open(period, span, probe)
+    when pending >= 0
+        return -1
+    end
+    set budget = 0
+    when now < 64
+        set pending = now % 4
+        return pending
+    end
+    when left > 0
+        set pending = follow
+        set budget = left - 1
+        return pending
+    end
+    when period > 0
+        when now % period == 0
+            set pending = alternative()
+            set budget = span - 1
+            return pending
+        end
+    end
+    when probe == 1
+        set pending = alternative()
+    else
+        set pending = leader()
+    end
+    return pending
+end
+fn resolve(tick, id, hit)
+    when tick != now || pending < 0 || pending != id || (hit != 0 && hit != 1)
+        return 0
+    end
+    set counts(id) = counts(id) + hit - floor(bits(id) / 128)
+    set bits(id) = (bits(id) * 2 + hit) % 256
+    set latest(id) = now
+    set left = budget * hit
+    set follow = choose(left > 0, id, -1)
+    set now = now + 1
+    set pending = -1
+    return 1
+end
+fn history(i)
+    return bits(i)
+end
+fn stamp(i)
+    return latest(i)
+end
+fn remaining()
+    return left
+end
+fn resume(t, extra)
+    set now = t
+    set left = extra
+end
+fn seed(i, value, tick)
+    set bits(i) = value
+    set latest(i) = tick
+    var hits = 0
+    repeat j 8
+        set hits = hits + (floor(value / pow(2, j)) % 2)
+    end
+    set counts(i) = hits
+    when left > 0 && tick == now - 1
+        set follow = i
+    end
+end
+end
