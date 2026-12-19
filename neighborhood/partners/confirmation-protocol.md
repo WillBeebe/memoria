@@ -1,0 +1,7 @@
+# A second opinion must earn its credit
+
+The initial invitation study missed its criterion. First replies are noisy and more corroborations need not produce more root detections. The simple alternating control led by two detections over always on sustained changes and by 19 over solo on interruptions. Keep those outcomes and change only the learning target in a separate arm.
+
+Retain all six controls, horizon, question budget, exact routing checks, two contexts, exploration schedule, paired scoring and original win criterion in [the first protocol](invitation-protocol.md). Add a seventh reader, confirmed. Resolve an opportunity as a success when its first candidate reaches eight confidence before falling back to zero. A miss at zero fails immediately. An unresolved candidate stays pending across training windows, including restarts. Count the invitation on the decision and report unresolved outcomes separately at the end. Never consult a rejected plan to find out what might have happened. Probe results remain outside the learning path.
+
+Use fresh layout/practice/probe seeds 107000+i / 108000+i / 109000+i on sustained changes and 110000+i / 111000+i / 112000+i for interruptions. Report the first-reply reader again alongside the new arm. Confirmed is the primary method on both new panels. The eight starting rooms and regime schedules are reused. Scores are descriptive within that family of simulated networks.
