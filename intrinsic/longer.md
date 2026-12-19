@@ -1,0 +1,7 @@
+# Follow-up after the 128-round result
+
+The initial policy improved adoption of neglected contributors but the accuracy interval included losses. Only three of 72 cells qualified. All three used short absences. Testing the same cells repeatedly can miss contributors absent for a long time. Freeze this design before fitting a second bank.
+
+Keep the first study unchanged, including the [cohort, comparators and decision rule](protocol.md). Ask how the value of a trial depends on *both* contributors' longer histories. Use the same 256 training networks and isolated paired simulations, extending the return to 512 rounds. Require a full window. Track lifetime hits and total consultations per slot. Group leader and candidate respectively by smoothed lifetime rates (hits + 2) / (visits + 4) with boundaries 62%, 71%, 82% and 46%, 65%, 75%. Further split on candidate experience (under 64 visits versus 64+), age (32–127, 128–511, 512+) and whether leader wins in the last eight are at most five. Use the same penalty, minimum support, selection and stopping rules. Both the feature set and horizon change, so the follow-up cannot attribute any advantage to either change alone.
+
+Test once on independent networks 30000–30255 in the same four worlds. Compare to alarm, periodic checks, oldest-first trials and the original learned policy. Preserve the reference alarm cohort and zero-loss standard. Show all comparisons, including the original test. This panel is a follow-up, not confirmation of the first effect. Do not select a policy using its held-out scores.
