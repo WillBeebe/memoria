@@ -7,8 +7,22 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+          cache: false
+      - run: make verify
+      - run: go test -race -short ./...
+  historical-replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+          cache: false
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: make test
-      - run: make replay
+      - run: make legacy-test
+      - run: make legacy-replay

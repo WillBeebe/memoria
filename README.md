@@ -47,17 +47,17 @@ This experimental release predicts the next symbol in a three-symbol game. The p
 
 ## Try it in a minute
 
-Use Node.js 22 or later. The [compiled Fari modules](runtime/) ship with the repository.
+Use Go 1.26 or later. The native bank, command and offline replay use the Go standard library. The Go code implements the [Fari bank](shared.fari) and [precision rules](precision/policy.fari) directly. Source pins and snapshot tests check compatibility.
 
 ```sh
 git clone https://github.com/WillBeebe/memoria.git
 cd memoria
-node test.cjs
+make verify
 pool=$(mktemp -d)
-node -e 'console.log(JSON.stringify({id:"alice",events:Array(12).fill(["ABB","C"])}))' |
-  node share.cjs learn "$pool" example > "$pool/alice.jsonl"
-node share.cjs publish "$pool" example initial < "$pool/alice.jsonl"
-node share.cjs predict "$pool" example CABB --decimals auto
+awk 'BEGIN {printf "{\"id\":\"alice\",\"events\":["; for(i=0;i<12;i++) printf "%s[\"ABB\",\"C\"]", i?",":""; print "]}"}' |
+  build/memoria learn "$pool" example > "$pool/alice.jsonl"
+build/memoria publish "$pool" example initial < "$pool/alice.jsonl"
+build/memoria predict "$pool" example CABB --decimals auto
 ```
 
 The last command starts a fresh reader. It sees the suffix `BB`, finds twelve observations of `C`, and returns `"prediction":"C"`. Try `CAA` instead. With no observations for `AA`, the reader abstains.
@@ -68,8 +68,10 @@ The last command starts a fresh reader. It sees the suffix `BB`, finds twelve ob
 | --- | --- |
 | [Fari bank](shared.fari) | Learn outcomes, merge bounded contributions, freeze a snapshot and forecast. |
 | [Fari precision policy](precision/policy.fari) | Round percentages or choose the fewest places that preserve a unique leader. |
-| [Local transport](memory.cjs) | Validate a contribution, reject duplicate IDs and stale writes, and publish a SHA-256 version. |
+| [Go publisher](bank/publish.go) | Validate a contribution, reject duplicate IDs and stale writes, and publish a SHA-256 version. |
 | [Experiments](docs/experiments.md) | Rebuild synthetic populations and check stored model decisions without inference. |
+| [Study audit and routing](docs/retention.md) | Reuse trust, guarded switching and adaptive probes from [Go](routing) and [Fari](routing/policy.fari). |
+| [Shared experiment memory](lessons/README.md) | Search findings, verify evidence and check study coverage across Memoria, Cogitamus and Nectere with [Go](lessons) and [Fari](lessons/policy.fari). |
 | [Teacher transfer](docs/precision.md#can-a-larger-model-write-for-a-smaller-reader) | Test a separate library of predictions from a larger model. |
 
 [Fari](https://github.com/WillBeebe/fari) supplies the language and compiler. [Nectere](https://github.com/WillBeebe/nectere) can coordinate the processes. Memoria owns the memory format, operating instructions and experiments. Nectere’s signed collaboration notes and Fari’s execution timelines have separate purposes.
@@ -90,7 +92,7 @@ In [the route experiment](docs/composition.md), Qwen3 14B forecast only individu
 
 ### Can the reader find the relevant memories?
 
-We [gave a fresh 8B a 4,096-card library](docs/retrieval.md) and asked it to find three connected records. On the final 128 searches it found 34 complete paths with the original clues and 61 when we reworded them. Given those 61 correct paths, the reader got every reasoning step right on 179 of 183 attempts. Across all searches, 179 of 384 attempts succeeded end to end. Run `make retrieve` for offline verification and `make verify` for the interactive `build/Retrieve.html`.
+We [gave a fresh 8B a 4,096-card library](docs/retrieval.md) and asked it to find three connected records. On the final 128 searches it found 34 complete paths with the original clues and 61 when we reworded them. Given those 61 correct paths, the reader got every reasoning step right on 179 of 183 attempts. Across all searches, 179 of 384 attempts succeeded end to end. Run `make retrieve` for offline verification and `make legacy-verify` for the interactive `build/Retrieve.html`.
 
 ### Can the reader recover from a wrong turn?
 
@@ -98,27 +100,27 @@ We [gave a fresh 8B a 4,096-card library](docs/retrieval.md) and asked it to fin
 
 ### What happens with a different reader?
 
-[DeepSeek Flash and Qwen3 8B](docs/flash.md) answered 277 matched prompts each. DeepSeek found 128/128 routes without receipts and 109/128 with simulated receipts. The controller sometimes overruled a correct prediction. Qwen was sensitive to the output format. Run `make flash` to replay the two scoring rules offline or `make verify` to build `build/Flash.html`.
+[DeepSeek Flash and Qwen3 8B](docs/flash.md) answered 277 matched prompts each. DeepSeek found 128/128 routes without receipts and 109/128 with simulated receipts. The controller sometimes overruled a correct prediction. Qwen was sensitive to the output format. Run `make flash` to replay the two scoring rules offline or `make legacy-verify` to build `build/Flash.html`.
 
-[Contributor trust](trust/README.md) lets each reader learn how much to rely on a source. On 128 new reworded routes with one simulated report, Qwen improved from 99 to 107 and DeepSeek from 111 to 128. DeepSeek learned to ignore the report. Separately, Qwen reached 128 with DeepSeek’s saved suggestions on those clues and 101 on the original wording. This replay uses the more permissive follow-up scoring. Run `make trust` offline, or `make verify` to build `build/Trust.html`.
+[Contributor trust](trust/README.md) lets each reader learn how much to rely on a source. On 128 new reworded routes with one simulated report, Qwen improved from 99 to 107 and DeepSeek from 111 to 128. DeepSeek learned to ignore the report. Separately, Qwen reached 128 with DeepSeek’s saved suggestions on those clues and 101 on the original wording. This replay uses the more permissive follow-up scoring. Run `make trust` offline, or `make legacy-verify` to build `build/Trust.html`.
 
-[Domain expertise](domains/README.md) records which contributors have earned trust on each topic. On 288 new synthetic forecasts, cold Qwen3 8B chose the specialist 100 times from a full table and 279 times when it first identified the topic and then saw that row. With one Qwen topic call and a Fari lookup, Memoria selected 281 specialists and got 252 forecasts right. Run `make domains` offline or open `build/Domains.html` after `make verify`.
+[Domain expertise](domains/README.md) records which contributors have earned trust on each topic. On 288 new synthetic forecasts, cold Qwen3 8B chose the specialist 100 times from a full table and 279 times when it first identified the topic and then saw that row. With one Qwen topic call and a Fari lookup, Memoria selected 281 specialists and got 252 forecasts right. Run `make domains` offline or open `build/Domains.html` after `make legacy-verify`.
 
-[Dynamic expertise](shift/README.md) keeps the latest outcomes alongside lifetime counts. With the most recent 16 outcomes per source, cold Qwen3 8B needed a median of 13 resolved events to follow a specialty change, seven to leave a failing specialist for the best alternative and 16 to return after recovery. The test required three consecutive correct choices and measured false redirects on unchanged streams. Run `make shift` or build `build/Shift.html` with `make verify`.
+[Dynamic expertise](shift/README.md) keeps the latest outcomes alongside lifetime counts. With the most recent 16 outcomes per source, cold Qwen3 8B needed a median of 13 resolved events to follow a specialty change, seven to leave a failing specialist for the best alternative and 16 to return after recovery. The test required three consecutive correct choices and measured false redirects on unchanged streams. Run `make shift` or build `build/Shift.html` with `make legacy-verify`.
 
-[Selective feedback](curiosity/README.md) lets a reader grade just the contributor it consulted. On 256 new networks where the incumbent stayed reliable, a Fari trial every eight rounds rediscovered an improved outsider in 255. A greedy reader did so in 67. Exploration cost accuracy when skills stayed fixed. Run `make curiosity` offline or open `build/Curiosity.html` after `make verify`.
+[Selective feedback](curiosity/README.md) lets a reader grade just the contributor it consulted. On 256 new networks where the incumbent stayed reliable, a Fari trial every eight rounds rediscovered an improved outsider in 255. A greedy reader did so in 67. Exploration cost accuracy when skills stayed fixed. Run `make curiosity` offline or open `build/Curiosity.html` after `make legacy-verify`.
 
-[Exploration budgets](budget/README.md) lets eight topics share one probe per round. On a fresh simulation, prioritizing the highest predicted error risk beat rotation by 1.33 percentage points. For a silent improvement, this strategy adopted the better source in 243 of 512 cases versus 133 without probes. Skipping probes still gave the best average accuracy over 96 rounds. Run `make budget` offline or open `build/Budget.html` after `make verify`.
+[Exploration budgets](budget/README.md) lets eight topics share one probe per round. On a fresh simulation, prioritizing the highest predicted error risk beat rotation by 1.33 percentage points. For a silent improvement, this strategy adopted the better source in 243 of 512 cases versus 133 without probes. Skipping probes still gave the best average accuracy over 96 rounds. Run `make budget` offline or open `build/Budget.html` after `make legacy-verify`.
 
-[Continuing to 10,000 rounds](budget/long-run.md) reversed that ranking for one strategy. A reader that stopped forcing visits after 96 rounds overtook the no-probe reader at round 150 and stayed ahead through the end, 78.73% to 78.50%. Continuous risk-directed exploration reached 74.48%. All changes happened early and persisted. Run `make horizon` for the full experiment or open `build/Horizon.html` after `make verify`.
+[Continuing to 10,000 rounds](budget/long-run.md) reversed that ranking for one strategy. A reader that stopped forcing visits after 96 rounds overtook the no-probe reader at round 150 and stayed ahead through the end, 78.73% to 78.50%. Continuous risk-directed exploration reached 74.48%. All changes happened early and persisted. Run `make horizon` for the full experiment or open `build/Horizon.html` after `make legacy-verify`.
 
-[Repeated changes](renewal/README.md) tests whether the reader can decide when to start exploring again. With 16 hidden changes over 10,000 rounds, a Fari rule that reacted to accumulated mistakes reached 83.21% accuracy across changing worlds. Stopping after 96 rounds reached 76.18%. The rule rarely noticed an outsider quietly improving. Run `make renew` or open `build/Renewal.html` after `make verify`.
+[Repeated changes](renewal/README.md) tests whether the reader can decide when to start exploring again. With 16 hidden changes over 10,000 rounds, a Fari rule that reacted to accumulated mistakes reached 83.21% accuracy across changing worlds. Stopping after 96 rounds reached 76.18%. The rule rarely noticed an outsider quietly improving. Run `make renew` or open `build/Renewal.html` after `make legacy-verify`.
 
-[Intrinsic curiosity](intrinsic/README.md) learns when to revisit a contributor even while the leader is doing well. In a fresh simulation, a reader using lifetime counts adopted 1,085 of 3,746 neglected sources after they quietly improved, versus 546 for the error alarm alone. Accuracy across changing environments rose from 82.78% to 83.19%. Run `make intrinsic` or open `build/Intrinsic.html` after `make verify`.
+[Intrinsic curiosity](intrinsic/README.md) learns when to revisit a contributor even while the leader is doing well. In a fresh simulation, a reader using lifetime counts adopted 1,085 of 3,746 neglected sources after they quietly improved, versus 546 for the error alarm alone. Accuracy across changing environments rose from 82.78% to 83.19%. Run `make intrinsic` or open `build/Intrinsic.html` after `make legacy-verify`.
 
-[Targeted revisits](targeting/README.md) learn which discarded contributor to try next. In new simulations the reader recovered 1,258 of 2,635 previous misses and lost 136 earlier successes. Overall accuracy rose slightly when the same sources could improve repeatedly. It fell when recipients changed at random. Run `make targeting` or open `build/Targeting.html` after `make verify`.
+[Targeted revisits](targeting/README.md) learn which discarded contributor to try next. In new simulations the reader recovered 1,258 of 2,635 previous misses and lost 136 earlier successes. Overall accuracy rose slightly when the same sources could improve repeatedly. It fell when recipients changed at random. Run `make targeting` or open `build/Targeting.html` after `make legacy-verify`.
 
-[Adaptive curiosity](adaptive/README.md) changes how much prior expertise matters when the pattern shifts. In 256 simulated networks with two hidden switches, the adaptive reader made 47,305 more correct forecasts than the best fixed blend tested across both orders. The equal blend did slightly better when the same contributors always improved. Run `make adaptive` or open `build/Adaptive.html` after `make verify`.
+[Adaptive curiosity](adaptive/README.md) changes how much prior expertise matters when the pattern shifts. In 256 simulated networks with two hidden switches, the adaptive reader made 47,305 more correct forecasts than the best fixed blend tested across both orders. The equal blend did slightly better when the same contributors always improved. Run `make adaptive` or open `build/Adaptive.html` after `make legacy-verify`.
 
 [Trust by domain](localtrust/README.md) lets related topics share evidence when other domains change in the opposite direction. In simulation both changing domains favored their correct rules together in 261 of 512 cases. Accuracy improved over the earlier global reader under opposite shifts, but fell when all domains changed together. Run `make localtrust` or generate `build/DomainTrust.html` with `node localtrust/view.cjs` and the Fari compiler.
 
@@ -144,13 +146,17 @@ We [gave a fresh 8B a 4,096-card library](docs/retrieval.md) and asked it to fin
 
 ## Reproduce the experiments
 
-For the full suite, use Node 22+, Python 3.11+, Go 1.26+, make and a sibling checkout of the [tested Fari revision](https://github.com/WillBeebe/fari/tree/2c2409cee79098c726e37701ce13e00372a159b5). From the Memoria root, if you do not already have Fari installed, run
+Run `make test` and `make replay` for the native core. The replay verifies 416 pilot, confirmation and scale snapshots, recorded forecasts and aggregate scores. Run `make verify` to also build the CLI, run static checks and generate `build/replay.fari`. Existing rooms and version pins work unchanged.
+
+### Archived research and website tooling
+
+For the optional historical research suite and web build, use Node 22+, Python 3.11+, Go 1.26+, make and a sibling checkout of the [tested Fari revision](https://github.com/WillBeebe/fari/tree/2c2409cee79098c726e37701ce13e00372a159b5). From the Memoria root, if you do not already have Fari installed, run
 
 ```sh
 git clone https://github.com/WillBeebe/fari.git ../fari
 git -C ../fari checkout --detach 2c2409cee79098c726e37701ce13e00372a159b5
 make -C ../fari/games/tell build/faric
-make verify
+make legacy-verify
 ```
 
 Alternatively, set `FARIC` to an existing compiler’s absolute path. Verification regenerates all twelve runtime modules, compares them byte for byte, checks saved results and builds the interactive replay under `build/`. It requires no GPU. See [AGENTS.md](AGENTS.md) for the maintenance workflow.

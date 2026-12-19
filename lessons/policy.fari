@@ -1,0 +1,18 @@
+fari 4
+choice Use
+    Withhold
+    Study
+    Compare
+    Benchmark
+end
+
+# A recorded baseline applies only to its own evaluation task.
+# Even a successful benchmark does not authorize production routing.
+decision reuse(verified: Bool, matches_room: Bool, baseline: Bool, control: Bool, exploratory: Bool) -> Use ! {}
+    return match verified and matches_room | baseline | control | exploratory
+        true | true | false | false -> Benchmark
+        true | false | true | false -> Compare
+        true | false | false | true -> Study
+        _ | _ | _ | _ -> Withhold
+    end
+end

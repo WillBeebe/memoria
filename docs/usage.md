@@ -1,12 +1,12 @@
 # Reader and publisher guide
 
-Start with the [local walkthrough](../README.md#try-it-in-a-minute). All commands run from the Memoria checkout. Only the local publisher needs write access to the shared directory.
+Start with the [local walkthrough](../README.md#try-it-in-a-minute). Run `make native` once from the Memoria checkout with Go 1.26 or newer. Use `build/memoria` for the examples below. Only the local publisher needs write access to the shared directory.
 
 ## 1. Give each population a room
 
 Select a room for a task, event definition and population. Separate different rules, opponents or environments, even if they all use the letters A, B and C. A room name or contributor ID is 1–63 lowercase letters, digits, underscores or hyphens and starts with a letter or digit.
 
-Feed one JSON object on standard input to `node share.cjs learn DIR ROOM`. Its `id` identifies this contribution and its `events` must contain exactly twelve pairs like `["CABB","C"]`. The history has 2–6 symbols from ABC and the result is one observed symbol. A worker outputs one line of JSON. Keep the raw events on the originating machine. Share only the contribution.
+Feed one JSON object on standard input to `build/memoria learn DIR ROOM`. Its `id` identifies this contribution and its `events` must contain exactly twelve pairs like `["CABB","C"]`. The history has 2–6 symbols from ABC and the result is one observed symbol. A worker outputs one line of JSON. Keep the raw events on the originating machine. Share only the contribution.
 
 The [Fari program](../shared.fari) maps the last two symbols to 0–8 and stores three counters for each. A contribution carries its ID, room, schema and counters. A schema digest covers the Fari program. Changing the event meaning still requires a fresh room.
 
@@ -16,11 +16,11 @@ Pass one or more contributions, one per line, on standard input. Use one trusted
 
 ```sh
 v1=$(cat "$pool/example/current")
-node -e 'console.log(JSON.stringify({id:"bob",events:Array(12).fill(["BB","A"])}))' |
-  node share.cjs learn "$pool" example |
-  node share.cjs publish "$pool" example "$v1"
-node share.cjs predict "$pool" example CABB "$v1" --decimals 2
-node share.cjs predict "$pool" example CABB --decimals auto
+awk 'BEGIN {printf "{\"id\":\"bob\",\"events\":["; for(i=0;i<12;i++) printf "%s[\"BB\",\"A\"]", i?",":""; print "]}"}' |
+  build/memoria learn "$pool" example |
+  build/memoria publish "$pool" example "$v1"
+build/memoria predict "$pool" example CABB "$v1" --decimals 2
+build/memoria predict "$pool" example CABB --decimals auto
 ```
 
 Use `initial` for the first publish only. Each update checks the previous digest and rejects reused contributor IDs, invalid totals and stale versions. The bank holds at most a million contributions. The manifest points at the newest snapshot. The first read above still predicts C. The latest version has a tie and returns a null prediction.
@@ -28,7 +28,7 @@ Use `initial` for the first publish only. Each update checks the previous digest
 ## 3. Choose a reader
 
 ```text
-node share.cjs predict DIR ROOM HISTORY [SHA256] [--decimals auto|0..5]
+build/memoria predict DIR ROOM HISTORY [SHA256] [--decimals auto|0..5]
 ```
 
 - `counts` are exact outcomes for this context. `evidence` is their sum. `writers` counts contributors to the entire room.

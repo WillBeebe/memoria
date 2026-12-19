@@ -1,0 +1,1863 @@
+[
+  {
+    "id": "protocol-freeform-transfer",
+    "room": "planning",
+    "status": "Hold",
+    "finding": "After 44 corrected plans and 64 demonstrations, structural agreement on 32 unfamiliar requests was 27.10% versus 29.84% without the corrections. Warm p95 met the speed target. Signed p95 missed it. These synthetic results do not justify promotion.",
+    "library": "nectere/internal/cogitamus/freeform",
+    "source": "nectere",
+    "protocol": "experiments/latent-coordination/cogito/lessons/freeform/PROTOCOL.md",
+    "evidence": "experiments/latent-coordination/cogito/lessons/freeform/evidence/results.json",
+    "sha256": "28addb99e4b32aa7a835d2d2fe4be2429cfb9e01e77d3fc4a2bd08394dcfad17"
+  },
+  {
+    "id": "protocol-question-selection",
+    "room": "teaching",
+    "status": "Study",
+    "finding": "Keep the frozen listener as a fixture. The pilot used engineered examples. The proposed one-question study has a different target.",
+    "library": "cogitamus/teaching",
+    "source": "nectere",
+    "protocol": "experiments/latent-coordination/cogito/PROTOCOL.md",
+    "evidence": "experiments/latent-coordination/cogito/lessons/results.json",
+    "sha256": "52beba804735f9ddbbb6d961e449d9e6ddd10ce4793e14b5b21ef3a5b25c752d"
+  },
+  {
+    "id": "protocol-cross-swarm-timing",
+    "room": "coding",
+    "status": "Study",
+    "finding": "Keep forecasts as the default. Error fell in replay, with no clear advantage for neural training or measured effect on actual work duration.",
+    "library": "nectere/internal/cogitamus/experience",
+    "source": "nectere",
+    "protocol": "experiments/latent-coordination/cogito/memory/experience/PROTOCOL.md",
+    "evidence": "experiments/latent-coordination/cogito/memory/experience/results.json",
+    "sha256": "56e0a21255a863d492ef7e7a242067ea487351ef414ef8eb34ab06f90c4ce2de"
+  },
+  {
+    "id": "protocol-go-patch-routing",
+    "room": "coding",
+    "status": "Study",
+    "finding": "Compare the paired completions, rework and timing forecasts separately. Artifact repairs alone cannot support a new write policy.",
+    "library": "nectere/internal/cogitamus/experience",
+    "source": "nectere",
+    "protocol": "experiments/latent-coordination/cogito/memory/experience/coding/PROTOCOL.md",
+    "evidence": "experiments/latent-coordination/cogito/memory/experience/coding/results.json",
+    "sha256": "5dd76a94ded0372f05c649dd6d8d295d8708ac7928dbf08468ee11d609db1f6b"
+  },
+  {
+    "id": "protocol-rework-prediction",
+    "room": "coding",
+    "status": "Study",
+    "finding": "Keep the extra check opt-in. The intervention combines an effort request with a review instruction on a narrow repair benchmark.",
+    "library": "nectere/internal/cogitamus/rework",
+    "source": "nectere",
+    "protocol": "experiments/latent-coordination/cogito/memory/experience/rework/PROTOCOL.md",
+    "evidence": "experiments/latent-coordination/cogito/memory/experience/rework/results.json",
+    "sha256": "874d9bb1e1476bb5a8767b6bffe7dfd9755b5559293f7f02b6847832d50fbaa7"
+  },
+  {
+    "id": "protocol-draft-length",
+    "room": "drafts",
+    "status": "Study",
+    "finding": "Early repetition can still precede recovery. Keep waiting as a control.",
+    "source": "nectere",
+    "protocol": "experiments/latent-coordination/cogito/live/when/experts/adaptive/horizon/PROTOCOL.md",
+    "evidence": "experiments/latent-coordination/cogito/live/when/experts/adaptive/horizon/routing.json",
+    "sha256": "0100858defebbe7c05e28576976f83a10d42eb3edbdde26b20c95a468fd528f3"
+  },
+  {
+    "id": "protocol-long-drafts",
+    "room": "drafts",
+    "status": "Study",
+    "finding": "Use the late specialist comparison for these puzzles only. The free-form stop marker was unreliable.",
+    "library": "nectere/cogitamus/draft",
+    "source": "nectere",
+    "protocol": "experiments/latent-coordination/cogito/live/when/experts/adaptive/horizon/endurance/PROTOCOL.md",
+    "evidence": "experiments/latent-coordination/cogito/live/when/experts/adaptive/horizon/endurance/routes.json",
+    "sha256": "d7e5303bf24ba6a5ef20e7d983e6a3261621b824ed3670102e60aac39b34b391"
+  },
+  {
+    "id": "protocol-retrieval",
+    "room": "graph",
+    "status": "Control",
+    "finding": "Measure retrieval separately from answering. Perfect evidence recovery coexisted with failed neural readout.",
+    "library": "nectere/cogitamus/graph",
+    "source": "nectere",
+    "protocol": "experiments/latent-coordination/cogito/memory/elora/PROTOCOL.md",
+    "evidence": "experiments/latent-coordination/cogito/memory/elora/results.json",
+    "sha256": "00ca13d0abdfe5e549325e026c56322b685e01fcf0f7309de1e2baea0fdd6223"
+  },
+  {
+    "id": "protocol-shared-history",
+    "room": "graph",
+    "status": "Control",
+    "finding": "Keep indexed lookups and direct-table reads as separate performance baselines.",
+    "library": "nectere/cogitamus/graph",
+    "source": "nectere",
+    "protocol": "experiments/latent-coordination/cogito/memory/elora/shared/PROTOCOL.md",
+    "evidence": "experiments/latent-coordination/cogito/memory/elora/shared/scores.json",
+    "sha256": "8d1e51531c723b86312d6eb9aea38c14a25d2373c909c493222d28c16f0c3057"
+  },
+  {
+    "id": "protocol-learned-paths",
+    "room": "graph",
+    "status": "Study",
+    "finding": "Charge cache construction and replacement. A shortcut must still resolve to the current fact.",
+    "library": "nectere/cogitamus/graph",
+    "source": "nectere",
+    "protocol": "experiments/latent-coordination/cogito/memory/elora/shared/learned/PROTOCOL.md",
+    "evidence": "experiments/latent-coordination/cogito/memory/elora/shared/learned/summary.json",
+    "sha256": "3100ff975dcbe0a17be40306f0b4e3fa26417789bdc765a9e4c8fce3cae1f7e7"
+  },
+  {
+    "id": "protocol-cached-advice",
+    "room": "checkers",
+    "status": "Control",
+    "finding": "Keep direct board checks as a control. Reusing every answer hurt play.",
+    "library": "nectere/cogitamus/search",
+    "source": "nectere",
+    "protocol": "experiments/latent-coordination/cogito/memory/elora/shared/learned/checkers/combined/PROTOCOL.md",
+    "evidence": "experiments/latent-coordination/cogito/memory/elora/shared/learned/checkers/combined/roll/scores.json",
+    "sha256": "b8311e8b19a2f807186095a2c9d3c03088099e98e6c67146d885c0f241b59f68"
+  },
+  {
+    "id": "protocol-trust",
+    "room": "checkers",
+    "status": "Study",
+    "finding": "Conditional advice beat the one-move control. Board-only play was stronger.",
+    "library": "nectere/cogitamus/search",
+    "source": "nectere",
+    "protocol": "experiments/latent-coordination/cogito/memory/elora/shared/learned/checkers/combined/trust/PROTOCOL.md",
+    "evidence": "experiments/latent-coordination/cogito/memory/elora/shared/learned/checkers/combined/trust/results/scores.json",
+    "sha256": "4191da84bf2eff4d7acf18e6d9f0f9e15029d1ef20c44a7285ec0409f2776bc7"
+  },
+  {
+    "id": "protocol-rule-deletion",
+    "room": "checkers",
+    "status": "Study",
+    "finding": "Keep the compact policy for size comparisons. Its advantage over the draft is uncertain.",
+    "library": "nectere/cogitamus/search",
+    "source": "nectere",
+    "protocol": "experiments/latent-coordination/cogito/memory/elora/shared/learned/checkers/combined/trust/follow/PROTOCOL.md",
+    "evidence": "experiments/latent-coordination/cogito/memory/elora/shared/learned/checkers/combined/trust/follow/results/scores.json",
+    "sha256": "7c7aff2bcb7ab19eb69bf323177d11fc542900dd6ca4ee0ba062d53f6247ed3f"
+  },
+  {
+    "id": "protocol-two-teachers",
+    "room": "checkers",
+    "status": "Study",
+    "finding": "Test the recipient both with and without the missing specialty.",
+    "library": "nectere/cogitamus/search",
+    "source": "nectere",
+    "protocol": "experiments/latent-coordination/cogito/memory/elora/shared/learned/checkers/combined/trust/peers/PROTOCOL.md",
+    "evidence": "experiments/latent-coordination/cogito/memory/elora/shared/learned/checkers/combined/trust/peers/results/scores.json",
+    "sha256": "97d9ab85c1a5f88d701701bfe1a7b7bc6dbe69ae6adae0b8df5a33f7160c2999"
+  },
+  {
+    "id": "protocol-confirmation",
+    "room": "checkers",
+    "status": "Control",
+    "finding": "Retain frozen packets for replay. The two recipients improved over the prior control on new games.",
+    "library": "nectere/cogitamus/search",
+    "source": "nectere",
+    "protocol": "experiments/latent-coordination/cogito/memory/elora/shared/learned/checkers/combined/trust/peers/confirmation/PROTOCOL.md",
+    "evidence": "experiments/latent-coordination/cogito/memory/elora/shared/learned/checkers/combined/trust/peers/confirmation/results/scores.json",
+    "sha256": "155a96bf7f96d95ba1ce59e4784aa636ac53f7ab08db88745f9eb0270c69e95c"
+  },
+  {
+    "id": "protocol-strong-recipient",
+    "room": "checkers",
+    "status": "Hold",
+    "finding": "Extra teaching had little measurable value with an already capable fallback.",
+    "library": "nectere/cogitamus/search",
+    "source": "nectere",
+    "protocol": "experiments/latent-coordination/cogito/memory/elora/shared/learned/checkers/combined/trust/peers/strong/PROTOCOL.md",
+    "evidence": "experiments/latent-coordination/cogito/memory/elora/shared/learned/checkers/combined/trust/peers/strong/results/scores.json",
+    "sha256": "1011115fa2e91498ecc2837205f637f88cdbbe934ccc7674631b703c8cfd5dd0"
+  },
+  {
+    "id": "protocol-population",
+    "room": "checkers",
+    "status": "Control",
+    "finding": "Separate access to advice from choosing a teacher. Retain the confirmed population benchmark.",
+    "library": "nectere/cogitamus/search",
+    "source": "nectere",
+    "protocol": "experiments/latent-coordination/cogito/memory/elora/shared/learned/checkers/combined/trust/peers/population/PROTOCOL.md",
+    "evidence": "experiments/latent-coordination/cogito/memory/elora/shared/learned/checkers/combined/trust/peers/population/README.md",
+    "sha256": "7877351d5779e8604a0f68c851edeb3d4dc0090a2dabb453d339e7bc3a9a9608"
+  },
+  {
+    "id": "protocol-inheritance",
+    "room": "checkers",
+    "status": "Hold",
+    "finding": "Do not credit improved search to learned rules. Search alone reproduced the high win rate.",
+    "library": "nectere/cogitamus/search",
+    "source": "nectere",
+    "protocol": "experiments/latent-coordination/cogito/memory/elora/shared/learned/checkers/combined/trust/peers/population/generations/PROTOCOL.md",
+    "evidence": "experiments/latent-coordination/cogito/memory/elora/shared/learned/checkers/combined/trust/peers/population/generations/README.md",
+    "sha256": "d4e6fb734f2d30b1a0504e3b9b7dc47b4874fbd4ca8b79c9baf132385c3101f5"
+  },
+  {
+    "id": "protocol-whole-game-retention",
+    "room": "checkers",
+    "status": "Control",
+    "finding": "Retain the founder packet. No batch of replacements passed independent validation.",
+    "library": "nectere/cogitamus/search",
+    "source": "nectere",
+    "protocol": "experiments/latent-coordination/cogito/memory/elora/shared/learned/checkers/combined/trust/peers/population/generations/matchwins/PROTOCOL.md",
+    "evidence": "experiments/latent-coordination/cogito/memory/elora/shared/learned/checkers/combined/trust/peers/population/generations/matchwins/school/history.json",
+    "sha256": "19ea39befa564730268667b35eb6c10d5ee96f87799b271f74fe5ddebcb36408"
+  },
+  {
+    "id": "protocol-pacing",
+    "room": "chess",
+    "status": "Hold",
+    "finding": "Even spending remained competitive with learned pacing.",
+    "library": "nectere/cogitamus/search",
+    "source": "nectere",
+    "protocol": "experiments/latent-coordination/cogito/memory/elora/shared/learned/chess/adaptive/PROTOCOL.md",
+    "evidence": "experiments/latent-coordination/cogito/memory/elora/shared/learned/chess/adaptive/scores.json",
+    "sha256": "e291a41915f58a311181b26de5c48de84af9f88fc0dd2256020aa4a9c533e86a"
+  },
+  {
+    "id": "protocol-carry-over",
+    "room": "chess",
+    "status": "Control",
+    "finding": "Compare under a hard per-game cap and include interrupted iterations.",
+    "library": "nectere/cogitamus/search",
+    "source": "nectere",
+    "protocol": "experiments/latent-coordination/cogito/memory/elora/shared/learned/chess/adaptive/bank/PROTOCOL.md",
+    "evidence": "experiments/latent-coordination/cogito/memory/elora/shared/learned/chess/adaptive/bank/strict_scores.json",
+    "sha256": "a94819bd0dd2a8c9901fdb1af0125b029ad025a85ef6d2e56f2ddac7c58aa5c4"
+  },
+  {
+    "id": "protocol-defense",
+    "room": "chess",
+    "status": "Study",
+    "finding": "Saved draws against the previous cap. Simple pacing remained competitive.",
+    "library": "nectere/cogitamus/search",
+    "source": "nectere",
+    "protocol": "experiments/latent-coordination/cogito/memory/elora/shared/learned/chess/adaptive/bank/defense/PROTOCOL.md",
+    "evidence": "experiments/latent-coordination/cogito/memory/elora/shared/learned/chess/adaptive/bank/defense/comparison.json",
+    "sha256": "fa4d6c93ab9b44aacf9a88224cd5f010a70eb35efae23f2fdd446695ab115169"
+  },
+  {
+    "id": "protocol-defender-routing",
+    "room": "chess",
+    "status": "Control",
+    "finding": "Keep simple pacing as the inexpensive reference. Fewer consultations alone do not establish stronger play.",
+    "library": "nectere/cogitamus/search",
+    "source": "nectere",
+    "protocol": "experiments/latent-coordination/cogito/memory/elora/shared/learned/chess/adaptive/bank/defense/gate/PROTOCOL.md",
+    "evidence": "experiments/latent-coordination/cogito/memory/elora/shared/learned/chess/adaptive/bank/defense/gate/scores.json",
+    "sha256": "874d4d93e7bf023dbe07ae6cc29a0eb6ba8e770b47769ee09f988e706a03e463"
+  },
+  {
+    "id": "protocol-seven-turn-pause",
+    "room": "chess",
+    "status": "Study",
+    "finding": "Keep the opposite-hypothesis experiment. Await replication before using the pause.",
+    "library": "nectere/cogitamus/search",
+    "source": "nectere",
+    "protocol": "experiments/latent-coordination/cogito/memory/elora/shared/learned/chess/adaptive/bank/defense/gate/research/PROTOCOL.md",
+    "evidence": "experiments/latent-coordination/cogito/memory/elora/shared/learned/chess/adaptive/bank/defense/gate/research/results.json",
+    "sha256": "990c550f320032a28151ff042412f129640e4e05def087bea1aed992798ead37"
+  },
+  {
+    "id": "protocol-replication",
+    "room": "chess",
+    "status": "Hold",
+    "finding": "The draw gain did not repeat on new openings. Leave the pause off.",
+    "library": "nectere/cogitamus/search",
+    "source": "nectere",
+    "protocol": "experiments/latent-coordination/cogito/memory/elora/shared/learned/chess/adaptive/bank/defense/gate/research/discovery/PROTOCOL.md",
+    "evidence": "experiments/latent-coordination/cogito/memory/elora/shared/learned/chess/adaptive/bank/defense/gate/research/discovery/results.json",
+    "sha256": "380b71c906131be93b49d74b5d56766e955aba85f87bb96c8a82c311c44800ef"
+  },
+  {
+    "id": "protocol-pooled-memory",
+    "room": "transfer",
+    "status": "Hold",
+    "finding": "Keep game populations apart. Pooling reduced both specialist scores.",
+    "library": "nectere/cogitamus/search",
+    "source": "nectere",
+    "protocol": "experiments/latent-coordination/cogito/memory/elora/shared/learned/transfer/PROTOCOL.md",
+    "evidence": "experiments/latent-coordination/cogito/memory/elora/shared/learned/transfer/evidence/results.json",
+    "sha256": "f53c50bcd1dbb3cb5b9ffc9717fe77d68a068f327ee67aa9054569ea17c4736d"
+  },
+  {
+    "id": "protocol-mandatory-advice",
+    "room": "transfer",
+    "status": "Hold",
+    "finding": "Trust-weighted advice helped chess and hurt checkers.",
+    "library": "nectere/cogitamus/search",
+    "source": "nectere",
+    "protocol": "experiments/latent-coordination/cogito/memory/elora/shared/learned/transfer/council/PROTOCOL.md",
+    "evidence": "experiments/latent-coordination/cogito/memory/elora/shared/learned/transfer/council/results.json",
+    "sha256": "282f91f476e6f3958f39cf8fcb1c7cea51bc3de9bba023802d7141c11a3cc2aa"
+  },
+  {
+    "id": "protocol-selective-advice-and-tactics",
+    "room": "transfer",
+    "status": "Baseline",
+    "finding": "Use tactical three-ply search for strength and reply reuse for fast two-ply chess. Keep learned advice as a separate ablation.",
+    "library": "nectere/cogitamus/search",
+    "source": "nectere",
+    "protocol": "experiments/latent-coordination/cogito/memory/elora/shared/learned/transfer/autonomy/PROTOCOL.md",
+    "evidence": "experiments/latent-coordination/cogito/memory/elora/shared/learned/transfer/autonomy/evidence/duel.json",
+    "sha256": "1c678e59e22c5fe39627f5ee1c972d83b4aa47d661a77f3dc553d4d105c4d22c"
+  },
+  {
+    "id": "protocol-single-branch-extension",
+    "room": "transfer",
+    "status": "Hold",
+    "finding": "The frozen policy failed its paired comparisons. Keep the incumbent.",
+    "library": "nectere/cogitamus/search",
+    "source": "nectere",
+    "protocol": "experiments/latent-coordination/cogito/memory/elora/shared/learned/transfer/imagination/PROTOCOL.md",
+    "evidence": "experiments/latent-coordination/cogito/memory/elora/shared/learned/transfer/imagination/evidence/results.json",
+    "sha256": "4a0fd9436406ff4c001524b359a3c531e4c6e7399959384b229d3a0e50140f13"
+  },
+  {
+    "id": "lab-cogitamus",
+    "room": "teaching",
+    "status": "Control",
+    "finding": "Frozen routing improved from 384 to 1,152 correct with four examples and returned to 384 after clearing. Keep the matching symbolic rule.",
+    "library": "cogitamus/teaching",
+    "source": "cogitamus",
+    "protocol": "lab/lessons/README.md",
+    "evidence": "lab/lessons/results.json",
+    "sha256": "52beba804735f9ddbbb6d961e449d9e6ddd10ce4793e14b5b21ef3a5b25c752d"
+  },
+  {
+    "id": "lab-cogito",
+    "room": "teaching",
+    "status": "Control",
+    "finding": "Compare paired projects and swap the evidence before attributing a patch decision to a learner. Exact coverage was sufficient here.",
+    "library": "cogitamus/teaching",
+    "source": "cogitamus",
+    "protocol": "lab/patch/README.md",
+    "evidence": "lab/patch/results.json",
+    "sha256": "1b8b4352b3e52885d347a1b7790df8da58daf798614f6004e2e5f941ebed3b15"
+  },
+  {
+    "id": "lab-one-more-observation",
+    "room": "teaching",
+    "status": "Control",
+    "finding": "The fixed extra question resolved the engineered ambiguity. Preserve the wrong-world answer control.",
+    "library": "cogitamus/teaching",
+    "source": "cogitamus",
+    "protocol": "lab/lessons/INTERACTION.md",
+    "evidence": "lab/lessons/interaction.json",
+    "sha256": "6cefd458ea1299b87b957d0458a3b26731a2c7d4ecbcaa7f991f170a25b79b50"
+  },
+  {
+    "id": "lab-spoken-digits",
+    "room": "audio",
+    "status": "Study",
+    "finding": "Switch the lessons on the same human digit recordings to isolate routing from recognition. The vocabulary was deliberately small.",
+    "library": "cogitamus/lab/human",
+    "source": "cogitamus",
+    "protocol": "lab/human/README.md",
+    "evidence": "lab/human/results.json",
+    "sha256": "e16e2d7c576931770a1731923f55666c732c03869713f00e98507487f7c67c4b"
+  },
+  {
+    "id": "lab-conversation",
+    "room": "audio",
+    "status": "Study",
+    "finding": "Recompute the location chain after a container moves. The transcript shows a bounded dialogue.",
+    "library": "cogitamus/lab/talk",
+    "source": "cogitamus",
+    "protocol": "lab/talk/README.md",
+    "evidence": "lab/talk/demo/trace.json",
+    "sha256": "7b7387953f87b8047551061b33c0953be5567224e89f1cc65a933236427c4e4a"
+  },
+  {
+    "id": "lab-tell-one-mind-ask-another",
+    "room": "dialogue",
+    "status": "Study",
+    "finding": "Split a fact chain between two agents. Check recovery after the teacher stops and again after clearing the transfer.",
+    "library": "cogitamus/lab/talk",
+    "source": "cogitamus",
+    "protocol": "lab/talk/COLLECTIVE.md",
+    "evidence": "lab/talk/collective-results.json",
+    "sha256": "a77da653bc82998ee4b66e281f2052e62658cab5ee616fe459faba1e9d4fb832"
+  },
+  {
+    "id": "lab-two-physical-minds",
+    "room": "dialogue",
+    "status": "Study",
+    "finding": "Keep the receiver and sender on separate hosts when measuring transport. Separate speech recognition from belief exchange.",
+    "library": "cogitamus/lab/talk",
+    "source": "cogitamus",
+    "protocol": "lab/talk/DEVICES.md",
+    "evidence": "lab/talk/device-evidence/human/trace.json",
+    "sha256": "f92bd197a9ad7ee6519703a7f06480c96191243d6f354a104579e240ff7a2ac0"
+  },
+  {
+    "id": "lab-unfamiliar-names-and-uncertainty",
+    "room": "dialogue",
+    "status": "Study",
+    "finding": "Preserve literal unfamiliar names, conflicts and qualified reports. A retraction must remove its consequences.",
+    "library": "cogitamus/lab/talk",
+    "source": "cogitamus",
+    "protocol": "lab/talk/LANGUAGE.md",
+    "evidence": "lab/talk/language-results.json",
+    "sha256": "bb03a8358dfb2de325c775e57780251d3ffdc7dec76bb8a909fa75f670466f7f"
+  },
+  {
+    "id": "lab-events-intentions-and-relationships",
+    "room": "dialogue",
+    "status": "Study",
+    "finding": "Distinguish a planned handoff from an observed transfer. Score event interpretation separately from speech errors.",
+    "library": "cogitamus/lab/talk",
+    "source": "cogitamus",
+    "protocol": "lab/talk/EVENTS.md",
+    "evidence": "lab/talk/event-results.json",
+    "sha256": "29b537e9afac96b8d59b24e300bb6ab6217595b49f3d0e2457e73dcf0feaa24c"
+  },
+  {
+    "id": "lab-conversational-initiative",
+    "room": "dialogue",
+    "status": "Study",
+    "finding": "Ask for the missing fact and follow up only after relevant evidence changes.",
+    "library": "cogitamus/lab/talk",
+    "source": "cogitamus",
+    "protocol": "lab/talk/INITIATIVE.md",
+    "evidence": "lab/talk/initiative-results.json",
+    "sha256": "3e67ac4fc038f74ad6c02c6ee42c885cad4c49ab6290b24e1feebd0ec30d9a26"
+  },
+  {
+    "id": "lab-curiosity",
+    "room": "investigation",
+    "status": "Study",
+    "finding": "Measure the gain per paid question using paired worlds and a fixed query budget.",
+    "library": "cogitamus/lab/curiosity",
+    "source": "cogitamus",
+    "protocol": "lab/talk/CURIOSITY.md",
+    "evidence": "lab/talk/curiosity-results.json",
+    "sha256": "36e3f12f444cef2dd20af89ab2fe2a2dbed2554cdb08e4989fa080174ef57ecd"
+  },
+  {
+    "id": "lab-adaptive-curiosity",
+    "room": "investigation",
+    "status": "Study",
+    "finding": "Probe changed witnesses under the same one-question cap. Count the cost of unnecessary probes on stable evidence.",
+    "library": "cogitamus/lab/curiosity",
+    "source": "cogitamus",
+    "protocol": "lab/talk/ADAPTIVE.md",
+    "evidence": "lab/talk/selective-results.json",
+    "sha256": "61dd61db06832cb3856964e0329d390173a051e0c7ccb05df18e4b89fab01db7"
+  },
+  {
+    "id": "lab-epistemic-trust",
+    "room": "investigation",
+    "status": "Study",
+    "finding": "Track common origins before counting corroboration. Query reliability depends on the topic.",
+    "library": "cogitamus/lab/trust",
+    "source": "cogitamus",
+    "protocol": "lab/talk/TRUST.md",
+    "evidence": "lab/talk/trust-results.json",
+    "sha256": "43838295d95c6dd2279b58594f456881757e001c2d46b1dfe5408fb8ada9197c"
+  },
+  {
+    "id": "lab-belief-revision",
+    "room": "investigation",
+    "status": "Study",
+    "finding": "Retract downstream beliefs and notify recipients who relied on the invalid premise.",
+    "library": "cogitamus/lab/revision",
+    "source": "cogitamus",
+    "protocol": "lab/talk/REVISION.md",
+    "evidence": "lab/talk/revision-results.json",
+    "sha256": "6cd65b7b2f733c413230fa1cc3857f149aeffd8243867367967871acd1095d71"
+  },
+  {
+    "id": "lab-autonomous-investigation",
+    "room": "investigation",
+    "status": "Study",
+    "finding": "Lock the indirect test before grading against hidden truth. Track which corrections actually help.",
+    "library": "cogitamus/lab/investigation",
+    "source": "cogitamus",
+    "protocol": "lab/talk/INVESTIGATION.md",
+    "evidence": "lab/talk/investigation-results.json",
+    "sha256": "34d95ff14ceb347fad24865aff11386155e2d31dce64f5ac3a0081b8adfb5bf0"
+  },
+  {
+    "id": "lab-self-calibrating-investigation",
+    "room": "investigation",
+    "status": "Study",
+    "finding": "Recheck agreement after a sensor is repaired. Fixed rankings can continue ignoring a recovered source.",
+    "library": "cogitamus/lab/calibration",
+    "source": "cogitamus",
+    "protocol": "lab/talk/CALIBRATION.md",
+    "evidence": "lab/talk/calibration-results.json",
+    "sha256": "b4e8bc102307c767b1eb7d232fc65f48ef66a0ef4a7b8fd13c7c806e7c28ba21"
+  },
+  {
+    "id": "lab-shared-errors",
+    "room": "investigation",
+    "status": "Study",
+    "finding": "Treat correlated readers as one potential failure. Seek an independent view when a group changes together.",
+    "library": "cogitamus/lab/shared",
+    "source": "cogitamus",
+    "protocol": "lab/talk/SHARED.md",
+    "evidence": "lab/talk/shared-results.json",
+    "sha256": "d058d9b23deb04aff3fe0051694d1664d7acfc9c1b2bcab8fb7eda943273dcc0"
+  },
+  {
+    "id": "lab-active-experimentation",
+    "room": "verification",
+    "status": "Study",
+    "finding": "Replicate an intervention on fresh targets before acting on an apparent effect.",
+    "library": "cogitamus/review",
+    "source": "cogitamus",
+    "protocol": "lab/talk/INTERVENTION.md",
+    "evidence": "lab/talk/intervention-results.json",
+    "sha256": "56255035ab8898bc0f0e2976c306ea29729a6529d081f65e4850fbd02c6fe35a"
+  },
+  {
+    "id": "lab-independent-verification",
+    "room": "verification",
+    "status": "Study",
+    "finding": "Keep verification within the two-check allowance and measure performance as experience accrues.",
+    "library": "cogitamus/review",
+    "source": "cogitamus",
+    "protocol": "lab/talk/VERIFICATION.md",
+    "evidence": "lab/talk/verification-results.json",
+    "sha256": "3f3b9cbe363c0bc5fe1ce00abad017994b6443950bd28afceadf70fd379ea2bd"
+  },
+  {
+    "id": "lab-intellectual-humility",
+    "room": "verification",
+    "status": "Study",
+    "finding": "Include confident mistakes when deciding whether a challenge merits one of the remaining tests.",
+    "library": "cogitamus/review",
+    "source": "cogitamus",
+    "protocol": "lab/talk/HUMILITY.md",
+    "evidence": "lab/talk/humility-results.json",
+    "sha256": "219035dc061e02c68359b7251732daefae3fb45379b60a6cbde33394dd71ab79"
+  },
+  {
+    "id": "lab-verifying-the-verifier",
+    "room": "verification",
+    "status": "Study",
+    "finding": "Spend a check on an independent verifier when suspected shared errors could change the decision. Use fresh trials.",
+    "library": "cogitamus/review",
+    "source": "cogitamus",
+    "protocol": "lab/talk/VERIFIER.md",
+    "evidence": "lab/talk/verifier-holdout.json",
+    "sha256": "fc6964ebd35cebcc124db81644f82337082fa26767af73b3a0298e313ad40876"
+  },
+  {
+    "id": "lab-inventing-an-independent-test",
+    "room": "verification",
+    "status": "Study",
+    "finding": "Design two independent measurements when three witnesses could share an error. Retain controls in clean conditions.",
+    "library": "cogitamus/review",
+    "source": "cogitamus",
+    "protocol": "lab/talk/INVENTION.md",
+    "evidence": "lab/talk/invention-results.json",
+    "sha256": "a4d520f4dc22799abded85dfd6483b58066ed21e9f990a9feb070779f6c09be6"
+  },
+  {
+    "id": "lab-learning-the-instrument",
+    "room": "teaching",
+    "status": "Study",
+    "finding": "Transfer the calibrated instrument and its lineage to a fresh planner. Repeated teaching can carry the same error forward.",
+    "library": "cogitamus/review",
+    "source": "cogitamus",
+    "protocol": "lab/talk/DISCOVERY.md",
+    "evidence": "lab/talk/discovery-lineage.json",
+    "sha256": "ea6b67a6740497a30f1ddec0350064dac5f007aa1725e38ef694a6507fb5165e"
+  },
+  {
+    "id": "lab-learning-a-nonlinear-model",
+    "room": "teaching",
+    "status": "Study",
+    "finding": "Test paired instruments before attributing improved transfer to weights alone. Retain both the fitted rule and its parameters.",
+    "library": "cogitamus/review",
+    "source": "cogitamus",
+    "protocol": "lab/talk/STRUCTURE.md",
+    "evidence": "lab/talk/structure-twins.json",
+    "sha256": "909bb864482f7551db3868ebb2682f5754215ec280a7374d583e5e36f735e6e3"
+  },
+  {
+    "id": "lab-recursive-model-discovery",
+    "room": "teaching",
+    "status": "Study",
+    "finding": "Measure held-out error before expanding the model and test the replacement on independent cases.",
+    "library": "cogitamus/review",
+    "source": "cogitamus",
+    "protocol": "lab/talk/RECURSIVE.md",
+    "evidence": "lab/talk/recursive-holdout.json",
+    "sha256": "0332bbad2734f54f8145a262bd67507bc71f3390573a101745059cc657377935"
+  },
+  {
+    "id": "lab-teaching-uncertainty",
+    "room": "teaching",
+    "status": "Study",
+    "finding": "Include the teacher's error count in the lesson. Reserve a check for the pupil to challenge inherited confidence.",
+    "library": "cogitamus/review",
+    "source": "cogitamus",
+    "protocol": "lab/talk/UNCERTAINTY.md",
+    "evidence": "lab/talk/uncertainty-stress.json",
+    "sha256": "7a06b075d959731fc4bd89a38fdb7d559a18757815717495de831a53e04dfc40"
+  },
+  {
+    "id": "lab-independent-skepticism",
+    "room": "teaching",
+    "status": "Study",
+    "finding": "Allocate two independent checks across eight teachers. Keep the recency comparison and score both stable and changing sources.",
+    "library": "cogitamus/review",
+    "source": "cogitamus",
+    "protocol": "lab/talk/SKEPTICISM.md",
+    "evidence": "lab/talk/skepticism-recency.json",
+    "sha256": "c5192f5493411ddde0c4fe9c52b1401a614804c98fe8d1674cae18fc560a64b1"
+  },
+  {
+    "id": "pilot",
+    "room": "forecast",
+    "status": "Hold",
+    "finding": "Raw counts reduced correct forecasts from 93 to 77 of 256. Keep a no-memory comparison.",
+    "library": "memoria/bank",
+    "source": "memoria",
+    "evidence": "results/pilot/score.json",
+    "sha256": "79ee0c3c0b954914ff0b43220e8bd3187410b90681209de5097bfd5a879a6032"
+  },
+  {
+    "id": "confirmation",
+    "room": "forecast",
+    "status": "Control",
+    "finding": "Matching percentages scored 153 versus 86 in the wrong room. Direct Fari frequencies scored 191. Preserve room boundaries.",
+    "library": "memoria/bank",
+    "source": "memoria",
+    "evidence": "results/confirm/score.json",
+    "sha256": "1226bb7af8751c83a6f7c040311091477db418ef0b7645827ffa5f8cd9d421a7"
+  },
+  {
+    "id": "scale",
+    "room": "forecast",
+    "status": "Study",
+    "finding": "At 4,096 contributors per room direct lookup stayed at 191. Under drift the inherited percentages reduced accuracy. Check for stale evidence.",
+    "library": "memoria/bank",
+    "source": "memoria",
+    "evidence": "results/scale/score.json",
+    "sha256": "21ac8dac4c5691da1c135509e4e7d89f3e3137113436dd27ac18ccc7d723feab"
+  },
+  {
+    "id": "precision",
+    "room": "forecast",
+    "status": "Control",
+    "finding": "Preserve the leading count when rounding. Separate teacher forecasts from observed outcomes. They scored 17 versus 34 on 42 covered cases.",
+    "library": "memoria/bank",
+    "source": "memoria",
+    "evidence": "precision/results/summary.json",
+    "sha256": "10292a65c574d793aaba4d529a9ba3f035647b33a57a2c6a4b3cd3cb6f7f5943"
+  },
+  {
+    "id": "handoff",
+    "room": "forecast",
+    "status": "Control",
+    "finding": "Keep the original vote distribution available when adjusting the recommendation for a reader.",
+    "library": "memoria/routing",
+    "source": "memoria",
+    "evidence": "handoff/results/score.json",
+    "sha256": "089dc177a7c90212df735eb804f0081bac8a9c9e0bf461f8c1f852ed4a4382b7"
+  },
+  {
+    "id": "handoff-validation",
+    "room": "forecast",
+    "status": "Control",
+    "finding": "The adjusted handoff scored 828 of 1,152 versus 824 by direct teacher lookup. Use lookup as the comparator.",
+    "library": "memoria/routing",
+    "source": "memoria",
+    "evidence": "handoff/results/validation/score.json",
+    "sha256": "2c00d41f043adb9f8c01d904a8991f41cbffd5e55962ed02c06e284a9debecf6"
+  },
+  {
+    "id": "composition",
+    "room": "paths",
+    "status": "Study",
+    "finding": "The same maps produced very different scores under endpoint and chain prompts. Record the requested output format.",
+    "library": "memoria/compose/route.fari",
+    "source": "memoria",
+    "evidence": "compose/results/score.json",
+    "sha256": "1c7fac488c89583cdf8b37913431d6d7844478464c6b8862cb7719f362c630e3"
+  },
+  {
+    "id": "composition-merge",
+    "room": "paths",
+    "status": "Control",
+    "finding": "Include converging paths so endpoint matches cannot hide a wrong intermediate state.",
+    "library": "memoria/compose/route.fari",
+    "source": "memoria",
+    "evidence": "compose/results/merge/score.json",
+    "sha256": "63042a783aa6cadae7028f3556112a4fbc307453de5f4db554f00841b8ec1104"
+  },
+  {
+    "id": "composition-holdout",
+    "room": "paths",
+    "status": "Study",
+    "finding": "The frozen student traced 627 of 648 fresh three-step routes. Verify each step independently.",
+    "library": "memoria/compose/route.fari",
+    "source": "memoria",
+    "evidence": "compose/results/holdout/score.json",
+    "sha256": "50a7a67f6e2c1a632016c358c0230656131c8ca58be19876f662cd56f264feba"
+  },
+  {
+    "id": "retrieval",
+    "room": "paths",
+    "status": "Study",
+    "finding": "Distinguish retrieval success from completion conditional on the correct cards. Count failures in the end-to-end denominator.",
+    "library": "memoria/retrieve/search.fari",
+    "source": "memoria",
+    "evidence": "retrieve/results/score.json",
+    "sha256": "434a12a58db42f4609e826273476979185fb625503eb171a97ac92d4dae0058a"
+  },
+  {
+    "id": "query",
+    "room": "paths",
+    "status": "Study",
+    "finding": "Lock each query before comparing to the target. Track the first wrong retrieval separately.",
+    "library": "memoria/retrieve/search.fari",
+    "source": "memoria",
+    "evidence": "retrieve/results/query-score.json",
+    "sha256": "641a52b5c1854194982e5ea2529dc6b037c5614ec0d9cf6c812de76b57d7c7e1"
+  },
+  {
+    "id": "fields",
+    "room": "paths",
+    "status": "Study",
+    "finding": "Use typed fields to isolate mistakes in parsing the clue from errors following a link.",
+    "library": "memoria/retrieve/search.fari",
+    "source": "memoria",
+    "evidence": "retrieve/results/field-score.json",
+    "sha256": "d68754a1d25f1b4530e0760bd00fdacf7522cb2cec23a46ce28a3674b6629a53"
+  },
+  {
+    "id": "guide",
+    "room": "paths",
+    "status": "Study",
+    "finding": "Keep reworded clues in validation. Wording changed recovery from 34 to 61 routes out of 128.",
+    "library": "memoria/retrieve/search.fari",
+    "source": "memoria",
+    "evidence": "retrieve/results/guide-score.json",
+    "sha256": "2afdaa67ecec80bbf2e1edf7b0c87389704d1072797ab42b1f45944099db66f5"
+  },
+  {
+    "id": "beam",
+    "room": "paths",
+    "status": "Control",
+    "finding": "With receipts three paths plus backtracking tied twelve at 108. Keep deferred candidates and test missing receipts.",
+    "library": "memoria/beam/frontier.fari",
+    "source": "memoria",
+    "evidence": "beam/results/summary.json",
+    "sha256": "6eef8d9a4970c453b465a647a89e9492a35d8ed3063d961cf87256322412e731"
+  },
+  {
+    "id": "flash",
+    "room": "paths",
+    "status": "Hold",
+    "finding": "Receipts lowered one reader from 128 to 109 correct. Preserve a zero-assistance option.",
+    "library": "memoria/beam/frontier.fari",
+    "source": "memoria",
+    "evidence": "flash/results/score.json",
+    "sha256": "3e6d67b3312f0d71e48c5c8506bf7e6b1c5d4d908580b21c3de9fcf40efcb112"
+  },
+  {
+    "id": "trust",
+    "room": "routing",
+    "status": "Study",
+    "finding": "Tune assistance separately per reader on past outcomes. Allow zero reliance. Only promote a route already on the shortlist.",
+    "library": "memoria/routing",
+    "source": "memoria",
+    "evidence": "trust/results/score.json",
+    "sha256": "c273af2f6daef7555889cfd5429734b1bd3b88bac7d546ad425c770cdeca24ff"
+  },
+  {
+    "id": "domains",
+    "room": "routing",
+    "status": "Study",
+    "finding": "Track topic and source together. Measure specialist selection separately from the accuracy of its forecast.",
+    "library": "memoria/routing",
+    "source": "memoria",
+    "evidence": "domains/results/score.json",
+    "sha256": "2aab37a5099f7882a737bfb40320135e9a11a34806752760a26de2a7c5ac0c31"
+  },
+  {
+    "id": "focus",
+    "room": "routing",
+    "status": "Study",
+    "finding": "Compare a focused history row with the full table. Verify the inferred topic before attributing errors to the specialist.",
+    "library": "memoria/routing",
+    "source": "memoria",
+    "evidence": "domains/results/focus-score.json",
+    "sha256": "35456a6f925a024e347b0a02b350789881e13ae28596fa009a3d987882af776b"
+  },
+  {
+    "id": "domains-repeat",
+    "room": "routing",
+    "status": "Control",
+    "finding": "Keep the unfocused full table on new topics as a comparison for topic-first routing.",
+    "library": "memoria/routing",
+    "source": "memoria",
+    "evidence": "domains/results/new/score.json",
+    "sha256": "3d8827f55788a9fb435f43c03ee68407a037a41ec02e974264b4c463065a95ca"
+  },
+  {
+    "id": "focus-repeat",
+    "room": "routing",
+    "status": "Study",
+    "finding": "In confirmation the focused row selected the specialist 279 times versus 100 for the full table. Topic plus Fari selected 281 with 252 correct forecasts.",
+    "library": "memoria/routing",
+    "source": "memoria",
+    "evidence": "domains/results/new/focus-score.json",
+    "sha256": "e0808af50676b8008428538d66a883e7e6ffcec7d1a5501b3645ec432bb1dba4"
+  },
+  {
+    "id": "shift",
+    "room": "routing",
+    "status": "Study",
+    "finding": "A two-win switch margin in matched eight-event windows reduced false redirects but delayed recovery.",
+    "library": "memoria/routing",
+    "source": "memoria",
+    "evidence": "shift/results/score.json",
+    "sha256": "ab466a30192a8a8a388ca0cd6f8b236ba7da7e94472790b648e3f3ee86a7be1f"
+  },
+  {
+    "id": "curiosity",
+    "room": "routing",
+    "status": "Study",
+    "finding": "Grade only consulted sources. Forced visits revealed improved outsiders and cost accuracy on stable topics.",
+    "library": "memoria/routing",
+    "source": "memoria",
+    "evidence": "curiosity/results/score.json",
+    "sha256": "76d0991199d02ebf54979e42f0a787a7b8e01ae2686bafd12c628edf06ced0eb"
+  },
+  {
+    "id": "curiosity-repeat",
+    "room": "routing",
+    "status": "Study",
+    "finding": "Count temporary false starts and stable losses alongside adoption of an improved outsider.",
+    "library": "memoria/routing",
+    "source": "memoria",
+    "evidence": "curiosity/results/repeat.json",
+    "sha256": "cc42a8377903074b4beb9c9ab54e2c7c81b82c6d197b0d2601e54187e6a42a05"
+  },
+  {
+    "id": "budget",
+    "room": "routing",
+    "status": "Study",
+    "finding": "Prioritize the topic at highest risk under a shared probe allowance. Include skipping probes on short horizons.",
+    "library": "memoria/routing",
+    "source": "memoria",
+    "evidence": "budget/results/score.json",
+    "sha256": "b415efb3469676a4cfc7a914c72f25574c18f8f22cdfe94ef028c29185002cee"
+  },
+  {
+    "id": "budget-follow",
+    "room": "routing",
+    "status": "Study",
+    "finding": "Charge all forced visits when comparing allocation strategies. Compare with rotation and no probing.",
+    "library": "memoria/routing",
+    "source": "memoria",
+    "evidence": "budget/results/follow.json",
+    "sha256": "d52aa9d0357f857bf15e50d5cc595e1366a24ec4b1f8a4b8e5fb2755d397231c"
+  },
+  {
+    "id": "horizon",
+    "room": "routing",
+    "status": "Study",
+    "finding": "Stopping forced probes after 96 rounds overtook skipping at round 150 in the early-change simulation. Keep a continuous probe control.",
+    "library": "memoria/routing",
+    "source": "memoria",
+    "evidence": "budget/results/horizon.json",
+    "sha256": "ca9e874394e4b875a611b6c5a2bb80d64888a09151995b9bf735ba7e3ee7f00b"
+  },
+  {
+    "id": "renewal",
+    "room": "routing",
+    "status": "Study",
+    "finding": "Reopen exploration after repeated errors under drift. Error alarms miss quiet improvements.",
+    "library": "memoria/routing",
+    "source": "memoria",
+    "evidence": "renewal/results/score.json",
+    "sha256": "3069e417cb31a15ccf387ed9a2b01d81834083a4eb243a4edaca457409e2d297"
+  },
+  {
+    "id": "intrinsic",
+    "room": "routing",
+    "status": "Study",
+    "finding": "Shrink estimates from sparse lifetime histories before allocating curiosity to a neglected contributor.",
+    "library": "memoria/routing",
+    "source": "memoria",
+    "evidence": "intrinsic/results/score.json",
+    "sha256": "73b2683a1368fd60f1d155cf664bcda73dbf0303d0e250ee762f20fce1a0683f"
+  },
+  {
+    "id": "intrinsic-long",
+    "room": "routing",
+    "status": "Study",
+    "finding": "Lifetime history detected 1,085 of 3,746 improvements versus 546 with alarms. Preserve the long follow-up.",
+    "library": "memoria/routing",
+    "source": "memoria",
+    "evidence": "intrinsic/results/long-score.json",
+    "sha256": "954071457d51f5b23b3fa07eef421346fbd46d2e44d37ea994fcc5e466f00b16"
+  },
+  {
+    "id": "targeting",
+    "room": "routing",
+    "status": "Study",
+    "finding": "Targeted revisits recovered 1,258 missed gains and lost 136 previous successes. Recheck costs when improvements are uniformly distributed.",
+    "library": "memoria/routing",
+    "source": "memoria",
+    "evidence": "targeting/results/score.json",
+    "sha256": "74ecd388ff345f1d298560d48c8a5044964ba73342696e0df3e1d28f96095140"
+  },
+  {
+    "id": "adaptive",
+    "room": "routing",
+    "status": "Study",
+    "finding": "Adapting reliance on recurrence gained 47,305 predictions over the strongest fixed blend in simulation. Keep independent schedules and graded-source-only feedback.",
+    "library": "memoria/routing",
+    "source": "memoria",
+    "evidence": "adaptive/results/score.json",
+    "sha256": "2df92ab10bc69654eeaab95bdfc3a8e26d5632856cb7beec4dcd10ff7a73e774"
+  },
+  {
+    "id": "ember-fit",
+    "room": "checkers",
+    "status": "Study",
+    "finding": "Evaluate a frozen checkers checkpoint against a fixed opponent. Use the same features for both sides of ablations.",
+    "source": "nectere",
+    "evidence": "experiments/ember-library/results/report.json",
+    "sha256": "8a4607aff45b38af83bab48fd20b92bb02025a5d7403140ca6d841494512c7fb"
+  },
+  {
+    "id": "ember-transfer",
+    "room": "checkers",
+    "status": "Study",
+    "finding": "Test a new reader against the published checkpoint and retain control weights to isolate transfer.",
+    "source": "nectere",
+    "evidence": "experiments/ember-library/results/transfer.json",
+    "sha256": "d253ad8aef5b20e7f6b180562a762019d8f67e8dc06da945bd7718bfd185c7d1"
+  },
+  {
+    "id": "ember-practice",
+    "room": "checkers",
+    "status": "Study",
+    "finding": "Separate practice from fresh evaluation. Record the checkpoint identity across sessions.",
+    "source": "nectere",
+    "evidence": "experiments/ember-library/results/practice.json",
+    "sha256": "6287bba44271c9680fe97092aba6e4fe4470bc4b53b60f78c120ed4e9b2bc781"
+  },
+  {
+    "id": "ember-lookahead",
+    "room": "checkers",
+    "status": "Control",
+    "finding": "Toggle reply search on identical weights. Distinguish move quality from neural prediction quality.",
+    "source": "nectere",
+    "evidence": "experiments/ember-library/results/matches.json",
+    "sha256": "0fdb35a8d20178b588119f62641c000649b20595c30171bdd70a57cdb280dfb8"
+  },
+  {
+    "id": "resource-window",
+    "room": "capacity",
+    "status": "Hold",
+    "finding": "Resource curves are simulations with assumed throughput. Do not infer model capability or hardware performance.",
+    "source": "nectere",
+    "evidence": "experiments/stream-window/README.md",
+    "sha256": "f2b347f3c4dba7f0d5b3f818c01ead54b966a7f49c085a4fd39b3fc3811d7115"
+  },
+  {
+    "id": "latent-bridge",
+    "room": "capacity",
+    "status": "Control",
+    "finding": "Validate packet transport independently of any model benchmark. A bridge self-test only exercises the interface.",
+    "source": "nectere",
+    "evidence": "experiments/latent-rung2/README.md",
+    "sha256": "547c6875ef556bf3cf1a191012ff24e58b23902cdf7cf0ca176fc4b3d24268d5"
+  },
+  {
+    "id": "clarification",
+    "room": "dialogue",
+    "status": "Study",
+    "finding": "Propose the next question and validate the resulting fields. The saved model failed on 77 unfamiliar disputes.",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/speaker/results.json",
+    "sha256": "2e0de5fc57e07ab2092b4f3bbe3ecb959122c7189995502ab16e8a2383c0009f"
+  },
+  {
+    "id": "source-confirmation",
+    "room": "dialogue",
+    "status": "Control",
+    "finding": "Reconstruction caught the 77 visible errors. Hidden corrections can leave identical transcripts. Confirm the current full record at the source.",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/speaker/guard_results.json",
+    "sha256": "df3187e4928cc4860344ec3a07787d1f19ab29b1e23a40b069865c8636d58b59"
+  },
+  {
+    "id": "dialect",
+    "room": "dialogue",
+    "status": "Hold",
+    "finding": "Swapping listeners reduced flag recovery to near chance and the fixed code was stronger. Bind learned words to both endpoints and model version.",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/dialect/results.json",
+    "sha256": "55a73a9900b2bb5d038b88e807cbb62eefd7483abfdf3a7d73b4e0e8d6381e3f"
+  },
+  {
+    "id": "review-forecast",
+    "room": "coding",
+    "status": "Hold",
+    "finding": "Shuffled labels beat the learned ensemble on both scores. Retain the existing routing control pending prospective data.",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/forecast/results.json",
+    "sha256": "02950d92186d9c5732df28787072436c54771596e373f7c69093b3ee0b0ff4e5"
+  },
+  {
+    "id": "frame-order",
+    "room": "dialogue",
+    "status": "Control",
+    "finding": "Check sender, ordering, references and matching roots. Score the answer independently of message validity.",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/framecheck/results.json",
+    "sha256": "c22d44d5618dc016d41fae4719b41422ecb36bc82789dccd00c9e00ff2ace824"
+  },
+  {
+    "id": "frame-word",
+    "room": "dialogue",
+    "status": "Control",
+    "finding": "Check the compact word adapter independently of the language task. A valid frame can carry a wrong answer.",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/framecheck/dialect/results.json",
+    "sha256": "c18d7be26d2a15baa0ec9e177114fd4aebccc15d1fb4fd305f354d2f700e48f9"
+  },
+  {
+    "id": "registry",
+    "room": "dialogue",
+    "status": "Control",
+    "finding": "Retain the registry tests alongside message verification. They are local checks only.",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/registry/registry_test.go",
+    "sha256": "60ccb67f3ff4acc0f3717da4ddaf231c9a2fcc8a7bd0206ad3709e704afd9afd"
+  },
+  {
+    "id": "beam-transition",
+    "room": "planning",
+    "status": "Study",
+    "finding": "Compare a repeated single-transition model against an exact oracle in the simulated eight-check environment.",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/beam/results/small.json",
+    "sha256": "df027602408ae55ac658ef18af404e49d4efaea5f18f1ba9fd47f15f2385bfad"
+  },
+  {
+    "id": "beam-stress",
+    "room": "planning",
+    "status": "Study",
+    "finding": "Use harder initial conditions to test three-step planning. Keep the known transition function as a comparator.",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/beam/results/stress.json",
+    "sha256": "c69b848808aa3bbdf6173db77655529cdebe6b55c7ef9b8c7b304d974646c345"
+  },
+  {
+    "id": "beam-lessons",
+    "room": "planning",
+    "status": "Study",
+    "finding": "Check which examples alter the decision under fixed transition scoring. Keep held-out instances separate.",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/beam/results/lessons.json",
+    "sha256": "bdae23b1ff6436367662cc85a2a96aa226322dbb48833c16f200bce4bfbd5188"
+  },
+  {
+    "id": "beam-parallel",
+    "room": "planning",
+    "status": "Control",
+    "finding": "Report batch latency and throughput separately. A batch of independent decisions does not measure interactive latency.",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/beam/results/parallel.json",
+    "sha256": "b1a811a5232ac232056893c3de97a36f582ba0ebe4f6f4d4ff30d96c22342b03"
+  },
+  {
+    "id": "beam-exact",
+    "room": "planning",
+    "status": "Control",
+    "finding": "Compare predicted rollouts to exact transitions under the same branch budget before crediting neural inference.",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/beam/results/exact.json",
+    "sha256": "61e655e73500ee3d41f111ff86e74a9bbb4775730d2c3c7c9f2107f46eb5af4f"
+  },
+  {
+    "id": "beam-verified",
+    "room": "planning",
+    "status": "Control",
+    "finding": "Charge verification and distinguish proposal latency from the cost of accepting the selected result.",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/beam/results/verified.json",
+    "sha256": "61ee1b55a541a0e080ef617c50d0230bad6b884eb997046093d1023d2a0a8d99"
+  },
+  {
+    "id": "beam-native",
+    "room": "planning",
+    "status": "Control",
+    "finding": "Keep native scoring as a separate measurement from network transfer and full orchestration.",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/beam/results/native.json",
+    "sha256": "56b835fb19565cd64ecd18dd6a562f50d7d6f71155803fd9afbd6a76e7c58fb6"
+  },
+  {
+    "id": "graph-stock",
+    "room": "capacity",
+    "status": "Control",
+    "finding": "Measure the original DAG scheduler on the same graph shape as its indexed version.",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/scale/results/stock.jsonl",
+    "sha256": "700aef832bd09f64d49cb940dd57f7a712f8e967f54b9071e066dc810012304a"
+  },
+  {
+    "id": "graph-indexed",
+    "room": "capacity",
+    "status": "Study",
+    "finding": "Distinguish scheduling work from resident graph size. An indexed local run gives no remote concurrency guarantee.",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/scale/results/indexed.jsonl",
+    "sha256": "cbf2c4caf11d5ac843faf41508422a13f183af9003a9e85b10141b0839708036"
+  },
+  {
+    "id": "graph-engine",
+    "room": "capacity",
+    "status": "Study",
+    "finding": "Record runnable workers and parked members separately. Budget for shared storage and wake-up overhead.",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/scale/engine/results.jsonl",
+    "sha256": "afe30463f1c5fbc756ba7f5e43920c42e2fd9ac4160280ce542ebc25f18b97ad"
+  },
+  {
+    "id": "joint-observation",
+    "room": "teaching",
+    "status": "Control",
+    "finding": "Retain the wrong-world and no-probe controls. The fixed question resolved an engineered ambiguity.",
+    "library": "cogitamus/teaching",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/lessons/interaction.json",
+    "sha256": "6cefd458ea1299b87b957d0458a3b26731a2c7d4ecbcaa7f991f170a25b79b50"
+  },
+  {
+    "id": "paired-patches",
+    "room": "teaching",
+    "status": "Control",
+    "finding": "Swap evidence between otherwise identical tasks. A fixed rule also passed the patch panel.",
+    "library": "cogitamus/teaching",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/patch/results.json",
+    "sha256": "1b8b4352b3e52885d347a1b7790df8da58daf798614f6004e2e5f941ebed3b15"
+  },
+  {
+    "id": "explorer-memory",
+    "room": "coding",
+    "status": "Study",
+    "finding": "Track exploration coverage alongside cost. Keep comparisons on the same snapshots.",
+    "library": "nectere/internal/cogitamus",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/lessons/explorer_memory.json",
+    "sha256": "3e25ac0d444d074b3092aa4e964734d8266f3277ad51f546d36d39d571abb0fe"
+  },
+  {
+    "id": "shadow",
+    "room": "coding",
+    "status": "Study",
+    "finding": "Keep shadow suggestions separate from actions. A shadow comparison cannot establish time saved on live work.",
+    "library": "nectere/internal/cogitamus",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/lessons/shadow_round2.json",
+    "sha256": "e58a3a5dbd52d402b9bda48bd5b75d1dd2c69f92eb3484fccf92c7b5c161eb2d"
+  },
+  {
+    "id": "reader-scale",
+    "room": "capacity",
+    "status": "Control",
+    "finding": "Benchmark resident readers separately from loading a new model per decision.",
+    "library": "nectere/internal/cogitamus",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/lessons/reader_scale.json",
+    "sha256": "efa05af3f7bc7a7c1f8ceb8e831fe904e3cfc1ae9f2e216ff63514057c6f7f20"
+  },
+  {
+    "id": "reader-residency",
+    "room": "capacity",
+    "status": "Control",
+    "finding": "Separate memory per reader from shared weight storage. Check the actual number of simultaneous requests.",
+    "library": "nectere/internal/cogitamus",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/lessons/reader_residency.json",
+    "sha256": "d2db1264f9d9c71b7dd5f779bc0e53ff654adcb4d325b106fd9f54c058b985f5"
+  },
+  {
+    "id": "graph-paint",
+    "room": "coding",
+    "status": "Study",
+    "finding": "Replay complete dependency graphs. A proposed profile assignment alone cannot measure downstream work quality.",
+    "library": "nectere/internal/cogitamus",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/lessons/graph_paint_sample.json",
+    "sha256": "beeb4a131662f7aa84c4cd440ac0d2d8bbc437ee1e5515bfa28e8861df383be8"
+  },
+  {
+    "id": "start-grid",
+    "room": "coding",
+    "status": "Hold",
+    "finding": "All 12,500 profile choices matched. Four eligibility decisions changed at each confidence threshold. Keep refits offline pending a routing trial.",
+    "library": "nectere/internal/cogitamus",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/lessons/start/README.md",
+    "sha256": "e1d397ff466dd72fdb91a960786b5e21a9752dd6f7e2c12b43695e58c73e90a5"
+  },
+  {
+    "id": "trial-pilot",
+    "room": "coding",
+    "status": "Study",
+    "finding": "Treat pilot observations as setup checks. Separate timing forecasts from measured duration under treatment.",
+    "library": "nectere/internal/cogitamus/experience",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/memory/experience/trial-pilot.json",
+    "sha256": "2ab1a51b61c75fd8a8a40f33748490d2a35c66e52fac5d23c2dfcb9d8b9f6110"
+  },
+  {
+    "id": "rework-flagged",
+    "room": "coding",
+    "status": "Study",
+    "finding": "Across 50 pairs rework went from seven to three. On 17 flagged pairs it went from five to three. Separate the bundled review request from compute in replication.",
+    "library": "nectere/internal/cogitamus/rework",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/memory/experience/rework/report.json",
+    "sha256": "46178d6efe1a34381adbc46fcd52dcdb93e7c20b56a83b25e46b2a0f35478e64"
+  },
+  {
+    "id": "refinements",
+    "room": "coding",
+    "status": "Study",
+    "finding": "Require independent evaluation before a proposed refinement becomes a bank observation. This is an offline bridge.",
+    "library": "nectere/internal/cogitamus/memoria",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/memory/refinements/README.md",
+    "sha256": "9e9d083f29d94425458c197fc3a89492fc7400d4e43ae37fe8b8c05dfd275971"
+  },
+  {
+    "id": "warm-speech",
+    "room": "audio",
+    "status": "Study",
+    "finding": "The 800 ms wait avoided early replies on ten synthetic requests. Test late corrections whenever reducing the allowance.",
+    "library": "nectere/cogitamus/turn",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/audio/warm/results.json",
+    "sha256": "f3165714bb888f55252ecdc7cf88146000aca02f4876df5f4b0a3ae9d5d03c08"
+  },
+  {
+    "id": "cold-speech",
+    "room": "audio",
+    "status": "Control",
+    "finding": "Measure cold startup separately from a resident listener. Do not quote either as full two-way network latency.",
+    "library": "nectere/cogitamus/turn",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/audio/cold/results.json",
+    "sha256": "64c9e5ad5ba588a5e69486a3558ac4d55b6de23d58ad4da51cbd30430d98a70c"
+  },
+  {
+    "id": "wire-units",
+    "room": "audio",
+    "status": "Control",
+    "finding": "Report text tokens, Fari words, packed fields and bytes separately. A shorter wire record gives no automatic context guarantee.",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/audio/context/results.json",
+    "sha256": "14c1e74f5a078821d72d5fd372b2ef2bf2725a3ab82b0a79ae9340dc9d330dca"
+  },
+  {
+    "id": "pcm-roundtrip",
+    "room": "audio",
+    "status": "Control",
+    "finding": "Test stereo token encoding, file reopening and damaged inputs separately from recognition of natural speech.",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/audio/native/results.json",
+    "sha256": "e15d335b48df3b3c1c903d6168d6e95d3339d6520c6a26ce33cd9a75c95d5c58"
+  },
+  {
+    "id": "ear",
+    "room": "audio",
+    "status": "Study",
+    "finding": "The isolated synthetic digit classifier scored 78 of 84 clips. Count errors by voice as well as speed.",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/ear/results.json",
+    "sha256": "48076ec92f992aed08c0b073d2ac5c71d822973d6206114ae9018791e7179dff"
+  },
+  {
+    "id": "ear-parity",
+    "room": "audio",
+    "status": "Control",
+    "finding": "Keep browser and reference predictions comparable on identical waveforms. Matching inference cannot establish generalization.",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/ear/js-parity.json",
+    "sha256": "25f04ca4e2d181d6a872e746e418416e873f5e4b679a48d3245e0ddcd9916933"
+  },
+  {
+    "id": "human-digits",
+    "room": "audio",
+    "status": "Study",
+    "finding": "Evaluate human recordings separately from synthetic digits. Check rejection before routing.",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/human/results.json",
+    "sha256": "e16e2d7c576931770a1731923f55666c732c03869713f00e98507487f7c67c4b"
+  },
+  {
+    "id": "human-windows",
+    "room": "audio",
+    "status": "Study",
+    "finding": "Score segmentation independently from digit classification. Evaluate overlapping windows on complete utterances.",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/human/windows.json",
+    "sha256": "fe73baa67fed9594e83c9d02fcd31d5d0e8223875854068d05bd419785b5867a"
+  },
+  {
+    "id": "human-adaptation",
+    "room": "audio",
+    "status": "Study",
+    "finding": "Compare speaker adaptation on withheld recordings. Keep enrollment examples out of scoring.",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/human/adaptation.json",
+    "sha256": "4a048d69b7621f1de263e956af976950896e8f3489211feaa055131e8ac2c831"
+  },
+  {
+    "id": "human-pairs",
+    "room": "audio",
+    "status": "Study",
+    "finding": "Measure both recognized digits in the right order. Single-digit accuracy alone cannot predict route success.",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/human/pairs.json",
+    "sha256": "5e336c52a2da92e6c0b7f0ba686a968739d93c63fbfd0457b1394e62782fd6f4"
+  },
+  {
+    "id": "talk",
+    "room": "dialogue",
+    "status": "Study",
+    "finding": "Recheck current location after a correction and include unknown objects. Keep recognition and retrieval errors distinct.",
+    "library": "cogitamus/teaching",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/talk/evaluation.json",
+    "sha256": "8fec37d7d35fae9591470d17c5e7cef5993fe69c6cc2b81833faf87051117456"
+  },
+  {
+    "id": "live-fit",
+    "room": "audio",
+    "status": "Study",
+    "finding": "Track trainable adapter size separately from the frozen model. Training completion alone says nothing about conversation quality.",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/live/gpu-run.json",
+    "sha256": "0f99ee7f2e1ad269b019727f4be4da8168ed6ab403db33235a32f95dbb4d9ac6"
+  },
+  {
+    "id": "live-comparison",
+    "room": "audio",
+    "status": "Study",
+    "finding": "Evaluate the base and tuned model on the same turns. Check behavior on unfamiliar requests and memory edits.",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/live/comparison.json",
+    "sha256": "7a6568c1fed7243a7d4a97cb950cf6985bad180b2a4b1281cf76da14741e0332"
+  },
+  {
+    "id": "live-timing",
+    "room": "audio",
+    "status": "Control",
+    "finding": "Measure the whole turn alongside the text model. Include the first audible reply and end-of-turn detection.",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/live/bench-results.json",
+    "sha256": "106ca8501564a9c91c1261816863425b62c07b305dc41a75995e622ea062e25b"
+  },
+  {
+    "id": "acoustic",
+    "room": "audio",
+    "status": "Hold",
+    "finding": "Early intent predictions were unreliable on held-out voices. Do not commit from a partial waveform alone.",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/live/acoustic/results.json",
+    "sha256": "b826444c1977b15eb8e2e6657c8a41e0ec768a3e25c1e7293475c022bdffb252"
+  },
+  {
+    "id": "timing",
+    "room": "audio",
+    "status": "Study",
+    "finding": "The stronger aggregate classifier interrupted more often. Track interruption, repair, yielding and recall separately.",
+    "library": "nectere/cogitamus/turn",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/live/when/results/summary.json",
+    "sha256": "d5ace3403056de15024ab16fa47fb7f84693fd4596e2334366013a7f3d11be02"
+  },
+  {
+    "id": "timing-peer",
+    "room": "audio",
+    "status": "Study",
+    "finding": "Compare peer answers with access to the same current facts. Separate fact availability from answer quality.",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/live/when/results/peer.json",
+    "sha256": "c3307d272209b44cdd7e352a337a929cb233d1c2891c7a59a9da7540c7f76afd"
+  },
+  {
+    "id": "expert-rewrite",
+    "room": "drafts",
+    "status": "Study",
+    "finding": "On 500 rewrites the specialist fixed 30 answers and broke 17. Count harms as well as rescues and charge all consultations.",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/live/when/experts/transfer-summary.json",
+    "sha256": "a4142b34f3846b19a1bd9b9a4cfe3504610d1dd960511bfc798040a229429cdb"
+  },
+  {
+    "id": "three-stage",
+    "room": "drafts",
+    "status": "Study",
+    "finding": "Compare extra local work against both immediate submission and peer consultation. Keep budgets explicit.",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/live/when/experts/three_stage.json",
+    "sha256": "d8e1e809dd2d8731319277b3837a6755da59725dd2214caa2f1f18d307f915ce"
+  },
+  {
+    "id": "adaptive-draft",
+    "room": "drafts",
+    "status": "Study",
+    "finding": "Progress-aware routing scored 846 versus 811 on 1,600 familiar-type questions. Verify on unfamiliar tasks before generalizing.",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/live/when/experts/adaptive/overview.json",
+    "sha256": "9d25e9dc0c0a5a2847a45aee01ac362bd6a364397b1fac50c741cce602b11a87"
+  },
+  {
+    "id": "adaptive-replication",
+    "room": "drafts",
+    "status": "Study",
+    "finding": "Keep fixed-weight replay on another device separate from a run that actually conditionally invokes the specialist.",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/live/when/experts/adaptive/replication.json",
+    "sha256": "8ea9f2215dad8482818e57fe0412ecc9c3b0f8148274c9f79b94743df09d4cc2"
+  },
+  {
+    "id": "long-confidence",
+    "room": "drafts",
+    "status": "Control",
+    "finding": "A post hoc 16K least-confident control also reached 120 of 120 with 13 specialist calls. Preregister it for replication.",
+    "library": "nectere/cogitamus/draft",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/live/when/experts/adaptive/horizon/endurance/confidence.json",
+    "sha256": "bd2becd496da9872550d9c54f3a23796376f7a5d0d74b808cd669bb9c3bb97bc"
+  },
+  {
+    "id": "long-capacity",
+    "room": "drafts",
+    "status": "Study",
+    "finding": "Compare 1,010 and one million parameters on identical 23-feature prefixes with 30 calls. Only 160 fitting cases. Retain seed variation.",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/live/when/experts/adaptive/horizon/endurance/capacity.json",
+    "sha256": "000f5ca9c5afb158064a6edd4ef241790b496d3e59fdbed44d7892707fd29124"
+  },
+  {
+    "id": "long-live",
+    "room": "drafts",
+    "status": "Study",
+    "finding": "Measure realized token spend and specialist calls separately from replay. A wrong early draft often recovers if allowed to continue.",
+    "library": "nectere/cogitamus/draft",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/live/when/experts/adaptive/horizon/endurance/live.json",
+    "sha256": "37baa55882de02e8964ae14f1c863ad84514df22147f410f212d2efaaa5a6756"
+  },
+  {
+    "id": "long-weights",
+    "room": "drafts",
+    "status": "Control",
+    "finding": "Use the frozen cost and fit for each checkpoint. Allow only causal probe prefixes. History and snapshot policies need different inputs.",
+    "library": "nectere/cogitamus/draft",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/live/when/experts/adaptive/horizon/endurance/weights.json",
+    "sha256": "4031feec102bb14d12f138689b7238bdc8d27b46f6ddddb46d6abad17c8f994d"
+  },
+  {
+    "id": "generic-transfer",
+    "room": "graph",
+    "status": "Study",
+    "finding": "Shared roles transferred across fresh graphs. Shifting messages dropped accuracy from 5,440 to 319 of 5,440. Pin the ordered vocabulary.",
+    "library": "nectere/cogitamus/graph",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/generics/exchange.json",
+    "sha256": "54db441b6830eaf81385ce62aacddb06ff3b9d8e2adb0afd53d7c222be4ad12f"
+  },
+  {
+    "id": "generic-confirmation",
+    "room": "graph",
+    "status": "Study",
+    "finding": "Confirm on fresh source and destination graphs. Separate inferring a path from following a known one.",
+    "library": "nectere/cogitamus/graph",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/generics/holdout.json",
+    "sha256": "de0e5eea9f15c95d702707881d5663f93beae140586638b9ea885b7e6d7346c9"
+  },
+  {
+    "id": "generic-induction",
+    "room": "graph",
+    "status": "Study",
+    "finding": "Count every compatible path. A matching endpoint does not establish the hidden program.",
+    "library": "nectere/cogitamus/graph",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/generics/induction.json",
+    "sha256": "75b3fd702a811a9503acdde49b0ac639a3c87d7ddc429fc1399351b0a8965dec"
+  },
+  {
+    "id": "generic-query",
+    "room": "graph",
+    "status": "Study",
+    "finding": "When paths remain ambiguous, seek another example and exclude the paid query from evaluation.",
+    "library": "nectere/cogitamus/graph",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/generics/questions.json",
+    "sha256": "c4cb6f43b0742822104d603ba28052452258104c0354baa65711d0768de0d02f"
+  },
+  {
+    "id": "generic-limits",
+    "room": "graph",
+    "status": "Hold",
+    "finding": "Do not assume transfer outside shared roles. Report ambiguity and reject unsupported paths.",
+    "library": "nectere/cogitamus/graph",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/generics/limits.json",
+    "sha256": "01f111e13dab9d7cef7162374e7b4044aeb5ada977d94639ae40ecaad894d374"
+  },
+  {
+    "id": "generic-synthetic",
+    "room": "graph",
+    "status": "Control",
+    "finding": "Test missing edges and unseen identifiers in addition to dense synthetic permutations.",
+    "library": "nectere/cogitamus/graph",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/generics/synthetic.json",
+    "sha256": "2dcc6dbf73282d189c468f644b926ed2dad98b2756b7cf319262efb5e7d0744e"
+  },
+  {
+    "id": "generic-fields",
+    "room": "graph",
+    "status": "Control",
+    "finding": "The Go field fixture has 1,000 reachable and 1,000 missing paths. Preserve the difference between a missing edge and a zero destination.",
+    "library": "nectere/cogitamus/graph",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/generics/real/snapshot.json",
+    "sha256": "9b2fd8006bf128d324cdefdbe694d765adfccb7a5a50c96a1bfb387d49de7103"
+  },
+  {
+    "id": "generic-scale",
+    "room": "graph",
+    "status": "Control",
+    "finding": "Four roles through depth nine enumerate 349,524 programs with one or two 16-bit words. Both endpoints must already know the operations.",
+    "library": "nectere/cogitamus/graph",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/generics/scale/results.json",
+    "sha256": "f6e98c64335e8b6d35f1b21e134b3e9c18b913fa7f44f07f7f27b0252efb9d8c"
+  },
+  {
+    "id": "memory-index",
+    "room": "graph",
+    "status": "Control",
+    "finding": "Measure indexed lookup separately from opening a snapshot and committing writes. Known-key access differs from unconstrained discovery.",
+    "library": "nectere/cogitamus/graph",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/memory/results.json",
+    "sha256": "23882482cfb69c8ecf9e11614f8af42d0a89c21a81e893364a9d9dcd03483db1"
+  },
+  {
+    "id": "memory-selection",
+    "room": "graph",
+    "status": "Study",
+    "finding": "The small model chose 156 of 160 IDs on a separate two-package test. Track key selection independently from graph retrieval.",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/memory/elora/action_scores.json",
+    "sha256": "d47ae53a0d740b9755798c8e7ffb58a5513a8e1c233969f0a9a32ab5788bda78"
+  },
+  {
+    "id": "memory-control",
+    "room": "graph",
+    "status": "Control",
+    "finding": "Check short prompts and direct alternatives against full context. Document the history size separately from the active query.",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/memory/elora/supplement.json",
+    "sha256": "d69395fb3a22439c3604b5f9c8a7a5337602f572285caedd6ce6dc0defe3efab"
+  },
+  {
+    "id": "shared-burst",
+    "room": "graph",
+    "status": "Study",
+    "finding": "The short reader selected 996 of 1,000 keys. Measure 100-request burst time separately from direct table access.",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/memory/elora/shared/speed_scores.json",
+    "sha256": "6025054d871e2e9acc0cf577188fdc17e2a39b68bd2cab0eb07fa3eba07c5823"
+  },
+  {
+    "id": "shared-follow",
+    "room": "graph",
+    "status": "Control",
+    "finding": "The roughly 40 ns result concerns bounded in-process table lookup. A multi-edge path still pays per hop.",
+    "library": "nectere/cogitamus/graph",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/memory/elora/shared/follow.json",
+    "sha256": "3edf73ef69dda37cc74231458b1b04441b1b61c46ee307526651ef76949918ac"
+  },
+  {
+    "id": "shortcut-language",
+    "room": "graph",
+    "status": "Study",
+    "finding": "Keep the language reader panel separate from the graph benchmark. Concurrent lookups cannot substitute for concurrent inferences.",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/memory/elora/shared/learned/wide_language_scores.json",
+    "sha256": "15f42fdd307a6c96249561c5fa461642b22bbdf2cdf6c5d76a2ea4bda3c72b8d"
+  },
+  {
+    "id": "shortcut-replay",
+    "room": "graph",
+    "status": "Study",
+    "finding": "After fill costs the learned policy saved 45.09% of traversals. A rule added after seeing the data saved 46.46%. Keep both for fresh traces and compare a complete table when it fits.",
+    "library": "nectere/cogitamus/graph",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/memory/elora/shared/learned/replay.json",
+    "sha256": "e62cae573bf5999db77c422a77e34e21574d728dca736d6b28a1f456104197f4"
+  },
+  {
+    "id": "parallel-checkers",
+    "room": "checkers",
+    "status": "Control",
+    "finding": "Median 1,000-game batches took 228 ms at FP16 and 232 ms at FP32. The timing spread exceeded the difference. Include host move generation.",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/memory/elora/shared/learned/checkers/runs.json",
+    "sha256": "c66d5961839e6573f2c2999fd963cfdd6c649144dd2ab63673f7c6e5b2681649"
+  },
+  {
+    "id": "chess-advice",
+    "room": "chess",
+    "status": "Study",
+    "finding": "Advice changed many decisions with little measurable lift. Compare wins lost and gained on paired openings.",
+    "library": "nectere/cogitamus/search",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/memory/elora/shared/learned/chess/scores.json",
+    "sha256": "ae41b0b368d2a715e1f7ffc30a4f9c1b7f0a71956f6c9286599b0d9e467e45b5"
+  },
+  {
+    "id": "chess-depth",
+    "room": "chess",
+    "status": "Control",
+    "finding": "Keep opponent strength, opening pairs and draw rules fixed when comparing depths.",
+    "library": "nectere/cogitamus/search",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/memory/elora/shared/learned/chess/deep_scores.json",
+    "sha256": "4b5363b763b4e49cb915bc6abb5214e70188f141b8031543bd35dcd8d38cbc40"
+  },
+  {
+    "id": "chess-full",
+    "room": "chess",
+    "status": "Control",
+    "finding": "Report depth in plies. Charge transposition hits and cutoffs consistently. Full width and selective extensions have different costs.",
+    "library": "nectere/cogitamus/search",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/memory/elora/shared/learned/chess/deeper/d10-scores.json",
+    "sha256": "d214e3b14bdeff006f49c32326fe15750517e73df50d8a4d143b1cde04291af7"
+  },
+  {
+    "id": "chess-mate",
+    "room": "chess",
+    "status": "Study",
+    "finding": "On six three-piece positions deeper search revealed two forced mates while preserving the first moves. Score evaluation as well as action.",
+    "library": "nectere/cogitamus/search",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/memory/elora/shared/learned/chess/endgames/trial.json",
+    "sha256": "3181a271354115f902964004be5e5e4c4ab099d771b91664438ddec70c78b474"
+  },
+  {
+    "id": "chess-selective",
+    "room": "chess",
+    "status": "Study",
+    "finding": "Selective ten-ply search won 25 versus ten for three plies on 128 openings. The player used no neural advice.",
+    "library": "nectere/cogitamus/search",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/memory/elora/shared/learned/chess/graph/scores.json",
+    "sha256": "9284a292c222b246417d0263e46afcece4db5e8b2cffa42c6dd0c05f4c8b6887"
+  },
+  {
+    "id": "chess-continuation",
+    "room": "chess",
+    "status": "Control",
+    "finding": "Continue capped games and report changed results separately. Avoid treating every unfinished game as a proven draw.",
+    "library": "nectere/cogitamus/search",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/memory/elora/shared/learned/chess/graph/continued_scores.json",
+    "sha256": "75b8b938dd1e5e5bc0ea332dceef5c7008893e90e78921cd8d311b0079f9271a"
+  },
+  {
+    "id": "retrieval-panels",
+    "room": "paths",
+    "status": "Study",
+    "finding": "Only 179 of 384 attempts succeeded end to end across panels. Once retrieval succeeded, 179 of 183 completions were correct. Test every stage separately.",
+    "library": "memoria/retrieve/search.fari",
+    "source": "memoria",
+    "evidence": "docs/retrieval.md",
+    "sha256": "414761a93cf96c2c7c596efafe147e4b5166d023a581d2c10c03cdb3f1dac389"
+  },
+  {
+    "id": "lab-adaptive-forgetting",
+    "room": "teaching",
+    "status": "Study",
+    "finding": "Frozen learned transitions beat four-check recency in changing populations. Static beliefs held up better with stable teachers. Keep the unchanging source control.",
+    "library": "cogitamus/lab/forgetting",
+    "source": "cogitamus",
+    "protocol": "lab/forgetting/README.md",
+    "evidence": "lab/talk/forgetting-dynamics.json",
+    "sha256": "3efbdcd536ca6a02351509d7a71bbd01c8241f1f3dd8d9abad187e81f5fa8867"
+  },
+  {
+    "id": "protocol-adaptive-repairs",
+    "room": "coding",
+    "status": "Hold",
+    "finding": "On 50 pairs, both arms completed 49. Assisted repairs took 41.28 s versus 40.62 s on matched completions and needed 13 versus 12 rework rounds overall. Updated grades changed only three planned actions. Keep the bundle opt-in and isolate forgetting in a separate trial.",
+    "library": "nectere/cogitamus/forgetting",
+    "source": "nectere",
+    "protocol": "experiments/latent-coordination/cogito/memory/experience/adaptive/PROTOCOL.md",
+    "evidence": "experiments/latent-coordination/cogito/memory/experience/adaptive/report.json",
+    "sha256": "c5bb7b9f7718de2789768fa3a85bad928c7364d3fb3f468ed7ceb84360e4e79a"
+  },
+  {
+    "id": "protocol-continuum",
+    "room": "teaching",
+    "status": "Study",
+    "finding": "A frozen parser and a verified single fact completed all 100 templated three-edge stories after reloading separate local banks. All 100 initially abstained. Repeated shapes cannot predict open speech accuracy. Check ambiguous references and stale corrections separately.",
+    "library": "nectere/cogitamus/recall",
+    "source": "nectere",
+    "protocol": "experiments/latent-coordination/cogito/continuum/PROTOCOL.md",
+    "evidence": "experiments/latent-coordination/cogito/continuum/stories.json",
+    "sha256": "a28f5b2f978928ba49209b081a5977700486ad942118743ece96d17402b8c6e4"
+  },
+  {
+    "id": "voice-lab-pause",
+    "room": "audio",
+    "status": "Study",
+    "finding": "For one synthetic sentence through a browser microphone fixture, median delay from the last detected speech frame to scheduled reply onset was 241, 390 and 717 ms with 160, 320 and 640 ms pauses. Each had three trials and the same three listeners. Longer pauses may protect real hesitations. Measure natural speakers, interruptions and acoustic output separately.",
+    "library": "nectere/experiments/latent-coordination/cogito/continuum/roundtable",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/continuum/lab/pause-results.json",
+    "sha256": "c213554a2a40ffc3cf31b7751a776bd300ff89fd5b357584d14943a25c030da1"
+  },
+  {
+    "id": "protocol-continuum-scale",
+    "room": "audio",
+    "status": "Study",
+    "finding": "One 20.2M parser recovered all fields on 68 of 96 answerable text prompts versus 63 for 745K and 40 for the original. The larger parser recovered 45 after Kokoro and 5 after eSpeak recognition. Five of 40 clean negative cases still passed preview with a state-changing proposal. Keep it read-only. Human speech and other seeds remain untested.",
+    "library": "nectere/cogitamus/frames",
+    "source": "nectere",
+    "protocol": "experiments/latent-coordination/cogito/continuum/scale/PROTOCOL.md",
+    "evidence": "experiments/latent-coordination/cogito/continuum/scale/results.json",
+    "sha256": "047f131aca9477b634ae58bae8d134d64e00fa06f00060cfa9cbdc41057e32a3"
+  },
+  {
+    "id": "protocol-continuum-billion",
+    "room": "audio",
+    "status": "Study",
+    "finding": "Across three paired training seeds 1B beat 20M on fresh answerable text in every run, averaging 59.4% vs 52.6% exact. Exact answers after Kokoro speech averaged 42.4% vs 44.4%. Missing words make 37 of 96 answers impossible for this copy decoder. H100 forward passes took a median 12.6 ms per batch of 100 BF16 inputs. Keep read-only and test alternative transcripts on new speakers.",
+    "library": "nectere/cogitamus/frames",
+    "source": "nectere",
+    "protocol": "experiments/latent-coordination/cogito/continuum/scale/billion/PROTOCOL.md",
+    "evidence": "experiments/latent-coordination/cogito/continuum/scale/billion/results.json",
+    "sha256": "867c233343edece6c39fa606582084c9bf0a5dced8f44408fa00c3ae751603ae"
+  },
+  {
+    "id": "protocol-continuum-lookahead",
+    "room": "graph",
+    "status": "Study",
+    "finding": "On 1,588 solvable synthetic journals at eight reads the learned planner verified 796 routes versus 715 for a hand rule and 632 depth-first. Reversing reliability clues dropped it to 375 versus 612 depth-first. On 42 synthetic speech requests across 32 banks each, richer training and lookahead lifted success from 10.7% to 34.2% of solvable cases. At 32 reads all three strategies tied with the richer parser. Keep read-only.",
+    "library": "nectere/cogitamus/lookahead",
+    "source": "nectere",
+    "protocol": "experiments/latent-coordination/cogito/continuum/lookahead/PROTOCOL.md",
+    "evidence": "experiments/latent-coordination/cogito/continuum/lookahead/results.json",
+    "sha256": "8cb31e353abaefc1dfee1ea6a329b52fec0e40354cbc5012719d0083feb56a8d"
+  },
+  {
+    "id": "protocol-continuum-scale-reconsider",
+    "room": "audio",
+    "status": "Study",
+    "finding": "With 32 reads the frozen BF16 1B parser and a trained gate verified 989/1,071 original synthetic cases, tying the text-only gate. At 24 candidates, raising the cap from 32 to 128 improved success from 36.3% to 90.3%. On harder speech only 1,003/1,545 succeeded. Four wrong items and four searches on 36 negatives keep reconsideration offline. Check intent before spending more reads.",
+    "library": "nectere/cogitamus/reconsider",
+    "source": "nectere",
+    "protocol": "experiments/latent-coordination/cogito/continuum/scale/reconsider/PROTOCOL.md",
+    "evidence": "experiments/latent-coordination/cogito/continuum/scale/reconsider/results.json",
+    "sha256": "e8c37ba3b220bdbf539b0d61e083bc8a493b73c6c2c2b0b6b5868d55f929d278"
+  },
+  {
+    "id": "protocol-continuum-scale-parallel",
+    "room": "graph",
+    "status": "Study",
+    "finding": "In 1,024 synthetic journals with 24 paths, full-width search found 0/822 proofs at 64 reads versus 578 serial. At 192 both found 822 and full width needed 6,457 rounds versus 70,308. On new speech the 773-weight joint query model chose 39/60 targets versus 33 by vote. It still chose two wrong items and one of 36 negatives. Keep parallelism opt-in.",
+    "library": "nectere/cogitamus/parallel",
+    "source": "nectere",
+    "protocol": "experiments/latent-coordination/cogito/continuum/scale/parallel/PROTOCOL.md",
+    "evidence": "experiments/latent-coordination/cogito/continuum/scale/parallel/results.json",
+    "sha256": "2bc6ba12a8010e1bf3a9797ab08404ec55897473f589a41956efabcc85bc1024"
+  },
+  {
+    "id": "swarm-graph-parity",
+    "room": "graph",
+    "status": "Control",
+    "finding": "On 128 synthetic graphs of width 1 to 8, conditional third reads preserved memory and rework decisions with 578 signed calls versus 864. Two of 288 votes required reconsideration. Wider graphs, production latency and task outcomes need independent measurements.",
+    "library": "nectere/cogitamus/parallel",
+    "source": "nectere",
+    "evidence": "internal/cogitamus/testdata/swarm-graph-parity.json",
+    "sha256": "af87301284b522f04f267e16d7e2ead99dff1a89ee1ca8247237b153b83e0e8b"
+  },
+  {
+    "id": "voice-lab-private-replay",
+    "room": "audio",
+    "status": "Study",
+    "finding": "On the same synthetic browser microphone clip, median scheduled reply onset over private HTTPS was 320 ms with formant speech and 1053 ms with neural speech. Loopback medians were 288 and 2380 ms. Three fresh sessions per condition, uncontrolled load. Measure recognition, reasoning and synthesis separately before generalizing to real speakers.",
+    "library": "nectere/cogitamus/recall",
+    "source": "nectere",
+    "evidence": "experiments/latent-coordination/cogito/continuum/lab/replay/observations.json",
+    "sha256": "d5c22a92e8a6b26e6e20d66c557327b8bbd0a11a3fd0418d04763dd6baf13f39"
+  },
+  {
+    "id": "protocol-swarm-readers",
+    "room": "coding",
+    "status": "Study",
+    "finding": "In 50 paired Go repairs the conditional readers used 300 versus 450 signed votes. Accepted 47 versus 46, with 45 in each arm also passing supplemental tests. Both arms retried repair 19 times. All five fewer retries occurred upstream. Matched time was 1.04 s shorter, compatible with no gain. Keep worker guidance experimental on fresh tasks.",
+    "library": "nectere/internal/cogitamus",
+    "source": "nectere",
+    "protocol": "experiments/latent-coordination/cogito/memory/experience/readers/PROTOCOL.md",
+    "evidence": "experiments/latent-coordination/cogito/memory/experience/readers/report.json",
+    "sha256": "c19411eabdf545dace5ca07b6aebc67afb88ec33b306bf8d2dc8c720e741555c"
+  },
+  {
+    "id": "lab-instrument-transfer",
+    "room": "teaching",
+    "status": "Study",
+    "finding": "An instrument-trained learner collected 1.782 bits per question after a simulated reversal versus 1.417 with all past replies. A fixed prior and a four-reply window both did better. Keep those controls.",
+    "library": "cogitamus/base",
+    "source": "cogitamus",
+    "protocol": "lab/base/README.md",
+    "evidence": "lab/base/results.json",
+    "sha256": "700725ae7c50ec69cc755a0c60b5bc31324c1d5d458e9d31faacc9131a997299"
+  },
+  {
+    "id": "lab-autonomous-curriculum",
+    "room": "teaching",
+    "status": "Study",
+    "finding": "At 96 readings the inherited planner beat balanced practice on two related sensor panels. A blank planner matched it closely and retaining no practice worked better on unrelated sensors. Test transfer on new families.",
+    "library": "cogitamus/base/curriculum",
+    "source": "cogitamus",
+    "protocol": "lab/curriculum/README.md",
+    "evidence": "lab/curriculum/results.json",
+    "sha256": "fce8665f6e4dd3b8d019ff96e5d58c0da1a6ec19cae8fc90762f03934fbbec22"
+  },
+  {
+    "id": "lab-learning-to-learn",
+    "room": "teaching",
+    "status": "Study",
+    "finding": "With two readings on synthetic devices, the eighth generation scored 0.206325 Brier versus 0.219150 for equal priors. Mismatched lessons hurt and never discounting worked better in stable contexts. Keep both controls.",
+    "library": "cogitamus/base/metalearn",
+    "source": "cogitamus",
+    "protocol": "lab/metalearn/README.md",
+    "evidence": "lab/metalearn/results.json",
+    "sha256": "314b4e6cc5f60b5f202cfe7892e5ac9ccb4a8c0bbd97a56976f0ab9d562d8bc9"
+  }
+]

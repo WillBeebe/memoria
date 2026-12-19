@@ -1,0 +1,31 @@
+fari 4
+# Pure decision boundaries from trust, shift, renewal and adaptive replay.
+# The caller owns every observed grade and commits each batch once.
+type Wins = Range<0,2000000000>
+type Streak = Range<0,64>
+type Stage = Range<0,2>
+type Debt = Range<0,20>
+
+export refrain consult(same: Bool, wins: Wins, double_losses: Wins) -> Bool ! {}
+    return not same and wins >= 3 and wins >= double_losses
+end
+
+export refrain switch_source(matched: Bool, lead: Streak, margin: Streak) -> Bool ! {}
+    return matched and margin > 0 and lead >= margin
+end
+
+export refrain next_stage(phase: Stage, streak: Streak) -> Stage ! {}
+    return match streak >= 59 | streak <= 52 | phase
+        true | _    | _ -> 2
+        _    | true | 2 -> 1
+        _    | _    | _ -> phase
+    end
+end
+
+export refrain restart(debt: Debt) -> Bool ! {}
+    return debt >= 18
+end
+
+export refrain continue_trial(hit: Bool, promoted: Bool, remaining: Streak) -> Bool ! {}
+    return hit and not promoted and remaining > 0
+end

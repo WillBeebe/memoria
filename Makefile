@@ -1,6 +1,22 @@
-NODE ?= node
-.PHONY: budget-fit budget curiosity shift domains trust flash beam retrieve compose handoff test verify runtime replay
+GO ?= go
+.PHONY: all native test replay verify legacy-test legacy-verify legacy-replay legacy-runtime
+all: native
+runtime: native
+native:
+	mkdir -p build
+	CGO_ENABLED=0 $(GO) build -o build/memoria ./cmd/memoria
 test:
+	CGO_ENABLED=0 $(GO) test ./...
+replay:
+	CGO_ENABLED=0 $(GO) run ./cmd/replay
+verify: native test
+	CGO_ENABLED=0 $(GO) vet ./...
+	CGO_ENABLED=0 $(GO) run ./cmd/replay -fari > build/replay.fari
+
+# Optional historical studies and website generation.
+NODE ?= node
+.PHONY: budget-fit budget curiosity shift domains trust flash beam retrieve compose handoff runtime
+legacy-test:
 	$(NODE) test.cjs
 	$(NODE) handoff/test.cjs
 	$(NODE) compose/test.cjs
@@ -22,11 +38,11 @@ test:
 	$(NODE) links/test.cjs
 	$(NODE) localtrust/test.cjs
 	$(NODE) adaptive/test.cjs
-verify:
+legacy-verify:
 	bash verify.sh
-runtime:
+legacy-runtime:
 	bash build.sh --update
-replay:
+legacy-replay:
 	bash verify.sh --replay
 handoff:
 	bash handoff/verify.sh

@@ -2,8 +2,20 @@
 
 Memoria is the source of truth for the predictive bank, the local CLI, the replay and the experiments. Start with [the README](README.md) and [the operating guide](docs/usage.md).
 
-- Use Node 22+ and run `make test` for a local smoke test. No account, cloud compute, model, or package install is needed.
-- Edit learning semantics in `shared.fari` and display precision in `precision/policy.fari`. Generated files under `runtime/` are checked in for offline readers. Run `make runtime` with the pinned compiler after editing Fari, then `make verify`. Review schema changes before mixing old and new snapshots.
+## New experiments
+
+**Default to Go and Fari for every new experiment, including model training and fine-tuning wherever practical.** The priorities are memory safety and making more of the logic expressible directly in Fari.
+
+- Make each result reusable. Record what worked, what failed and what remains uncertain, with the evidence and its limits. Store verified observations in the appropriate Memoria room, keeping forecasts and held-out evaluation data separate from training. Turn validated lessons into shared Cogito or Cogitamus behavior with regression tests.
+- Start in Go when practical. Put reusable logic behind a small, stable package API so experiments and the runtime can call the same implementation. Reuse existing libraries before adding new ones.
+- Express decision rules, state transitions and message contracts in Fari where supported. When replacing Go logic with Fari, keep the API stable and replay the same cases against both implementations. Check outputs that affect downstream behavior, including confidence thresholds and state changes.
+- Prefer pure Go for orchestration, data generation, numerical training, inference, scoring, replay and tests. Favor memory-safe APIs and avoid `unsafe` and cgo where practical.
+- Preserve historical experiments and their original toolchains for reproducibility. Python and other specialist tools are fine for speech processing, website tooling and training that needs them. Keep those dependencies local to the relevant step so the native runtime and verification can run independently.
+
+## Development and verification
+
+- Use Go 1.26+ and run `make verify` for the native bank, CLI and core replay. Use `go test -race -short ./...` for the race checks. Keep these paths free of Node and Python. The historical studies and website use `make legacy-verify` with their original toolchain.
+- Edit learning semantics in `shared.fari` and display precision in `precision/policy.fari`. Generated files under `runtime/` are checked in for offline readers. Run `make legacy-runtime` with the pinned compiler after editing Fari, then update the Go policy and source pin tests and run `make verify` and `make legacy-verify`. Review schema changes before mixing old and new snapshots.
 - Keep rooms and sources separate. Preserve exact counters. Reserve full test histories before generating observations. The [numeric handoff](docs/handoff.md) uses a separate Fari bank in `handoff/votes.fari`. Run `make handoff` for its replay. A teacher vote is a forecast. It must never enter the observed event stream.
 - Use `make compose` to replay the [separate-memory experiment](docs/composition.md). Keep the teacher blind to adjacent edges and the student blind to targets. Report single answers, model-predicted states and controller results separately.
 - Run `make retrieve` for the [autonomous search study](docs/retrieval.md). Keep intended addresses local, seal search choices before preparing oracle maps and score exact paths separately from endpoints.
@@ -31,4 +43,4 @@ Memoria is the source of truth for the predictive bank, the local CLI, the repla
 - Use `make links` for [learned domain links](links/README.md) and `make links-development` for the frozen grid. Keep groups and schedules outside the reader. Seal eight choices before feedback and preserve the graph mask in snapshots.
 - Use `make localtrust` for [trust by domain](localtrust/README.md). Preserve the topic map and one shared probe limit, compare correct and crossed pairs, and report true reversals separately from joint correctness. Replay selection with `make localtrust-development`.
 - Run verification from the repository root. Ordinary tests replay recorded logits. New inference is optional and documented in [the study](docs/precision.md). Keep model files, live registries, user data and credentials out of Git.
-- The public page is hosted under [fari.fyi/memoria/](https://fari.fyi/memoria/). Run `make verify`, then copy `build/site/` into the Fari checkout’s `site/memoria/` and run `python3 site/build.py --check` and `python3 site/build.py` there. Keep the Fari and Nectere entry points short. Link here for operating instructions.
+- The public page is hosted under [fari.fyi/memoria/](https://fari.fyi/memoria/). Run `make legacy-verify`, then copy `build/site/` into the Fari checkout’s `site/memoria/` and run `python3 site/build.py --check` and `python3 site/build.py` there. Keep the Fari and Nectere entry points short. Link here for operating instructions.
