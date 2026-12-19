@@ -1,0 +1,84 @@
+{
+  "grid": [
+    {
+      "horizon": 192,
+      "high": 4,
+      "low": 2,
+      "hits": 3260480,
+      "falseLinks": 232941,
+      "unrelated": 1933312
+    },
+    {
+      "horizon": 192,
+      "high": 5,
+      "low": 3,
+      "hits": 3269459,
+      "falseLinks": 115368,
+      "unrelated": 1933312
+    },
+    {
+      "horizon": 192,
+      "high": 6,
+      "low": 4,
+      "hits": 3268017,
+      "falseLinks": 50536,
+      "unrelated": 1933312
+    },
+    {
+      "horizon": 384,
+      "high": 4,
+      "low": 2,
+      "hits": 3270467,
+      "falseLinks": 87163,
+      "unrelated": 1933312
+    },
+    {
+      "horizon": 384,
+      "high": 5,
+      "low": 3,
+      "hits": 3275591,
+      "falseLinks": 21674,
+      "unrelated": 1933312
+    },
+    {
+      "horizon": 384,
+      "high": 6,
+      "low": 4,
+      "hits": 3269826,
+      "falseLinks": 4747,
+      "unrelated": 1933312
+    },
+    {
+      "horizon": 640,
+      "high": 4,
+      "low": 2,
+      "hits": 3264399,
+      "falseLinks": 24363,
+      "unrelated": 1933312
+    },
+    {
+      "horizon": 640,
+      "high": 5,
+      "low": 3,
+      "hits": 3262790,
+      "falseLinks": 1716,
+      "unrelated": 1933312
+    },
+    {
+      "horizon": 640,
+      "high": 6,
+      "low": 4,
+      "hits": 3255603,
+      "falseLinks": 177,
+      "unrelated": 1933312
+    }
+  ],
+  "selected": {
+    "horizon": 384,
+    "high": 5,
+    "low": 3,
+    "hits": 3275591,
+    "falseLinks": 21674,
+    "unrelated": 1933312
+  }
+}

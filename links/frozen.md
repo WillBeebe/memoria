@@ -1,0 +1,5 @@
+# Settings fixed before evaluating seeds 140000–140255
+
+Under the [selection rule](protocol.md), the [development grid](results/dev.json) picked a 384-round decay time with strict opening above 5 and closing below 3. It scored 3,275,591 of 5,120,000 predictions correctly. The late false positive rate was 21,674 / 1,933,312. No test seed was used in selection.
+
+Start with every link closed and all traces and scores at zero. Use nearest-integer local retention, with ties toward positive infinity. Each score is kept in units of 1/1024, updated by rounding the difference from the new target divided by 384 to the nearest such unit. Zero traces predict no direction in a cross-prediction. An exact tie in summed votes selects role 0. All four policies use the same decision rule. A frozen graph uses the first 2,000 rounds to learn, then retains exactly its resulting edges. A round trip can only be credited to one of the eight original pairs other than AB. Count both directions of change at both boundaries for the lag measures.

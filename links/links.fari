@@ -1,0 +1,77 @@
+fari 4
+export game links
+# Only local traces feed link learning. Votes are scratch space.
+state trace[8]
+state votes[8]
+state picked[8]
+state evidence[8]
+state sign[8]
+state edge[28]
+state active[28]
+state mask = 0
+fn decide(pool)
+    repeat i 8
+        set votes(i) = trace(i)
+    end
+    when pool == 1 || mask > 0
+        var k = 0
+        repeat i 8
+            repeat j 8
+                when j > i
+                    when pool == 1 || active(k) == 1
+                        set votes(i) = votes(i) + trace(j)
+                        set votes(j) = votes(j) + trace(i)
+                    end
+                    set k = k + 1
+                end
+            end
+        end
+    end
+    var choices = 0
+    var bit = 1
+    repeat i 8
+        set picked(i) = choose(votes(i) > 0, 1, 0)
+        set choices = choices + bit * picked(i)
+        set bit = 2 * bit
+    end
+    return choices
+end
+fn resolve(grades, learn, horizon, high, low)
+    var bits = grades
+    repeat i 8
+        let hit = bits % 2
+        set bits = floor(bits / 2)
+        set evidence(i) = (2 * picked(i) - 1) * (100 * hit - 55)
+        set sign(i) = choose(trace(i) > 0, 1, choose(trace(i) < 0, -1, 0))
+    end
+    when learn == 1
+        var k = 0
+        var bit = 1
+        set mask = 0
+        repeat i 8
+            repeat j 8
+                when j > i
+                    # Mean of both directions, in units of 1/1024.
+                    let target = 512 * (sign(i) * evidence(j) + sign(j) * evidence(i))
+                    let next = edge(k) + floor((target - edge(k)) / horizon + 0.5)
+                    set edge(k) = next
+                    when next > high * 1024
+                        set active(k) = 1
+                    end
+                    when next < low * 1024
+                        set active(k) = 0
+                    end
+                    set mask = mask + bit * active(k)
+                    set bit = 2 * bit
+                    set k = k + 1
+                end
+            end
+        end
+    end
+    # Commit only after all pairs used the previous generation.
+    repeat i 8
+        set trace(i) = floor(trace(i) * 4 / 5 + 0.5) + evidence(i)
+    end
+    return mask
+end
+end
