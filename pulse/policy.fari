@@ -1,0 +1,35 @@
+fari 4
+# Reusable per-relationship decisions. Time and observations stay with the caller.
+type Pressure = Range<0,250000>
+type Width = Range<1,128>
+type Rest = Range<0,3>
+type Mode = Range<0,2>
+
+export refrain request_size(pressure: Pressure, invited: Bool) -> Width ! {}
+    return match pressure >= 30000 | pressure >= 10000 or invited
+        true | _ -> 128
+        _ | true -> 32
+        _ | _ -> 10
+    end
+end
+
+export refrain rest_ticks(mode: Mode, pressure: Pressure, invited: Bool) -> Rest ! {}
+    return match invited | mode | pressure >= 10000
+        true | _ | _ -> 0
+        _ | 0 | _ -> 0
+        _ | 2 | true -> 0
+        _ | _ | _ -> 3
+    end
+end
+
+export refrain flip_vote(pressure: Pressure) -> Bool ! {}
+    return pressure >= 110000
+end
+
+export refrain notify_peers(before: Pressure, after: Pressure, invited: Bool) -> Bool ! {}
+    return not invited and before < 30000 and after >= 30000
+end
+
+export refrain accept_reply(current: Bool, in_time: Bool, valid: Bool) -> Bool ! {}
+    return current and in_time and valid
+end
