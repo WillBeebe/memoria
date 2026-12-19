@@ -1,0 +1,1473 @@
+{
+  "trace": "c98d73a1a9248154147fdab8c7a9a24b8314d0482336e4259b9f26370dee3d7d",
+  "changing": {
+    "runs": 768,
+    "metrics": {
+      "none": {
+        "hits": 46531230,
+        "probes": 0,
+        "bursts": 0,
+        "unaffectedEarly": 0,
+        "detectedEvents": 0,
+        "multiple": 0,
+        "aligned": {
+          "topics": 23040,
+          "before": 0,
+          "early": 0,
+          "lagIfDetected": null,
+          "hits128": 1869810,
+          "adopted": 7839,
+          "probesBy32": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "stop96": {
+        "hits": 46807569,
+        "probes": 73728,
+        "bursts": 0,
+        "unaffectedEarly": 0,
+        "detectedEvents": 0,
+        "multiple": 0,
+        "aligned": {
+          "topics": 23040,
+          "before": 0,
+          "early": 0,
+          "lagIfDetected": null,
+          "hits128": 1879152,
+          "adopted": 8124,
+          "probesBy32": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "risk": {
+        "hits": 48935424,
+        "probes": 7680000,
+        "bursts": 0,
+        "unaffectedEarly": 0,
+        "detectedEvents": 0,
+        "multiple": 0,
+        "aligned": {
+          "topics": 23040,
+          "before": 0,
+          "early": 0,
+          "lagIfDetected": null,
+          "hits128": 2236784,
+          "adopted": 22337,
+          "probesBy32": [
+            93171,
+            93343,
+            143049,
+            113425,
+            94178,
+            90538,
+            88653,
+            87737,
+            87778,
+            86622
+          ]
+        }
+      },
+      "periodic": {
+        "hits": 49030742,
+        "probes": 192768,
+        "bursts": 0,
+        "unaffectedEarly": 0,
+        "detectedEvents": 0,
+        "multiple": 0,
+        "aligned": {
+          "topics": 23040,
+          "before": 0,
+          "early": 0,
+          "lagIfDetected": null,
+          "hits128": 1922215,
+          "adopted": 9197,
+          "probesBy32": [
+            1445,
+            1488,
+            1471,
+            1391,
+            1504,
+            1432,
+            1470,
+            1321,
+            1459,
+            1436
+          ]
+        }
+      },
+      "alarm": {
+        "hits": 51122084,
+        "probes": 913558,
+        "bursts": 70006,
+        "unaffectedEarly": 3876,
+        "detectedEvents": 8983,
+        "multiple": 768,
+        "aligned": {
+          "topics": 23040,
+          "before": 1355,
+          "early": 13588,
+          "lagIfDetected": 21.0,
+          "hits128": 2187533,
+          "adopted": 18378,
+          "probesBy32": [
+            8143,
+            7788,
+            96925,
+            63637,
+            15065,
+            14223,
+            16961,
+            11492,
+            10568,
+            10097
+          ]
+        }
+      },
+      "hybrid": {
+        "hits": 51080831,
+        "probes": 1085661,
+        "bursts": 75618,
+        "unaffectedEarly": 4261,
+        "detectedEvents": 8860,
+        "multiple": 768,
+        "aligned": {
+          "topics": 23040,
+          "before": 1512,
+          "early": 13232,
+          "lagIfDetected": 21.0,
+          "hits128": 2188140,
+          "adopted": 18587,
+          "probesBy32": [
+            10434,
+            10171,
+            91861,
+            65445,
+            17551,
+            15366,
+            17242,
+            13171,
+            11170,
+            11012
+          ]
+        }
+      },
+      "shifted": {
+        "hits": 49610069,
+        "probes": 913558,
+        "bursts": 0,
+        "unaffectedEarly": 0,
+        "detectedEvents": 0,
+        "multiple": 0,
+        "aligned": {
+          "topics": 23040,
+          "before": 0,
+          "early": 0,
+          "lagIfDetected": null,
+          "hits128": 2017816,
+          "adopted": 13186,
+          "probesBy32": [
+            10630,
+            10962,
+            10552,
+            11040,
+            10646,
+            11193,
+            11643,
+            10091,
+            10384,
+            10675
+          ]
+        }
+      }
+    },
+    "pairedPoints": {
+      "alarm-stop96": [
+        7.022323,
+        6.836414,
+        7.21134
+      ],
+      "alarm-shifted": [
+        2.460962,
+        2.360155,
+        2.564411
+      ],
+      "alarm-risk": [
+        3.559017,
+        3.531393,
+        3.586362
+      ],
+      "alarm-none": [
+        7.472093,
+        7.239871,
+        7.70832
+      ],
+      "hybrid-alarm": [
+        -0.067144,
+        -0.090596,
+        -0.043691
+      ],
+      "periodic-stop96": [
+        3.618446,
+        3.439902,
+        3.799142
+      ],
+      "alarmAfterMinusBefore": [
+        53.094618,
+        52.287326,
+        53.91059
+      ]
+    }
+  },
+  "stable": {
+    "runs": 256,
+    "metrics": {
+      "none": {
+        "hits": 15451854,
+        "probes": 0,
+        "bursts": 0,
+        "unaffectedEarly": 0,
+        "detectedEvents": 0,
+        "multiple": 0,
+        "aligned": {
+          "topics": 7680,
+          "before": 0,
+          "early": 0,
+          "lagIfDetected": null,
+          "hits128": 742495,
+          "adopted": 3274,
+          "probesBy32": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "stop96": {
+        "hits": 15439517,
+        "probes": 24576,
+        "bursts": 0,
+        "unaffectedEarly": 0,
+        "detectedEvents": 0,
+        "multiple": 0,
+        "aligned": {
+          "topics": 7680,
+          "before": 0,
+          "early": 0,
+          "lagIfDetected": null,
+          "hits128": 742095,
+          "adopted": 3264,
+          "probesBy32": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "risk": {
+        "hits": 14555931,
+        "probes": 2560000,
+        "bursts": 0,
+        "unaffectedEarly": 0,
+        "detectedEvents": 0,
+        "multiple": 0,
+        "aligned": {
+          "topics": 7680,
+          "before": 0,
+          "early": 0,
+          "lagIfDetected": null,
+          "hits128": 698419,
+          "adopted": 4178,
+          "probesBy32": [
+            30762,
+            30724,
+            30173,
+            30503,
+            30913,
+            31313,
+            30703,
+            31201,
+            30505,
+            30165
+          ]
+        }
+      },
+      "periodic": {
+        "hits": 15429661,
+        "probes": 64256,
+        "bursts": 0,
+        "unaffectedEarly": 0,
+        "detectedEvents": 0,
+        "multiple": 0,
+        "aligned": {
+          "topics": 7680,
+          "before": 0,
+          "early": 0,
+          "lagIfDetected": null,
+          "hits128": 741705,
+          "adopted": 3424,
+          "probesBy32": [
+            477,
+            459,
+            471,
+            480,
+            494,
+            490,
+            497,
+            457,
+            490,
+            468
+          ]
+        }
+      },
+      "alarm": {
+        "hits": 15536407,
+        "probes": 408761,
+        "bursts": 32035,
+        "unaffectedEarly": 2282,
+        "detectedEvents": 722,
+        "multiple": 209,
+        "aligned": {
+          "topics": 7680,
+          "before": 768,
+          "early": 768,
+          "lagIfDetected": 30.0,
+          "hits128": 746610,
+          "adopted": 3751,
+          "probesBy32": [
+            4682,
+            4394,
+            4725,
+            4421,
+            4678,
+            4527,
+            4575,
+            4473,
+            4437,
+            4233
+          ]
+        }
+      },
+      "hybrid": {
+        "hits": 15456383,
+        "probes": 497450,
+        "bursts": 36701,
+        "unaffectedEarly": 2642,
+        "detectedEvents": 847,
+        "multiple": 223,
+        "aligned": {
+          "topics": 7680,
+          "before": 898,
+          "early": 905,
+          "lagIfDetected": 31,
+          "hits128": 742554,
+          "adopted": 3790,
+          "probesBy32": [
+            6174,
+            5272,
+            5900,
+            5869,
+            5408,
+            5597,
+            5656,
+            5147,
+            5738,
+            5414
+          ]
+        }
+      },
+      "shifted": {
+        "hits": 15193675,
+        "probes": 408761,
+        "bursts": 0,
+        "unaffectedEarly": 0,
+        "detectedEvents": 0,
+        "multiple": 0,
+        "aligned": {
+          "topics": 7680,
+          "before": 0,
+          "early": 0,
+          "lagIfDetected": null,
+          "hits128": 730237,
+          "adopted": 3645,
+          "probesBy32": [
+            4526,
+            4568,
+            4946,
+            4923,
+            4444,
+            4459,
+            4746,
+            4541,
+            4560,
+            4279
+          ]
+        }
+      }
+    },
+    "pairedPoints": {
+      "alarm-stop96": [
+        0.473096,
+        0.327212,
+        0.627354
+      ],
+      "alarm-shifted": [
+        1.673496,
+        1.60436,
+        1.743662
+      ],
+      "alarm-risk": [
+        4.78748,
+        4.752612,
+        4.821621
+      ],
+      "alarm-none": [
+        0.412856,
+        0.270493,
+        0.560435
+      ],
+      "hybrid-alarm": [
+        -0.390742,
+        -0.426641,
+        -0.355732
+      ],
+      "periodic-stop96": [
+        -0.048125,
+        -0.187256,
+        0.097192
+      ],
+      "alarmAfterMinusBefore": [
+        0.0,
+        -0.9375,
+        0.924479
+      ]
+    }
+  },
+  "abrupt": {
+    "runs": 256,
+    "metrics": {
+      "none": {
+        "hits": 15304687,
+        "probes": 0,
+        "bursts": 0,
+        "unaffectedEarly": 0,
+        "detectedEvents": 0,
+        "multiple": 0,
+        "aligned": {
+          "topics": 7680,
+          "before": 0,
+          "early": 0,
+          "lagIfDetected": null,
+          "hits128": 567661,
+          "adopted": 2395,
+          "probesBy32": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "stop96": {
+        "hits": 15428048,
+        "probes": 24576,
+        "bursts": 0,
+        "unaffectedEarly": 0,
+        "detectedEvents": 0,
+        "multiple": 0,
+        "aligned": {
+          "topics": 7680,
+          "before": 0,
+          "early": 0,
+          "lagIfDetected": null,
+          "hits128": 572627,
+          "adopted": 2526,
+          "probesBy32": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "risk": {
+        "hits": 16319616,
+        "probes": 2560000,
+        "bursts": 0,
+        "unaffectedEarly": 0,
+        "detectedEvents": 0,
+        "multiple": 0,
+        "aligned": {
+          "topics": 7680,
+          "before": 0,
+          "early": 0,
+          "lagIfDetected": null,
+          "hits128": 746631,
+          "adopted": 7649,
+          "probesBy32": [
+            31252,
+            31004,
+            53585,
+            36509,
+            29993,
+            29645,
+            29335,
+            29244,
+            29233,
+            28784
+          ]
+        }
+      },
+      "periodic": {
+        "hits": 16319979,
+        "probes": 64256,
+        "bursts": 0,
+        "unaffectedEarly": 0,
+        "detectedEvents": 0,
+        "multiple": 0,
+        "aligned": {
+          "topics": 7680,
+          "before": 0,
+          "early": 0,
+          "lagIfDetected": null,
+          "hits128": 595804,
+          "adopted": 2982,
+          "probesBy32": [
+            488,
+            496,
+            500,
+            458,
+            496,
+            457,
+            502,
+            468,
+            486,
+            467
+          ]
+        }
+      },
+      "alarm": {
+        "hits": 17165695,
+        "probes": 312944,
+        "bursts": 24036,
+        "unaffectedEarly": 1224,
+        "detectedEvents": 3613,
+        "multiple": 256,
+        "aligned": {
+          "topics": 7680,
+          "before": 434,
+          "early": 5790,
+          "lagIfDetected": 16.0,
+          "hits128": 728605,
+          "adopted": 7184,
+          "probesBy32": [
+            2553,
+            2488,
+            48506,
+            19980,
+            4914,
+            4998,
+            5567,
+            3580,
+            3228,
+            3063
+          ]
+        }
+      },
+      "hybrid": {
+        "hits": 17117347,
+        "probes": 371342,
+        "bursts": 26008,
+        "unaffectedEarly": 1423,
+        "detectedEvents": 3558,
+        "multiple": 256,
+        "aligned": {
+          "topics": 7680,
+          "before": 465,
+          "early": 5625,
+          "lagIfDetected": 17,
+          "hits128": 729456,
+          "adopted": 7168,
+          "probesBy32": [
+            3266,
+            3196,
+            45625,
+            21185,
+            5368,
+            5352,
+            5614,
+            4000,
+            3317,
+            3240
+          ]
+        }
+      },
+      "shifted": {
+        "hits": 16544604,
+        "probes": 312944,
+        "bursts": 0,
+        "unaffectedEarly": 0,
+        "detectedEvents": 0,
+        "multiple": 0,
+        "aligned": {
+          "topics": 7680,
+          "before": 0,
+          "early": 0,
+          "lagIfDetected": null,
+          "hits128": 643994,
+          "adopted": 4619,
+          "probesBy32": [
+            3839,
+            3751,
+            3644,
+            3555,
+            3676,
+            3956,
+            4160,
+            3386,
+            3631,
+            3799
+          ]
+        }
+      }
+    },
+    "pairedPoints": {
+      "alarm-stop96": [
+        8.484604,
+        8.215547,
+        8.758682
+      ],
+      "alarm-shifted": [
+        3.032671,
+        2.883306,
+        3.184136
+      ],
+      "alarm-risk": [
+        4.131245,
+        4.103184,
+        4.159023
+      ],
+      "alarm-none": [
+        9.086953,
+        8.779673,
+        9.409092
+      ],
+      "hybrid-alarm": [
+        -0.236074,
+        -0.261001,
+        -0.210444
+      ],
+      "periodic-stop96": [
+        4.355132,
+        4.093638,
+        4.609326
+      ],
+      "alarmAfterMinusBefore": [
+        69.739583,
+        68.450521,
+        71.054688
+      ]
+    }
+  },
+  "gradual": {
+    "runs": 256,
+    "metrics": {
+      "none": {
+        "hits": 15305040,
+        "probes": 0,
+        "bursts": 0,
+        "unaffectedEarly": 0,
+        "detectedEvents": 0,
+        "multiple": 0,
+        "aligned": {
+          "topics": 7680,
+          "before": 0,
+          "early": 0,
+          "lagIfDetected": null,
+          "hits128": 572672,
+          "adopted": 2327,
+          "probesBy32": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "stop96": {
+        "hits": 15399719,
+        "probes": 24576,
+        "bursts": 0,
+        "unaffectedEarly": 0,
+        "detectedEvents": 0,
+        "multiple": 0,
+        "aligned": {
+          "topics": 7680,
+          "before": 0,
+          "early": 0,
+          "lagIfDetected": null,
+          "hits128": 576521,
+          "adopted": 2421,
+          "probesBy32": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "risk": {
+        "hits": 16315340,
+        "probes": 2560000,
+        "bursts": 0,
+        "unaffectedEarly": 0,
+        "detectedEvents": 0,
+        "multiple": 0,
+        "aligned": {
+          "topics": 7680,
+          "before": 0,
+          "early": 0,
+          "lagIfDetected": null,
+          "hits128": 742118,
+          "adopted": 7633,
+          "probesBy32": [
+            30853,
+            31294,
+            50273,
+            40971,
+            31230,
+            29473,
+            29518,
+            29281,
+            29251,
+            28682
+          ]
+        }
+      },
+      "periodic": {
+        "hits": 16311585,
+        "probes": 64256,
+        "bursts": 0,
+        "unaffectedEarly": 0,
+        "detectedEvents": 0,
+        "multiple": 0,
+        "aligned": {
+          "topics": 7680,
+          "before": 0,
+          "early": 0,
+          "lagIfDetected": null,
+          "hits128": 600046,
+          "adopted": 2877,
+          "probesBy32": [
+            480,
+            497,
+            485,
+            466,
+            498,
+            476,
+            481,
+            432,
+            478,
+            484
+          ]
+        }
+      },
+      "alarm": {
+        "hits": 17157810,
+        "probes": 313726,
+        "bursts": 24104,
+        "unaffectedEarly": 1324,
+        "detectedEvents": 3579,
+        "multiple": 256,
+        "aligned": {
+          "topics": 7680,
+          "before": 444,
+          "early": 5727,
+          "lagIfDetected": 25,
+          "hits128": 723636,
+          "adopted": 7051,
+          "probesBy32": [
+            2646,
+            2528,
+            31359,
+            36125,
+            6092,
+            4299,
+            5816,
+            3961,
+            3321,
+            3077
+          ]
+        }
+      },
+      "hybrid": {
+        "hits": 17112431,
+        "probes": 370730,
+        "bursts": 25952,
+        "unaffectedEarly": 1352,
+        "detectedEvents": 3548,
+        "multiple": 256,
+        "aligned": {
+          "topics": 7680,
+          "before": 515,
+          "early": 5576,
+          "lagIfDetected": 25.0,
+          "hits128": 724220,
+          "adopted": 7119,
+          "probesBy32": [
+            3640,
+            3399,
+            29965,
+            35937,
+            7301,
+            4527,
+            5393,
+            4394,
+            3226,
+            3307
+          ]
+        }
+      },
+      "shifted": {
+        "hits": 16541969,
+        "probes": 313726,
+        "bursts": 0,
+        "unaffectedEarly": 0,
+        "detectedEvents": 0,
+        "multiple": 0,
+        "aligned": {
+          "topics": 7680,
+          "before": 0,
+          "early": 0,
+          "lagIfDetected": null,
+          "hits128": 645357,
+          "adopted": 4529,
+          "probesBy32": [
+            3528,
+            3859,
+            3716,
+            3852,
+            3545,
+            3923,
+            3882,
+            3831,
+            3501,
+            3546
+          ]
+        }
+      }
+    },
+    "pairedPoints": {
+      "alarm-stop96": [
+        8.584429,
+        8.294946,
+        8.881543
+      ],
+      "alarm-shifted": [
+        3.007036,
+        2.869014,
+        3.150459
+      ],
+      "alarm-risk": [
+        4.113623,
+        4.08793,
+        4.139292
+      ],
+      "alarm-none": [
+        9.046729,
+        8.737251,
+        9.368843
+      ],
+      "hybrid-alarm": [
+        -0.221577,
+        -0.247251,
+        -0.196138
+      ],
+      "periodic-stop96": [
+        4.452471,
+        4.154043,
+        4.758315
+      ],
+      "alarmAfterMinusBefore": [
+        68.789062,
+        67.617188,
+        69.947917
+      ]
+    }
+  },
+  "silent": {
+    "runs": 256,
+    "metrics": {
+      "none": {
+        "hits": 15921503,
+        "probes": 0,
+        "bursts": 0,
+        "unaffectedEarly": 0,
+        "detectedEvents": 0,
+        "multiple": 0,
+        "aligned": {
+          "topics": 7680,
+          "before": 0,
+          "early": 0,
+          "lagIfDetected": null,
+          "hits128": 729477,
+          "adopted": 3117,
+          "probesBy32": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "improved": {
+          "topics": 4101,
+          "before": 0,
+          "early": 0,
+          "lagIfDetected": null,
+          "hits128": 399348,
+          "adopted": 104,
+          "probesBy32": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "reverted": {
+          "topics": 3579,
+          "before": 0,
+          "early": 0,
+          "lagIfDetected": null,
+          "hits128": 330129,
+          "adopted": 3013,
+          "probesBy32": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "stop96": {
+        "hits": 15979802,
+        "probes": 24576,
+        "bursts": 0,
+        "unaffectedEarly": 0,
+        "detectedEvents": 0,
+        "multiple": 0,
+        "aligned": {
+          "topics": 7680,
+          "before": 0,
+          "early": 0,
+          "lagIfDetected": null,
+          "hits128": 730004,
+          "adopted": 3177,
+          "probesBy32": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "improved": {
+          "topics": 4101,
+          "before": 0,
+          "early": 0,
+          "lagIfDetected": null,
+          "hits128": 399235,
+          "adopted": 105,
+          "probesBy32": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "reverted": {
+          "topics": 3579,
+          "before": 0,
+          "early": 0,
+          "lagIfDetected": null,
+          "hits128": 330769,
+          "adopted": 3072,
+          "probesBy32": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "risk": {
+        "hits": 16300468,
+        "probes": 2560000,
+        "bursts": 0,
+        "unaffectedEarly": 0,
+        "detectedEvents": 0,
+        "multiple": 0,
+        "aligned": {
+          "topics": 7680,
+          "before": 0,
+          "early": 0,
+          "lagIfDetected": null,
+          "hits128": 748035,
+          "adopted": 7055,
+          "probesBy32": [
+            31066,
+            31045,
+            39191,
+            35945,
+            32955,
+            31420,
+            29800,
+            29212,
+            29294,
+            29156
+          ]
+        },
+        "improved": {
+          "topics": 4101,
+          "before": 0,
+          "early": 0,
+          "lagIfDetected": null,
+          "hits128": 438305,
+          "adopted": 3485,
+          "probesBy32": [
+            25332,
+            25406,
+            19631,
+            13429,
+            10058,
+            8462,
+            7399,
+            6904,
+            6766,
+            6735
+          ]
+        },
+        "reverted": {
+          "topics": 3579,
+          "before": 0,
+          "early": 0,
+          "lagIfDetected": null,
+          "hits128": 309730,
+          "adopted": 3570,
+          "probesBy32": [
+            5734,
+            5639,
+            19560,
+            22516,
+            22897,
+            22958,
+            22401,
+            22308,
+            22528,
+            22421
+          ]
+        }
+      },
+      "periodic": {
+        "hits": 16399178,
+        "probes": 64256,
+        "bursts": 0,
+        "unaffectedEarly": 0,
+        "detectedEvents": 0,
+        "multiple": 0,
+        "aligned": {
+          "topics": 7680,
+          "before": 0,
+          "early": 0,
+          "lagIfDetected": null,
+          "hits128": 726365,
+          "adopted": 3338,
+          "probesBy32": [
+            477,
+            495,
+            486,
+            467,
+            510,
+            499,
+            487,
+            421,
+            495,
+            485
+          ]
+        },
+        "improved": {
+          "topics": 4101,
+          "before": 0,
+          "early": 0,
+          "lagIfDetected": null,
+          "hits128": 400974,
+          "adopted": 215,
+          "probesBy32": [
+            249,
+            280,
+            258,
+            244,
+            282,
+            273,
+            240,
+            212,
+            265,
+            265
+          ]
+        },
+        "reverted": {
+          "topics": 3579,
+          "before": 0,
+          "early": 0,
+          "lagIfDetected": null,
+          "hits128": 325391,
+          "adopted": 3123,
+          "probesBy32": [
+            228,
+            215,
+            228,
+            223,
+            228,
+            226,
+            247,
+            209,
+            230,
+            220
+          ]
+        }
+      },
+      "alarm": {
+        "hits": 16798579,
+        "probes": 286888,
+        "bursts": 21866,
+        "unaffectedEarly": 1328,
+        "detectedEvents": 1791,
+        "multiple": 256,
+        "aligned": {
+          "topics": 7680,
+          "before": 477,
+          "early": 2071,
+          "lagIfDetected": 17,
+          "hits128": 735292,
+          "adopted": 4143,
+          "probesBy32": [
+            2944,
+            2772,
+            17060,
+            7532,
+            4059,
+            4926,
+            5578,
+            3951,
+            4019,
+            3957
+          ]
+        },
+        "improved": {
+          "topics": 4101,
+          "before": 431,
+          "early": 337,
+          "lagIfDetected": 30,
+          "hits128": 412036,
+          "adopted": 718,
+          "probesBy32": [
+            2691,
+            2442,
+            2222,
+            1996,
+            1961,
+            1651,
+            1560,
+            1083,
+            1161,
+            1046
+          ]
+        },
+        "reverted": {
+          "topics": 3579,
+          "before": 46,
+          "early": 1734,
+          "lagIfDetected": 16.0,
+          "hits128": 323256,
+          "adopted": 3425,
+          "probesBy32": [
+            253,
+            330,
+            14838,
+            5536,
+            2098,
+            3275,
+            4018,
+            2868,
+            2858,
+            2911
+          ]
+        }
+      },
+      "hybrid": {
+        "hits": 16851053,
+        "probes": 343589,
+        "bursts": 23658,
+        "unaffectedEarly": 1486,
+        "detectedEvents": 1754,
+        "multiple": 256,
+        "aligned": {
+          "topics": 7680,
+          "before": 532,
+          "early": 2031,
+          "lagIfDetected": 19,
+          "hits128": 734464,
+          "adopted": 4300,
+          "probesBy32": [
+            3528,
+            3576,
+            16271,
+            8323,
+            4882,
+            5487,
+            6235,
+            4777,
+            4627,
+            4465
+          ]
+        },
+        "improved": {
+          "topics": 4101,
+          "before": 492,
+          "early": 355,
+          "lagIfDetected": 29,
+          "hits128": 412098,
+          "adopted": 825,
+          "probesBy32": [
+            3030,
+            3123,
+            2625,
+            2147,
+            2327,
+            1984,
+            1859,
+            1589,
+            1533,
+            1258
+          ]
+        },
+        "reverted": {
+          "topics": 3579,
+          "before": 40,
+          "early": 1676,
+          "lagIfDetected": 17.0,
+          "hits128": 322366,
+          "adopted": 3475,
+          "probesBy32": [
+            498,
+            453,
+            13646,
+            6176,
+            2555,
+            3503,
+            4376,
+            3188,
+            3094,
+            3207
+          ]
+        }
+      },
+      "shifted": {
+        "hits": 16523496,
+        "probes": 286888,
+        "bursts": 0,
+        "unaffectedEarly": 0,
+        "detectedEvents": 0,
+        "multiple": 0,
+        "aligned": {
+          "topics": 7680,
+          "before": 0,
+          "early": 0,
+          "lagIfDetected": null,
+          "hits128": 728465,
+          "adopted": 4038,
+          "probesBy32": [
+            3263,
+            3352,
+            3192,
+            3633,
+            3425,
+            3314,
+            3601,
+            2874,
+            3252,
+            3330
+          ]
+        },
+        "improved": {
+          "topics": 4101,
+          "before": 0,
+          "early": 0,
+          "lagIfDetected": null,
+          "hits128": 405103,
+          "adopted": 689,
+          "probesBy32": [
+            1824,
+            1770,
+            1712,
+            1940,
+            1916,
+            1680,
+            2007,
+            1577,
+            1719,
+            1919
+          ]
+        },
+        "reverted": {
+          "topics": 3579,
+          "before": 0,
+          "early": 0,
+          "lagIfDetected": null,
+          "hits128": 323362,
+          "adopted": 3349,
+          "probesBy32": [
+            1439,
+            1582,
+            1480,
+            1693,
+            1509,
+            1634,
+            1594,
+            1297,
+            1533,
+            1411
+          ]
+        }
+      }
+    },
+    "pairedPoints": {
+      "alarm-stop96": [
+        3.997935,
+        3.824639,
+        4.174702
+      ],
+      "alarm-shifted": [
+        1.343179,
+        1.230327,
+        1.459741
+      ],
+      "alarm-risk": [
+        2.432183,
+        2.367803,
+        2.496128
+      ],
+      "alarm-none": [
+        4.282598,
+        4.100225,
+        4.468491
+      ],
+      "hybrid-alarm": [
+        0.256221,
+        0.200884,
+        0.312114
+      ],
+      "periodic-stop96": [
+        2.047734,
+        1.895039,
+        2.208906
+      ],
+      "alarmAfterMinusBefore": [
+        20.755208,
+        19.713542,
+        21.822917
+      ]
+    }
+  }
+}

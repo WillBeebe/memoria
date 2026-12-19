@@ -42,6 +42,8 @@ The permanent shifts begin in scored rounds 17–40, counting from one. Gradual 
 
 The paired percentile intervals resample 256 networks 10,000 times, preserving all forks and policies together. Crossings are descriptive and secondary comparisons have no multiple-testing correction. The original 96 rounds are reused. Extending a history is not independent replication.
 
+The [repeated-change study](../renewal/README.md) tests a rule that reopens exploration when mistakes accumulate.
+
 ## Reproduce
 
 * Run `make horizon` from the repository root with Node 22+ and Python 3.10+. Allow roughly 0.7 GB for ignored outputs in `build/horizon/`. Up to four local workers simulate the 8,192 histories. The first 64 round-robin rounds are unscored.

@@ -12,6 +12,7 @@ test:
 	$(NODE) curiosity/test.cjs
 	$(NODE) budget/test.cjs
 	$(NODE) budget/horizon-test.cjs
+	$(NODE) renewal/test.cjs
 verify:
 	bash verify.sh
 runtime:
@@ -50,3 +51,15 @@ horizon-audit:
 horizon-check: horizon-audit
 	python3 budget/horizon.py
 	cmp build/horizon/score.json budget/results/horizon.json
+.PHONY: renew renew-test renew-audit renew-score
+renew: renew-test
+	$(NODE) renewal/run.cjs
+	$(MAKE) renew-audit
+	$(MAKE) renew-score
+renew-test:
+	$(NODE) renewal/test.cjs
+renew-audit:
+	$(NODE) renewal/audit.cjs
+renew-score:
+	python3 renewal/score.py
+	cmp build/renewal/score.json renewal/results/score.json

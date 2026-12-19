@@ -1,0 +1,71 @@
+fari 4
+export game renewal
+# Tick t is the number of completed batches including warm-up. One grade
+# per topic. A leader error can affect allocation only from t+1 onward.
+state evidence[8]
+state left[8]
+state since[8]
+state resumeAt[8]
+fn debt(i)
+    return evidence(i)
+end
+fn remaining(i)
+    return left(i)
+end
+fn onset(i)
+    return since(i)
+end
+fn ready(i)
+    return resumeAt(i)
+end
+fn seed(i, loss, visits, start, next)
+    set evidence(i) = loss
+    set left(i) = visits
+    set since(i) = start
+    set resumeAt(i) = next
+end
+fn oldest()
+    var first = -1
+    repeat i 8
+        when left(i) > 0
+            when first < 0
+                set first = i
+            else
+                when since(i) < since(first)
+                    set first = i
+                end
+            end
+        end
+    end
+    return first
+end
+fn sentinel(t)
+    return choose((t - 160) % 64 == 0, 1, 0)
+end
+fn grade(i, t, probe, hit)
+    when left(i) > 0
+        when probe == 1
+            set left(i) = left(i) - 1
+            when left(i) == 0
+                set resumeAt(i) = t + 65
+                set since(i) = 0
+            end
+        end
+        return 0
+    end
+    when t < resumeAt(i) || probe == 1
+        return 0
+    end
+    set evidence(i) = evidence(i) + choose(hit == 1, -2, 3)
+    when evidence(i) < 0
+        set evidence(i) = 0
+    end
+    when evidence(i) >= 18
+        set left(i) = 12
+        set since(i) = t + 1
+        set evidence(i) = 0
+        return 1
+    end
+    return 0
+end
+end
