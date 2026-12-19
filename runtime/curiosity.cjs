@@ -99,6 +99,15 @@ function fari_curiosity() {
     return finite(_pending);
   return 0;
   }
+    function _revisit(_id) { tick();
+    if (((((((((((((((((((((_now)<(64)?1:0))!==0||(((_pending)>=(0)?1:0))!==0)?1:0))!==0||(((_left)>(0)?1:0))!==0)?1:0))!==0||(((_id)<(0)?1:0))!==0)?1:0))!==0||(((_id)>=(4)?1:0))!==0)?1:0))!==0||(((_id)!==(Math.floor(_id))?1:0))!==0)?1:0))!==0||(((_id)===(_leader())?1:0))!==0)?1:0)) {
+      return finite((-(1)));
+    }
+    _budget = finite(0);
+    _pending = finite(_id);
+    return finite(_pending);
+  return 0;
+  }
     function _resolve(_tick,_id,_hit) { tick();
     if ((((((((((((_tick)!==(_now)?1:0))!==0||(((_pending)<(0)?1:0))!==0)?1:0))!==0||(((_pending)!==(_id)?1:0))!==0)?1:0))!==0||(((((((_hit)!==(0)?1:0))!==0&&(((_hit)!==(1)?1:0))!==0)?1:0)))!==0)?1:0)) {
       return finite(0);
@@ -151,6 +160,7 @@ function fari_curiosity() {
     alternative: (...a)=>{fuel=0;if(a.length!==0)throw new TypeError('arity'); return _alternative(...a.map(finite));},
     bucket: (...a)=>{fuel=0;if(a.length!==0)throw new TypeError('arity'); return _bucket(...a.map(finite));},
     open: (...a)=>{fuel=0;if(a.length!==3)throw new TypeError('arity'); return _open(...a.map(finite));},
+    revisit: (...a)=>{fuel=0;if(a.length!==1)throw new TypeError('arity'); return _revisit(...a.map(finite));},
     resolve: (...a)=>{fuel=0;if(a.length!==3)throw new TypeError('arity'); return _resolve(...a.map(finite));},
     history: (...a)=>{fuel=0;if(a.length!==1)throw new TypeError('arity'); return _history(...a.map(finite));},
     stamp: (...a)=>{fuel=0;if(a.length!==1)throw new TypeError('arity'); return _stamp(...a.map(finite));},

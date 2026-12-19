@@ -1,0 +1,403 @@
+{
+  "trace": "51ad46c53683f0b7b4894c2c9a177ac7b06edb697fc5cb12cc26ac0250630f49",
+  "discarded": {
+    "cases": 3783,
+    "metrics": {
+      "alarm": {
+        "contact": 718,
+        "medianIfContact": 58.0,
+        "adopted": 558,
+        "late": 106512
+      },
+      "hybrid": {
+        "contact": 1127,
+        "medianIfContact": 55,
+        "adopted": 707,
+        "late": 134143
+      },
+      "oldestTrial": {
+        "contact": 1067,
+        "medianIfContact": 55,
+        "adopted": 849,
+        "late": 154315
+      },
+      "noAgeTrial": {
+        "contact": 724,
+        "medianIfContact": 57.5,
+        "adopted": 557,
+        "late": 106596
+      },
+      "learned": {
+        "contact": 783,
+        "medianIfContact": 52,
+        "adopted": 606,
+        "late": 113342
+      }
+    },
+    "adoptionLearnedMinus": {
+      "alarm": [
+        1.268834,
+        0.211472,
+        2.35512
+      ],
+      "hybrid": [
+        -2.669839,
+        -3.873332,
+        -1.467058
+      ],
+      "oldestTrial": [
+        -6.423473,
+        -7.893333,
+        -4.976051
+      ],
+      "noAgeTrial": [
+        1.295268,
+        0.237342,
+        2.353875
+      ]
+    }
+  },
+  "allPromotions": {
+    "cases": 4119,
+    "metrics": {
+      "alarm": {
+        "contact": 900,
+        "medianIfContact": 52.0,
+        "adopted": 701,
+        "late": 129525
+      },
+      "hybrid": {
+        "contact": 1285,
+        "medianIfContact": 52,
+        "adopted": 817,
+        "late": 152441
+      },
+      "oldestTrial": {
+        "contact": 1218,
+        "medianIfContact": 52.0,
+        "adopted": 966,
+        "late": 174197
+      },
+      "noAgeTrial": {
+        "contact": 894,
+        "medianIfContact": 52.0,
+        "adopted": 688,
+        "late": 127722
+      },
+      "learned": {
+        "contact": 929,
+        "medianIfContact": 49,
+        "adopted": 715,
+        "late": 132006
+      }
+    },
+    "adoptionLearnedMinus": {
+      "alarm": [
+        0.339888,
+        -0.807241,
+        1.521372
+      ],
+      "hybrid": [
+        -2.476329,
+        -3.632841,
+        -1.306241
+      ],
+      "oldestTrial": [
+        -6.093712,
+        -7.530266,
+        -4.661948
+      ],
+      "noAgeTrial": [
+        0.655499,
+        -0.484731,
+        1.79307
+      ]
+    }
+  },
+  "changing": {
+    "rounds": 7680000,
+    "metrics": {
+      "alarm": {
+        "hits": 51059877,
+        "probes": 924790,
+        "tries": 0,
+        "visits": 0
+      },
+      "hybrid": {
+        "hits": 51019082,
+        "probes": 1094409,
+        "tries": 0,
+        "visits": 0
+      },
+      "oldestTrial": {
+        "hits": 51039666,
+        "probes": 1211197,
+        "tries": 104988,
+        "visits": 228808
+      },
+      "noAgeTrial": {
+        "hits": 51056027,
+        "probes": 925981,
+        "tries": 929,
+        "visits": 1645
+      },
+      "learned": {
+        "hits": 51068100,
+        "probes": 978718,
+        "tries": 45726,
+        "visits": 73159
+      }
+    },
+    "learnedMinus": {
+      "alarm": [
+        0.013384,
+        -0.0109,
+        0.037127
+      ],
+      "hybrid": [
+        0.079782,
+        0.054756,
+        0.10431
+      ],
+      "oldestTrial": [
+        0.046279,
+        0.019471,
+        0.073395
+      ],
+      "noAgeTrial": [
+        0.01965,
+        -0.004935,
+        0.04403
+      ]
+    }
+  },
+  "stable": {
+    "rounds": 2560000,
+    "metrics": {
+      "alarm": {
+        "hits": 15546981,
+        "probes": 404065,
+        "tries": 0,
+        "visits": 0
+      },
+      "hybrid": {
+        "hits": 15458992,
+        "probes": 495607,
+        "tries": 0,
+        "visits": 0
+      },
+      "oldestTrial": {
+        "hits": 15433939,
+        "probes": 537003,
+        "tries": 32716,
+        "visits": 63924
+      },
+      "noAgeTrial": {
+        "hits": 15548512,
+        "probes": 402309,
+        "tries": 186,
+        "visits": 312
+      },
+      "learned": {
+        "hits": 15545914,
+        "probes": 425504,
+        "tries": 19292,
+        "visits": 31285
+      }
+    },
+    "learnedMinus": {
+      "alarm": [
+        -0.00521,
+        -0.036689,
+        0.027979
+      ],
+      "hybrid": [
+        0.424424,
+        0.388745,
+        0.460542
+      ],
+      "oldestTrial": [
+        0.546753,
+        0.511001,
+        0.583633
+      ],
+      "noAgeTrial": [
+        -0.012686,
+        -0.045107,
+        0.020659
+      ]
+    }
+  },
+  "abrupt": {
+    "rounds": 2560000,
+    "metrics": {
+      "alarm": {
+        "hits": 17146879,
+        "probes": 317403,
+        "tries": 0,
+        "visits": 0
+      },
+      "hybrid": {
+        "hits": 17104077,
+        "probes": 371213,
+        "tries": 0,
+        "visits": 0
+      },
+      "oldestTrial": {
+        "hits": 17085559,
+        "probes": 408777,
+        "tries": 34868,
+        "visits": 70839
+      },
+      "noAgeTrial": {
+        "hits": 17146859,
+        "probes": 317610,
+        "tries": 308,
+        "visits": 553
+      },
+      "learned": {
+        "hits": 17145998,
+        "probes": 335068,
+        "tries": 15207,
+        "visits": 23999
+      }
+    },
+    "learnedMinus": {
+      "alarm": [
+        -0.004302,
+        -0.029248,
+        0.021772
+      ],
+      "hybrid": [
+        0.204692,
+        0.177842,
+        0.23165
+      ],
+      "oldestTrial": [
+        0.295112,
+        0.269194,
+        0.321118
+      ],
+      "noAgeTrial": [
+        -0.004204,
+        -0.029663,
+        0.021982
+      ]
+    }
+  },
+  "gradual": {
+    "rounds": 2560000,
+    "metrics": {
+      "alarm": {
+        "hits": 17138184,
+        "probes": 317562,
+        "tries": 0,
+        "visits": 0
+      },
+      "hybrid": {
+        "hits": 17094109,
+        "probes": 374807,
+        "tries": 0,
+        "visits": 0
+      },
+      "oldestTrial": {
+        "hits": 17077304,
+        "probes": 409778,
+        "tries": 34837,
+        "visits": 70272
+      },
+      "noAgeTrial": {
+        "hits": 17138609,
+        "probes": 317999,
+        "tries": 285,
+        "visits": 487
+      },
+      "learned": {
+        "hits": 17141413,
+        "probes": 334066,
+        "tries": 15390,
+        "visits": 24572
+      }
+    },
+    "learnedMinus": {
+      "alarm": [
+        0.015767,
+        -0.008643,
+        0.039873
+      ],
+      "hybrid": [
+        0.230977,
+        0.203286,
+        0.257847
+      ],
+      "oldestTrial": [
+        0.313032,
+        0.287007,
+        0.339233
+      ],
+      "noAgeTrial": [
+        0.013691,
+        -0.011191,
+        0.038184
+      ]
+    }
+  },
+  "silent": {
+    "rounds": 2560000,
+    "metrics": {
+      "alarm": {
+        "hits": 16774814,
+        "probes": 289825,
+        "tries": 0,
+        "visits": 0
+      },
+      "hybrid": {
+        "hits": 16820896,
+        "probes": 348389,
+        "tries": 0,
+        "visits": 0
+      },
+      "oldestTrial": {
+        "hits": 16876803,
+        "probes": 392642,
+        "tries": 35283,
+        "visits": 87697
+      },
+      "noAgeTrial": {
+        "hits": 16770559,
+        "probes": 290372,
+        "tries": 336,
+        "visits": 605
+      },
+      "learned": {
+        "hits": 16780689,
+        "probes": 309584,
+        "tries": 15129,
+        "visits": 24588
+      }
+    },
+    "learnedMinus": {
+      "alarm": [
+        0.028687,
+        -0.027764,
+        0.084702
+      ],
+      "hybrid": [
+        -0.196323,
+        -0.258994,
+        -0.133516
+      ],
+      "oldestTrial": [
+        -0.469307,
+        -0.534282,
+        -0.405415
+      ],
+      "noAgeTrial": [
+        0.049463,
+        -0.009067,
+        0.108271
+      ]
+    }
+  },
+  "bothGoals": false
+}

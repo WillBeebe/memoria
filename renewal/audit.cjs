@@ -44,14 +44,14 @@ function scenario(i){
   return {raw,roles,events,shift:draw(9903)+1}
 }
 
-function replay(env,world,m,log,calendar){
+function replay(env,world,m,log,calendar,extra=null){
   const {raw,roles,events,shift}=env
   const bits=new Uint8Array(32),stamp=new Int32Array(32)
   const last=new Int32Array(8).fill(-1),best=new Int32Array(8),other=new Int32Array(8)
   const bad=new Int32Array(8),ready=new Int32Array(8),pending=new Int32Array(8)
   const starts=new Uint8Array(size),queue=[],changed=new Array(8).fill(false)
   const onset=new Int32Array(8)
-  const enabled=m==='alarm'||m==='hybrid'
+  const enabled=m==='alarm'||m==='hybrid'||extra!==null
   const perTopic=Array(8).fill(0)
   let hits=0,probes=0,event=0,bursts=0
   for(let t=0;t<10064;t++){
@@ -87,6 +87,14 @@ function replay(env,world,m,log,calendar){
     if(t>=160){
       if(enabled&&queue.length)target=queue[0]
       else if((m==='periodic'||m==='hybrid')&&(t-160)%64===0)target=oldest
+      if(extra){
+        const slot=extra.pick(t,bits,stamp,ready,best,queue.length>0)
+        if(slot>=0){
+          assert.equal(target,-1)
+          target=Math.floor(slot/4)
+          other[target]=slot%4
+        }
+      }
       if(m==='shifted')target=calendar[(t-160+9904-shift)%9904]
       if(m==='alarm')calendar[t-160]=target
     }
@@ -111,6 +119,7 @@ function replay(env,world,m,log,calendar){
       const slot=d*4+s
       stamp[slot]=t
       bits[slot]=bits[slot]*2+correct
+      if(extra)extra.grade(slot,correct,bits)
       if(t>=64)hits+=correct
       if(t<160||!enabled)continue
       if(pending[d]){

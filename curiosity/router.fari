@@ -84,6 +84,15 @@ fn open(period, span, probe)
     end
     return pending
 end
+# A cross-topic scheduler can commit a specific nonleader for a bounded trial.
+fn revisit(id)
+    when now < 64 || pending >= 0 || left > 0 || id < 0 || id >= 4 || id != floor(id) || id == leader()
+        return -1
+    end
+    set budget = 0
+    set pending = id
+    return pending
+end
 fn resolve(tick, id, hit)
     when tick != now || pending < 0 || pending != id || (hit != 0 && hit != 1)
         return 0

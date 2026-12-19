@@ -7,6 +7,7 @@ const sha=v=>createHash('sha256').update(JSON.stringify(v)).digest('hex')
 const recent=Array.from({length:16},(_,i)=>i.toString(2).split('1').length-1)
 const indices=Array.from({length:8},(_,i)=>i)
 const methods=['none','cycle','random','decline','qwen','risk','valueFlat','value','rise','riskFlat','optional','sparse','stop96']
+const intrinsic=require('../intrinsic/reader.cjs')
 const extensions=['alarm','hybrid','periodic','shifted']
 function sum(rows){
   return [0,1].map(a=>[0,1,2].map(k=>rows.reduce((s,row)=>s+row[a][k],0)))
@@ -35,11 +36,12 @@ function learn(model){
 }
 // Source slots and topic indices are stable within a network. A sealed batch
 // must be resolved as a unit. No grade enters a routing call.
-function reader({method,count,bank,votes,snapshot}){
-  const extension=extensions.includes(method)
+function reader({method,count,bank,votes,snapshot,interest}){
+  const trial=intrinsic.methods.includes(method)?intrinsic.trial(method,interest):null
+  const extension=trial!==null||extensions.includes(method)
   assert(methods.includes(method)||extension)
   if(extension)assert.equal(count,1)
-  const watch=['alarm','hybrid'].includes(method)
+  const watch=trial!==null||['alarm','hybrid'].includes(method)
   const control=extension?require('../runtime/renewal.cjs')():null
   const stop=method==='stop96'
   const scoreKey=stop||extension?'risk':method==='optional'?'value':method
@@ -50,6 +52,7 @@ function reader({method,count,bank,votes,snapshot}){
   if(method==='qwen')assert(votes&&Object.isFrozen(votes))
   const identity={kind:'memoria-scheduler-v1',method,count,bank:trained?bank.id:null,
     votes:method==='qwen'?sha(votes):null}
+  if(trial)identity.interest=method==='oldestTrial'?null:interest.id
   const states=indices.map(()=>topic()),f=budget()
   let past=[],ticket=null,turn=0,last=indices.map(()=>-1)
   if(snapshot){
@@ -74,6 +77,7 @@ function reader({method,count,bank,votes,snapshot}){
         control.seed(i,...row)
       }
     }
+    if(trial)trial.restore(data.trial)
     last=Array.from(data.last)
     assert(last.every(x=>Number.isInteger(x)&&(x===-1||x>=64&&x<turn)))
     for(const [i,s] of states.entries()){
@@ -93,9 +97,13 @@ function reader({method,count,bank,votes,snapshot}){
     const live=turn>=64, cells=[]
     if(method==='random'&&live)assert(draw?.length===count&&new Set(draw).size===count&&
         Array.from(draw).every(i=>Number.isInteger(i)&&i>=0&&i<8))
-    let probes
+    let probes,slot=-1
     if(extension&&turn>=160){
       let target=watch?control.oldest():-1
+      if(trial){
+        slot=trial.select(turn,states,control)
+        if(slot>=0)target=Math.floor(slot/4)
+      }
       if(method==='shifted'){
         assert(Number.isInteger(draw)&&draw>=-1&&draw<8,'supply a fixed calendar entry')
         target=draw
@@ -125,7 +133,8 @@ function reader({method,count,bank,votes,snapshot}){
       f.allocate(allowed?count:0,Number(reserved),Number(method==='optional'||method==='sparse'))
       probes=indices.map(i=>f.probe(i))
     }
-    const sources=states.map((s,i)=>s.open(0,1,probes[i]))
+    const sources=states.map((s,i)=>slot>=0&&probes[i]?s.revisit(slot%4):s.open(0,1,probes[i]))
+    if(trial)assert(sources.every(x=>x>=0))
     ticket=Object.freeze({turn,probes:Object.freeze(probes),sources:Object.freeze(sources),cells:Object.freeze(cells)})
     return ticket
   }
@@ -136,6 +145,7 @@ function reader({method,count,bank,votes,snapshot}){
     assert(hits.length===8&&hits.every(h=>h===0||h===1),'binary grades only')
     for(const i of indices){
       assert.equal(states[i].resolve(turn,ticket.sources[i],hits[i]),1)
+      if(trial)trial.observe(i,states[i],ticket.sources[i],hits[i])
       if(watch&&turn>=160)control.grade(i,turn,ticket.probes[i],hits[i])
       if(ticket.probes[i])last[i]=turn
     }
@@ -151,6 +161,7 @@ function reader({method,count,bank,votes,snapshot}){
     const data={identity:{...identity},turn,last:last.slice(),past:past.map(row=>row.slice()),
       slots:states.map(s=>[0,1,2,3].map(i=>[s.history(i),s.stamp(i)]))}
     if(watch)data.alarm=indices.map(i=>[control.debt(i),control.remaining(i),control.onset(i),control.ready(i)])
+    if(trial)data.trial=trial.freeze()
     return {...data,digest:sha(data)}
   }
   return {open,resolve,freeze}
