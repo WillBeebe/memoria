@@ -1,0 +1,42 @@
+fari 4
+
+type Confidence = Range<0,8>
+type Phase = Range<0,3>
+
+choice Selection
+    Keep
+    Explore
+    Recall
+end
+
+export refrain choose(credit: Confidence, phase: Phase, familiar: Bool) -> Selection ! {}
+    return match credit > 0 | phase == 3 | familiar
+        true | _ | _ -> Keep
+        _ | true | true -> Recall
+        _ | _ | _ -> Explore
+    end
+end
+
+export refrain revise(credit: Confidence, matched: Bool) -> Confidence ! {}
+    return match matched | credit
+        true | 0 -> 2
+        true | 1 -> 3
+        true | 2 -> 4
+        true | 3 -> 5
+        true | 4 -> 6
+        true | 5 -> 7
+        true | _ -> 8
+        false | 8 -> 7
+        false | 7 -> 6
+        false | 6 -> 5
+        false | 5 -> 4
+        false | 4 -> 3
+        false | 3 -> 2
+        false | 2 -> 1
+        _ | _ -> 0
+    end
+end
+
+export refrain archive(credit: Confidence) -> Bool ! {}
+    return credit == 8
+end

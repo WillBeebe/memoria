@@ -180,3 +180,16 @@ func Load(path, pin string) (*Model, error) {
 	}
 	return r.Freeze()
 }
+
+// Fingerprint identifies the address-specific forecast limits. Relationship
+// checkpoints must not silently load against a different calibration.
+func (m *Model) Fingerprint() string {
+	if m == nil || !m.ready {
+		return ""
+	}
+	data, err := json.Marshal(m.limits)
+	if err != nil {
+		panic(err)
+	}
+	return fmt.Sprintf("%x", sha256.Sum256(data))
+}

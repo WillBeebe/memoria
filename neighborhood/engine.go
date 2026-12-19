@@ -67,7 +67,7 @@ func (r *Result) SameDecisions(other *Result) bool { return r.forwarded == other
 // Engine belongs to a single event loop. Each input frame represents one
 // complete tick. A subject has exactly one slot, preventing duplicate votes.
 type Engine struct {
-	pairing Pairing
+	consult bool
 	peers   [Leaves / Branch]uint8
 	model   *Model
 	mode    Mode
@@ -120,7 +120,7 @@ func (s *Engine) Step(tick uint64, late []uint8, ask Lookup, trace func(Event)) 
 			if err != nil {
 				return Result{}, err
 			}
-			if level == 1 && value == 1 && s.pairing != Isolated {
+			if level == 1 && value == 1 && s.consult {
 				out.PeerQuestions++
 				peer := int(s.peers[i])
 				e.AskedPeer = true
@@ -183,7 +183,7 @@ func NewWithPeers(m *Model, mode Mode, p Pairing) (*Engine, error) {
 	if err != nil {
 		return nil, err
 	}
-	s.pairing = p
+	s.consult = p != Isolated
 	for i := range s.peers {
 		mask := uint64(p)
 		if p == Spread {
@@ -196,3 +196,23 @@ func NewWithPeers(m *Model, mode Mode, p Pairing) (*Engine, error) {
 	}
 	return s, nil
 }
+
+// Routes is a directed peer choice for every group. A group can ask only
+// outside its own district. Different groups may choose the same peer.
+type Routes [Leaves / Branch]uint8
+
+// SetRoutes copies a complete plan before processing a window. A malformed
+// update leaves all previous choices intact. Use on the owning event loop.
+func (s *Engine) SetRoutes(routes Routes) error {
+	for i, j := range routes {
+		if int(j) >= len(routes) || i/Branch == int(j)/Branch {
+			return errors.New("neighborhood: peer must be in a different district")
+		}
+	}
+	s.peers = routes
+	s.consult = true
+	return nil
+}
+
+// Routes returns a copy of the current choices and reports whether enabled.
+func (s *Engine) Routes() (Routes, bool) { return s.peers, s.consult }
