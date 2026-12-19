@@ -1,0 +1,7 @@
+# Can a failed pass change the plan?
+
+The initial Consilium recovered 444 early incidents against 404 for the local reader. Overall it trailed that reader by 24 and fixed eight by 249. In interval ten, groups that used to see repeating layouts were still revisiting 8,163 times in 19,131 searches with the local rule. Testing a new variant on that same panel would reward tuning to those cases.
+
+Keep the original results. Reserve fresh layouts 95000+i, practice 96000+i and independent probes 97000+i for the same eight starting rooms. Retain the paired protocol, regime swaps and measurements. Compare the previous best fixed eight, previous adaptive solo, previous council, fixed eight plus council, revised solo and revised council. This separates changing the pacing from changing the ordering.
+
+In the revised rule, starting discovery after exhausting a nonempty archive without a strong confirmation costs one point, once per exhausted pass. A strong familiar confirmation earns two, a novel confirmation costs one. Use discovery gaps 24, 16, 8, 6 and 4 from low to high scores. Search can now slow down retries even if no new peer earns confidence. Keep memory-only and two-expert ordering identical to the previous protocol. Rank by new root alerts. Report ordinary alerts, early and late results, per-network comparisons and both directions of adaptation, including no change. No post-hoc rule changes on this panel.
