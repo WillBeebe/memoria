@@ -35,8 +35,14 @@ func worlds(seed int) [4]layout {
 	return [4]layout{a, b, c, a}
 }
 func (a *layout) inject(r *rand.Rand, f *frame) (late [n.Leaves]uint8) {
+	late, _ = a.injectZone(r, f)
+	return
+}
+func (a *layout) injectZone(r *rand.Rand, f *frame) (late [n.Leaves]uint8, zone int) {
+	cohort := r.IntN(len(a))
+	zone = cohort / 8
 	late = f.normal
-	for _, group := range a[r.IntN(len(a))] {
+	for _, group := range a[cohort] {
 		i := group*n.Branch + r.IntN(n.Branch)
 		late[i] = f.slow[i]
 	}
@@ -148,6 +154,7 @@ type runner struct {
 	control, probe *n.Engine
 	learn          *p.Reader
 	fixed          n.Routes
+	scoreZone      func(int, int, PanelCount)
 }
 
 func (s *runner) routes() n.Routes {
@@ -207,7 +214,7 @@ func measure(tests []runner, probes *rand.Rand, a *layout, counter *int, result 
 	for range 4 {
 		*counter++
 		obs.draw(probes, *counter, n.Levels, false, -1)
-		slow := a.inject(probes, &obs)
+		slow, zone := a.injectZone(probes, &obs)
 		budget, quiet := -1, -1
 		for j := range tests {
 			s := &tests[j]
@@ -218,6 +225,9 @@ func measure(tests []runner, probes *rand.Rand, a *layout, counter *int, result 
 			}
 			budget, quiet = changed.PeerQuestions, normal.PeerQuestions
 			x := scoreContact(&normal, &changed)
+			if s.scoreZone != nil {
+				s.scoreZone(k, zone, x)
+			}
 			v := &result[j].Phases[k]
 			v.All.add(x)
 			if offset < 250 {

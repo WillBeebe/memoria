@@ -23,12 +23,19 @@ const (
 	Never Strategy = iota
 	Periodic
 	Bounded
+	Frequent  // two discoveries between passes
+	Medium    // eight discoveries
+	Sparse    // thirty-two discoveries
+	Pooled    // network mean
+	Adaptive  // group history
+	Consilium // group history plus two specialists
 )
 
 type Edge struct{ Questions, Matches uint32 }
 type row struct {
-	Tried                                      uint8 `json:",omitempty"`
-	Searched                                   uint8 `json:",omitempty"`
+	Balance                                    Balance `json:",omitzero"`
+	Tried                                      uint8   `json:",omitempty"`
+	Searched                                   uint8   `json:",omitempty"`
 	Active, Credit, Cursor, Phase, Retry, Used uint8
 	Familiar                                   [4]uint8
 	Edges                                      [Groups]Edge
@@ -48,13 +55,14 @@ type Reader struct {
 	order    [Groups][eligible]uint8
 	recall   Strategy
 	inWindow bool
+	mean     uint8
 }
 
 func New(model *n.Model, seed uint64, recall Strategy) (*Reader, error) {
 	return open(model, &snapshot{Room: Room, Model: model.Fingerprint(), Seed: seed}, recall)
 }
 func open(model *n.Model, data *snapshot, recall Strategy) (*Reader, error) {
-	if recall > Bounded {
+	if recall > Consilium {
 		return nil, errors.New("partners: invalid strategy")
 	}
 	engine, err := n.New(model, n.Selective)
@@ -63,6 +71,11 @@ func open(model *n.Model, data *snapshot, recall Strategy) (*Reader, error) {
 	}
 	r := &Reader{engine: engine, data: data, recall: recall}
 	for i := range Groups {
+		if recall >= Frequent {
+			data.Rows[i].startBalance()
+		} else {
+			data.Rows[i].Balance = Balance{}
+		}
 		j := 0
 		for _, p := range rand.New(rand.NewPCG(data.Seed, uint64(i+1))).Perm(Groups) {
 			if p/n.Branch != i/n.Branch {
@@ -71,6 +84,7 @@ func open(model *n.Model, data *snapshot, recall Strategy) (*Reader, error) {
 			}
 		}
 	}
+	r.updatePool()
 	return r, nil
 }
 
@@ -82,6 +96,9 @@ func must[T any](v T, err error) T {
 }
 
 func (r *Reader) next(i int) (uint8, policy.Selection) {
+	if r.recall >= Frequent {
+		return r.balanced(i)
+	}
 	h := &r.data.Rows[i]
 	act := must(policy.Choose(uint64(h.Credit), uint64(h.Phase), r.recall == Periodic && h.Used != 0))
 	if r.recall == Bounded {
@@ -205,9 +222,10 @@ func (r *Reader) Practice(tick uint64, late []uint8, lookup n.Lookup) (n.Result,
 	}
 	for i, x := range answers {
 		if x != 0 {
-			r.data.Rows[i].resolve(choices[i], actions[i], x == 2, r.recall)
+			r.record(i, choices[i], actions[i], x == 2)
 		}
 	}
+	r.updatePool()
 	r.data.Last = tick
 	r.data.Windows++
 	return out, nil

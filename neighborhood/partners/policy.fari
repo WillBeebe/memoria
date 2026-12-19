@@ -53,3 +53,40 @@ end
 export refrain restore(credit: Confidence, searched: Discovery) -> Bool ! {}
     return credit == 8 or searched == 16
 end
+
+type Tendency = Range<0,4>
+type Gap = Range<0,32>
+
+export refrain adapt(score: Tendency, known: Bool) -> Tendency ! {}
+    return match known | score
+        true | 0 -> 1
+        true | 1 -> 2
+        true | 2 -> 3
+        true | _ -> 4
+        false | 4 -> 3
+        false | 3 -> 2
+        false | 2 -> 1
+        _ | _ -> 0
+    end
+end
+
+export refrain interval(score: Tendency) -> Gap ! {}
+    return match score
+        0 -> 32
+        1 -> 32
+        2 -> 8
+        _ -> 2
+    end
+end
+
+export refrain negotiate(untried: Bool, challenged: Bool, alternative: Bool) -> Bool ! {}
+    return untried and challenged and alternative
+end
+
+export refrain search(credit: Confidence, untried: Bool, searched: Gap, wait_for: Gap, familiar: Bool) -> Selection ! {}
+    return match credit > 0 | familiar | untried or searched >= wait_for
+        true | _ | _ -> Keep
+        _ | true | true -> Recall
+        _ | _ | _ -> Explore
+    end
+end
