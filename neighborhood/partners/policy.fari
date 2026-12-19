@@ -90,3 +90,29 @@ export refrain search(credit: Confidence, untried: Bool, searched: Gap, wait_for
         _ | _ | _ -> Explore
     end
 end
+
+export refrain backoff(score: Tendency) -> Gap ! {}
+    return match score
+        0 -> 24
+        1 -> 16
+        2 -> 8
+        3 -> 6
+        _ -> 4
+    end
+end
+
+export refrain reconsider(score: Tendency, familiar: Bool) -> Tendency ! {}
+    return match familiar | score
+        true | 0 -> 2
+        true | 1 -> 3
+        true | _ -> 4
+        false | 4 -> 3
+        false | 3 -> 2
+        false | 2 -> 1
+        _ | _ -> 0
+    end
+end
+
+export refrain challenge(present: Bool, same: Bool) -> Bool ! {}
+    return present and same
+end

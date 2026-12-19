@@ -329,3 +329,12 @@ partners-page: partners-rules
 	"$${FARIC:-faric}" css neighborhood/partners/view.fari >>build/partners/style.css
 	go run ./neighborhood/partners/cmd/report >build/Partners.html
 	cp build/Partners.html build/site/partners.html
+
+.PHONY: balance balance-page
+balance: partners
+	build/partners/lab balance
+	cmp build/partners/balance.json neighborhood/partners/results/balance.json
+	cmp build/partners/consilium-final0.json neighborhood/partners/results/consilium-final0.json
+	build/partners/lab challenge
+	cmp build/partners/challenge.json neighborhood/partners/results/challenge.json
+	cmp build/partners/challenge-responsive-final0.json neighborhood/partners/results/challenge-responsive-final0.json

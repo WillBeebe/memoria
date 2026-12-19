@@ -23,12 +23,15 @@ const (
 	Never Strategy = iota
 	Periodic
 	Bounded
-	Frequent  // two discoveries between passes
-	Medium    // eight discoveries
-	Sparse    // thirty-two discoveries
-	Pooled    // network mean
-	Adaptive  // group history
-	Consilium // group history plus two specialists
+	Frequent          // two discoveries between passes
+	Medium            // eight discoveries
+	Sparse            // thirty-two discoveries
+	Pooled            // network mean
+	Adaptive          // group history
+	Consilium         // group history plus two specialists
+	FixedCouncil      // eight discoveries plus two specialists
+	Responsive        // slow retries after failed passes
+	ResponsiveCouncil // failed-pass response plus two specialists
 )
 
 type Edge struct{ Questions, Matches uint32 }
@@ -62,7 +65,7 @@ func New(model *n.Model, seed uint64, recall Strategy) (*Reader, error) {
 	return open(model, &snapshot{Room: Room, Model: model.Fingerprint(), Seed: seed}, recall)
 }
 func open(model *n.Model, data *snapshot, recall Strategy) (*Reader, error) {
-	if recall > Consilium {
+	if recall > ResponsiveCouncil {
 		return nil, errors.New("partners: invalid strategy")
 	}
 	engine, err := n.New(model, n.Selective)

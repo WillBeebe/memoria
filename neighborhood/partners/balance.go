@@ -70,7 +70,9 @@ func (r *Reader) wait(i int) uint8 {
 	switch r.recall {
 	case Frequent:
 		score = 4
-	case Medium:
+	case Responsive, ResponsiveCouncil:
+		return uint8(must(policy.Backoff(uint64(score))))
+	case Medium, FixedCouncil:
 		score = 2
 	case Sparse:
 		score = 0
@@ -85,7 +87,11 @@ func (r *Reader) Preference(group int) (Balance, error) {
 	if group < 0 || group >= Groups || r.recall < Frequent {
 		return Balance{}, errors.New("partners: no balance for group")
 	}
-	return r.data.Rows[group].Balance, nil
+	b := r.data.Rows[group].Balance
+	if b == (Balance{}) {
+		b.Score = 2
+	}
+	return b, nil
 }
 
 // Proposal is the memory specialist's view before any current reply.
@@ -101,6 +107,8 @@ type Proposal struct {
 }
 
 type Response struct {
+	Group     int
+	Tick      uint64
 	Challenge bool
 	Discovery int
 }
@@ -139,9 +147,13 @@ func (r *Reader) propose(i int) Proposal {
 	return offer
 }
 
+func (r *Reader) council() bool {
+	return r.recall == Consilium || r.recall == FixedCouncil || r.recall == ResponsiveCouncil
+}
+
 // Propose starts a read-only dialogue. A retained contact needs no search.
 func (r *Reader) Propose(group int) (Proposal, error) {
-	if r.recall != Consilium || group < 0 || group >= Groups || r.data.Rows[group].Credit != 0 {
+	if !r.council() || group < 0 || group >= Groups || r.data.Rows[group].Credit != 0 {
 		return Proposal{}, errors.New("partners: no open discussion")
 	}
 	return r.propose(group), nil
@@ -150,7 +162,7 @@ func (r *Reader) Propose(group int) (Proposal, error) {
 // Counter is the discovery specialist's independent response. It challenges
 // leading with the recently failed contact, even if that contact was strong.
 func (p Proposal) Counter() Response {
-	return Response{Challenge: p.First >= 0 && p.First == p.Last, Discovery: p.Discovery}
+	return Response{Group: p.Group, Tick: p.Tick, Challenge: must(policy.Challenge(p.First >= 0, p.First == p.Last)), Discovery: p.Discovery}
 }
 
 func (p Proposal) decide(reply Response) (uint8, policy.Selection) {
@@ -179,7 +191,7 @@ func (r *Reader) balanced(i int) (uint8, policy.Selection) {
 	if h.Credit > 0 {
 		return h.Active, policy.SelectionKeep
 	}
-	if r.recall == Consilium {
+	if r.council() {
 		p := r.propose(i)
 		return p.decide(p.Counter())
 	}
@@ -216,6 +228,9 @@ func (r *Reader) record(i int, peer uint8, act policy.Selection, match bool) {
 			b.Tried++
 			b.Revisits++
 		} else {
+			if r.recall >= Responsive && h.Used > 0 && b.Skipped == 0 && b.Tried == h.Used {
+				b.Score = uint8(must(policy.Reconsider(uint64(b.Score), false)))
+			}
 			_, h.Cursor = r.discovery(i)
 			b.Skipped++
 		}
@@ -227,7 +242,11 @@ func (r *Reader) record(i int, peer uint8, act policy.Selection, match bool) {
 	}
 	if h.Credit == 8 && !b.Settled {
 		if b.Last != 0 {
-			b.Score = uint8(must(policy.Adapt(uint64(b.Score), familiar)))
+			if r.recall >= Responsive {
+				b.Score = uint8(must(policy.Reconsider(uint64(b.Score), familiar)))
+			} else {
+				b.Score = uint8(must(policy.Adapt(uint64(b.Score), familiar)))
+			}
 			if familiar {
 				b.FamiliarWins++
 			} else {

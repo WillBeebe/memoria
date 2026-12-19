@@ -28,10 +28,10 @@ type BalanceMethod struct {
 	Shift                                 [2]Change
 	Pins                                  [networks]string
 }
-type BalanceStudy [len(modes)]BalanceMethod
+type BalanceStudy []BalanceMethod
 
-func mixed(i int) (seq [intervals]layout) {
-	r := rng(92000 + i)
+func mixed(i, seed int) (seq [intervals]layout) {
+	r := rng(seed + i)
 	a, b := worlds(i)[0], shuffle(r)
 	for k := range seq {
 		seq[k] = shuffle(r)
@@ -78,16 +78,26 @@ func (l *meterLog) sample(i, k int, r *p.Reader, result *BalanceMethod) {
 
 // CompareBalance never supplies a regime label, group identity map or
 // evaluation bit to the learner. runSeries enforces frame-by-frame budgets.
-func CompareBalance(m *n.Model, dir string, hist Histories) (result BalanceStudy) {
+func CompareBalance(m *n.Model, dir string, hist Histories) BalanceStudy {
+	return compare(m, dir, hist, 92000, "", modes[:], modeNames[:])
+}
+
+func Challenge(m *n.Model, dir string, hist Histories) BalanceStudy {
+	return compare(m, dir, hist, 95000, "challenge-", []p.Strategy{p.Medium, p.Adaptive, p.Consilium, p.FixedCouncil, p.Responsive, p.ResponsiveCouncil}, []string{"medium", "adaptive", "consilium", "fixed-council", "responsive", "responsive-council"})
+}
+
+func compare(m *n.Model, dir string, hist Histories, seed int, prefix string, modes []p.Strategy, modeNames []string) (result BalanceStudy) {
+	result = make(BalanceStudy, len(modes))
 	var runs [networks]BalanceStudy
 	lengths := make([]int, intervals)
 	for k := range lengths {
 		lengths[k] = 1000
 	}
 	parallel(func(i int) {
-		var tests [len(modes)]runner
-		var log [len(modes)]meterLog
-		var uninterrupted [len(modes)]*p.Reader
+		runs[i] = make(BalanceStudy, len(modes))
+		tests := make([]runner, len(modes))
+		log := make([]meterLog, len(modes))
+		uninterrupted := make([]*p.Reader, len(modes))
 		for j, mode := range modes {
 			tests[j] = runner{control: must(n.New(m, n.Selective)), probe: must(n.New(m, n.Selective)), learn: must(p.Load(m, contactPath(dir, i), hist[i].Digest, mode))}
 			v := &runs[i][j]
@@ -100,7 +110,7 @@ func CompareBalance(m *n.Model, dir string, hist Histories) (result BalanceStudy
 			}
 		}
 		file := func(j int, stage string) string {
-			return filepath.Join(dir, fmt.Sprintf("%s-%s%d.json", modeNames[j], stage, i))
+			return filepath.Join(dir, fmt.Sprintf("%s-%s%d.json", prefix+modeNames[j], stage, i))
 		}
 		check := func(t uint64, counts []uint8, ask n.Lookup, _ *runner) {
 			for j, mode := range modes {
@@ -123,8 +133,8 @@ func CompareBalance(m *n.Model, dir string, hist Histories) (result BalanceStudy
 				}
 			}
 		}
-		seq := mixed(i)
-		raw := runSeries(tests[:], seq[:], lengths, 93000+i, 94000+i, check)
+		seq := mixed(i, seed)
+		raw := runSeries(tests[:], seq[:], lengths, seed+1000+i, seed+2000+i, check)
 		for j, x := range raw {
 			v := &runs[i][j]
 			v.PracticeQuestions = x.PracticeQuestions
