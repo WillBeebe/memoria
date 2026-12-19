@@ -1,0 +1,9 @@
+# Follow-up plan after the fixed-budget results
+
+The first experiment found that a learned immediate risk score beat rotation but unconditional exploration still cost accuracy. A trend within a leader's last eight consultations need not mean the topic's predicted risk is rising. This follow-up separates the level from its change, and a maximum from a mandatory quota. Freeze this plan before running the new seed. Keep the original bank, including its shrinkage, unchanged.
+
+Use 256 fresh networks with seed `memoria-budget-follow-v1`, the same four matched futures, grades, timing, 96 scored rounds, and whole-network bootstrap as [the first test](protocol.md). Keep the three controls of no probes, rotation and risk. For a **rise** score subtract that topic's predicted error probability four rounds ago from its current one, across leader changes too. Use current risk alone until four prior rounds exist. Keep the same first-round-in-four reservation, exactly one probe per round and tie breaking. Also remove trend from the risk table as a control.
+
+Separately cap probes at one per round. Reserve the first round in four for the oldest topic. On the other rounds the **optional** policy probes the largest predicted eight-round value only when strictly positive after rounding to one millionth. Compare to the reservation alone (**sparse**). All scheduled probes replace an ordinary forecast. No spare consultation or free grade.
+
+Report rise minus risk, risk minus trend-free risk, optional minus none, optional minus sparse, optional minus risk and risk minus rotation, with paired 95% intervals, probe usage and adoption. Also report concentration of probes in affected topics over the 16 rounds **before** onset and first 16 from onset. The 25% baseline is two of eight. Report no pre-warning claim from a post-onset increase. This is a separate follow-up motivated by the original results. No model retraining or tuning on this panel.
