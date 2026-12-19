@@ -15,8 +15,8 @@ test:
 	$(NODE) renewal/test.cjs
 	$(NODE) intrinsic/test.cjs
 	$(NODE) targeting/test.cjs
-	$(NODE) adaptive/test.cjs
 	$(NODE) localtrust/test.cjs
+	$(NODE) adaptive/test.cjs
 verify:
 	bash verify.sh
 runtime:

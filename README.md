@@ -110,7 +110,7 @@ We [gave a fresh 8B a 4,096-card library](docs/retrieval.md) and asked it to fin
 
 [Adaptive curiosity](adaptive/README.md) changes how much prior expertise matters when the pattern shifts. In 256 simulated networks with two hidden switches, the adaptive reader made 47,305 more correct forecasts than the best fixed blend tested across both orders. The equal blend did slightly better when the same contributors always improved. Run `make adaptive` or open `build/Adaptive.html` after `make verify`.
 
-[Trust by domain](localtrust/README.md) lets related topics share evidence when other domains change in the opposite direction. In simulation both changing domains favored their correct rules together in 261 of 512 cases. Accuracy improved over the earlier global reader under opposite shifts, but fell when all domains changed together. Run `make localtrust` or open `build/DomainTrust.html` after `make verify`.
+[Trust by domain](localtrust/README.md) lets related topics share evidence when other domains change in the opposite direction. In simulation both changing domains favored their correct rules together in 261 of 512 cases. Accuracy improved over the earlier global reader under opposite shifts, but fell when all domains changed together. Run `make localtrust` or generate `build/DomainTrust.html` with `node localtrust/view.cjs` and the Fari compiler.
 
 ## Reproduce the experiments
 
