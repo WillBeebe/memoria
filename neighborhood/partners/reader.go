@@ -16,8 +16,19 @@ const (
 	Room     = "neighbor-relationships-v1"
 )
 
+// Strategy controls when a reader revisits previously reliable peers.
+type Strategy uint8
+
+const (
+	Never Strategy = iota
+	Periodic
+	Bounded
+)
+
 type Edge struct{ Questions, Matches uint32 }
 type row struct {
+	Tried                                      uint8 `json:",omitempty"`
+	Searched                                   uint8 `json:",omitempty"`
 	Active, Credit, Cursor, Phase, Retry, Used uint8
 	Familiar                                   [4]uint8
 	Edges                                      [Groups]Edge
@@ -32,16 +43,20 @@ type snapshot struct {
 // Reader belongs to one ordered practice stream. Take a copy of Routes for
 // separate inference streams. They can use the plan without any write path.
 type Reader struct {
-	engine *n.Engine
-	data   *snapshot
-	order  [Groups][eligible]uint8
-	recall bool
+	engine   *n.Engine
+	data     *snapshot
+	order    [Groups][eligible]uint8
+	recall   Strategy
+	inWindow bool
 }
 
-func New(model *n.Model, seed uint64, recall bool) (*Reader, error) {
+func New(model *n.Model, seed uint64, recall Strategy) (*Reader, error) {
 	return open(model, &snapshot{Room: Room, Model: model.Fingerprint(), Seed: seed}, recall)
 }
-func open(model *n.Model, data *snapshot, recall bool) (*Reader, error) {
+func open(model *n.Model, data *snapshot, recall Strategy) (*Reader, error) {
+	if recall > Bounded {
+		return nil, errors.New("partners: invalid strategy")
+	}
 	engine, err := n.New(model, n.Selective)
 	if err != nil {
 		return nil, err
@@ -68,7 +83,10 @@ func must[T any](v T, err error) T {
 
 func (r *Reader) next(i int) (uint8, policy.Selection) {
 	h := &r.data.Rows[i]
-	act := must(policy.Choose(uint64(h.Credit), uint64(h.Phase), r.recall && h.Used != 0))
+	act := must(policy.Choose(uint64(h.Credit), uint64(h.Phase), r.recall == Periodic && h.Used != 0))
+	if r.recall == Bounded {
+		act = must(policy.Bounded(uint64(h.Credit), h.Tried < h.Used))
+	}
 	switch act {
 	case policy.SelectionKeep:
 		return h.Active, act
@@ -115,7 +133,7 @@ func (h *row) remember(peer uint8) {
 	h.Familiar[h.Used] = peer
 	h.Used++
 }
-func (h *row) resolve(peer uint8, act policy.Selection, match bool) {
+func (h *row) resolve(peer uint8, act policy.Selection, match bool, strategy Strategy) {
 	if act != policy.SelectionKeep {
 		h.Phase = (h.Phase + 1) % 4
 	}
@@ -132,6 +150,19 @@ func (h *row) resolve(peer uint8, act policy.Selection, match bool) {
 		edge.Matches++
 	}
 	h.Credit = uint8(must(policy.Revise(uint64(h.Credit), match)))
+	if strategy == Bounded {
+		if act == policy.SelectionRecall {
+			h.Tried++
+		}
+		if act == policy.SelectionExplore {
+			h.Searched++
+		}
+		if must(policy.Restore(uint64(h.Credit), uint64(h.Searched))) {
+			h.Tried, h.Searched = 0, 0
+		}
+	} else {
+		h.Tried, h.Searched = 0, 0
+	}
 	if must(policy.Archive(uint64(h.Credit))) {
 		h.remember(peer)
 	}
@@ -142,9 +173,11 @@ func (h *row) resolve(peer uint8, act policy.Selection, match bool) {
 // Missing and duplicate windows cannot consume a turn. Probes use Routes
 // with a separate Engine and never call Practice.
 func (r *Reader) Practice(tick uint64, late []uint8, lookup n.Lookup) (n.Result, error) {
-	if tick <= r.data.Last || r.data.Windows == ^uint32(0) {
+	if r.inWindow || tick <= r.data.Last || r.data.Windows == ^uint32(0) {
 		return n.Result{}, errors.New("partners: stale or exhausted practice stream")
 	}
+	r.inWindow = true
+	defer func() { r.inWindow = false }()
 	var choices n.Routes
 	var actions [Groups]policy.Selection
 	for i := range choices {
@@ -172,10 +205,15 @@ func (r *Reader) Practice(tick uint64, late []uint8, lookup n.Lookup) (n.Result,
 	}
 	for i, x := range answers {
 		if x != 0 {
-			r.data.Rows[i].resolve(choices[i], actions[i], x == 2)
+			r.data.Rows[i].resolve(choices[i], actions[i], x == 2, r.recall)
 		}
 	}
 	r.data.Last = tick
 	r.data.Windows++
 	return out, nil
+}
+
+// Compatible reports whether the learned contacts use this calibration.
+func (r *Reader) Compatible(model *n.Model) bool {
+	return r != nil && r.data != nil && r.data.Model == model.Fingerprint()
 }

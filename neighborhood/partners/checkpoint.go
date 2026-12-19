@@ -20,7 +20,7 @@ func (s *snapshot) valid() bool {
 	}
 	for i := range s.Rows {
 		h := &s.Rows[i]
-		if h.Used > 4 || h.Credit > 8 || h.Cursor >= eligible || h.Phase >= 4 || h.Retry >= max(1, h.Used) || h.Active >= Groups {
+		if h.Tried > h.Used || h.Searched >= 16 || h.Used > 4 || h.Credit > 8 || h.Cursor >= eligible || h.Phase >= 4 || h.Retry >= max(1, h.Used) || h.Active >= Groups {
 			return false
 		}
 		var count uint64
@@ -61,7 +61,7 @@ func pin(data []byte) string { return fmt.Sprintf("%x", sha256.Sum256(data)) }
 // Save publishes exact selected-edge counts and bounded learner state by
 // atomic replacement. Retain the returned digest outside the room.
 func (r *Reader) Save(path string) (string, error) {
-	if !r.data.valid() {
+	if r.inWindow || !r.data.valid() {
 		return "", errors.New("partners: invalid relationship room")
 	}
 	raw, err := json.Marshal(r.data)
@@ -90,7 +90,7 @@ func (r *Reader) Save(path string) (string, error) {
 	return pin(raw), nil
 }
 
-func Load(model *n.Model, path, digest string, recall bool) (*Reader, error) {
+func Load(model *n.Model, path, digest string, recall Strategy) (*Reader, error) {
 	raw, err := os.ReadFile(path)
 	if err != nil {
 		return nil, err

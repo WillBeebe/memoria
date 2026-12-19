@@ -94,6 +94,7 @@ func (s *Engine) Step(tick uint64, late []uint8, ask Lookup, trace func(Event)) 
 		}
 	}
 	s.last = tick
+	peers, consult := s.peers, s.consult
 	var out Result
 	var values [Subjects]uint8
 	var queue [Subjects - Leaves]int
@@ -120,9 +121,9 @@ func (s *Engine) Step(tick uint64, late []uint8, ask Lookup, trace func(Event)) 
 			if err != nil {
 				return Result{}, err
 			}
-			if level == 1 && value == 1 && s.consult {
+			if level == 1 && value == 1 && consult {
 				out.PeerQuestions++
-				peer := int(s.peers[i])
+				peer := int(peers[i])
 				e.AskedPeer = true
 				e.PeerGroup = peer
 				e.Corroborated, err = policy.Corroborate(uint64(value), uint64(values[start[1]+peer]))

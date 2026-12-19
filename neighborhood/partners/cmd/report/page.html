@@ -1,0 +1,57 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Learning who to ask · Memoria</title>
+<meta name="description" content="Explore how a reader discovers distant peers, changes its contacts and recalls useful relationships when a pattern returns.">
+<style>{{.CSS}}</style></head><body>
+<header><div class="wrap">
+<nav><a href="https://fari.fyi/memoria/">← Memoria</a><span class="tag">Go + Fari · 8 networks</span></nav>
+<h1>Who is worth asking?</h1>
+<p>Each group has one question. It can ask any of 120 distant peers whether they also saw an unexplained delay. What happens when the patterns change?</p>
+{{range .Panels}} <input type="radio" name="phase" id="{{.ID}}" {{if eq .ID "return"}}checked{{end}}><label for="{{.ID}}">{{.Title}}</label>{{end}}
+{{range .Panels}}
+<div class="diagram {{.ID}}">
+<div class="tag">Useful next choices · {{.Title}}</div>
+<svg viewBox="0 0 700 324" role="img" aria-label="Share of groups choosing a peer affected by the same underlying pattern over 2,500 practice windows. {{.Text}}">
+<path d="M62 20H662 M62 142H662 M62 264H662" fill="none" stroke="#527670"/>
+<path d="M62 69H662" stroke="#99bcb2" stroke-dasharray="4 8"/>
+<g fill="#c5dcd4" font-size="20" text-anchor="end"><text x="55" y="27">100%</text><text x="55" y="76">80%</text><text x="55" y="149">50%</text><text x="55" y="271">0%</text></g>
+<g fill="#c5dcd4" font-size="20" text-anchor="middle"><text x="62" y="298">0</text><text x="182" y="298">500</text><text x="302" y="298">1,000</text><text x="422" y="298">1,500</text><text x="542" y="298">2,000</text><text x="662" y="298">2,500</text></g>
+<g fill="none" stroke-width="4" stroke-linejoin="round">
+<polyline points="{{.Frozen}}" stroke="#cabaff" stroke-dasharray="5 5"/>
+<polyline points="{{.NoRetry}}" stroke="#ffcc80"/>
+{{if eq .ID "start"}}<polyline points="{{.Cold}}" stroke="#e7f2ed" stroke-dasharray="10 6"/>{{end}}
+<polyline points="{{.Recall}}" stroke="#98ebd0" stroke-width="5"/>
+</g></svg>
+<div class="keys"><span class="mint">━ Regular retries</span><span class="gold">━ No retries</span><span class="lavender">┄ Frozen</span>{{if eq .ID "start"}}<span>┄ Empty start</span>{{end}}</div>
+<p>{{.Text}}</p>
+</div>{{end}}
+<div class="keys">Practice windows since each change · Measured every 50 windows</div>
+</div></header>
+<main class="wrap">
+<div class="tag">01 / Selective feedback</div>
+<h2>Learn from one answer</h2>
+<p>A group with one unexplained report asks one peer outside its district. A matching report adds two confidence points. A miss costs one. At eight points the reader remembers that contact. At zero it resumes searching. Each group keeps up to four familiar contacts.</p>
+<p>Memoria stores the answers, confidence and search position. It never shows the reader the hidden groups, the change dates or what other peers would have said. A useful choice in the chart means that the peer belongs to the same hidden group.</p>
+<section class="line"><div class="tag">02 / A harder test</div>
+<h2>Did the wider network notice?</h2>
+<p>We slowed one neighborhood in each of eight related groups. Each trial also ran without that change. The table counts cases where the slowdown alone prompted a new root alert, out of 3,200 paired trials per phase.</p>
+<table><thead><tr><th>Reader</th><th>Start</th><th>One<br>zone</th><th>Both<br>zones</th><th>Return</th></tr></thead><tbody>
+{{range .Study.Methods}}<tr {{if eq .Name "recall"}}class="emphasis"{{end}}><th>{{name .Name}}</th>{{range .Phases}}<td>{{.All.New}}</td>{{end}}</tr>{{end}}
+</tbody></table>
+<p class="callout">A frozen address book was excellent when the original patterns returned. During the unfamiliar phase it caught only 44 of 3,200 changes. The adaptive reader with regular retries caught 1,921.</p>
+<small>All readers got 155,692 chances to ask a peer in the injected trials. The original spread rule was designed for a broader failure. Here only eight groups slow together.</small>
+</section>
+<section class="line"><div class="tag">03 / A fresh comparison</div>
+<h2>When should an old contact get another chance?</h2>
+<p>Regular retries spend one in four searches on a familiar peer. Bounded retries check each remembered contact once, then favor new candidates for 16 searches. A strong link resets that allowance.</p>
+<p>These are the first practice windows at which 80% of choices were useful. Lower is faster. The last column counts new root alerts across all 12,800 paired trials, including the initial stable period.</p>
+<table><thead><tr><th>Reader</th><th>New 1</th><th>Back 1</th><th>New 2</th><th>Back 2</th><th>Alerts</th></tr></thead><tbody>
+{{range .Second.Methods}}<tr {{if eq .Name "bounded"}}class="emphasis"{{end}}><th>{{name .Name}}</th>{{range $i,$p:=.Phases}}{{if $i}}<td>{{recovery $p}}</td>{{end}}{{end}}<td>{{total .}}</td></tr>{{end}}
+</tbody></table>
+<p>Bounded retries found 107 more incidents than regular retries. They won in six of eight networks. Regular retries were faster both times old partners returned. Neither reader raised a root alert in the 12,800 ordinary twins.</p>
+<details><summary>What does this experiment establish?</summary>
+<p>Eight synthetic networks each trained for 10,000 practice windows. Two comparisons each used another 10,000 windows per network with separate trials for evaluation. The second comparison reused the starting rooms with fresh streams and two new layouts. Every group had six useful candidates outside its district.</p>
+<p>The rules run in Go and Fari. Changes in reliability, delayed delivery and a wider variety of network structures remain open tests. Alignment is a diagnostic available to the evaluator only. Practice uses resolved reports. No language model or live fleet was involved.</p></details>
+</section>
+<footer><a href="https://github.com/WillBeebe/memoria/tree/main/neighborhood/partners">Go, Fari and results →</a><a href="./neighborhood.html">Recursive neighborhoods</a></footer>
+</main></body></html>

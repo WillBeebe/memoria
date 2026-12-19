@@ -18,3 +18,4 @@ jobs:
       - run: make pulse
       - run: make speculate
       - run: make neighborhood
+      - run: make partners

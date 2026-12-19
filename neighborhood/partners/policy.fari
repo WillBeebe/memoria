@@ -40,3 +40,16 @@ end
 export refrain archive(credit: Confidence) -> Bool ! {}
     return credit == 8
 end
+
+type Discovery = Range<0,16>
+export refrain bounded(credit: Confidence, untried: Bool) -> Selection ! {}
+    return match credit > 0 | untried
+        true | _ -> Keep
+        _ | true -> Recall
+        _ | _ -> Explore
+    end
+end
+
+export refrain restore(credit: Confidence, searched: Discovery) -> Bool ! {}
+    return credit == 8 or searched == 16
+end

@@ -302,3 +302,30 @@ neighborhood-page: neighborhood-rules
 	"$${FARIC:-faric}" css neighborhood/view.fari >>build/neighborhood/style.css
 	go run ./neighborhood/cmd/report >build/Neighborhood.html
 	cp build/Neighborhood.html build/site/neighborhood.html
+
+.PHONY: partners partners-test partners-rules partners-page
+partners-test:
+	go test ./neighborhood/...
+	go vet ./neighborhood/...
+	go test -race ./neighborhood/...
+partners-rules:
+	mkdir -p build/partners
+	"$${FARIC:-faric}" go -package policy neighborhood/partners/policy.fari >build/partners/policy.txt
+	cmp build/partners/policy.txt neighborhood/partners/internal/policy/policy_gen.go
+partners: partners-test
+	mkdir -p build/partners
+	go build -o build/partners/lab ./neighborhood/partners/cmd/lab
+	build/partners/lab train
+	cmp build/partners/history.json neighborhood/partners/results/history.json
+	cmp build/partners/seed0.json neighborhood/partners/results/seed0.json
+	build/partners/lab score
+	cmp build/partners/score.json neighborhood/partners/results/score.json
+	build/partners/lab retry
+	cmp build/partners/retry.json neighborhood/partners/results/retry.json
+	cmp build/partners/updated0.json neighborhood/partners/results/updated0.json
+partners-page: partners-rules
+	mkdir -p build/site
+	"$${FARIC:-faric}" css pulse/theme.fari >build/partners/style.css
+	"$${FARIC:-faric}" css neighborhood/partners/view.fari >>build/partners/style.css
+	go run ./neighborhood/partners/cmd/report >build/Partners.html
+	cp build/Partners.html build/site/partners.html

@@ -1,0 +1,38 @@
+fari 4
+export stylesheet contacts
+rule "#start:checked ~ .start, #local:checked ~ .local, #new:checked ~ .new, #return:checked ~ .return"
+    display = "block"
+end
+rule ".diagram .tag"
+    color = "#f5c47c"
+end
+rule ".diagram svg"
+    margin = "15px 0"
+end
+rule ".diagram p"
+    margin = "12px 0 0"
+end
+rule ".emphasis"
+    background = "#d9efe3"
+end
+rule ".callout"
+    padding = "17px 19px"
+    border_left = "4px solid #b3712a"
+    background = "#fff2db"
+end
+rule ".lavender"
+    color = "#cabaff"
+end
+media "(max-width: 500px)"
+rule "th, td"
+    font_size = "11px"
+end
+rule ".diagram p"
+    font_size = "14px"
+end
+rule ".diagram .keys"
+    letter_spacing = "0"
+    font_size = "10px"
+end
+end
+end

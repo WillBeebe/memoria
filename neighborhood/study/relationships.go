@@ -78,7 +78,7 @@ func parallel(fn func(int)) {
 
 func TrainContacts(m *n.Model, dir string) (hist Histories) {
 	parallel(func(i int) {
-		reader := must(p.New(m, uint64(91000+i), true))
+		reader := must(p.New(m, uint64(91000+i), p.Periodic))
 		a := worlds(i)[0]
 		draw := rng(82000 + i)
 		var f frame
@@ -129,11 +129,11 @@ func scoreContact(b, a *n.Result) PanelCount {
 
 type PhaseResult struct {
 	All, Early, Late PanelCount
-	Aligned          [duration/50 + 1][2]int
+	Aligned          [][2]int
 }
 type Method struct {
 	Name                            string
-	Phases                          [4]PhaseResult
+	Phases                          []PhaseResult
 	PracticeQuestions, Replacements int
 }
 type RelStudy struct {
@@ -158,11 +158,11 @@ func (s *runner) routes() n.Routes {
 }
 func suite(m *n.Model, dir string, i int, h History) (tests [strategies]runner) {
 	room := contactPath(dir, i)
-	frozen := must(p.Load(m, room, h.Digest, true))
+	frozen := must(p.Load(m, room, h.Digest, p.Periodic))
 	tests[0].fixed, _ = must(n.NewWithPeers(m, n.Selective, n.Spread)).Routes()
 	tests[1].fixed = frozen.Routes()
-	tests[2].learn = must(p.New(m, uint64(91000+i), true))
-	tests[3].learn = must(p.Load(m, room, h.Digest, false))
+	tests[2].learn = must(p.New(m, uint64(91000+i), p.Periodic))
+	tests[3].learn = must(p.Load(m, room, h.Digest, p.Never))
 	tests[4].learn = frozen
 	for j := range tests {
 		tests[j].control = must(n.New(m, n.Selective))
@@ -171,55 +171,87 @@ func suite(m *n.Model, dir string, i int, h History) (tests [strategies]runner) 
 	return
 }
 
-func compareContacts(m *n.Model, dir string, i int, h History) (result [strategies]Method) {
-	tests := suite(m, dir, i, h)
-	training, probes := rng(83000+i), rng(84000+i)
+func allocate(lengths []int) Method {
+	z := Method{Phases: make([]PhaseResult, len(lengths))}
+	for k, l := range lengths {
+		z.Phases[k].Aligned = make([][2]int, l/50+1)
+	}
+	return z
+}
+func (z *Method) add(a *Method) {
+	z.PracticeQuestions += a.PracticeQuestions
+	z.Replacements += a.Replacements
+	for k, x := range a.Phases {
+		q := &z.Phases[k]
+		q.All.add(x.All)
+		q.Early.add(x.Early)
+		q.Late.add(x.Late)
+		for t, counts := range x.Aligned {
+			for zone, total := range counts {
+				q.Aligned[t][zone] += total
+			}
+		}
+	}
+}
+
+// Probes see fixed route copies in separate engines. They cannot call Practice.
+func measure(tests []runner, probes *rand.Rand, a *layout, counter *int, result []Method, k, offset, length int) {
+	for j := range tests {
+		s := &tests[j]
+		choice := s.routes()
+		if s.control.SetRoutes(choice) != nil || s.probe.SetRoutes(choice) != nil {
+			panic("invalid routes")
+		}
+	}
 	var obs frame
-	probe := 0
-	for k, a := range worlds(i) {
-		for offset := 0; offset <= duration; offset++ {
+	for range 4 {
+		*counter++
+		obs.draw(probes, *counter, n.Levels, false, -1)
+		slow := a.inject(probes, &obs)
+		budget, quiet := -1, -1
+		for j := range tests {
+			s := &tests[j]
+			normal := must(s.control.Step(obs.tick, obs.normal[:], obs.lookup, nil))
+			changed := must(s.probe.Step(obs.tick, slow[:], obs.lookup, nil))
+			if budget >= 0 && (budget != changed.PeerQuestions || quiet != normal.PeerQuestions) {
+				panic("unmatched question budget")
+			}
+			budget, quiet = changed.PeerQuestions, normal.PeerQuestions
+			x := scoreContact(&normal, &changed)
+			v := &result[j].Phases[k]
+			v.All.add(x)
+			if offset < 250 {
+				v.Early.add(x)
+			}
+			if offset >= length-500 {
+				v.Late.add(x)
+			}
+		}
+	}
+}
+
+func runSeries(tests []runner, layouts []layout, lengths []int, trainSeed, probeSeed int, verify func(uint64, []uint8, n.Lookup, *runner)) []Method {
+	result := make([]Method, len(tests))
+	for j := range tests {
+		result[j] = allocate(lengths)
+	}
+	training, probes := rng(trainSeed), rng(probeSeed)
+	var obs frame
+	probe, t := 0, 10000
+	for k, a := range layouts {
+		for offset := 0; offset <= lengths[k]; offset++ {
 			if offset%50 == 0 {
 				for j := range tests {
 					result[j].Phases[k].Aligned[offset/50] = a.aligned(tests[j].routes())
 				}
 			}
-			if offset == duration {
+			if offset == lengths[k] {
 				break
 			}
 			if offset%25 == 0 {
-				for j := range tests {
-					s := &tests[j]
-					choice := s.routes()
-					if s.control.SetRoutes(choice) != nil || s.probe.SetRoutes(choice) != nil {
-						panic("invalid routes")
-					}
-				}
-				for range 4 {
-					probe++
-					obs.draw(probes, probe, n.Levels, false, -1)
-					slow := a.inject(probes, &obs)
-					budget := -1
-					for j := range tests {
-						s := &tests[j]
-						normal := must(s.control.Step(obs.tick, obs.normal[:], obs.lookup, nil))
-						changed := must(s.probe.Step(obs.tick, slow[:], obs.lookup, nil))
-						if budget >= 0 && budget != changed.PeerQuestions {
-							panic("unmatched question budget")
-						}
-						budget = changed.PeerQuestions
-						x := scoreContact(&normal, &changed)
-						v := &result[j].Phases[k]
-						v.All.add(x)
-						if offset < 250 {
-							v.Early.add(x)
-						}
-						if offset >= duration-500 {
-							v.Late.add(x)
-						}
-					}
-				}
+				measure(tests, probes, &a, &probe, result, k, offset, lengths[k])
 			}
-			t := 10001 + k*duration + offset
+			t++
 			obs.draw(training, t, n.Levels, false, -1)
 			slow := a.inject(training, &obs)
 			budget := -1
@@ -241,39 +273,101 @@ func compareContacts(m *n.Model, dir string, i int, h History) (result [strategi
 					}
 				}
 			}
+			if verify != nil {
+				verify(obs.tick, slow[:], obs.lookup, &tests[len(tests)-1])
+			}
 		}
 	}
-	return
+	return result
 }
 
 func ScoreContacts(m *n.Model, dir string, h Histories) RelStudy {
-	var raw [networks][strategies]Method
-	parallel(func(i int) { raw[i] = compareContacts(m, dir, i, h[i]) })
+	var raw [networks][]Method
+	times := []int{duration, duration, duration, duration}
+	parallel(func(i int) {
+		tests := suite(m, dir, i, h[i])
+		sequence := worlds(i)
+		raw[i] = runSeries(tests[:], sequence[:], times, 83000+i, 84000+i, nil)
+	})
 	z := RelStudy{Worlds: networks, PerZone: 64 * networks}
 	for j, name := range labels {
 		method := &z.Methods[j]
+		*method = allocate(times)
 		method.Name = name
 		for i := range networks {
 			a := &raw[i][j]
-			method.PracticeQuestions += a.PracticeQuestions
-			method.Replacements += a.Replacements
+			method.add(a)
 			for k, x := range a.Phases {
 				z.ByWorld[i][j][k] = x.All
-				q := &method.Phases[k]
-				q.All.add(x.All)
-				q.Early.add(x.Early)
-				q.Late.add(x.Late)
-				for t, counts := range x.Aligned {
-					for zone, total := range counts {
-						q.Aligned[t][zone] += total
-					}
-				}
 			}
 		}
-		fmt.Printf("%s changes %d questions %d\n", name, method.Replacements, method.PracticeQuestions)
-		for k, q := range method.Phases {
-			fmt.Printf("  %d new %d/%d early %d/320 late %d/640 ordinary %d align %v -> %v\n", k, q.All.New, q.All.Trials, q.Early.New, q.Late.New, q.All.Ordinary, q.Aligned[0], q.Aligned[50])
+	}
+	return z
+}
+
+type RetryStudy struct {
+	Lengths []int
+	Methods [3]Method
+	Pins    [networks]string
+	ByWorld [networks][3][5]PanelCount
+}
+
+func RetryContacts(m *n.Model, dir string, h Histories) RetryStudy {
+	z := RetryStudy{Lengths: []int{1000, 2600, 1800, 2600, 2000}}
+	var raw [networks][]Method
+	parallel(func(i int) {
+		room := contactPath(dir, i)
+		tests := make([]runner, 3)
+		for j, mode := range []p.Strategy{p.Never, p.Periodic, p.Bounded} {
+			tests[j] = runner{learn: must(p.Load(m, room, h[i].Digest, mode)), control: must(n.New(m, n.Selective)), probe: must(n.New(m, n.Selective))}
 		}
+		stable := worlds(i)[0]
+		r := rng(85000 + i)
+		sequence := []layout{stable, shuffle(r), stable, shuffle(r), stable}
+		var uninterrupted *p.Reader
+		verify := func(t uint64, counts []uint8, ask n.Lookup, s *runner) {
+			if t == 15000 {
+				file := filepath.Join(dir, fmt.Sprintf("restart%d.json", i))
+				uninterrupted = s.learn
+				dig := must(s.learn.Save(file))
+				s.learn = must(p.Load(m, file, dig, p.Bounded))
+			} else if t > 15000 {
+				must(uninterrupted.Practice(t, counts, ask))
+			}
+			if t >= 15000 && uninterrupted.Routes() != s.learn.Routes() {
+				panic("restart changed routes")
+			}
+		}
+		raw[i] = runSeries(tests, sequence, z.Lengths, 86000+i, 87000+i, verify)
+		z.Pins[i] = must(tests[2].learn.Save(filepath.Join(dir, fmt.Sprintf("updated%d.json", i))))
+		if z.Pins[i] != must(uninterrupted.Save(filepath.Join(dir, fmt.Sprintf("uninterrupted%d.json", i)))) {
+			panic("replay mismatch")
+		}
+	})
+	for j, name := range []string{"no-retry", "periodic", "bounded"} {
+		x := allocate(z.Lengths)
+		x.Name = name
+		for i := range networks {
+			x.add(&raw[i][j])
+			for k, r := range raw[i][j].Phases {
+				z.ByWorld[i][j][k] = r.All
+			}
+		}
+		z.Methods[j] = x
+		total := 0
+		fmt.Println(name, x.PracticeQuestions)
+		for k, q := range x.Phases {
+			total += q.All.New
+			delay := -1
+			for j, v := range q.Aligned {
+				if 5*(v[0]+v[1]) >= 4*p.Groups*networks {
+					delay = 50 * j
+					break
+				}
+			}
+			fmt.Printf("%d 80%% %d windows, new %d/%d, ordinary %d\n", k, delay, q.All.New, q.All.Trials, q.All.Ordinary)
+		}
+		fmt.Println("new", total)
 	}
 	return z
 }
