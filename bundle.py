@@ -23,6 +23,8 @@ with ZipFile(delivery/"Memoria.zip", "w", ZIP_DEFLATED) as z:
     z.write("runtime/renewal.cjs")
     z.write("runtime/interest.cjs")
     z.write("runtime/rank.cjs")
+    z.write("runtime/adapt.cjs")
+    z.write(build/"Adaptive.html","Adaptive.html")
     z.write(build/"Targeting.html","Targeting.html")
     z.write(build/"Intrinsic.html","Intrinsic.html")
     z.write(build/"Renewal.html","Renewal.html")
@@ -37,6 +39,8 @@ with ZipFile(delivery/"Memoria.zip", "w", ZIP_DEFLATED) as z:
     z.write(build/"Retrieve.html","Retrieve.html")
     z.write(build/"Compose.html","Compose.html")
     z.writestr("START.md", """# Shared memory in Fari
+
+Open **Adaptive.html** to compare the response to hidden changes in who improves.
 
 Open **Targeting.html** to explore how quickly the reader finds silent improvements and when accuracy falls.
 
@@ -79,7 +83,7 @@ Try a different room from second00 to second31. These are read-only snapshots fr
     for p in Path('.').iterdir():
         if p.is_file() and not p.name.startswith('.'):
             z.write(p)
-    for folder in ('results','precision','docs','site','assets','handoff','compose','retrieve','beam','flash','trust','domains','shift','curiosity','budget','renewal','intrinsic','targeting'):
+    for folder in ('results','precision','docs','site','assets','handoff','compose','retrieve','beam','flash','trust','domains','shift','curiosity','budget','renewal','intrinsic','targeting','adaptive'):
         for p in Path(folder).rglob('*'):
             if p.is_file() and '__pycache__' not in p.parts:
                 z.write(p)

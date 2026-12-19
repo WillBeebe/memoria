@@ -1,0 +1,594 @@
+{
+  "trace": "8c681b82b06e5c4f3cde9f66080702db0078019c6ef23ae70cff0eb144db9534",
+  "firstTrace": "7273fcdbf80549d90c8ac235163f3b0842b53b160b6621c2e52a87e03a6bbb61",
+  "options": {
+    "period": 8,
+    "floor": 500000,
+    "keep": 850
+  },
+  "mixed": {
+    "rounds": 5120000,
+    "totals": {
+      "alarm": {
+        "hits": 33569389,
+        "probes": 571401,
+        "cases": 6606,
+        "contacts": 1276,
+        "adopted": 1018
+      },
+      "lifelong": {
+        "hits": 33806934,
+        "probes": 700206,
+        "cases": 6606,
+        "contacts": 2042,
+        "adopted": 1682
+      },
+      "targeted": {
+        "hits": 33792184,
+        "probes": 860598,
+        "cases": 6606,
+        "contacts": 2898,
+        "adopted": 2443
+      },
+      "fixedR": {
+        "hits": 33747909,
+        "probes": 1144364,
+        "cases": 6606,
+        "contacts": 4374,
+        "adopted": 3911
+      },
+      "fixedU": {
+        "hits": 33703898,
+        "probes": 991845,
+        "cases": 6606,
+        "contacts": 2656,
+        "adopted": 2097
+      },
+      "fixedHalf": {
+        "hits": 33824455,
+        "probes": 908582,
+        "cases": 6606,
+        "contacts": 4104,
+        "adopted": 3299
+      },
+      "adaptive": {
+        "hits": 33871760,
+        "probes": 947411,
+        "cases": 6606,
+        "contacts": 3894,
+        "adopted": 3206
+      }
+    },
+    "change": {
+      "lifelong": [
+        0.158267,
+        0.11595,
+        0.20144
+      ],
+      "targeted": [
+        0.194277,
+        0.156748,
+        0.232617
+      ],
+      "fixedR": [
+        0.302371,
+        0.268853,
+        0.336594
+      ],
+      "fixedU": [
+        0.409819,
+        0.370674,
+        0.4497
+      ],
+      "fixedHalf": [
+        0.115491,
+        0.082532,
+        0.148901
+      ]
+    }
+  },
+  "RUR": {
+    "rounds": 2560000,
+    "totals": {
+      "alarm": {
+        "hits": 16770129,
+        "probes": 286279,
+        "cases": 3404,
+        "contacts": 658,
+        "adopted": 516
+      },
+      "lifelong": {
+        "hits": 16906762,
+        "probes": 352254,
+        "cases": 3404,
+        "contacts": 1081,
+        "adopted": 880
+      },
+      "targeted": {
+        "hits": 16905006,
+        "probes": 459074,
+        "cases": 3404,
+        "contacts": 1791,
+        "adopted": 1510
+      },
+      "fixedR": {
+        "hits": 16903131,
+        "probes": 566684,
+        "cases": 3404,
+        "contacts": 2590,
+        "adopted": 2346
+      },
+      "fixedU": {
+        "hits": 16817267,
+        "probes": 500819,
+        "cases": 3404,
+        "contacts": 1210,
+        "adopted": 952
+      },
+      "fixedHalf": {
+        "hits": 16937868,
+        "probes": 450456,
+        "cases": 3404,
+        "contacts": 2453,
+        "adopted": 1938
+      },
+      "adaptive": {
+        "hits": 16949097,
+        "probes": 473412,
+        "cases": 3404,
+        "contacts": 2273,
+        "adopted": 1857
+      }
+    },
+    "change": {
+      "lifelong": [
+        0.206714,
+        0.156074,
+        0.258701
+      ],
+      "targeted": [
+        0.215288,
+        0.17061,
+        0.260527
+      ],
+      "fixedR": [
+        0.224443,
+        0.182871,
+        0.267476
+      ],
+      "fixedU": [
+        0.643701,
+        0.589736,
+        0.698296
+      ],
+      "fixedHalf": [
+        0.054829,
+        0.013433,
+        0.096929
+      ]
+    }
+  },
+  "URU": {
+    "rounds": 2560000,
+    "totals": {
+      "alarm": {
+        "hits": 16799260,
+        "probes": 285122,
+        "cases": 3202,
+        "contacts": 618,
+        "adopted": 502
+      },
+      "lifelong": {
+        "hits": 16900172,
+        "probes": 347952,
+        "cases": 3202,
+        "contacts": 961,
+        "adopted": 802
+      },
+      "targeted": {
+        "hits": 16887178,
+        "probes": 401524,
+        "cases": 3202,
+        "contacts": 1107,
+        "adopted": 933
+      },
+      "fixedR": {
+        "hits": 16844778,
+        "probes": 577680,
+        "cases": 3202,
+        "contacts": 1784,
+        "adopted": 1565
+      },
+      "fixedU": {
+        "hits": 16886631,
+        "probes": 491026,
+        "cases": 3202,
+        "contacts": 1446,
+        "adopted": 1145
+      },
+      "fixedHalf": {
+        "hits": 16886587,
+        "probes": 458126,
+        "cases": 3202,
+        "contacts": 1651,
+        "adopted": 1361
+      },
+      "adaptive": {
+        "hits": 16922663,
+        "probes": 473999,
+        "cases": 3202,
+        "contacts": 1621,
+        "adopted": 1349
+      }
+    },
+    "change": {
+      "lifelong": [
+        0.109819,
+        0.052383,
+        0.167197
+      ],
+      "targeted": [
+        0.173267,
+        0.117334,
+        0.229512
+      ],
+      "fixedR": [
+        0.380298,
+        0.329536,
+        0.431855
+      ],
+      "fixedU": [
+        0.175937,
+        0.12457,
+        0.228857
+      ],
+      "fixedHalf": [
+        0.176152,
+        0.124922,
+        0.22667
+      ]
+    }
+  },
+  "R": {
+    "rounds": 2560000,
+    "totals": {
+      "alarm": {
+        "hits": 16719618,
+        "probes": 293443,
+        "cases": 3775,
+        "contacts": 733,
+        "adopted": 571
+      },
+      "lifelong": {
+        "hits": 16924939,
+        "probes": 345109,
+        "cases": 3775,
+        "contacts": 1326,
+        "adopted": 1091
+      },
+      "targeted": {
+        "hits": 16963607,
+        "probes": 423689,
+        "cases": 3775,
+        "contacts": 2508,
+        "adopted": 2132
+      },
+      "fixedR": {
+        "hits": 16975455,
+        "probes": 528589,
+        "cases": 3775,
+        "contacts": 3485,
+        "adopted": 3198
+      },
+      "fixedU": {
+        "hits": 16739858,
+        "probes": 519910,
+        "cases": 3775,
+        "contacts": 1084,
+        "adopted": 838
+      },
+      "fixedHalf": {
+        "hits": 16999999,
+        "probes": 429020,
+        "cases": 3775,
+        "contacts": 3348,
+        "adopted": 2695
+      },
+      "adaptive": {
+        "hits": 16990022,
+        "probes": 465206,
+        "cases": 3775,
+        "contacts": 3170,
+        "adopted": 2654
+      }
+    },
+    "change": {
+      "lifelong": [
+        0.317788,
+        0.265752,
+        0.368174
+      ],
+      "targeted": [
+        0.128979,
+        0.083228,
+        0.174644
+      ],
+      "fixedR": [
+        0.071128,
+        0.035532,
+        0.106299
+      ],
+      "fixedU": [
+        1.221504,
+        1.168398,
+        1.274829
+      ],
+      "fixedHalf": [
+        -0.048716,
+        -0.081011,
+        -0.014907
+      ]
+    }
+  },
+  "U": {
+    "rounds": 2560000,
+    "totals": {
+      "alarm": {
+        "hits": 16850093,
+        "probes": 277581,
+        "cases": 2850,
+        "contacts": 545,
+        "adopted": 463
+      },
+      "lifelong": {
+        "hits": 16920481,
+        "probes": 339917,
+        "cases": 2850,
+        "contacts": 802,
+        "adopted": 685
+      },
+      "targeted": {
+        "hits": 16908267,
+        "probes": 382680,
+        "cases": 2850,
+        "contacts": 869,
+        "adopted": 738
+      },
+      "fixedR": {
+        "hits": 16846515,
+        "probes": 574394,
+        "cases": 2850,
+        "contacts": 1405,
+        "adopted": 1252
+      },
+      "fixedU": {
+        "hits": 16919618,
+        "probes": 484677,
+        "cases": 2850,
+        "contacts": 1376,
+        "adopted": 1118
+      },
+      "fixedHalf": {
+        "hits": 16894353,
+        "probes": 453919,
+        "cases": 2850,
+        "contacts": 1312,
+        "adopted": 1076
+      },
+      "adaptive": {
+        "hits": 16933821,
+        "probes": 467738,
+        "cases": 2850,
+        "contacts": 1344,
+        "adopted": 1102
+      }
+    },
+    "change": {
+      "lifelong": [
+        0.065137,
+        0.014482,
+        0.118384
+      ],
+      "targeted": [
+        0.124775,
+        0.071553,
+        0.180068
+      ],
+      "fixedR": [
+        0.426299,
+        0.378052,
+        0.474629
+      ],
+      "fixedU": [
+        0.069351,
+        0.023301,
+        0.115312
+      ],
+      "fixedHalf": [
+        0.192715,
+        0.149937,
+        0.237148
+      ]
+    }
+  },
+  "duringR": {
+    "rounds": 2560000,
+    "totals": {
+      "alarm": {
+        "hits": 16742231,
+        "probes": 287952
+      },
+      "lifelong": {
+        "hits": 16890065,
+        "probes": 352932
+      },
+      "targeted": {
+        "hits": 16891716,
+        "probes": 440207
+      },
+      "fixedR": {
+        "hits": 16886500,
+        "probes": 570936
+      },
+      "fixedU": {
+        "hits": 16796728,
+        "probes": 506695
+      },
+      "fixedHalf": {
+        "hits": 16918873,
+        "probes": 456195
+      },
+      "adaptive": {
+        "hits": 16927994,
+        "probes": 482527
+      }
+    },
+    "change": {
+      "lifelong": [
+        0.1852,
+        0.135347,
+        0.236567
+      ],
+      "targeted": [
+        0.177139,
+        0.130762,
+        0.224243
+      ],
+      "fixedR": [
+        0.202607,
+        0.161636,
+        0.244819
+      ],
+      "fixedU": [
+        0.640947,
+        0.587612,
+        0.693096
+      ],
+      "fixedHalf": [
+        0.044536,
+        0.004409,
+        0.085078
+      ]
+    }
+  },
+  "toR": {
+    "pre": 32.801076,
+    "post": 54.295018,
+    "movement": [
+      21.493942,
+      18.992692,
+      23.892203
+    ],
+    "placebo": [
+      -3.07509,
+      -4.755965,
+      -1.421682
+    ],
+    "adjusted": [
+      24.569031,
+      22.086042,
+      27.020441
+    ],
+    "all": {
+      "n": 512,
+      "within": 407,
+      "delay": 966.1641
+    },
+    "initiallyOld": {
+      "n": 408,
+      "within": 310,
+      "delay": 1124.9779
+    }
+  },
+  "duringU": {
+    "rounds": 2560000,
+    "totals": {
+      "alarm": {
+        "hits": 16827158,
+        "probes": 283449
+      },
+      "lifelong": {
+        "hits": 16916869,
+        "probes": 347274
+      },
+      "targeted": {
+        "hits": 16900468,
+        "probes": 420391
+      },
+      "fixedR": {
+        "hits": 16861409,
+        "probes": 573428
+      },
+      "fixedU": {
+        "hits": 16907170,
+        "probes": 485150
+      },
+      "fixedHalf": {
+        "hits": 16905582,
+        "probes": 452387
+      },
+      "adaptive": {
+        "hits": 16943766,
+        "probes": 464884
+      }
+    },
+    "change": {
+      "lifelong": [
+        0.131333,
+        0.078516,
+        0.186938
+      ],
+      "targeted": [
+        0.211416,
+        0.15792,
+        0.265937
+      ],
+      "fixedR": [
+        0.402134,
+        0.354365,
+        0.449878
+      ],
+      "fixedU": [
+        0.178691,
+        0.127192,
+        0.230078
+      ],
+      "fixedHalf": [
+        0.186445,
+        0.141514,
+        0.231924
+      ]
+    }
+  },
+  "toU": {
+    "pre": 56.822146,
+    "post": 32.039843,
+    "movement": [
+      24.782303,
+      22.040714,
+      27.40554
+    ],
+    "placebo": [
+      -3.760615,
+      -5.490836,
+      -2.05764
+    ],
+    "adjusted": [
+      28.542918,
+      25.987519,
+      31.054
+    ],
+    "all": {
+      "n": 512,
+      "within": 479,
+      "delay": 610.4746
+    },
+    "initiallyOld": {
+      "n": 319,
+      "within": 288,
+      "delay": 847.1975
+    }
+  },
+  "primary": true,
+  "beatsAllFixed": true
+}

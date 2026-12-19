@@ -15,6 +15,7 @@ test:
 	$(NODE) renewal/test.cjs
 	$(NODE) intrinsic/test.cjs
 	$(NODE) targeting/test.cjs
+	$(NODE) adaptive/test.cjs
 verify:
 	bash verify.sh
 runtime:
@@ -108,3 +109,16 @@ targeting: targeting-fit
 	$(NODE) targeting/transfer.cjs
 	python3 targeting/score.py
 	cmp build/targeting/score.json targeting/results/score.json
+
+.PHONY: adaptive adaptive-fit adaptive-development
+adaptive-fit:
+	$(NODE) adaptive/train.cjs
+	cmp build/adaptive/model.json adaptive/results/model.json
+adaptive-development: adaptive-fit
+	$(NODE) adaptive/develop.cjs >build/adaptive/dev.json
+	cmp build/adaptive/dev.json adaptive/results/dev.json
+adaptive: adaptive-fit
+	$(NODE) adaptive/test.cjs
+	$(NODE) adaptive/run.cjs
+	python3 adaptive/score.py
+	cmp build/adaptive/score.json adaptive/results/score.json

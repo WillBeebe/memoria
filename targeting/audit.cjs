@@ -149,4 +149,4 @@ function audit(seed,logs,spec){
   }
   return result
 }
-module.exports={audit,delays,diagnostic,methods,worlds}
+module.exports={audit,delays,diagnostic,methods,worlds,observer}

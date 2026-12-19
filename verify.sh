@@ -42,6 +42,7 @@ bash budget/verify.sh
 "${NODE:-node}" renewal/test.cjs
 "${NODE:-node}" intrinsic/test.cjs
 "${NODE:-node}" targeting/test.cjs
+"${NODE:-node}" adaptive/test.cjs
 if [[ ${1:-} != --replay ]]; then
     "${NODE:-node}" replay.cjs
     "${NODE:-node}" handoff/view.cjs --validation
@@ -58,5 +59,6 @@ if [[ ${1:-} != --replay ]]; then
     "${NODE:-node}" renewal/view.cjs
     "${NODE:-node}" intrinsic/view.cjs
     "${NODE:-node}" targeting/view.cjs
+    "${NODE:-node}" adaptive/view.cjs
     python3 site/build.py
 fi

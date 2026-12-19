@@ -26,6 +26,7 @@
   <a href="renewal/README.md">Repeated changes</a> ·
   <a href="intrinsic/README.md">Intrinsic curiosity</a> ·
   <a href="targeting/README.md">Targeted revisits</a> ·
+  <a href="adaptive/README.md">Adaptive curiosity</a> ·
   <a href="AGENTS.md">Agent guide</a>
 </p>
 
@@ -105,6 +106,8 @@ We [gave a fresh 8B a 4,096-card library](docs/retrieval.md) and asked it to fin
 [Intrinsic curiosity](intrinsic/README.md) learns when to revisit a contributor even while the leader is doing well. In a fresh simulation, a reader using lifetime counts adopted 1,085 of 3,746 neglected sources after they quietly improved, versus 546 for the error alarm alone. Accuracy across changing environments rose from 82.78% to 83.19%. Run `make intrinsic` or open `build/Intrinsic.html` after `make verify`.
 
 [Targeted revisits](targeting/README.md) learn which discarded contributor to try next. In new simulations the reader recovered 1,258 of 2,635 previous misses and lost 136 earlier successes. Overall accuracy rose slightly when the same sources could improve repeatedly. It fell when recipients changed at random. Run `make targeting` or open `build/Targeting.html` after `make verify`.
+
+[Adaptive curiosity](adaptive/README.md) changes how much prior expertise matters when the pattern shifts. In 256 simulated networks with two hidden switches, the adaptive reader made 47,305 more correct forecasts than the best fixed blend tested across both orders. The equal blend did slightly better when the same contributors always improved. Run `make adaptive` or open `build/Adaptive.html` after `make verify`.
 
 ## Reproduce the experiments
 

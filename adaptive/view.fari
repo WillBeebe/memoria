@@ -1,0 +1,38 @@
+rule ".shift, .scenario"
+    display = "none"
+end
+rule "#toU:checked ~ .toU, #toR:checked ~ .toR, #mixed:checked ~ .mixed, #RUR:checked ~ .RUR, #URU:checked ~ .URU, #R:checked ~ .R, #U:checked ~ .U"
+    display = "block"
+end
+rule ".shift svg"
+    height = "18px"
+end
+rule ".shift .data"
+    margin_top = "8px"
+end
+rule ".scenario p, .shift p"
+    margin = "12px 0"
+end
+rule "details"
+    margin_top = "16px"
+    color = "#bec8cd"
+    line_height = "1.5"
+end
+rule "summary"
+    cursor = "pointer"
+    color = "#85e4d3"
+end
+rule ".scenario tbody tr:last-child"
+    color = "#85e4d3"
+    font_weight = "700"
+end
+rule ".scenario td"
+    padding_left = "3px"
+end
+rule ".scenario th:first-child"
+    padding_right = "4px"
+end
+rule ".scenario .data"
+    margin = "12px 0"
+end
+end

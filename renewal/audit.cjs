@@ -50,7 +50,7 @@ function replay(env,world,m,log,calendar,extra=null){
   const last=new Int32Array(8).fill(-1),best=new Int32Array(8),other=new Int32Array(8)
   const bad=new Int32Array(8),ready=new Int32Array(8),pending=new Int32Array(8)
   const starts=new Uint8Array(size),queue=[],changed=new Array(8).fill(false)
-  const onset=new Int32Array(8)
+  const onset=new Int32Array(8),recipient=new Int8Array(8).fill(-1)
   const enabled=m==='alarm'||m==='hybrid'||extra!==null
   const perTopic=Array(8).fill(0)
   let hits=0,probes=0,event=0,bursts=0
@@ -60,6 +60,7 @@ function replay(env,world,m,log,calendar,extra=null){
       for(const d of events[event].pair){
         changed[d]=!changed[d]
         onset[d]=t
+        if(world==='adaptive')recipient[d]=events[event].slots[d]
       }
       event++
     }
@@ -109,7 +110,8 @@ function replay(env,world,m,log,calendar,extra=null){
     }
     for(let d=0;d<8;d++){
       const byte=log[base+d],s=byte&3,role=roles[4*d+s]
-      const lo=[78,55,58,38][role],hi=role===3?94:role===0&&world!=='silent'?40:lo
+      const lo=[78,55,58,38][role]
+      const hi=world==='adaptive'?(recipient[d]===s?94:lo):role===3?94:role===0&&world!=='silent'?40:lo
       let strength=changed[d]?16:0
       if(world==='stable')strength=0
       if(world==='gradual'&&onset[d]&&t-onset[d]<16)
