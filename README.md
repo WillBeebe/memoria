@@ -24,6 +24,7 @@
   <a href="budget/README.md">Exploration budgets</a> ·
   <a href="budget/long-run.md">10,000 rounds</a> ·
   <a href="renewal/README.md">Repeated changes</a> ·
+  <a href="intrinsic/README.md">Intrinsic curiosity</a> ·
   <a href="AGENTS.md">Agent guide</a>
 </p>
 
@@ -100,6 +101,8 @@ We [gave a fresh 8B a 4,096-card library](docs/retrieval.md) and asked it to fin
 
 [Repeated changes](renewal/README.md) tests whether the reader can decide when to start exploring again. With 16 hidden changes over 10,000 rounds, a Fari rule that reacted to accumulated mistakes reached 83.21% accuracy across changing worlds. Stopping after 96 rounds reached 76.18%. The rule rarely noticed an outsider quietly improving. Run `make renew` or open `build/Renewal.html` after `make verify`.
 
+[Intrinsic curiosity](intrinsic/README.md) learns when to revisit a contributor even while the leader is doing well. In a fresh simulation, a reader using lifetime counts adopted 1,085 of 3,746 neglected sources after they quietly improved, versus 546 for the error alarm alone. Accuracy across changing environments rose from 82.78% to 83.19%. Run `make intrinsic` or open `build/Intrinsic.html` after `make verify`.
+
 ## Reproduce the experiments
 
 For the full suite, use Node 22+, Python 3.11+, Go 1.26+, make and a sibling checkout of the [tested Fari revision](https://github.com/WillBeebe/fari/tree/2c2409cee79098c726e37701ce13e00372a159b5). From the Memoria root, if you do not already have Fari installed, run
@@ -111,6 +114,6 @@ make -C ../fari/games/tell build/faric
 make verify
 ```
 
-Alternatively, set `FARIC` to an existing compiler’s absolute path. Verification regenerates all eleven runtime modules, compares them byte for byte, checks saved results and builds the interactive replay under `build/`. It requires no GPU. See [AGENTS.md](AGENTS.md) for the maintenance workflow.
+Alternatively, set `FARIC` to an existing compiler’s absolute path. Verification regenerates all twelve runtime modules, compares them byte for byte, checks saved results and builds the interactive replay under `build/`. It requires no GPU. See [AGENTS.md](AGENTS.md) for the maintenance workflow.
 
 [Apache 2.0](LICENSE) · [Origin and attribution](NOTICE)

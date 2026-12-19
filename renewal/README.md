@@ -46,6 +46,8 @@ Every changing run had an affected-topic restart near at least two distinct late
 
 **Stable networks still generated 125 bursts per run on average.** Random mistakes and poor current choices can both fire the alarm. The controller used 15.97% of rounds there, more than in the changing worlds. Stable accuracy nevertheless rose by 0.47 points over stopping (+0.33 to +0.63). The detector measures trouble with the current choice. A burst alone cannot establish that skill changed.
 
+The [intrinsic curiosity study](../intrinsic/README.md) tests whether learned revisits can address this blind spot.
+
 ## Run locally
 
 Use Node 22+ and Python 3.10+. No inference service, external data or dependencies are needed. Run from the repository root.

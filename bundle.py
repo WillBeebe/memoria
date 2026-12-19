@@ -21,6 +21,8 @@ with ZipFile(delivery/"Memoria.zip", "w", ZIP_DEFLATED) as z:
     z.write("runtime/curiosity.cjs")
     z.write("runtime/budget.cjs")
     z.write("runtime/renewal.cjs")
+    z.write("runtime/interest.cjs")
+    z.write(build/"Intrinsic.html","Intrinsic.html")
     z.write(build/"Renewal.html","Renewal.html")
     z.write(build/"Horizon.html","Horizon.html")
     z.write(build/"Budget.html","Budget.html")
@@ -33,6 +35,8 @@ with ZipFile(delivery/"Memoria.zip", "w", ZIP_DEFLATED) as z:
     z.write(build/"Retrieve.html","Retrieve.html")
     z.write(build/"Compose.html","Compose.html")
     z.writestr("START.md", """# Shared memory in Fari
+
+Open **Intrinsic.html** to compare two learned policies for revisiting neglected contributors.
 
 Open **Renewal.html** to see a Fari reader restart exploration after repeated changes.
 
@@ -71,7 +75,7 @@ Try a different room from second00 to second31. These are read-only snapshots fr
     for p in Path('.').iterdir():
         if p.is_file() and not p.name.startswith('.'):
             z.write(p)
-    for folder in ('results','precision','docs','site','assets','handoff','compose','retrieve','beam','flash','trust','domains','shift','curiosity','budget','renewal'):
+    for folder in ('results','precision','docs','site','assets','handoff','compose','retrieve','beam','flash','trust','domains','shift','curiosity','budget','renewal','intrinsic'):
         for p in Path(folder).rglob('*'):
             if p.is_file() and '__pycache__' not in p.parts:
                 z.write(p)

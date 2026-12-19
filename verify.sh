@@ -40,6 +40,7 @@ bash curiosity/verify.sh
 bash budget/verify.sh
 "${NODE:-node}" budget/horizon-test.cjs
 "${NODE:-node}" renewal/test.cjs
+"${NODE:-node}" intrinsic/test.cjs
 if [[ ${1:-} != --replay ]]; then
     "${NODE:-node}" replay.cjs
     "${NODE:-node}" handoff/view.cjs --validation
@@ -54,5 +55,6 @@ if [[ ${1:-} != --replay ]]; then
     "${NODE:-node}" budget/view.cjs
     "${NODE:-node}" budget/horizon-view.cjs
     "${NODE:-node}" renewal/view.cjs
+    "${NODE:-node}" intrinsic/view.cjs
     python3 site/build.py
 fi
