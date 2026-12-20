@@ -1,0 +1,82 @@
+fari 4
+# Pure scoring, bucketing, and budget classification rules for memoria/budget.
+
+type Wins8 = Range<0,8>
+type Wins16 = Range<0,16>
+type Strength = Range<0,3>
+type Gap = Range<0,2>
+type Trend = Range<0,2>
+type Age = Range<0,100000>
+type AgeBucket = Range<0,4>
+type Role = Range<0,3>
+type Prob = Range<0,100>
+
+choice BudgetMode
+    Zero
+    Quarter
+    Cap96
+    Full
+    Optional
+end
+
+export refrain strength_bucket(wins: Wins8) -> Strength ! {}
+    return match wins >= 7 | wins >= 6 | wins >= 5
+        true | _ | _ -> 3
+        _ | true | _ -> 2
+        _ | _ | true -> 1
+        _ | _ | _ -> 0
+    end
+end
+
+export refrain gap_bucket(gap: Wins8) -> Gap ! {}
+    return match gap >= 4 | gap >= 2
+        true | _ -> 2
+        _ | true -> 1
+        _ | _ -> 0
+    end
+end
+
+export refrain trend_bucket(wins: Wins8, double_recent: Wins16) -> Trend ! {}
+    return match double_recent < wins | double_recent == wins
+        true | _ -> 0
+        _ | true -> 1
+        _ | _ -> 2
+    end
+end
+
+export refrain old_age(age: Age) -> Bool ! {}
+    return age >= 24
+end
+
+export refrain qwen_age_bucket(age: Age) -> AgeBucket ! {}
+    return match age >= 32 | age >= 16 | age >= 8 | age >= 4
+        true | _ | _ | _ -> 4
+        _ | true | _ | _ -> 3
+        _ | _ | true | _ -> 2
+        _ | _ | _ | true -> 1
+        _ | _ | _ | _ -> 0
+    end
+end
+
+export refrain base_probability(role: Role) -> Prob ! {}
+    return match role
+        0 -> 78
+        1 -> 55
+        2 -> 58
+        _ -> 38
+    end
+end
+
+export refrain skip_optional_probe(revisit: Bool, optional_mode: Bool, best_positive: Bool) -> Bool ! {}
+    return not revisit and optional_mode and not best_positive
+end
+
+export refrain horizon_budget(is_none: Bool, is_sparse: Bool, is_stop96: Bool, is_optional: Bool) -> BudgetMode ! {}
+    return match is_none | is_sparse | is_stop96 | is_optional
+        true | _ | _ | _ -> Zero
+        _ | true | _ | _ -> Quarter
+        _ | _ | true | _ -> Cap96
+        _ | _ | _ | true -> Optional
+        _ | _ | _ | _ -> Full
+    end
+end

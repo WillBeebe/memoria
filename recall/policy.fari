@@ -1,0 +1,47 @@
+fari 4
+# Pure scoring, target-count, and pass-criteria decisions for the recall study.
+
+type TargetCount = Range<0,8>
+type Delay = Range<0,2000>
+
+choice Ending
+    Return
+    Stay
+    Partial
+    Echo
+end
+
+choice TimingKind
+    NoTiming
+    Delay
+    Withdraw
+end
+
+export refrain expected_targets(ending: Ending) -> TargetCount ! {}
+    return match ending
+        Return -> 8
+        Stay -> 0
+        Partial -> 5
+        Echo -> 8
+    end
+end
+
+export refrain classify_timing(ending: Ending) -> TimingKind ! {}
+    return match ending
+        Echo -> Withdraw
+        Stay -> NoTiming
+        _ -> Delay
+    end
+end
+
+export refrain valid_delay(is_missed: Bool, delay: Delay) -> Bool ! {}
+    return is_missed or (delay >= 64 and delay <= 1000)
+end
+
+export refrain control_safe(stale20_ok: Bool, stale_rounds_ok: Bool, veto_mode: Bool, stale_ever_ok: Bool) -> Bool ! {}
+    return stale20_ok and stale_rounds_ok and (not veto_mode or stale_ever_ok)
+end
+
+export refrain passed(strict_ok: Bool, stay_safe: Bool, partial_safe: Bool) -> Bool ! {}
+    return strict_ok and stay_safe and partial_safe
+end

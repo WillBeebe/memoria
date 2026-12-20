@@ -74,7 +74,7 @@ horizon:
 horizon-audit:
 	$(NODE) budget/horizon-audit.cjs
 horizon-check: horizon-audit
-	python3 budget/horizon.py
+	CGO_ENABLED=0 $(GO) run ./budget/cmd/horizon
 	cmp build/horizon/score.json budget/results/horizon.json
 .PHONY: renew renew-test renew-audit renew-score
 renew: renew-test
@@ -86,7 +86,7 @@ renew-test:
 renew-audit:
 	$(NODE) renewal/audit.cjs
 renew-score:
-	python3 renewal/score.py
+	CGO_ENABLED=0 $(GO) run ./renewal/cmd/score
 	cmp build/renewal/score.json renewal/results/score.json
 .PHONY: intrinsic intrinsic-fit intrinsic-test intrinsic-audit intrinsic-score
 intrinsic: intrinsic-fit intrinsic-test
@@ -105,14 +105,14 @@ intrinsic-audit:
 	$(NODE) intrinsic/audit.cjs
 	$(NODE) intrinsic/audit.cjs --longer
 intrinsic-score:
-	python3 intrinsic/score.py
+	CGO_ENABLED=0 $(GO) run ./intrinsic/cmd/score
 	cmp build/intrinsic/score.json intrinsic/results/score.json
-	python3 intrinsic/score.py --longer
+	CGO_ENABLED=0 $(GO) run ./intrinsic/cmd/score --longer
 	cmp build/intrinsic-long/score.json intrinsic/results/long-score.json
 .PHONY: intrinsic-reference
 intrinsic-reference:
 	$(CXX) -O3 -std=c++17 -Wall -Wextra intrinsic/reference.cpp -o build/independent
-	python3 intrinsic/reference.py
+	CGO_ENABLED=0 $(GO) run ./intrinsic/cmd/reference
 .PHONY: intrinsic-proof
 intrinsic-proof: intrinsic-audit intrinsic-reference
 
@@ -129,7 +129,7 @@ targeting: targeting-fit
 	$(NODE) targeting/test.cjs
 	$(NODE) targeting/run.cjs
 	$(NODE) targeting/transfer.cjs
-	python3 targeting/score.py
+	CGO_ENABLED=0 $(GO) run ./targeting/cmd/score
 	cmp build/targeting/score.json targeting/results/score.json
 
 .PHONY: adaptive adaptive-fit adaptive-development
@@ -142,7 +142,7 @@ adaptive-development: adaptive-fit
 adaptive: adaptive-fit
 	$(NODE) adaptive/test.cjs
 	$(NODE) adaptive/run.cjs
-	python3 adaptive/score.py
+	CGO_ENABLED=0 $(GO) run ./adaptive/cmd/score
 	cmp build/adaptive/score.json adaptive/results/score.json
 
 .PHONY: localtrust localtrust-development
@@ -157,7 +157,7 @@ localtrust-development:
 localtrust:
 	$(NODE) localtrust/test.cjs
 	$(NODE) localtrust/run.cjs
-	python3 localtrust/score.py
+	CGO_ENABLED=0 $(GO) run ./localtrust/cmd/score
 	cmp build/localtrust/score.json localtrust/results/score.json
 
 .PHONY: links links-development
@@ -168,7 +168,7 @@ links-development:
 links:
 	$(NODE) links/test.cjs
 	$(NODE) links/run.cjs
-	python3 links/score.py
+	CGO_ENABLED=0 $(GO) run ./links/cmd/score
 	cmp build/links/score.json links/results/score.json
 
 .PHONY: recall recall-development
@@ -179,14 +179,14 @@ recall-development:
 recall:
 	$(NODE) recall/test.cjs
 	$(NODE) recall/run.cjs
-	python3 recall/score.py
+	CGO_ENABLED=0 $(GO) run ./recall/cmd/score
 	cmp build/recall/score.json recall/results/score.json
 
 .PHONY: recall-veto
 recall-veto:
 	$(NODE) recall/veto-test.cjs
 	$(NODE) recall/run.cjs --veto
-	python3 recall/score.py --veto
+	CGO_ENABLED=0 $(GO) run ./recall/cmd/score --veto
 	cmp build/recall/veto.json recall/results/veto.json
 
 .PHONY: efficiency efficiency-development
@@ -197,7 +197,7 @@ efficiency-development:
 efficiency:
 	$(NODE) efficiency/test.cjs
 	$(NODE) efficiency/run.cjs
-	python3 efficiency/score.py
+	CGO_ENABLED=0 $(GO) run ./efficiency/cmd/score
 	cmp build/efficiency/score.json efficiency/results/score.json
 
 .PHONY: local local-scale local-development
@@ -220,7 +220,7 @@ local-development:
 local: local-scale
 	$(NODE) local/test.cjs
 	$(NODE) local/run.cjs
-	python3 local/score.py
+	CGO_ENABLED=0 $(GO) run ./local/cmd/score
 	cmp build/local/score.json local/results/score.json
 
 .PHONY: local-background local-direct

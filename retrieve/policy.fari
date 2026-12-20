@@ -1,0 +1,74 @@
+fari 4
+# Pure retrieval audit, log integrity, and outcome classification policies for memoria/retrieve.
+# Compiled via: faric go -package policy -o retrieve/internal/policy/policy_gen.go retrieve/policy.fari
+
+opaque Line = Utf8<1,256> derives Data
+
+choice DirectionKind
+    DirUpstream
+    DirDownstream
+end
+
+export decision evaluate_direction_match(dir: DirectionKind, is_inbound: Bool) -> Bool ! {}
+    return match dir | is_inbound
+        DirUpstream   | true  -> true
+        DirUpstream   | false -> false
+        DirDownstream | false -> true
+        DirDownstream | true  -> false
+    end
+end
+
+choice StepOutcome
+    OutcomeJointExact
+    OutcomeRightPathEndpoint
+    OutcomeRightPathMiss
+    OutcomeLuckyEndpoint
+    OutcomeMiss
+end
+
+export decision classify_step_outcome(
+    exact_path: Bool,
+    steps_match_gold: Bool,
+    endpoint_matches_gold: Bool
+) -> StepOutcome ! {}
+    return match exact_path | steps_match_gold | endpoint_matches_gold
+        true  | true  | _     -> OutcomeJointExact
+        true  | false | true  -> OutcomeRightPathEndpoint
+        true  | false | false -> OutcomeRightPathMiss
+        false | _     | true  -> OutcomeLuckyEndpoint
+        false | _     | false -> OutcomeMiss
+    end
+end
+
+choice AuditVerdict
+    AuditPass
+    AuditFail(reason: Line)
+end
+
+export decision evaluate_log_audit(
+    hash_ok: Bool,
+    unique_ok: Bool,
+    tokens_ok: Bool,
+    all_rows_used: Bool,
+    calls_match: Bool
+) -> AuditVerdict ! {}
+    return match hash_ok | unique_ok | tokens_ok | all_rows_used | calls_match
+        false | _     | _     | _     | _     -> AuditFail(line("log file sha256 mismatch"))
+        true  | false | _     | _     | _     -> AuditFail(line("log unique entry count mismatch"))
+        true  | true  | false | _     | _     -> AuditFail(line("log total token count mismatch"))
+        true  | true  | true  | false | _     -> AuditFail(line("unused or missing log rows"))
+        true  | true  | true  | true  | false -> AuditFail(line("log call count mismatch"))
+        true  | true  | true  | true  | true  -> AuditPass
+    end
+end
+
+export decision evaluate_panel_split(
+    disjoint_from_prior: Bool,
+    unique_cards_ok: Bool
+) -> AuditVerdict ! {}
+    return match disjoint_from_prior | unique_cards_ok
+        false | _     -> AuditFail(line("new target panel overlaps prior panels"))
+        true  | false -> AuditFail(line("unexpected unique target card count"))
+        true  | true  -> AuditPass
+    end
+end

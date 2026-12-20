@@ -24,9 +24,9 @@ cp results/scale/logits.jsonl build/scale/build/logits.jsonl
 cmp build/scale/build/score.json results/scale/score.json
 CGO_ENABLED=0 "${GO:-go}" run ./cmd/replay -audit scale
 "${NODE:-node}" precision/panel.cjs
-python3 precision/zeros.py build/precision/jobs.json
+CGO_ENABLED=0 "${GO:-go}" run ./precision/cmd/zeros build/precision/jobs.json
 "${NODE:-node}" precision/transfer.cjs
-python3 precision/summarize.py
+CGO_ENABLED=0 "${GO:-go}" run ./precision/cmd/summarize
 cmp build/precision/summary.json precision/results/summary.json
 bash handoff/verify.sh
 bash compose/verify.sh
@@ -71,5 +71,5 @@ if [[ ${1:-} != --replay ]]; then
     "${NODE:-node}" recall/view.cjs
     "${NODE:-node}" efficiency/view.cjs
     "${NODE:-node}" local/view.cjs
-    python3 site/build.py
+    CGO_ENABLED=0 "${GO:-go}" run ./site/cmd/build
 fi

@@ -5,10 +5,11 @@ const assert=require('node:assert/strict')
 const bank=require('../runtime/collective.cjs')
 const {sha}=require('../memory.cjs')
 const prompt=require('../format.cjs')
+const scoring=require('./scoring_gen.cjs')
 const queries=require('../build/queries.json')
 const out='build/precision/build/'
 fs.mkdirSync(out,{recursive:true})
-const student=i=>[0,3,6].includes(Math.floor(i/32))
+const student=i=>scoring.isGamePanel(i)&&scoring.isStudentCluster(Math.floor(i/32))
 const reserved=new Set(queries.filter((_,i)=>student(i)).map(q=>q.prefix))
 assert.equal(reserved.size,48)
 function teach(model,digits){

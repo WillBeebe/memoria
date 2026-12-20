@@ -1,6 +1,7 @@
 'use strict'
 const assert=require('node:assert/strict')
 const make=require('../runtime/trust.cjs')
+const policy=require('./policy_gen.cjs')
 const {createHash}=require('node:crypto')
 const sha=b=>createHash('sha256').update(b).digest('hex')
 const kind='memoria-trust-v1'
@@ -49,7 +50,7 @@ function ledger(){
   // IDs travel with observations, even if a contributor skips a turn.
   function reports(reader,group,observations){
     const strength=reliance(reader,group)
-    assert(observations.length<=(group==='one'?1:3))
+    assert(observations.length<=policy.groupCapacity(group==='three'))
     assert.equal(new Set(observations.map(o=>o.id)).size,observations.length,'duplicate contributor')
     return observations.map(({id,hints})=>({id,hints,accuracy:lane(id),strength}))
   }

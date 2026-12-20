@@ -1,0 +1,34 @@
+fari 4
+# Pure artifact-pinning and logit-validation policies for memoria/cmd/qwen.
+# Compiled via: faric go -package policy -o cmd/qwen/internal/policy/policy_gen.go cmd/qwen/policy.fari
+
+opaque Line = Utf8<1,256> derives Data
+
+choice QwenVerdict
+    QwenPass
+    QwenFail(reason: Line)
+end
+
+export decision evaluate_model_artifacts(
+    safetensors_ok: Bool,
+    tokenizer_ok: Bool
+) -> QwenVerdict ! {}
+    return match safetensors_ok | tokenizer_ok
+        false | _     -> QwenFail(line("model.safetensors sha256 mismatch"))
+        true  | false -> QwenFail(line("tokenizer.json sha256 mismatch"))
+        true  | true  -> QwenPass
+    end
+end
+
+export decision evaluate_logit_record(
+    key_matches_prompt: Bool,
+    token_len_positive: Bool,
+    three_finite_logits: Bool
+) -> QwenVerdict ! {}
+    return match key_matches_prompt | token_len_positive | three_finite_logits
+        false | _     | _     -> QwenFail(line("prompt sha256 key mismatch"))
+        true  | false | _     -> QwenFail(line("token length must be positive"))
+        true  | true  | false -> QwenFail(line("expected 3 finite ABC logits"))
+        true  | true  | true  -> QwenPass
+    end
+end

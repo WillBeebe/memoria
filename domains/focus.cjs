@@ -4,10 +4,11 @@ const fs=require('node:fs')
 const assert=require('node:assert/strict')
 const {sha}=require('../retrieve/infer.cjs')
 const {restore}=require('../trust/bank.cjs')
+const policy=require('./policy_gen.cjs')
 const {root,load}=require('./config.cjs')
 const prior=load('choices'),keys=load('keys'),requests=load('requests')
 const prompts=new Map(fs.readFileSync(root+'local.in','utf8').trim().split('\n').map(JSON.parse))
-const banks=[4,16].map(n=>load('banks'+n).map(s=>restore(s)))
+const banks=[policy.focusWindow(false),policy.focusWindow(true)].map(n=>load('banks'+n).map(s=>restore(s)))
 const jobs=new Map()
 const index=prior.map(({choices:{topic}},i)=>{
   const {world,rows,label}=requests[i]

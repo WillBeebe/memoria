@@ -19,6 +19,6 @@ cp beam/results/arrows.jsonl build/beam/
 (
     cd build/beam
     "$node" ../../retrieve/reason.cjs --beam
-    python3 ../../beam/audit.py
+    CGO_ENABLED=0 "${GO:-go}" run ../../beam/cmd/audit
 )
 cmp build/beam/summary.json beam/results/summary.json

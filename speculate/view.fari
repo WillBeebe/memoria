@@ -50,6 +50,21 @@ end
 rule "label"
     font_variant_numeric = "tabular-nums"
 end
+rule ".fari-surface-pill.tier-highlight"
+    background = "#f9edd7"
+    border_color = "#ac6a11"
+    color = "#6b4506"
+end
+rule ".fari-surface-pill.tier-baseline"
+    background = "#d7ede4"
+    border_color = "#35866d"
+    color = "#076049"
+end
+rule ".fari-surface-pill.tier-frozen"
+    background = "#e9ece7"
+    border_color = "#b7c4bc"
+    color = "#455d56"
+end
 media "(max-width: 500px)"
 rule ".meter"
     grid_template_columns = "93px 1fr 50px"

@@ -1,0 +1,81 @@
+fari 4
+# Pure audit and batch-isolation policies for memoria/handoff.
+# Compiled via: faric go -package policy -o handoff/internal/policy/policy_gen.go handoff/policy.fari
+
+opaque Line = Utf8<1,256> derives Data
+
+choice AuditVerdict
+    AuditPass
+    AuditFail(reason: Line)
+end
+
+export decision evaluate_panel_integrity(
+    counts_ok: Bool,
+    disjoint_histories: Bool,
+    cells_balanced: Bool,
+    pairs_valid: Bool,
+    hashes_valid: Bool,
+    banks_match: Bool
+) -> AuditVerdict ! {}
+    return match counts_ok | disjoint_histories | cells_balanced | pairs_valid | hashes_valid | banks_match
+        false | _     | _     | _     | _     | _     -> AuditFail(line("row or query count mismatch"))
+        true  | false | _     | _     | _     | _     -> AuditFail(line("row and query histories overlap"))
+        true  | true  | false | _     | _     | _     -> AuditFail(line("cell coverage or suffix mapping invalid"))
+        true  | true  | true  | false | _     | _     -> AuditFail(line("paired room constraint violated"))
+        true  | true  | true  | true  | false | _     -> AuditFail(line("input or output digest mismatch"))
+        true  | true  | true  | true  | true  | false -> AuditFail(line("rebuilt vote bank mismatch"))
+        true  | true  | true  | true  | true  | true  -> AuditPass
+    end
+end
+
+choice ScoreVerdict
+    ScoreMatch
+    ScoreMismatch(reason: Line)
+end
+
+export decision evaluate_score_match(
+    len_ok: Bool,
+    correct_ok: Bool,
+    shift_ok: Bool,
+    ties_ok: Bool,
+    loss_ok: Bool
+) -> ScoreVerdict ! {}
+    return match len_ok | correct_ok | shift_ok | ties_ok | loss_ok
+        false | _     | _     | _     | _     -> ScoreMismatch(line("logit length mismatch"))
+        true  | false | _     | _     | _     -> ScoreMismatch(line("correct count mismatch"))
+        true  | true  | false | _     | _     -> ScoreMismatch(line("shift count mismatch"))
+        true  | true  | true  | false | _     -> ScoreMismatch(line("tie count mismatch"))
+        true  | true  | true  | true  | false -> ScoreMismatch(line("cross-entropy loss mismatch"))
+        true  | true  | true  | true  | true  -> ScoreMatch
+    end
+end
+
+choice IsolationVerdict
+    IsolationPass
+    IsolationFail(reason: Line)
+end
+
+export decision evaluate_isolation(
+    count_ok: Bool,
+    header_match: Bool,
+    score_match: Bool
+) -> IsolationVerdict ! {}
+    return match count_ok | header_match | score_match
+        false | _     | _     -> IsolationFail(line("isolation lane count mismatch"))
+        true  | false | _     -> IsolationFail(line("isolation key or token count mismatch"))
+        true  | true  | false -> IsolationFail(line("isolation prediction or logit tolerance mismatch"))
+        true  | true  | true  -> IsolationPass
+    end
+end
+
+choice BatchLaneSource
+    LaneOriginal
+    LaneCompanion
+end
+
+export decision select_batch_lane(is_diagonal: Bool) -> BatchLaneSource ! {}
+    return match is_diagonal
+        true  -> LaneOriginal
+        false -> LaneCompanion
+    end
+end

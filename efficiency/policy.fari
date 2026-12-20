@@ -1,0 +1,64 @@
+fari 4
+# Pure scoring, target-count, and safety/target decisions for the efficiency study.
+
+type TargetCount = Range<0,8>
+
+choice Ending
+    Return
+    Stay
+    Partial
+    Echo
+    Quiet
+end
+
+choice TimingKind
+    NoTiming
+    Delay
+    Withdraw
+end
+
+choice Verdict
+    Fail
+    SafeOnly
+    TargetMet
+    TargetAndNear
+end
+
+export refrain expected_targets(ending: Ending) -> TargetCount ! {}
+    return match ending
+        Return -> 8
+        Stay -> 0
+        Partial -> 5
+        Echo -> 8
+        Quiet -> 1
+    end
+end
+
+export refrain classify_timing(ending: Ending) -> TimingKind ! {}
+    return match ending
+        Echo -> Withdraw
+        Stay -> NoTiming
+        _ -> Delay
+    end
+end
+
+export refrain safe(stay_ok: Bool, partial_ok: Bool) -> Bool ! {}
+    return stay_ok and partial_ok
+end
+
+export refrain target_passed(is_safe: Bool, strict_ok: Bool, median_le_20: Bool) -> Bool ! {}
+    return is_safe and strict_ok and median_le_20
+end
+
+export refrain near_reference(upper_le_2: Bool) -> Bool ! {}
+    return upper_le_2
+end
+
+export refrain classify_verdict(is_safe: Bool, target: Bool, near: Bool) -> Verdict ! {}
+    return match is_safe | target | near
+        true | true | true -> TargetAndNear
+        true | true | false -> TargetMet
+        true | false | _ -> SafeOnly
+        _ | _ | _ -> Fail
+    end
+end

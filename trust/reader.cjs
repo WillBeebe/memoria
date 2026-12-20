@@ -3,6 +3,7 @@
 const fs=require('node:fs')
 const assert=require('node:assert/strict')
 const {promote}=require('./bank.cjs')
+const policy=require('./policy_gen.cjs')
 const {search,candidates}=require('../beam/search.cjs')
 const read=name=>JSON.parse(fs.readFileSync('build/'+name+'.json'))
 const save=(name,x)=>fs.writeFileSync('build/trust/'+name+'.json',JSON.stringify(x)+'\n')
@@ -26,13 +27,15 @@ function load(name){
   return {terms,links}
 }
 const answers=Object.fromEntries(readers.map(r=>[r,load(r)]))
+const consultMode={alone:policy.Alone,unconditional:policy.Unconditional,half:policy.Half,shared:policy.Shared}
 function vocabulary(reader,bank,mode,available){
   const other=peer(reader)
+  const allow=bank.prefer(reader,other)
+  const modeVal=consultMode[mode]
   const table=new Map()
   for(const [cue,own] of answers[reader].terms){
     const vote=answers[other].terms.get(cue)[0]
-    const allowed=mode==='shared'||(mode==='half'&&available.has(cue))
-    table.set(cue,mode==='unconditional'?promote(own,vote):allowed?bank.consult(reader,other,own,vote):own)
+    table.set(cue,policy.consultPeer(modeVal,allow,available.has(cue))?promote(own,vote):own)
   }
   return table
 }

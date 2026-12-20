@@ -88,5 +88,5 @@ Use eight topic entries and consecutive domain indices beginning at zero. The la
 ## Reproduce
 
 * `node localtrust/test.cjs` checks single-group equivalence, signal isolation, active trial restoration, trace tampering, and all 21 histories of the first evaluation network. `make verify` recompiles the Fari runtime and generates `build/DomainTrust.html`.
-* `make localtrust` simulates seeds 120000–120255 under all three panels. Independent [schedule](audit.cjs) and [decision](../adaptive/audit.cjs) checks reconstruct 5,376 histories, including 430,080,000 scored choices plus warm-up. The [scorer](score.py) compares [published results](results/score.json) byte for byte via Make. Full histories stay in memory for one network per worker.
+* `make localtrust` simulates seeds 120000–120255 under all three panels. Independent [schedule](audit.cjs) and [decision](../adaptive/audit.cjs) checks reconstruct 5,376 histories, including 430,080,000 scored choices plus warm-up. The [scorer](score.go) compares [published results](results/score.json) byte for byte via Make. Full histories stay in memory for one network per worker.
 * `make localtrust-development` reproduces the three exploratory sweeps on 110000–110063. Use Node 22+ and Python 3.10+. No model server or cloud credentials are required.

@@ -13,22 +13,22 @@ done
     "$node" "$scripts/find.cjs"
     "$node" "$scripts/prepare.cjs"
     "$node" "$scripts/reason.cjs"
-    python3 "$scripts/audit.py"
+    CGO_ENABLED=0 "${GO:-go}" run "$scripts/cmd/audit"
     "$node" "$scripts/extra.cjs"
     "$node" "$scripts/write.cjs"
     "$node" "$scripts/query-maps.cjs"
     "$node" "$scripts/reason.cjs" --written
-    python3 "$scripts/check.py"
+    CGO_ENABLED=0 "${GO:-go}" run "$scripts/cmd/check"
     "$node" "$scripts/extra.cjs" --fresh
     "$node" "$scripts/write.cjs" --fresh
     "$node" "$scripts/query-maps.cjs" --fresh
     "$node" "$scripts/reason.cjs" --fresh
-    python3 "$scripts/check.py" --fresh
+    CGO_ENABLED=0 "${GO:-go}" run "$scripts/cmd/check" --fresh
     "$node" "$scripts/extra.cjs" --last
     "$node" "$scripts/fields.cjs"
     "$node" "$scripts/resolve.cjs"
     "$node" "$scripts/reason.cjs" --fields
-    python3 "$scripts/fields.py"
+    CGO_ENABLED=0 "${GO:-go}" run "$scripts/cmd/fields"
     cmp fields.jsonl single.jsonl
 )
 for f in score query-score guide-score field-score; do

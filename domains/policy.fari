@@ -1,0 +1,49 @@
+fari 4
+# Pure decision and validation boundaries for domain-isolated routing and scoring.
+type PromptLen = Range<0,1024>
+type TokenCount = Range<0,128>
+type VoteSum = Range<0,4>
+type LetterIndex = Range<0,3>
+type HistoryWindow = Range<1,64>
+
+choice BasisKind
+    Absent
+    Pooled
+    Domain
+end
+
+export refrain valid_response(length: PromptLen, tokens: TokenCount) -> Bool ! {}
+    return length > 0 and length <= 224 and tokens <= 20
+end
+
+export refrain majority_outcome(votes: VoteSum) -> Bool ! {}
+    return votes > 2
+end
+
+export refrain evidence_basis(has_local: Bool, has_pooled: Bool) -> BasisKind ! {}
+    return match has_local | has_pooled
+        true  | _     -> Domain
+        false | true  -> Pooled
+        false | false -> Absent
+    end
+end
+
+export refrain rotated_option_index(is_renamed: Bool, pos: LetterIndex) -> LetterIndex ! {}
+    return match is_renamed | pos
+        false | 0 -> 0
+        false | 1 -> 1
+        false | 2 -> 2
+        false | 3 -> 3
+        true  | 0 -> 1
+        true  | 1 -> 2
+        true  | 2 -> 3
+        true  | 3 -> 0
+    end
+end
+
+export refrain focus_window(is_sixteen: Bool) -> HistoryWindow ! {}
+    return match is_sixteen
+        true  -> 16
+        false -> 4
+    end
+end

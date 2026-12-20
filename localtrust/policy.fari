@@ -1,0 +1,32 @@
+fari 4
+# Pure scoring, win/tie/loss, and separation/accuracy criteria for localtrust.
+
+choice Outcome
+    Win
+    Tie
+    Loss
+end
+
+export refrain compare_hits(local_greater: Bool, local_less: Bool) -> Outcome ! {}
+    return match local_greater | local_less
+        true | _ -> Win
+        _ | true -> Loss
+        _ | _ -> Tie
+    end
+end
+
+export refrain is_prior_reversed(before_up_below_half: Bool, before_down_above_half: Bool) -> Bool ! {}
+    return before_up_below_half and before_down_above_half
+end
+
+export refrain include_domain_analysis(is_shared: Bool) -> Bool ! {}
+    return not is_shared
+end
+
+export refrain separation_passed(up_pos: Bool, down_pos: Bool, anchor_pos: Bool, gap_pos: Bool, gap_over_crossed_pos: Bool, joint_over_crossed_pos: Bool) -> Bool ! {}
+    return up_pos and down_pos and anchor_pos and gap_pos and gap_over_crossed_pos and joint_over_crossed_pos
+end
+
+export refrain accuracy_passed(adaptive_lower_nonneg: Bool) -> Bool ! {}
+    return adaptive_lower_nonneg
+end

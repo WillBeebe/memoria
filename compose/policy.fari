@@ -1,0 +1,80 @@
+fari 4
+# Pure rollout, holdout, and audit policies for memoria/compose.
+# Compiled via: faric go -package policy -o compose/internal/policy/policy_gen.go compose/policy.fari
+
+opaque Line = Utf8<1,256> derives Data
+
+choice PromptDecision
+    PromptSkip
+    PromptTwoHop
+    PromptThreeHop
+end
+
+export decision evaluate_rollout_prompt(
+    starts_follow: Bool,
+    has_unknown: Bool,
+    has_stage1: Bool,
+    has_stage3: Bool
+) -> PromptDecision ! {}
+    return match starts_follow | has_unknown | has_stage1 | has_stage3
+        false | _    | _     | _     -> PromptSkip
+        true  | true | _     | _     -> PromptSkip
+        true  | false | false | _    -> PromptSkip
+        true  | false | true | false -> PromptTwoHop
+        true  | false | true | true  -> PromptThreeHop
+    end
+end
+
+choice HoldoutPanelKind
+    PanelHoldout
+    PanelMerge
+    PanelUnknown
+end
+
+choice AuditVerdict
+    AuditPass
+    AuditFail(reason: Line)
+end
+
+export decision evaluate_holdout_uniqueness(
+    kind: HoldoutPanelKind,
+    is_disjoint: Bool,
+    is_subset: Bool
+) -> AuditVerdict ! {}
+    return match kind | is_disjoint | is_subset
+        PanelUnknown | _     | _     -> AuditFail(line("unsupported holdout panel directory"))
+        PanelMerge   | false | _     -> AuditFail(line("merge panel overlaps prior prompts"))
+        PanelMerge   | true  | _     -> AuditPass
+        PanelHoldout | _     | false -> AuditFail(line("holdout panel not subset of prior signatures"))
+        PanelHoldout | _     | true  -> AuditPass
+    end
+end
+
+export decision evaluate_stage_image_size(
+    is_merge: Bool,
+    stage_is_zero: Bool,
+    size_is_two: Bool,
+    size_is_three: Bool
+) -> AuditVerdict ! {}
+    return match is_merge | stage_is_zero | size_is_two | size_is_three
+        true  | true  | true  | _     -> AuditPass
+        true  | true  | false | _     -> AuditFail(line("merge stage 0 must collapse to 2 outputs"))
+        _     | _     | _     | true  -> AuditPass
+        _     | _     | _     | false -> AuditFail(line("bijective stage must have 3 distinct outputs"))
+    end
+end
+
+export decision evaluate_compose_audit(
+    hashes_ok: Bool,
+    balance_ok: Bool,
+    metrics_ok: Bool,
+    states_ok: Bool
+) -> AuditVerdict ! {}
+    return match hashes_ok | balance_ok | metrics_ok | states_ok
+        false | _     | _     | _     -> AuditFail(line("artifact hash mismatch"))
+        true  | false | _     | _     -> AuditFail(line("incomplete prompt label balance violated"))
+        true  | true  | false | _     -> AuditFail(line("single-pass metric rescoring mismatch"))
+        true  | true  | true  | false -> AuditFail(line("intermediate state trace mismatch"))
+        true  | true  | true  | true  -> AuditPass
+    end
+end

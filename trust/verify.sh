@@ -7,5 +7,5 @@ node=${NODE:-node}
 "$node" trust/train.cjs
 cmp build/trust/ledger.json trust/results/ledger.json
 "$node" trust/evaluate.cjs
-python3 trust/score.py
+CGO_ENABLED=0 "${GO:-go}" run ./trust/cmd/score
 cmp build/trust/score.json trust/results/score.json

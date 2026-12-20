@@ -15,11 +15,11 @@ for f in teacher student step1 step2 step3 arrow1 arrow2 arrow3; do
 done
 (
     cd build/compose
-    python3 ../../compose/rollout.py --replay
-    python3 ../../compose/rollout.py --replay --arrows
-    python3 ../../compose/score.py
+    CGO_ENABLED=0 "${GO:-go}" run ../../compose/cmd/rollout --replay
+    CGO_ENABLED=0 "${GO:-go}" run ../../compose/cmd/rollout --replay --arrows
+    CGO_ENABLED=0 "${GO:-go}" run ../../compose/cmd/score
 )
-python3 compose/audit.py
+CGO_ENABLED=0 "${GO:-go}" run ./compose/cmd/audit
 cmp build/compose/score.json compose/results/score.json
 for panel in holdout merge; do
     "$node" compose/recombine.cjs "--$panel"
@@ -28,8 +28,8 @@ for panel in holdout merge; do
     done
     (
         cd "build/compose/$panel"
-        python3 ../../../compose/rollout.py --replay --arrows
-        python3 ../../../compose/holdout.py
+        CGO_ENABLED=0 "${GO:-go}" run ../../../compose/cmd/rollout --replay --arrows
+        CGO_ENABLED=0 "${GO:-go}" run ../../../compose/cmd/holdout
     )
     cmp "build/compose/$panel/score.json" "compose/results/$panel/score.json"
 done

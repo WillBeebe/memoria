@@ -1,0 +1,80 @@
+fari 4
+# Pure decision and classification rules for memoria/curiosity.
+
+type Age = Range<0,1000>
+type Bucket = Range<0,4>
+type Role = Range<0,3>
+type Prob = Range<0,100>
+type Wins8 = Range<0,8>
+type Period = Range<0,16>
+type Length = Range<0,8>
+
+choice ArmKind
+    Greedy
+    Revisit8
+    Trial8
+    Trial16
+    Refresh8
+    Qwen
+    NoAge
+end
+
+choice ProbeDecision
+    Stay
+    Probe
+    Invalid
+end
+
+export refrain age_group(age: Age) -> Bucket ! {}
+    return match age >= 32 | age >= 16 | age >= 8 | age >= 4
+        true | _ | _ | _ -> 4
+        _ | true | _ | _ -> 3
+        _ | _ | true | _ -> 2
+        _ | _ | _ | true -> 1
+        _ | _ | _ | _ -> 0
+    end
+end
+
+export refrain schedule_period(arm: ArmKind) -> Period ! {}
+    return match arm
+        Revisit8 -> 8
+        Trial8 -> 8
+        Trial16 -> 16
+        Refresh8 -> 8
+        _ -> 0
+    end
+end
+
+export refrain schedule_length(arm: ArmKind) -> Length ! {}
+    return match arm
+        Revisit8 -> 1
+        Trial8 -> 3
+        Trial16 -> 3
+        Refresh8 -> 8
+        _ -> 0
+    end
+end
+
+export refrain decode_probe(flip: Bool, is_a: Bool, is_b: Bool) -> ProbeDecision ! {}
+    return match is_a | is_b | flip
+        false | false | _ -> Invalid
+        true | _ | true -> Probe
+        _ | true | false -> Probe
+        _ | _ | _ -> Stay
+    end
+end
+
+export refrain role_probability(role: Role, after_change: Bool, is_stable: Bool, is_replacement: Bool) -> Prob ! {}
+    return match role | after_change and not is_stable | is_replacement
+        3 | true | _ -> 94
+        0 | true | true -> 40
+        0 | _ | _ -> 78
+        1 | _ | _ -> 55
+        2 | _ | _ -> 58
+        _ | _ | _ -> 38
+    end
+end
+
+export refrain adopted_window(picks: Wins8) -> Bool ! {}
+    return picks >= 5
+end

@@ -4,6 +4,7 @@ const fs=require('node:fs')
 const assert=require('node:assert/strict')
 const {restore}=require('../trust/bank.cjs')
 const {sha}=require('../retrieve/infer.cjs')
+const policy=require('./policy_gen.cjs')
 const {load,root,logs}=require('./config.cjs')
 const lines=file=>fs.readFileSync(file,'utf8').trimEnd().split('\n').map(JSON.parse)
 const jobs=lines(root+'local.in')
@@ -14,7 +15,7 @@ for(const [i,[key,text]] of jobs.entries()){
   const [id,length,tokens,raw]=replies[i]
   assert.equal(key,sha(text))
   assert.equal(id,key)
-  assert(length>0&&length<=224&&tokens.length<=20)
+  assert(policy.validResponse(length,tokens.length))
   answers.set(key,raw.trim())
 }
 assert.equal(answers.size,jobs.length)

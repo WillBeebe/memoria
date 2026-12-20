@@ -9,7 +9,45 @@ import (
 	"strings"
 
 	"github.com/WillBeebe/memoria/speculate/study"
+	"github.com/WillBeebe/memoria/speculate/surface"
 )
+
+func renderIncidentStrip(incident []study.Trial) template.HTML {
+	labels := map[string]string{
+		"frozen":     "Never revise",
+		"every250":   "Every 250",
+		"every25":    "Every 25",
+		"outside90":  "90% band",
+		"outside99":  "99% band",
+		"outside999": "99.9% band",
+	}
+	rows := make([]surface.GateRow, 0, len(incident))
+	var bestPct uint64
+	for _, p := range incident {
+		tier := surface.TierBaseline
+		if p.Name == "outside99" {
+			tier = surface.TierHighlight
+		} else if p.Name == "frozen" {
+			tier = surface.TierFrozen
+		}
+		pct := uint64(p.Top12 / 10)
+		if pct > 100 {
+			pct = 100
+		}
+		if pct > bestPct {
+			bestPct = pct
+		}
+		name := labels[p.Name]
+		if name == "" {
+			name = p.Name
+		}
+		label := fmt.Sprintf("%s: %.1f%% top-12", name, float64(p.Top12)/10)
+		rows = append(rows, must(surface.NewGateRow(p.Name, label, tier, p.Name == "outside99")))
+	}
+	board := must(surface.NewIncidentBoard(bestPct, rows))
+	frame := must(surface.Render(board))
+	return template.HTML(frame.HTML)
+}
 
 func must[T any](v T, err error) T {
 	if err != nil {
@@ -59,14 +97,15 @@ func main() {
 		},
 	}).ParseFiles("speculate/cmd/report/page.html"))
 	err := t.Execute(os.Stdout, struct {
-		CSS        template.CSS
-		Line, Band string
-		R          study.Report
-		Events     []study.Example
-		Trials     []study.Case
-		Repeat     []study.Rotation
-		Panels     []string
-	}{template.CSS(read("build/speculate/theme.css")), line, band, r, r.Example[16:21], next, repeat, []string{"sparse", "widespread"}})
+		CSS         template.CSS
+		SurfaceHTML template.HTML
+		Line, Band  string
+		R           study.Report
+		Events      []study.Example
+		Trials      []study.Case
+		Repeat      []study.Rotation
+		Panels      []string
+	}{template.CSS(read("build/speculate/theme.css")), renderIncidentStrip(r.Incident), line, band, r, r.Example[16:21], next, repeat, []string{"sparse", "widespread"}})
 	if err != nil {
 		panic(err)
 	}

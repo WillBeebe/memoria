@@ -1,0 +1,46 @@
+fari 4
+# Pure decision and validation boundaries for precision panel, transfer, and scoring.
+type Digits = Range<0,5>
+type BatchCount = Range<1,64>
+type Cluster = Range<0,16>
+type PanelIndex = Range<0,1024>
+type LogitCount = Range<0,16>
+
+export refrain is_student_cluster(cluster: Cluster) -> Bool ! {}
+    return match cluster
+        0 -> true
+        3 -> true
+        6 -> true
+        _ -> false
+    end
+end
+
+export refrain batch_size(is_small: Bool) -> BatchCount ! {}
+    return match is_small
+        true -> 8
+        false -> 32
+    end
+end
+
+export refrain is_game_panel(max_index: PanelIndex) -> Bool ! {}
+    return max_index < 256
+end
+
+export refrain valid_batch(digits: Digits, count: BatchCount, expected: BatchCount, positive_ms: Bool) -> Bool ! {}
+    return digits <= 5 and count == expected and positive_ms
+end
+
+export refrain valid_logit_row(count: LogitCount, all_finite: Bool, unseen: Bool) -> Bool ! {}
+    return count == 3 and all_finite and unseen
+end
+
+export refrain stress_delta_exp(needed: Digits) -> Digits ! {}
+    return match needed
+        0 -> 5
+        1 -> 4
+        2 -> 3
+        3 -> 2
+        4 -> 1
+        5 -> 0
+    end
+end

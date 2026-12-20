@@ -1,0 +1,63 @@
+fari 4
+# Pure scoring, target-count, and safety/target decisions for the local study.
+
+type TargetCount = Range<0,8>
+
+choice Ending
+    Return
+    Stay
+    Partial
+    Echo
+    Quiet
+    Isolated
+    Apart
+end
+
+choice DelayKind
+    NoDelay
+    Delay
+    Withdraw
+end
+
+choice PolicyKind
+    Sparse
+    Burst
+    Fixed
+end
+
+export refrain expected_targets(ending: Ending) -> TargetCount ! {}
+    return match ending
+        Return -> 8
+        Stay -> 0
+        Partial -> 5
+        Echo -> 8
+        Quiet -> 1
+        Isolated -> 1
+        Apart -> 0
+    end
+end
+
+export refrain classify_delay(ending: Ending) -> DelayKind ! {}
+    return match ending
+        Echo -> Withdraw
+        Stay -> NoDelay
+        Apart -> NoDelay
+        _ -> Delay
+    end
+end
+
+export refrain classify_policy(has_low: Bool, has_burst: Bool) -> PolicyKind ! {}
+    return match has_low | has_burst
+        true | _ -> Sparse
+        false | true -> Burst
+        false | false -> Fixed
+    end
+end
+
+export refrain safe_controls(stay_ok: Bool, partial_ok: Bool, quiet_ok: Bool) -> Bool ! {}
+    return stay_ok and partial_ok and quiet_ok
+end
+
+export refrain target_passed(safe: Bool, under_budget: Bool, return_strict_ok: Bool, return_median_ok: Bool, quiet_strict_ok: Bool, quiet_median_ok: Bool) -> Bool ! {}
+    return safe and under_budget and return_strict_ok and return_median_ok and quiet_strict_ok and quiet_median_ok
+end

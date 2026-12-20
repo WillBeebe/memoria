@@ -1,0 +1,21 @@
+fari 4
+# Pure archive inclusion policy for memoria/cmd/bundle.
+# Compiled via: faric go -package policy -o cmd/bundle/internal/policy/policy_gen.go cmd/bundle/policy.fari
+
+choice BundleEntryAction
+    BundleInclude
+    BundleSkip
+end
+
+export decision classify_bundle_entry(
+    is_regular_file: Bool,
+    is_hidden_root: Bool,
+    in_pycache: Bool
+) -> BundleEntryAction ! {}
+    return match is_regular_file | is_hidden_root | in_pycache
+        false | _    | _    -> BundleSkip
+        true  | true | _    -> BundleSkip
+        true  | false | true -> BundleSkip
+        true  | false | false -> BundleInclude
+    end
+end

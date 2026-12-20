@@ -9,10 +9,10 @@ verify_panel() {
     for step in panel learn prompts route focus; do
         "$node" "domains/$step.cjs" "$@"
     done
-    for step in score focus-score; do
-        python3 "domains/$step.py" "$@"
-        cmp "$out/$step.json" "$logs/$step.json"
-    done
+    CGO_ENABLED=0 "${GO:-go}" run ./domains/cmd/score "$@"
+    cmp "$out/score.json" "$logs/score.json"
+    CGO_ENABLED=0 "${GO:-go}" run ./domains/cmd/focusscore "$@"
+    cmp "$out/focus-score.json" "$logs/focus-score.json"
 }
 verify_panel build/domains domains/results
 verify_panel build/domains-new domains/results/new --confirm

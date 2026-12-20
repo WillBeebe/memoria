@@ -1,0 +1,45 @@
+fari 4
+# Fari 4 HTML surface for Memoria Speculate forecast policy strip.
+type GateKey = Ascii<1,32>
+
+choice Tier
+    Highlight
+    Baseline
+    Frozen
+end
+
+record GateRow
+    key      : GateKey
+    label    : Utf8<1,128>
+    tier     : Tier
+    selected : Bool
+end
+
+record IncidentBoard
+    best_pct : Range<0,100>
+    gates    : Window<GateRow,64>
+end
+
+choice Intent
+    InspectGate(id: GateKey)
+end
+
+refrain tier_class(t: Tier) -> Ascii<1,16> ! {}
+    return match t
+        Highlight -> "tier-highlight"
+        Baseline  -> "tier-baseline"
+        Frozen    -> "tier-frozen"
+    end
+end
+
+export surface incident_strip(m: IncidentBoard) emits Intent
+    when nonempty(m.gates)
+        progress(class="sr-only", label="Peak top-12 forecast coverage", value=m.best_pct, max=100)
+        group(class="fari-surface-strip", label="Speculate forecast policies")
+            each g in m.gates key g.key
+                button(class=classes("fari-surface-pill", tier_class(g.tier), flag(g.selected, "is-selected")),
+                       label=g.label, text=g.label, pressed=g.selected, activate=InspectGate(g.key))
+            end
+        end
+    end
+end

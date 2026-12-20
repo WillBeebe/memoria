@@ -53,6 +53,7 @@
 <section class="line"><div class="tag">02 / Decisions after a slowdown</div>
 <h2>How often did we find the destination?</h2>
 <p>In the original test, every signal slowed. We hid the final 250 steps and asked whether the actual destination was among each observer’s 12 leading predictions.</p>
+{{.SurfaceHTML}}
 {{range .R.Incident}}
 <div class="meter"><span>{{if eq .Name "frozen"}}Never revise{{else if eq .Name "every250"}}Every 250{{else if eq .Name "every25"}}Every 25{{else if eq .Name "outside90"}}90% band{{else if eq .Name "outside99"}}99% band{{else}}99.9% band{{end}}</span>
 <svg viewBox="0 0 1000 12" preserveAspectRatio="none" aria-hidden="true"><rect width="1000" height="12" fill="#dbe7df"/><rect width="{{.Top12}}" height="12" fill="{{if eq .Name "outside99"}}#ac6a11{{else}}#176756{{end}}"/></svg><b>{{pct .Top12}}</b></div>

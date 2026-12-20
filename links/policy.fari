@@ -1,0 +1,40 @@
+fari 4
+# Pure scoring and validation decisions for the links study.
+
+type Delay = Range<0,2000>
+
+choice Panel
+    Reunion
+    Independent
+    Common
+    Rapid
+end
+
+export refrain include_tail(panel: Panel) -> Bool ! {}
+    return match panel
+        Rapid -> false
+        _ -> true
+    end
+end
+
+export refrain include_changes(panel: Panel) -> Bool ! {}
+    return match panel
+        Reunion -> true
+        _ -> false
+    end
+end
+
+export refrain valid_delay(is_missed: Bool, delay: Delay) -> Bool ! {}
+    return is_missed or (delay >= 64 and delay <= 1000)
+end
+
+export refrain capped_delay(is_missed: Bool, delay: Delay) -> Delay ! {}
+    return match is_missed
+        true -> 1000
+        false -> delay
+    end
+end
+
+export refrain valid_graph_counts(tp_le_pos: Bool, pos_le_total: Bool, fp_le_neg: Bool) -> Bool ! {}
+    return tp_le_pos and pos_le_total and fp_le_neg
+end

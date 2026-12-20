@@ -1,0 +1,42 @@
+fari 4
+# Pure probe budget and event classification rules for memoria/renewal.
+
+type EventCount = Range<0,32>
+
+choice MethodKind
+    NoneMethod
+    Stop96
+    Periodic
+    Risk
+    Alarm
+    Shifted
+    Hybrid
+end
+
+choice BudgetRule
+    Zero
+    Cap96
+    Periodic251
+    Full10000
+    MatchAlarm
+    Free
+end
+
+export refrain probe_budget_rule(method: MethodKind) -> BudgetRule ! {}
+    return match method
+        NoneMethod -> Zero
+        Stop96 -> Cap96
+        Periodic -> Periodic251
+        Risk -> Full10000
+        Shifted -> MatchAlarm
+        _ -> Free
+    end
+end
+
+export refrain multiple_events(detected: EventCount) -> Bool ! {}
+    return detected >= 2
+end
+
+export refrain split_silent(single_world: Bool, is_silent: Bool) -> Bool ! {}
+    return single_world and is_silent
+end

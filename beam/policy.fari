@@ -1,0 +1,97 @@
+fari 4
+# Pure beam search scheduling, hint-reveal, and outcome policies for memoria/beam.
+# Compiled via: faric go -package policy -o beam/internal/policy/policy_gen.go beam/policy.fari
+
+choice BeamMode
+    ModeGreedy
+    ModeBlank
+    ModeFixed
+    ModeThree
+    ModeSix
+    ModeTwelve
+    ModeShuffled
+    ModeLateFixed
+    ModeLateReopen
+    ModeUnknown
+end
+
+choice BeamWidth
+    Width1
+    Width3
+    Width6
+    Width12
+    WidthInvalid
+end
+
+export decision select_beam_width(mode: BeamMode) -> BeamWidth ! {}
+    return match mode
+        ModeGreedy     -> Width1
+        ModeThree      -> Width3
+        ModeSix        -> Width6
+        ModeBlank      -> Width12
+        ModeFixed      -> Width12
+        ModeTwelve     -> Width12
+        ModeShuffled   -> Width12
+        ModeLateFixed  -> Width12
+        ModeLateReopen -> Width12
+        ModeUnknown    -> WidthInvalid
+    end
+end
+
+choice StepLimit
+    LimitThree
+    LimitSix
+end
+
+export decision select_step_limit(mode: BeamMode) -> StepLimit ! {}
+    return match mode
+        ModeGreedy    -> LimitThree
+        ModeFixed     -> LimitThree
+        ModeLateFixed -> LimitThree
+        _             -> LimitSix
+    end
+end
+
+choice HintReveal
+    RevealNone
+    RevealOne
+    RevealThree
+end
+
+export decision hints_shown(mode: BeamMode, step_lt_two: Bool, step_eq_two: Bool) -> HintReveal ! {}
+    return match mode | step_lt_two | step_eq_two
+        _              | true  | _     -> RevealNone
+        ModeLateFixed  | false | true  -> RevealNone
+        ModeLateReopen | false | true  -> RevealNone
+        _              | false | true  -> RevealOne
+        _              | false | false -> RevealThree
+    end
+end
+
+choice ReopenOutcome
+    ReopenHelp
+    ReopenHarm
+    ReopenNeutral
+end
+
+export decision classify_reopen(hit: Bool, old_was_target: Bool) -> ReopenOutcome ! {}
+    return match hit | old_was_target
+        true  | false -> ReopenHelp
+        false | true  -> ReopenHarm
+        _     | _     -> ReopenNeutral
+    end
+end
+
+choice RescueOutcome
+    OutcomeRescued
+    OutcomeHarmed
+    OutcomeUnchanged
+end
+
+export decision classify_rescue(hit: Bool, baseline_hit: Bool) -> RescueOutcome ! {}
+    return match hit | baseline_hit
+        true  | false -> OutcomeRescued
+        false | true  -> OutcomeHarmed
+        _     | _     -> OutcomeUnchanged
+    end
+end

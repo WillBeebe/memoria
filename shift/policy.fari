@@ -1,0 +1,77 @@
+fari 4
+# Pure phase, guard, and streak rules for memoria/shift.
+
+type Wins = Range<0,64>
+type Streak = Range<0,64>
+type PhaseLen = Range<0,32>
+type PhaseOff = Range<0,64>
+
+choice Phase
+    Before
+    Stable
+    Rotate
+    Fail
+    Recover
+end
+
+choice TargetRole
+    Old
+    New
+    Generalist
+end
+
+export refrain expected_target(phase: Phase) -> TargetRole ! {}
+    return match phase
+        Fail -> Generalist
+        Rotate -> New
+        _ -> Old
+    end
+end
+
+export refrain phase_length(phase: Phase) -> PhaseLen ! {}
+    return match phase
+        Before -> 8
+        _ -> 24
+    end
+end
+
+export refrain phase_offset(phase: Phase) -> PhaseOff ! {}
+    return match phase
+        Before -> 0
+        Recover -> 32
+        _ -> 8
+    end
+end
+
+export refrain prior_is_fail(phase: Phase) -> Bool ! {}
+    return match phase
+        Recover -> true
+        _ -> false
+    end
+end
+
+export refrain forks_from_before(phase: Phase) -> Bool ! {}
+    return match phase
+        Stable -> true
+        Rotate -> true
+        Fail -> true
+        _ -> false
+    end
+end
+
+export refrain has_transition_metrics(phase: Phase) -> Bool ! {}
+    return match phase
+        Fail -> true
+        Recover -> true
+        Rotate -> true
+        _ -> false
+    end
+end
+
+export refrain guard_switch(top_ahead: Bool, lead: Wins) -> Bool ! {}
+    return top_ahead and lead >= 2
+end
+
+export refrain reached_streak(run: Streak) -> Bool ! {}
+    return run >= 3
+end

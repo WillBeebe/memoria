@@ -1,0 +1,45 @@
+fari 4
+# Fari 4 HTML surface for Memoria Pulse policy comparison strip.
+type PolicyKey = Ascii<1,32>
+
+choice Tone
+    Optimal
+    Balanced
+    Heavy
+end
+
+record PolicyCard
+    key      : PolicyKey
+    label    : Utf8<1,128>
+    tone     : Tone
+    selected : Bool
+end
+
+record PolicyBoard
+    active_pct : Range<0,100>
+    policies   : Window<PolicyCard,64>
+end
+
+choice Intent
+    SelectPolicy(id: PolicyKey)
+end
+
+refrain tone_class(t: Tone) -> Ascii<1,16> ! {}
+    return match t
+        Optimal  -> "tone-optimal"
+        Balanced -> "tone-balanced"
+        Heavy    -> "tone-heavy"
+    end
+end
+
+export surface policy_strip(m: PolicyBoard) emits Intent
+    when nonempty(m.policies)
+        progress(class="sr-only", label="Adaptive busy share", value=m.active_pct, max=100)
+        group(class="fari-surface-strip", label="Pulse scheduling policies")
+            each p in m.policies key p.key
+                button(class=classes("fari-surface-pill", tone_class(p.tone), flag(p.selected, "is-selected")),
+                       label=p.label, text=p.label, pressed=p.selected, activate=SelectPolicy(p.key))
+            end
+        end
+    end
+end

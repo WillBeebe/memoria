@@ -1,0 +1,48 @@
+fari 4
+# Pure trust peer-consultation, reliance selection, and record validation policies.
+type Wins = Range<0,2000000000>
+type Hits = Range<0,1000000000>
+type Level = Range<0,3>
+type GroupCap = Range<1,3>
+type Lane = Range<0,16>
+
+choice ConsultMode
+    Alone
+    Unconditional
+    Half
+    Shared
+end
+
+export refrain prefer_peer(same: Bool, wins: Wins, double_losses: Wins) -> Bool ! {}
+    return not same and wins >= 3 and wins >= double_losses
+end
+
+export refrain consult_peer(mode: ConsultMode, allow: Bool, unseen: Bool) -> Bool ! {}
+    return match mode | allow | unseen
+        Unconditional | _    | _    -> true
+        Shared        | true | _    -> true
+        Half          | true | true -> true
+        _             | _    | _    -> false
+    end
+end
+
+export refrain reliance_level(h0: Hits, h1: Hits, h2: Hits, h3: Hits, valid_all: Bool, matched_totals: Bool) -> Level ! {}
+    return match valid_all and matched_totals | h1 > h0 | h2 > h0 and h2 > h1 | h3 > h0 and h3 > h1 and h3 > h2
+        false | _     | _     | _     -> 0
+        true  | _     | _     | true  -> 3
+        true  | _     | true  | false -> 2
+        true  | true  | false | false -> 1
+        true  | false | false | false -> 0
+    end
+end
+
+export refrain group_capacity(three_sources: Bool) -> GroupCap ! {}
+    return match three_sources
+        true -> 3
+        false -> 1
+    end
+end
+
+export refrain valid_lane(lane: Lane) -> Bool ! {}
+    return lane < 8
+end

@@ -32,6 +32,7 @@
 <small>The timeline above illustrates two workers. The replay used 64 per network. Simulated time excludes computation and network overhead.</small>
 <section><div class="tag">02 / Live decisions</div><h2>When should a neighborhood sleep?</h2>
 <p>Each neighborhood monitors one former relationship. When observations challenge its current belief, it asks for more evidence. Compare six ways to schedule those requests.</p>
+{{.SurfaceHTML}}
 {{range .Live}}<input type="radio" name="arm" id="{{.Name}}" {{if eq .Name "adaptive"}}checked{{end}}><label for="{{.Name}}">{{title .Name}}</label>{{end}}
 {{range .Live}}
 <div class="panel {{.Name}}"><h3>{{title .Name}}</h3>

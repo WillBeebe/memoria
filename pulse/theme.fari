@@ -184,6 +184,48 @@ end
 rule "th:first-child"
     text_align = "left"
 end
+rule ".sr-only"
+    position = "absolute"
+    width = "1px"
+    height = "1px"
+    overflow = "hidden"
+    clip = "rect(0 0 0 0)"
+    white_space = "nowrap"
+end
+rule ".fari-surface-strip"
+    display = "flex"
+    flex_wrap = "wrap"
+    gap = "8px"
+    margin = "14px 0 18px"
+end
+rule ".fari-surface-pill"
+    border = "1px solid #cddbd3"
+    border_radius = "999px"
+    background = "#eef3ee"
+    color = "#14362f"
+    font = "600 12px/1.35 ui-monospace,monospace"
+    padding = "6px 12px"
+    cursor = "default"
+end
+rule ".fari-surface-pill.tone-optimal"
+    background = "#d7ede4"
+    border_color = "#35866d"
+    color = "#076049"
+end
+rule ".fari-surface-pill.tone-balanced"
+    background = "#eef3ee"
+    border_color = "#8eb4a6"
+end
+rule ".fari-surface-pill.tone-heavy"
+    background = "#f9edd7"
+    border_color = "#d6a04c"
+    color = "#6b4506"
+end
+rule ".fari-surface-pill.is-selected"
+    background = "#184d42"
+    border_color = "#184d42"
+    color = "#fffdf3"
+end
 media "(max-width: 500px)"
 rule ".keys, .panel .keys"
     font_size = "10px"

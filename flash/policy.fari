@@ -1,0 +1,89 @@
+fari 4
+# Pure scoring, paired comparison, and Ada API retry policies for memoria/flash.
+# Compiled via: faric go -package policy -o flash/internal/policy/policy_gen.go flash/policy.fari
+
+choice HTTPStatusClass
+    StatusOK
+    StatusRetryable
+    StatusFatal
+end
+
+choice RetryDecision
+    RetryProceed
+    RetryWait
+    RetryAbort
+end
+
+export decision evaluate_retry(status: HTTPStatusClass, is_last_attempt: Bool) -> RetryDecision ! {}
+    return match status | is_last_attempt
+        StatusOK        | _     -> RetryProceed
+        StatusRetryable | false -> RetryWait
+        StatusRetryable | true  -> RetryAbort
+        StatusFatal     | _     -> RetryAbort
+    end
+end
+
+choice AdaResponseVerdict
+    AdaAccept
+    AdaReject
+end
+
+export decision evaluate_ada_response(model_matches: Bool, provider_is_tencent: Bool) -> AdaResponseVerdict ! {}
+    return match model_matches | provider_is_tencent
+        true | true -> AdaAccept
+        _    | _    -> AdaReject
+    end
+end
+
+choice PairedOutcome
+    PairBoth
+    PairQwenOnly
+    PairFlashOnly
+    PairNeither
+end
+
+export decision classify_paired(qwen_hit: Bool, flash_hit: Bool) -> PairedOutcome ! {}
+    return match qwen_hit | flash_hit
+        true  | true  -> PairBoth
+        true  | false -> PairQwenOnly
+        false | true  -> PairFlashOnly
+        false | false -> PairNeither
+    end
+end
+
+choice RecoveryOutcome
+    RecRecovered
+    RecLost
+    RecUnchanged
+end
+
+export decision classify_recovery(hit: Bool, without_hit: Bool) -> RecoveryOutcome ! {}
+    return match hit | without_hit
+        true  | false -> RecRecovered
+        false | true  -> RecLost
+        _     | _     -> RecUnchanged
+    end
+end
+
+choice NoiseOutcome
+    NoiseCleanHit
+    NoiseCleanMiss
+    NoiseMissOneBad
+    NoiseMissTwoBad
+    NoiseOther
+end
+
+export decision classify_noise(
+    hit: Bool,
+    noise_zero: Bool,
+    noise_one: Bool,
+    noise_two: Bool
+) -> NoiseOutcome ! {}
+    return match hit | noise_zero | noise_one | noise_two
+        true  | true  | _     | _     -> NoiseCleanHit
+        false | true  | _     | _     -> NoiseCleanMiss
+        false | false | true  | _     -> NoiseMissOneBad
+        false | false | false | true  -> NoiseMissTwoBad
+        _     | _     | _     | _     -> NoiseOther
+    end
+end

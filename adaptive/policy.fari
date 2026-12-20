@@ -1,0 +1,40 @@
+fari 4
+# Pure scoring and pass-criteria decisions for the adaptive study.
+
+choice Direction
+    TowardR
+    TowardU
+end
+
+choice Verdict
+    Fail
+    PrimaryOnly
+    FullPass
+end
+
+export refrain include_regime(has_regime: Bool, matches_regime: Bool) -> Bool ! {}
+    return not has_regime or matches_regime
+end
+
+export refrain movement_direction(target_r: Bool) -> Direction ! {}
+    return match target_r
+        true -> TowardR
+        false -> TowardU
+    end
+end
+
+export refrain primary_passed(lifelong_nonneg: Bool, targeted_nonneg: Bool, to_r_pos: Bool, to_u_pos: Bool) -> Bool ! {}
+    return lifelong_nonneg and targeted_nonneg and to_r_pos and to_u_pos
+end
+
+export refrain beats_all_fixed(fixed_r_pos: Bool, fixed_u_pos: Bool, fixed_half_pos: Bool) -> Bool ! {}
+    return fixed_r_pos and fixed_u_pos and fixed_half_pos
+end
+
+export refrain classify_verdict(primary: Bool, beats_fixed: Bool) -> Verdict ! {}
+    return match primary | beats_fixed
+        true | true -> FullPass
+        true | false -> PrimaryOnly
+        _ | _ -> Fail
+    end
+end

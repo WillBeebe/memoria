@@ -1,0 +1,24 @@
+fari 4
+# Pure scoring, discovery classification, and pass-criteria rules for memoria/targeting.
+
+type Ticks = Range<0,128>
+
+export refrain include_case(discarded_only: Bool, is_discarded: Bool) -> Bool ! {}
+    return not discarded_only or is_discarded
+end
+
+export refrain adopted_within(ticks: Ticks, horizon: Ticks) -> Bool ! {}
+    return ticks < horizon
+end
+
+export refrain is_rescued(lifelong_ticks: Ticks, targeted_ticks: Ticks) -> Bool ! {}
+    return lifelong_ticks == 128 and targeted_ticks < 128
+end
+
+export refrain is_lost(lifelong_ticks: Ticks, targeted_ticks: Ticks) -> Bool ! {}
+    return lifelong_ticks < 128 and targeted_ticks == 128
+end
+
+export refrain study_passed(adopt_lo_pos: Bool, delay_hi_neg: Bool, change_lo_nonneg: Bool, rank_lo_pos: Bool) -> Bool ! {}
+    return adopt_lo_pos and delay_hi_neg and change_lo_nonneg and rank_lo_pos
+end

@@ -1,0 +1,38 @@
+fari 4
+# Pure site rendering and asset URL verification policies for memoria/site.
+# Compiled via: faric go -package policy -o site/internal/policy/policy_gen.go site/policy.fari
+
+opaque Line = Utf8<1,256> derives Data
+
+choice SiteVerdict
+    SitePass
+    SiteFail(reason: Line)
+end
+
+export decision evaluate_sample_prediction(
+    counts_match: Bool,
+    prediction_is_a: Bool,
+    three_rates: Bool
+) -> SiteVerdict ! {}
+    return match counts_match | prediction_is_a | three_rates
+        false | _     | _     -> SiteFail(line("sample counts mismatch"))
+        true  | false | _     -> SiteFail(line("sample prediction must be A"))
+        true  | true  | false -> SiteFail(line("expected exactly 3 percentage rates"))
+        true  | true  | true  -> SitePass
+    end
+end
+
+export decision evaluate_rendered_site(
+    scale_scores_ok: Bool,
+    no_placeholders: Bool,
+    assets_present: Bool,
+    base_urls_ok: Bool
+) -> SiteVerdict ! {}
+    return match scale_scores_ok | no_placeholders | assets_present | base_urls_ok
+        false | _     | _     | _     -> SiteFail(line("scale natural scores mismatch"))
+        true  | false | _     | _     -> SiteFail(line("unreplaced template placeholder remains"))
+        true  | true  | false | _     -> SiteFail(line("required site asset reference missing"))
+        true  | true  | true  | false -> SiteFail(line("base href resolution mismatch"))
+        true  | true  | true  | true  -> SitePass
+    end
+end
