@@ -11,6 +11,7 @@
   <a href="https://fari.fyi/memoria/">Website</a> ·
   <a href="https://fari.fyi/memoria/replay.html">Interactive Replay</a> ·
   <a href="docs/usage.md">Usage Guide</a> ·
+  <a href="docs/advisory-boundary.md">Advisory Boundary</a> ·
   <a href="https://catena.fyi/engineering.html">Blueprints</a> ·
   <a href="https://catena.fyi/">Catena</a> ·
   <a href="https://fari.fyi/">Fari</a> ·
@@ -22,9 +23,9 @@
 > **Research Satellite** · **[Apache-2.0](LICENSE)** · Offline verification uses Go `1.26+`, Python `3.11+`, and `make` without external network access or GPU inference. Models stay frozen; experimental predictions have not received an independent third-party audit.
 
 <details>
-<summary><strong>Studies & Experiment Index (28 guides & replays)</strong></summary>
+<summary><strong>Studies & Experiment Index (29 guides & replays)</strong></summary>
 
-- **Core guides & transfer:** [Reader and publisher guide](docs/usage.md) · [Precision study](docs/precision.md) · [Numeric handoff](docs/handoff.md) · [Multi-step predictions](docs/composition.md) · [Memory retrieval](docs/retrieval.md) · [Twelve paths](docs/twelve.md) · [DeepSeek comparison](docs/flash.md)
+- **Core guides & transfer:** [Advisory boundary](docs/advisory-boundary.md) · [Reader and publisher guide](docs/usage.md) · [Precision study](docs/precision.md) · [Numeric handoff](docs/handoff.md) · [Multi-step predictions](docs/composition.md) · [Memory retrieval](docs/retrieval.md) · [Twelve paths](docs/twelve.md) · [DeepSeek comparison](docs/flash.md)
 - **Trust, domain links & curiosity:** [Contributor trust](trust/README.md) · [Domain expertise](domains/README.md) · [Dynamic expertise](shift/README.md) · [Selective feedback](curiosity/README.md) · [Exploration budgets](budget/README.md) · [10,000 rounds](budget/long-run.md) · [Repeated changes](renewal/README.md) · [Intrinsic curiosity](intrinsic/README.md) · [Targeted revisits](targeting/README.md) · [Adaptive curiosity](adaptive/README.md) · [Trust by domain](localtrust/README.md) · [Learning domain links](links/README.md) · [Remembering former partners](recall/README.md)
 - **Neighborhoods & selective consultation:** [Learning who to ask](neighborhood/partners/README.md) · [Local exploration and Consilium](neighborhood/partners/balance.md) · [Selective consultation](neighborhood/partners/invitation.md) · [Recursive neighborhoods](neighborhood/README.md) · [Sleeping neighborhoods](speculate/README.md) · [Asynchronous curiosity](pulse/README.md) · [Local curiosity](local/README.md) · [Evidence on demand](efficiency/README.md)
 
@@ -55,6 +56,7 @@ The last command starts a fresh reader. It sees the suffix `BB`, finds twelve ob
 
 | Part | Job |
 | --- | --- |
+| [Advisory boundary](docs/advisory-boundary.md) | Codify the Memoria Advisory Invariant, Catena authority matrix, SHA-256 snapshot contract and fail-safe abstention rules. |
 | [Fari bank](shared.fari) | Learn outcomes, merge bounded contributions, freeze a snapshot and forecast. |
 | [Fari precision policy](precision/policy.fari) | Round percentages or choose the fewest places that preserve a unique leader. |
 | [Go publisher](bank/publish.go) | Validate a contribution, reject duplicate IDs and stale writes, and publish a SHA-256 version. |
