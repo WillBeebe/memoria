@@ -1859,5 +1859,38 @@
     "protocol": "lab/metalearn/README.md",
     "evidence": "lab/metalearn/results.json",
     "sha256": "314b4e6cc5f60b5f202cfe7892e5ac9ccb4a8c0bbd97a56976f0ab9d562d8bc9"
+  },
+  {
+    "id": "lab-compiler",
+    "room": "coding",
+    "status": "Study",
+    "finding": "All three scorers recovered four hidden Fari precedence rows in 11 parser questions. A handwritten rule with the same search tied them. The seeds share one teacher and split, so keep the deterministic control.",
+    "library": "cogitamus/lab/compiler",
+    "source": "cogitamus",
+    "protocol": "lab/compiler/README.md",
+    "evidence": "lab/compiler/results.json",
+    "sha256": "1728f0cdebd79faf800039ae1a576b5a2de4ea16310f4685576b2414396a0016"
+  },
+  {
+    "id": "lab-async",
+    "room": "coding",
+    "status": "Study",
+    "finding": "Cogito and a fixed boundary heuristic each exposed the altered OTP comparator on probe 7 and found eight differences in 36 traces. Both saw zero on the clean pair. Keep the altered control and compare each reply. Coverage is limited to the supplied schedules.",
+    "library": "cogitamus/lab/async",
+    "source": "cogitamus",
+    "protocol": "lab/async/README.md",
+    "evidence": "lab/async/results.json",
+    "sha256": "c71515709a041677f84f31532e0bc7b4c158f0d7b089be4e9a973d44a052656d"
+  },
+  {
+    "id": "lab-synthesis",
+    "room": "coding",
+    "status": "Study",
+    "finding": "In the frozen public Fari example corpus, 294 of 375 words had several followers and 183 had a repeated follower. Compare fresh fits against the saved counts. Frequency can guide sampling, while the compiler still checks validity.",
+    "library": "cogitamus/lab/synthesis",
+    "source": "cogitamus",
+    "protocol": "lab/synthesis/README.md",
+    "evidence": "lab/synthesis/memoria/fari-name-context-v1/1be31cffd0f8bed7b081a83ab12e8d9de226de1b54d26ffdb11cd2926a883733.json",
+    "sha256": "1be31cffd0f8bed7b081a83ab12e8d9de226de1b54d26ffdb11cd2926a883733"
   }
 ]
