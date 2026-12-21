@@ -39,10 +39,23 @@ func TestBuildSyntheticSite(t *testing.T) {
 	rowsJSON := `[{"meanTokens":10,"correct":1,"padding":{"correct":1}},{"meanTokens":11,"correct":2,"padding":{"correct":2}},{"meanTokens":12,"correct":3,"padding":{"correct":3}},{"meanTokens":13,"correct":4,"padding":{"correct":4}},{"meanTokens":14,"correct":5,"padding":{"correct":5}},{"meanTokens":15,"correct":6,"padding":{"correct":6}}]`
 	mustWrite("build/precision/summary.json", `{"8b-bf16":{"rows":`+rowsJSON+`},"14b-bf16":{"rows":`+rowsJSON+`}}`)
 	mustWrite("build/scale/build/score.json", `{"fari4096":{"natural":191},"qwen4096":{"natural":155}}`)
-	mustWrite("build/extended-root", "/tmp/snap")
+	mustWrite("build/extended-root", "snapshot")
 	mustWrite("assets/memoria.svg", "<svg/>")
 	mustWrite("build/Memory.html", "<html/>")
-	mustWrite("site/index.html", `<base href="/memoria/"><style>@rules@</style>@inputs@@labels@@cards@<table>@rows@</table><img src="./memoria.svg"><a href="./replay.html">r</a>`)
+	// Exercise the production template: a reduced fixture can hide missing placeholders.
+	read := func(name string) string {
+		t.Helper()
+		data, err := os.ReadFile(name)
+		if err != nil {
+			t.Fatal(err)
+		}
+		return string(data)
+	}
+	mustWrite("site/index.html", read("index.html"))
+	assets := []string{"identity.css", "identity.js", "favicon.svg", "favicon.png", "favicon.ico", "device-dark.svg", "device-light.svg"}
+	for _, name := range assets {
+		mustWrite("site/"+name, read(name))
+	}
 
 	mockPredict := func(root, snap string, d int) (predictSample, error) {
 		return predictSample{
@@ -57,11 +70,24 @@ func TestBuildSyntheticSite(t *testing.T) {
 	if err := Build(dir, mockPredict, &out); err != nil {
 		t.Fatalf("Build failed: %v", err)
 	}
-	rendered, err := os.ReadFile(filepath.Join(dir, "build", "site", "index.html"))
-	if err != nil {
-		t.Fatal(err)
+	outDir := filepath.Join(dir, "build", "site")
+	rendered := read(filepath.Join(outDir, "index.html"))
+	for _, fragment := range []string{`name="places"`, `<label for="p`, `class="rates d`, `:checked~.readings`, `<th scope="row">`} {
+		if n := strings.Count(rendered, fragment); n != 6 {
+			t.Errorf("got %d occurrences of %q, want 6", n, fragment)
+		}
 	}
-	if !strings.Contains(string(rendered), "4,155") || !strings.Contains(string(rendered), `id="p2" name="places" type="radio" checked`) {
-		t.Fatalf("rendered index.html missing expected content:\n%s", string(rendered))
+	for _, want := range []string{`4,155`, `id="p2" name="places" type="radio" checked`, `data-cid-mount="memoria"`, `./memoria.svg`, `./replay.html`} {
+		if !strings.Contains(rendered, want) {
+			t.Errorf("rendered page missing %q", want)
+		}
+	}
+	for _, name := range assets {
+		if !strings.Contains(rendered, `./`+name) {
+			t.Errorf("rendered page missing reference to %s", name)
+		}
+		if got := read(filepath.Join(outDir, name)); got == "" || got != read(name) {
+			t.Errorf("published %s is empty or differs from the source", name)
+		}
 	}
 }

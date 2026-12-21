@@ -136,7 +136,7 @@ func DefaultPredict(repoRoot, snapshotRoot string, d int) (predictSample, error)
 	return sample, nil
 }
 
-// Build renders build/site/index.html, copies assets/memoria.svg and build/Memory.html, and validates all invariants.
+// Build renders the landing page, validates its forecast and publishes the static assets and replay.
 func Build(repoRoot string, predict PredictFunc, stdout io.Writer) error {
 	if predict == nil {
 		predict = DefaultPredict
@@ -264,6 +264,14 @@ func Build(repoRoot string, predict PredictFunc, stdout io.Writer) error {
 
 	if err := os.WriteFile(filepath.Join(outDir, "index.html"), []byte(template), 0o644); err != nil {
 		return err
+	}
+	for _, name := range []string{
+		"identity.css", "identity.js", "favicon.svg", "favicon.png", "favicon.ico",
+		"device-dark.svg", "device-light.svg",
+	} {
+		if err := copyFile(filepath.Join(repoRoot, "site", name), filepath.Join(outDir, name)); err != nil {
+			return err
+		}
 	}
 	if err := copyFile(filepath.Join(repoRoot, "assets", "memoria.svg"), filepath.Join(outDir, "memoria.svg")); err != nil {
 		return err

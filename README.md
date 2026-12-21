@@ -1,11 +1,23 @@
-<p align="center"><img src="assets/memoria.svg" alt="Memoria" width="84" height="84"></p>
+<p align="center"><img src="assets/memoria.svg" alt="Memoria" width="72" height="72"></p>
 
 <h1 align="center">Memoria</h1>
 
 <p align="center">
-  <em>me·mo·ri·a</em> (Lat. “memory”) — <strong>Shared predictive memory for Fari agents.</strong><br />
-  Let a new agent make its first forecast from what other agents have observed.
+  <em>me·mo·ri·a</em> (Lat. “memory”) — Shared predictive memory for Fari agents.<br />
+  <strong>I remember the slowdown. I don't remember what you said.</strong>
 </p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
+    <img src="assets/stack-light.svg" width="840" height="176" alt="Memoria — the moon rises over a still lake. Ripples mark an advisory forecast.">
+  </picture>
+</p>
+
+A new agent starts its first shift. Somewhere else, other agents have seen this pattern before. Memoria shares what they counted, without passing along a conversation transcript.
+
+*You may want to take a look.* That’s where the forecast stops. Memoria can suggest a closer look, but it can’t reassign work or approve it.
 
 <p align="center">
   <a href="https://fari.fyi/memoria/">Website</a> ·
