@@ -1,21 +1,72 @@
 name: Asynchronous evidence
+
 on:
   push:
     paths: ['pulse/**', 'speculate/**', 'neighborhood/**', 'go.mod', 'Makefile', '.github/workflows/pulse.yml']
   pull_request:
     paths: ['pulse/**', 'speculate/**', 'neighborhood/**', 'go.mod', 'Makefile', '.github/workflows/pulse.yml']
-permissions:
-  contents: read
+
+permissions: {}
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+env:
+  GOWORK: "off"
+  GOFLAGS: "-mod=readonly"
+
 jobs:
-  replay:
+  evidence:
+    name: Replay (${{ matrix.target }})
     runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    strategy:
+      fail-fast: false
+      matrix:
+        target: [pulse, speculate, neighborhood, invite]
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-go@v6
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16 # v6.5.0
         with:
           go-version-file: go.mod
           cache: false
-      - run: make pulse
-      - run: make speculate
-      - run: make neighborhood
-      - run: make invite
+      - name: Run standalone evidence target
+        shell: bash
+        env:
+          TARGET: ${{ matrix.target }}
+        run: |
+          set -euo pipefail
+          case "$TARGET" in
+            pulse|speculate|neighborhood|invite)
+              make "$TARGET"
+              ;;
+            *)
+              echo "Unknown pulse evidence target: $TARGET" >&2
+              exit 1
+              ;;
+          esac
+
+  replay:
+    name: replay
+    if: always()
+    needs: [evidence]
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions: {}
+    steps:
+      - name: Verify all evidence matrix jobs succeeded
+        shell: bash
+        env:
+          RES_EVIDENCE: ${{ needs.evidence.result }}
+        run: |
+          set -euo pipefail
+          if [ "$RES_EVIDENCE" != "success" ]; then
+            echo "Required job 'evidence' did not succeed (result=${RES_EVIDENCE})." >&2
+            exit 1
+          fi
+          echo "All asynchronous evidence targets succeeded."

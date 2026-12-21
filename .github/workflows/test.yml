@@ -1,28 +1,206 @@
 name: Offline checks
+
 on: [push, pull_request]
-permissions:
-  contents: read
+
+permissions: {}
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+env:
+  GOWORK: "off"
+  GOFLAGS: "-mod=readonly"
+
 jobs:
+  go-verify:
+    name: Native Go verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16 # v6.5.0
+        with:
+          go-version-file: go.mod
+          cache: false
+      - name: Build native binary, test, vet, and replay
+        shell: bash
+        run: |
+          set -euo pipefail
+          make verify
+
+  go-race:
+    name: Go race suite
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16 # v6.5.0
+        with:
+          go-version-file: go.mod
+          cache: false
+      - name: Run Go race detector short suite
+        shell: bash
+        run: |
+          set -euo pipefail
+          go test -race -short ./...
+
+  legacy-test:
+    name: Legacy Node tests (shard ${{ matrix.shard_index }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    strategy:
+      fail-fast: false
+      matrix:
+        shard_index: ["0", "1", "2"]
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: "22"
+      - name: Run sharded legacy Node unit tests
+        shell: bash
+        env:
+          SHARD_INDEX: ${{ matrix.shard_index }}
+          SHARD_TOTAL: "3"
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import os
+          import re
+          import subprocess
+          import sys
+          from pathlib import Path
+
+          shard_idx = int(os.environ["SHARD_INDEX"])
+          shard_total = int(os.environ["SHARD_TOTAL"])
+          if shard_total < 1 or not (0 <= shard_idx < shard_total):
+              sys.exit(f"invalid shard parameters: {shard_idx}/{shard_total}")
+
+          lines = Path("Makefile").read_text().splitlines()
+          in_target = False
+          scripts = []
+          for line in lines:
+              if line.startswith("legacy-test:"):
+                  in_target = True
+                  continue
+              if in_target:
+                  if not line.strip() or line.lstrip().startswith("#"):
+                      continue
+                  if not line.startswith("\t"):
+                      break
+                  m = re.fullmatch(r"\t\$\(NODE\)\s+([^\s]+)", line)
+                  if not m:
+                      sys.exit(f"unexpected recipe line in Makefile legacy-test: {line!r}")
+                  script = m.group(1)
+                  if not Path(script).is_file():
+                      sys.exit(f"missing legacy-test script: {script}")
+                  scripts.append(script)
+
+          if len(scripts) < shard_total:
+              sys.exit(f"expected at least {shard_total} scripts in legacy-test, got {len(scripts)}")
+
+          shards = [[] for _ in range(shard_total)]
+          for i, script in enumerate(scripts):
+              shards[i % shard_total].append(script)
+
+          if any(not s for s in shards):
+              sys.exit("empty shard detected in legacy-test partition")
+          if sum(len(s) for s in shards) != len(scripts) or {s for shard in shards for s in shard} != set(scripts):
+              sys.exit("legacy-test shard union mismatch")
+
+          chosen = shards[shard_idx]
+          print(f"Running legacy-test shard {shard_idx}/{shard_total} ({len(chosen)}/{len(scripts)} scripts)")
+          for script in chosen:
+              print(f"-> node {script}", flush=True)
+              subprocess.run(["node", script], check=True)
+          PY
+
+  legacy-replay:
+    name: Legacy replay verification
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16 # v6.5.0
+        with:
+          go-version-file: go.mod
+          cache: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: "22"
+      - name: Run full legacy replay suite
+        shell: bash
+        run: |
+          set -euo pipefail
+          make legacy-replay
+
   test:
+    name: test
+    if: always()
+    needs: [go-verify, go-race]
     runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions: {}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-go@v5
-        with:
-          go-version-file: go.mod
-          cache: false
-      - run: make verify
-      - run: go test -race -short ./...
+      - name: Verify Go verification and race suites succeeded
+        shell: bash
+        env:
+          RES_GO_VERIFY: ${{ needs.go-verify.result }}
+          RES_GO_RACE: ${{ needs.go-race.result }}
+        run: |
+          set -euo pipefail
+          for pair in \
+            "go-verify:${RES_GO_VERIFY}" \
+            "go-race:${RES_GO_RACE}"; do
+            name="${pair%%:*}"
+            res="${pair#*:}"
+            if [ "$res" != "success" ]; then
+              echo "Required job '${name}' did not succeed (result=${res})." >&2
+              exit 1
+            fi
+          done
+          echo "All Go verification and race checks succeeded."
+
   historical-replay:
+    name: historical-replay
+    if: always()
+    needs: [legacy-test, legacy-replay]
     runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions: {}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-go@v5
-        with:
-          go-version-file: go.mod
-          cache: false
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-      - run: make legacy-test
-      - run: make legacy-replay
+      - name: Verify legacy-test and legacy-replay jobs succeeded
+        shell: bash
+        env:
+          RES_LEGACY_TEST: ${{ needs.legacy-test.result }}
+          RES_LEGACY_REPLAY: ${{ needs.legacy-replay.result }}
+        run: |
+          set -euo pipefail
+          for pair in \
+            "legacy-test:${RES_LEGACY_TEST}" \
+            "legacy-replay:${RES_LEGACY_REPLAY}"; do
+            name="${pair%%:*}"
+            res="${pair#*:}"
+            if [ "$res" != "success" ]; then
+              echo "Required job '${name}' did not succeed (result=${res})." >&2
+              exit 1
+            fi
+          done
+          echo "All historical replay checks succeeded."
