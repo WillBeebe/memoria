@@ -1039,7 +1039,7 @@
     "finding": "Retain the registry tests alongside message verification. They are local checks only.",
     "source": "nectere",
     "evidence": "experiments/latent-coordination/registry/registry_test.go",
-    "sha256": "60ccb67f3ff4acc0f3717da4ddaf231c9a2fcc8a7bd0206ad3709e704afd9afd"
+    "sha256": "2220eec6e74b1a3a69ce7fd454ad86be5aea5d8d5fe37eaaedf5a3d2daff0a4d"
   },
   {
     "id": "beam-transition",
