@@ -1,0 +1,62 @@
+{
+  "round1-coordinator": {
+    "hash": "04e398e1f311d509008153581548a77b247b4ae387f93790c5186d5458fb050d",
+    "response": "[\n  \"rehearsal-detroit\",\n  \"corfu-inhabitants\",\n  \"baikal-camera-trial\",\n  \"royal-observatory-founding\",\n  \"camera-rig\",\n  \"eliza-leslie-birth\",\n  \"greenwich-studio\",\n  \"corfu-audio-export-timing\",\n  \"reading-group\",\n  \"thomas-mann-birth\",\n  \"nashville-projector\",\n  \"festival-program-writer\",\n  \"baltimore-microphone\",\n  \"nashville-railroad-length\",\n  \"niobe-recording-session\",\n  \"lake-superior-dimensions\",\n  \"greenwich-studio-rehearsal\",\n  \"jon-lake-baikal-choice\",\n  \"mons-encoder\",\n  \"katalla-founding\",\n  \"spare-projector\",\n  \"fred-cyan-stripe-niobe\",\n  \"geikie-textbook\",\n  \"superior-camera-trial-settings\",\n  \"cruiser-niobe\",\n  \"mons-listening-test-booth\",\n  \"nashville-projector-depot\",\n  \"antiquity-of-man-publication\"\n]",
+    "prompt_eval_count": 1080,
+    "eval_count": 244
+  },
+  "round1-writer1": {
+    "hash": "d844ae421978482efc25ba365b67eb534075c5dcf8da64aa26ed4085019404ab",
+    "response": "[\n  \"rehearsal-detroit\",\n  \"camera-rig\",\n  \"reading-group\",\n  \"baltimore-microphone\",\n  \"greenwich-studio\",\n  \"spare-projector\",\n  \"cruiser-niobe\"\n]",
+    "prompt_eval_count": 262,
+    "eval_count": 54
+  },
+  "round1-writer2": {
+    "hash": "792ebfad84b25ba9b7547c16b4964888d648a5f9b6e5a7a7d046a055a21b070c",
+    "response": "[\n  \"corfu-inhabitants\",\n  \"eliza-leslie-birth\",\n  \"thomas-mann-birth\",\n  \"nashville-railroad-length\",\n  \"jon-lake-baikal-choice\",\n  \"fred-cyan-stripe-niobe\",\n  \"mons-listening-test-booth\"\n]",
+    "prompt_eval_count": 241,
+    "eval_count": 70
+  },
+  "round1-writer3": {
+    "hash": "35153b4d4a034abbc31072d6420cc5db94d74e877e089180b8906c6739085423",
+    "response": "[\n  \"baikal-camera-trial\",\n  \"greenwich-studio\",\n  \"nashville-projector\",\n  \"niobe-recording-session\",\n  \"mons-encoder\",\n  \"geikie-textbook\",\n  \"nashville-projector-depot\"\n]",
+    "prompt_eval_count": 290,
+    "eval_count": 58
+  },
+  "round1-writer4": {
+    "hash": "d1478cd2db80c100e935eb09f65e2561cab540fc0270494c12ff1ced5fc78884",
+    "response": "[\n  \"royal-observatory-founding\",\n  \"corfu-audio-export-timing\",\n  \"festival-program-writer\",\n  \"lake-superior-dimensions\",\n  \"katalla-founding\",\n  \"superior-camera-trial-settings\",\n  \"antiquity-of-man-publication\"\n]",
+    "prompt_eval_count": 260,
+    "eval_count": 67
+  },
+  "round2-coordinator": {
+    "hash": "458af01790541914269adc5bb8a07e5b5436ab779f42dc71c04401084ec39f7f",
+    "response": "[\n  \"antiquity-of-man-publication\",\n  \"baikal-camera-trial\",\n  \"baltimore-microphone\",\n  \"camera-rig\",\n  \"corfu-audio-export-timing\",\n  \"corfu-inhabitants\",\n  \"cruiser-niobe\",\n  \"eliza-leslie-birth\",\n  \"festival-program-writer\",\n  \"fred-cyan-stripe-niobe\",\n  \"geikie-textbook\",\n  \"greenwich-studio\",\n  \"greenwich-studio-rehearsal\",\n  \"jon-lake-baikal-choice\",\n  \"katalla-founding\",\n  \"lake-superior-dimensions\",\n  \"mons-encoder\",\n  \"mons-listening-test-booth\",\n  \"nashville-projector\",\n  \"nashville-projector-depot\",\n  \"nashville-railroad-length\",\n  \"niobe-recording-session\",\n  \"reading-group\",\n  \"rehearsal-detroit\",\n  \"royal-observatory-founding\",\n  \"spare-projector\",\n  \"superior-camera-trial-settings\",\n  \"thomas-mann-birth\",\n  \"corfu-backup-reel\",\n  \"battery-pack-detroit\",\n  \"lake-baikal-distance\",\n  \"poem-opening-recital\",\n  \"katalla-camera-rig\",\n  \"battery-pack-katalla\",\n  \"flagstaff-sound-check\",\n  \"backup-reel-monster-session\",\n  \"detroit-founding-year\",\n  \"baltimore-protected-cruiser\",\n  \"detroit-photo-frame\",\n  \"overheated-projector-film-club\",\n  \"samuel-lover-birth-year\",\n  \"corfu-listening-test\",\n  \"mount-davidson-height\",\n  \"greenwich-rehearsal-title\",\n  \"venus-adonis-publication-year\",\n  \"spare-battery-pack-katalla\",\n  \"baltimore-recording-hum\",\n  \"clean-take-baltimore-recording\",\n  \"mons-belgium-population\",\n  \"designated-outdoor-stage\",\n  \"katalla-photo-frame\",\n  \"flagstaff-hill-elevation\",\n  \"baikal-camera-polarizer\",\n  \"first-rehearsal-detroit\"\n]",
+    "prompt_eval_count": 1958,
+    "eval_count": 473
+  },
+  "round2-writer1": {
+    "hash": "4a888d532d785abe880fbd6dbbc3785e3ed702571369df6f7ef470ef00178dd5",
+    "response": "[\n  \"corfu-backup-reel\",\n  \"katalla-camera-rig\",\n  \"detroit-founding-year\",\n  \"samuel-lover-birth-year\",\n  \"venus-adonis-publication-year\",\n  \"mons-belgium-population\",\n  \"baikal-camera-polarizer\"\n]",
+    "prompt_eval_count": 249,
+    "eval_count": 65
+  },
+  "round2-writer2": {
+    "hash": "0f911a39120845e138e3a276d4983edde6a2c831efb33cfb4e00f8a0d6169635",
+    "response": "[\n  \"battery-pack-detroit\",\n  \"battery-pack-katalla\",\n  \"baltimore-protected-cruiser\",\n  \"corfu-listening-test\",\n  \"spare-battery-pack-katalla\",\n  \"designated-outdoor-stage\",\n  \"first-rehearsal-detroit\"\n]",
+    "prompt_eval_count": 266,
+    "eval_count": 65
+  },
+  "round2-writer3": {
+    "hash": "dc2a8a756194c2e4da027f06cfcb2a1de12166a3dcdabb45a18686004b461ef4",
+    "response": "[\n  \"lake-baikal-distance\",\n  \"flagstaff-sound-check\",\n  \"detroit-photo-frame\",\n  \"mount-davidson-height\",\n  \"baltimore-recording-hum\",\n  \"katalla-photo-frame\"\n]",
+    "prompt_eval_count": 244,
+    "eval_count": 50
+  },
+  "round2-writer4": {
+    "hash": "ac8d899e037906048a2f376bfe788682ae05eb9b4e5569e467891e727c11c793",
+    "response": "[\n  \"poem-opening-recital\",\n  \"backup-reel-monster-session\",\n  \"overheated-projector-film-club\",\n  \"greenwich-rehearsal-title\",\n  \"clean-take-baltimore-recording\",\n  \"flagstaff-hill-elevation\"\n]",
+    "prompt_eval_count": 222,
+    "eval_count": 61
+  }
+}

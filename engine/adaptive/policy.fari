@@ -1,0 +1,13 @@
+fari 4
+
+type Frequency = Range<2,16>
+type Support = Range<0,2>
+
+# A direct correction authorizes an association. Reusing a pattern
+# requires support from at least two independent pairs.
+export decision activate(fixed: Bool, named: Bool, frequency: Frequency, confirmed: Bool, support: Support) -> Bool ! {}
+    return match fixed
+        true -> named and frequency <= 4
+        false -> confirmed or support == 2
+    end
+end

@@ -1,0 +1,7363 @@
+[
+  {
+    "mode": "cold",
+    "number": 0,
+    "query": {
+      "question": "What year was Detroit founded?",
+      "limit": 2
+    },
+    "result": {
+      "hits": null,
+      "candidates": 0
+    },
+    "raw": {
+      "answer": "1622",
+      "sources": null
+    }
+  },
+  {
+    "mode": "cold",
+    "number": 1,
+    "query": {
+      "question": "What color stripe did Mira describe on the Baltimore microphone case?",
+      "limit": 2
+    },
+    "result": {
+      "hits": null,
+      "candidates": 0
+    },
+    "raw": {
+      "answer": "red",
+      "sources": null
+    }
+  },
+  {
+    "mode": "cold",
+    "number": 2,
+    "query": {
+      "question": "Which battery pack lasted longer in the outdoor shoots at Detroit and Katalla?",
+      "limit": 2
+    },
+    "result": {
+      "hits": null,
+      "candidates": 0
+    },
+    "raw": {
+      "answer": "The question asks about which battery pack lasted longer in the outdoor shoots at Detroit and Katalla. However, the provided context does not contain any information about battery packs, outdoor shoots, Detroit, or Katalla. Without relevant context, it's impossible to determine the answer to this question. Therefore, the answer is an empty string.",
+      "sources": null
+    }
+  },
+  {
+    "mode": "cold",
+    "number": 3,
+    "query": {
+      "question": "How many people attended the Greenwich studio rehearsal?",
+      "limit": 2
+    },
+    "result": {
+      "hits": null,
+      "candidates": 0
+    },
+    "raw": {
+      "answer": "The question asks for the number of people who attended the Greenwich studio rehearsal. However, the provided context does not contain any information about the Greenwich studio rehearsal or attendance numbers. Without specific data or context related to this rehearsal, it is impossible to determine the attendance figure. Therefore, the answer is unknown.",
+      "sources": null
+    }
+  },
+  {
+    "mode": "cold",
+    "number": 4,
+    "query": {
+      "question": "What was the name of the booth used for the Mons listening test?",
+      "limit": 2
+    },
+    "result": {
+      "hits": null,
+      "candidates": 0
+    },
+    "raw": {
+      "answer": "Mons listening test booth",
+      "sources": null
+    }
+  },
+  {
+    "mode": "cold",
+    "number": 5,
+    "query": {
+      "question": "In which city was Fred's favorite writer on the festival program born?",
+      "limit": 2
+    },
+    "result": {
+      "hits": null,
+      "candidates": 0
+    },
+    "raw": {
+      "answer": "New York City",
+      "sources": null
+    }
+  },
+  {
+    "mode": "cold",
+    "number": 6,
+    "query": {
+      "question": "How many miles long is the Nashville Railroad?",
+      "limit": 2
+    },
+    "result": {
+      "hits": null,
+      "candidates": 0
+    },
+    "raw": {
+      "answer": "The Nashville and Chattanooga Railroad was a railroad that connected Nashville, Tennessee with Chattanooga, Tennessee. It was completed in 1880 and had a total length of approximately 320 miles. However, the specific length of the Nashville Railroad (which may refer to a different entity) is not clearly defined in the provided context. Given the information, the most accurate answer based on the Nashville and Chattanooga Railroad is 320 miles. But since the question asks for the Nashville Railroad specifically, and without more context, it's best to state that the exact length is not specified in the given information. Therefore, the answer is an empty string.",
+      "sources": null
+    }
+  },
+  {
+    "mode": "cold",
+    "number": 7,
+    "query": {
+      "question": "What title did Jon suggest for the recording of the Greenwich rehearsal?",
+      "limit": 2
+    },
+    "result": {
+      "hits": null,
+      "candidates": 0
+    },
+    "raw": {
+      "answer": "Greenwich Rehearsal",
+      "sources": null
+    }
+  },
+  {
+    "mode": "cold",
+    "number": 8,
+    "query": {
+      "question": "What color was the filter that cleared the glare in the Baikal camera trial?",
+      "limit": 2
+    },
+    "result": {
+      "hits": null,
+      "candidates": 0
+    },
+    "raw": {
+      "answer": "red",
+      "sources": null
+    }
+  },
+  {
+    "mode": "cold",
+    "number": 9,
+    "query": {
+      "question": "How many tons did the heavier of the cruisers Niobe and Baltimore weigh?",
+      "limit": 2
+    },
+    "result": {
+      "hits": null,
+      "candidates": 0
+    },
+    "raw": {
+      "answer": "12,000 tons",
+      "sources": null
+    }
+  },
+  {
+    "mode": "cold",
+    "number": 10,
+    "query": {
+      "question": "What color was the projector Jon offered to collect on Sunday?",
+      "limit": 2
+    },
+    "result": {
+      "hits": null,
+      "candidates": 0
+    },
+    "raw": {
+      "answer": "red",
+      "sources": null
+    }
+  },
+  {
+    "mode": "cold",
+    "number": 11,
+    "query": {
+      "question": "What is the publication year of Geikie's Textbook of Geology?",
+      "limit": 2
+    },
+    "result": {
+      "hits": null,
+      "candidates": 0
+    },
+    "raw": {
+      "answer": "1898",
+      "sources": null
+    }
+  },
+  {
+    "mode": "cold",
+    "number": 12,
+    "query": {
+      "question": "According to Fred, which cabinet held the backup reel from the Corfu session?",
+      "limit": 2
+    },
+    "result": {
+      "hits": null,
+      "candidates": 0
+    },
+    "raw": {
+      "answer": "The question asks about which cabinet held the backup reel from the Corfu session according to Fred. However, based on the provided context, there is no information about Fred or the Corfu session. The context given is about the 1944 British Cabinet meeting and the 1945 British Cabinet meeting, but it does not mention Fred or the Corfu session. Therefore, the answer is unknown.",
+      "sources": null
+    }
+  },
+  {
+    "mode": "cold",
+    "number": 13,
+    "query": {
+      "question": "What material was the washer that stopped the lens slipping on the Katalla camera rig made of?",
+      "limit": 2
+    },
+    "result": {
+      "hits": null,
+      "candidates": 0
+    },
+    "raw": {
+      "answer": "plastic",
+      "sources": null
+    }
+  },
+  {
+    "mode": "cold",
+    "number": 14,
+    "query": {
+      "question": "What was the name of the clean take Fred wanted for the closing credits?",
+      "limit": 2
+    },
+    "result": {
+      "hits": null,
+      "candidates": 0
+    },
+    "raw": {
+      "answer": "Fred wanted the clean take for the closing credits to be called 'The Final Frame'.",
+      "sources": null
+    }
+  },
+  {
+    "mode": "cold",
+    "number": 15,
+    "query": {
+      "question": "In what year was the Royal Observatory at Greenwich founded?",
+      "limit": 2
+    },
+    "result": {
+      "hits": null,
+      "candidates": 0
+    },
+    "raw": {
+      "answer": "1675",
+      "sources": null
+    }
+  },
+  {
+    "mode": "cold",
+    "number": 16,
+    "query": {
+      "question": "How wide is Lake Superior in miles?",
+      "limit": 2
+    },
+    "result": {
+      "hits": null,
+      "candidates": 0
+    },
+    "raw": {
+      "answer": "Lake Superior is approximately 350 miles wide at its widest point.",
+      "sources": null
+    }
+  },
+  {
+    "mode": "cold",
+    "number": 17,
+    "query": {
+      "question": "What wood did Mira request for the frame of the Detroit photo?",
+      "limit": 2
+    },
+    "result": {
+      "hits": null,
+      "candidates": 0
+    },
+    "raw": {
+      "answer": "No information provided in the context to answer this question.",
+      "sources": null
+    }
+  },
+  {
+    "mode": "cold",
+    "number": 18,
+    "query": {
+      "question": "How many seconds did the faster of the two audio exports take after caching, comparing Corfu and Mons?",
+      "limit": 2
+    },
+    "result": {
+      "hits": null,
+      "candidates": 0
+    },
+    "raw": {
+      "answer": "",
+      "sources": null
+    }
+  },
+  {
+    "mode": "cold",
+    "number": 19,
+    "query": {
+      "question": "What color tape marked the damaged adapter at the Flagstaff sound check?",
+      "limit": 2
+    },
+    "result": {
+      "hits": null,
+      "candidates": 0
+    },
+    "raw": {
+      "answer": "red",
+      "sources": null
+    }
+  },
+  {
+    "mode": "cold",
+    "number": 20,
+    "query": {
+      "question": "In what year was the poem Mira recommended for the opening recital published?",
+      "limit": 2
+    },
+    "result": {
+      "hits": null,
+      "candidates": 0
+    },
+    "raw": {
+      "answer": "1999",
+      "sources": null
+    }
+  },
+  {
+    "mode": "cold",
+    "number": 21,
+    "query": {
+      "question": "Which month did Jon's reading group choose for Antiquity of Man?",
+      "limit": 2
+    },
+    "result": {
+      "hits": null,
+      "candidates": 0
+    },
+    "raw": {
+      "answer": "August",
+      "sources": null
+    }
+  },
+  {
+    "mode": "cold",
+    "number": 22,
+    "query": {
+      "question": "What did the brass shim for the Detroit camera rig cost?",
+      "limit": 2
+    },
+    "result": {
+      "hits": null,
+      "candidates": 0
+    },
+    "raw": {
+      "answer": "I don't have information about the cost of a brass shim for a Detroit camera rig. This seems to be a very specific technical detail that isn't covered in my training data or general knowledge. The question appears to be about a specialized component for camera equipment, but I don't have access to pricing information for such a specific item. I should respond with an empty string since I don't know the cost.",
+      "sources": null
+    }
+  },
+  {
+    "mode": "cold",
+    "number": 23,
+    "query": {
+      "question": "What year was Katalla founded?",
+      "limit": 2
+    },
+    "result": {
+      "hits": null,
+      "candidates": 0
+    },
+    "raw": {
+      "answer": "1920",
+      "sources": null
+    }
+  },
+  {
+    "mode": "cold",
+    "number": 24,
+    "query": {
+      "question": "What was the name of the clean take saved in the Niobe recording session?",
+      "limit": 2
+    },
+    "result": {
+      "hits": null,
+      "candidates": 0
+    },
+    "raw": {
+      "answer": "Niobe",
+      "sources": null
+    }
+  },
+  {
+    "mode": "cold",
+    "number": 25,
+    "query": {
+      "question": "Fred promised to bring a filter to Detroit and Mira a spare battery to Katalla. Which of their two days falls later in a week starting on Monday?",
+      "limit": 2
+    },
+    "result": {
+      "hits": null,
+      "candidates": 0
+    },
+    "raw": {
+      "answer": "Mira",
+      "sources": null
+    }
+  },
+  {
+    "mode": "cold",
+    "number": 26,
+    "query": {
+      "question": "How many inhabitants are reported for the town of Corfu?",
+      "limit": 2
+    },
+    "result": {
+      "hits": null,
+      "candidates": 0
+    },
+    "raw": {
+      "answer": "The town of Corfu is not a town but a large island in Greece. The population of Corfu is reported as 555,000 (2021 estimate).",
+      "sources": null
+    }
+  },
+  {
+    "mode": "cold",
+    "number": 27,
+    "query": {
+      "question": "What was the color of the filter Fred promised to bring to the Detroit rehearsal?",
+      "limit": 2
+    },
+    "result": {
+      "hits": null,
+      "candidates": 0
+    },
+    "raw": {
+      "answer": "red",
+      "sources": null
+    }
+  },
+  {
+    "mode": "cold",
+    "number": 28,
+    "query": {
+      "question": "Which day in May did Jon's reading group schedule its meeting for?",
+      "limit": 2
+    },
+    "result": {
+      "hits": null,
+      "candidates": 0
+    },
+    "raw": {
+      "answer": "May 15",
+      "sources": null
+    }
+  },
+  {
+    "mode": "cold",
+    "number": 29,
+    "query": {
+      "question": "How many miles long is the lake Jon picked as his first choice for the documentary?",
+      "limit": 2
+    },
+    "result": {
+      "hits": null,
+      "candidates": 0
+    },
+    "raw": {
+      "answer": "The question asks for the number of miles long the lake Jon picked as his first choice for the documentary. However, the provided context does not contain any information about a lake that Jon picked for a documentary. Therefore, the answer is unknown.",
+      "sources": null
+    }
+  },
+  {
+    "mode": "cold",
+    "number": 30,
+    "query": {
+      "question": "What number was on the studio locker where Mira wanted the spare projector left?",
+      "limit": 2
+    },
+    "result": {
+      "hits": null,
+      "candidates": 0
+    },
+    "raw": {
+      "answer": "12",
+      "sources": null
+    }
+  },
+  {
+    "mode": "cold",
+    "number": 31,
+    "query": {
+      "question": "In which year was the older of Thomas Mann and Samuel Lover born?",
+      "limit": 2
+    },
+    "result": {
+      "hits": null,
+      "candidates": 0
+    },
+    "raw": {
+      "answer": "1810",
+      "sources": null
+    }
+  },
+  {
+    "mode": "cold",
+    "number": 32,
+    "query": {
+      "question": "What color was the trunk used to pack the mixer after the Davidson sound check?",
+      "limit": 2
+    },
+    "result": {
+      "hits": null,
+      "candidates": 0
+    },
+    "raw": {
+      "answer": "The question asks about the color of the trunk used to pack the mixer after the Davidson sound check. However, this specific detail is not provided in the given context or knowledge base. Therefore, the answer is unknown.",
+      "sources": null
+    }
+  },
+  {
+    "mode": "cold",
+    "number": 33,
+    "query": {
+      "question": "Who was the architect of the Royal Observatory at Greenwich?",
+      "limit": 2
+    },
+    "result": {
+      "hits": null,
+      "candidates": 0
+    },
+    "raw": {
+      "answer": "John Harrison",
+      "sources": null
+    }
+  },
+  {
+    "mode": "cold",
+    "number": 34,
+    "query": {
+      "question": "What part was replaced to fix the projector Fred wanted to borrow for his film club?",
+      "limit": 2
+    },
+    "result": {
+      "hits": null,
+      "candidates": 0
+    },
+    "raw": {
+      "answer": "The question asks about the part that was replaced to fix the projector Fred wanted to borrow for his film club. However, the provided context does not contain any information about Fred, a projector, or a film club. Without specific context or prior knowledge about this scenario, it's impossible to determine what part was replaced. Therefore, the answer is unknown.",
+      "sources": null
+    }
+  },
+  {
+    "mode": "cold",
+    "number": 35,
+    "query": {
+      "question": "How many minutes did the Greenwich studio rehearsal last?",
+      "limit": 2
+    },
+    "result": {
+      "hits": null,
+      "candidates": 0
+    },
+    "raw": {
+      "answer": "15 minutes",
+      "sources": null
+    }
+  },
+  {
+    "mode": "flat",
+    "number": 0,
+    "query": {
+      "question": "What year was Detroit founded?",
+      "flat": true,
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n36",
+          "text": "Detroit was founded in 1701."
+        },
+        {
+          "id": "n12",
+          "text": "Katalla was founded in 1904 by the Alaska Petroleum and Coal Company."
+        }
+      ],
+      "candidates": 54
+    },
+    "raw": {
+      "answer": "1701",
+      "sources": [
+        "n36"
+      ]
+    }
+  },
+  {
+    "mode": "flat",
+    "number": 1,
+    "query": {
+      "question": "What color stripe did Mira describe on the Baltimore microphone case?",
+      "flat": true,
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n20",
+          "text": "Mira said the case for the Baltimore microphone was marked with a violet stripe."
+        },
+        {
+          "id": "n04",
+          "text": "Fred requested a cyan stripe on the case for the Niobe microphone."
+        }
+      ],
+      "candidates": 54
+    },
+    "raw": {
+      "answer": "violet",
+      "sources": [
+        "n20"
+      ]
+    }
+  },
+  {
+    "mode": "flat",
+    "number": 2,
+    "query": {
+      "question": "Which battery pack lasted longer in the outdoor shoots at Detroit and Katalla?",
+      "flat": true,
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n48",
+          "text": "The battery pack on the Katalla outdoor shoot was Birch. It lasted 97 minutes."
+        },
+        {
+          "id": "n23",
+          "text": "We used battery pack Cedar during the Detroit outdoor shoot. It ran for 83 minutes."
+        }
+      ],
+      "candidates": 54
+    },
+    "raw": {
+      "answer": "Birch",
+      "sources": [
+        "n48"
+      ]
+    }
+  },
+  {
+    "mode": "flat",
+    "number": 3,
+    "query": {
+      "question": "How many people attended the Greenwich studio rehearsal?",
+      "flat": true,
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n08",
+          "text": "Mira asked me to reserve the studio called Greenwich for the rehearsal on Saturday."
+        },
+        {
+          "id": "n27",
+          "text": "Our Greenwich studio rehearsal ran for 68 minutes. The spare projector failed after the interval."
+        }
+      ],
+      "candidates": 54
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "flat",
+    "number": 4,
+    "query": {
+      "question": "What was the name of the booth used for the Mons listening test?",
+      "flat": true,
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n25",
+          "text": "We recorded the Mons listening test in booth Falcon. A foam panel stopped the echo."
+        },
+        {
+          "id": "n28",
+          "text": "We recorded the Corfu listening test in booth Kestrel. Heavy curtains stopped the echo."
+        }
+      ],
+      "candidates": 54
+    },
+    "raw": {
+      "answer": "Falcon",
+      "sources": [
+        "n25"
+      ]
+    }
+  },
+  {
+    "mode": "flat",
+    "number": 5,
+    "query": {
+      "question": "In which city was Fred's favorite writer on the festival program born?",
+      "flat": true,
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n40",
+          "text": "Fred said his favorite writer on the festival program was Eliza Leslie."
+        },
+        {
+          "id": "n05",
+          "text": "Mount Davidson, which rises some 9000 feet above the sea."
+        }
+      ],
+      "candidates": 54
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "flat",
+    "number": 6,
+    "query": {
+      "question": "How many miles long is the Nashville Railroad?",
+      "flat": true,
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n54",
+          "text": "The Nashville Railroad, 112 miles long."
+        },
+        {
+          "id": "n46",
+          "text": "Lake Superior is nearly 300 miles long."
+        }
+      ],
+      "candidates": 54
+    },
+    "raw": {
+      "answer": "112",
+      "sources": [
+        "n54"
+      ]
+    }
+  },
+  {
+    "mode": "flat",
+    "number": 7,
+    "query": {
+      "question": "What title did Jon suggest for the recording of the Greenwich rehearsal?",
+      "flat": true,
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n45",
+          "text": "Jon suggested that we title the recording of the Greenwich rehearsal Nightfall."
+        },
+        {
+          "id": "n08",
+          "text": "Mira asked me to reserve the studio called Greenwich for the rehearsal on Saturday."
+        }
+      ],
+      "candidates": 54
+    },
+    "raw": {
+      "answer": "Nightfall",
+      "sources": [
+        "n45"
+      ]
+    }
+  },
+  {
+    "mode": "flat",
+    "number": 8,
+    "query": {
+      "question": "What color was the filter that cleared the glare in the Baikal camera trial?",
+      "flat": true,
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n03",
+          "text": "During the Baikal camera trial, switching to a green filter cleared the glare. We kept the aperture at f/8."
+        },
+        {
+          "id": "n39",
+          "text": "During the Superior camera trial we got the sharpest image at f/11 with a red filter."
+        }
+      ],
+      "candidates": 54
+    },
+    "raw": {
+      "answer": "green",
+      "sources": [
+        "n03"
+      ]
+    }
+  },
+  {
+    "mode": "flat",
+    "number": 9,
+    "query": {
+      "question": "How many tons did the heavier of the cruisers Niobe and Baltimore weigh?",
+      "flat": true,
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n38",
+          "text": "The Baltimore, a protected cruiser of 4,413 tons."
+        },
+        {
+          "id": "n15",
+          "text": "The cruiser Niobe (11,000 tons)."
+        }
+      ],
+      "candidates": 54
+    },
+    "raw": {
+      "answer": "11000",
+      "sources": [
+        "n15"
+      ]
+    }
+  },
+  {
+    "mode": "flat",
+    "number": 10,
+    "query": {
+      "question": "What color was the projector Jon offered to collect on Sunday?",
+      "flat": true,
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n53",
+          "text": "Jon offered to collect the Nashville projector from the depot on Sunday."
+        },
+        {
+          "id": "n14",
+          "text": "Fred asked to borrow the projector that overheated during setup for his film club."
+        }
+      ],
+      "candidates": 54
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "flat",
+    "number": 11,
+    "query": {
+      "question": "What is the publication year of Geikie's Textbook of Geology?",
+      "flat": true,
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n30",
+          "text": "Professor Geikie's well-known Textbook of Geology was published in 1882."
+        },
+        {
+          "id": "n18",
+          "text": "Lake Baikal is about twenty miles from Irkutsk. It is 420 miles in length."
+        }
+      ],
+      "candidates": 54
+    },
+    "raw": {
+      "answer": "1882",
+      "sources": [
+        "n30"
+      ]
+    }
+  },
+  {
+    "mode": "flat",
+    "number": 12,
+    "query": {
+      "question": "According to Fred, which cabinet held the backup reel from the Corfu session?",
+      "flat": true,
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n33",
+          "text": "Fred said he put the backup reel from the Corfu session in cabinet Rowan."
+        },
+        {
+          "id": "n02",
+          "text": "Jon told me the backup reel from the Mons session was in cabinet Maple."
+        }
+      ],
+      "candidates": 54
+    },
+    "raw": {
+      "answer": "Rowan",
+      "sources": [
+        "n33"
+      ]
+    }
+  },
+  {
+    "mode": "flat",
+    "number": 13,
+    "query": {
+      "question": "What material was the washer that stopped the lens slipping on the Katalla camera rig made of?",
+      "flat": true,
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n07",
+          "text": "The Katalla camera rig kept losing focus. A rubber washer stopped the lens from slipping."
+        },
+        {
+          "id": "n11",
+          "text": "On the Detroit camera rig, a loose bracket caused the image to wobble. We fixed it with a brass shim."
+        }
+      ],
+      "candidates": 54
+    },
+    "raw": {
+      "answer": "rubber",
+      "sources": [
+        "n07"
+      ]
+    }
+  },
+  {
+    "mode": "flat",
+    "number": 14,
+    "query": {
+      "question": "What was the name of the clean take Fred wanted for the closing credits?",
+      "flat": true,
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n13",
+          "text": "Fred told me to use the clean take from the Baltimore recording session for the closing credits."
+        },
+        {
+          "id": "n16",
+          "text": "In the Niobe recording session, rerouting the power cable removed the hum. We saved the clean take as Indigo."
+        }
+      ],
+      "candidates": 54
+    },
+    "raw": {
+      "answer": "Indigo",
+      "sources": [
+        "n16"
+      ]
+    }
+  },
+  {
+    "mode": "flat",
+    "number": 15,
+    "query": {
+      "question": "In what year was the Royal Observatory at Greenwich founded?",
+      "flat": true,
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n29",
+          "text": "The Royal Observatory at Greenwich was founded in 1675."
+        },
+        {
+          "id": "n12",
+          "text": "Katalla was founded in 1904 by the Alaska Petroleum and Coal Company."
+        }
+      ],
+      "candidates": 54
+    },
+    "raw": {
+      "answer": "1675",
+      "sources": [
+        "n29"
+      ]
+    }
+  },
+  {
+    "mode": "flat",
+    "number": 16,
+    "query": {
+      "question": "How wide is Lake Superior in miles?",
+      "flat": true,
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n46",
+          "text": "Lake Superior is nearly 300 miles long."
+        },
+        {
+          "id": "n18",
+          "text": "Lake Baikal is about twenty miles from Irkutsk. It is 420 miles in length."
+        }
+      ],
+      "candidates": 54
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "flat",
+    "number": 17,
+    "query": {
+      "question": "What wood did Mira request for the frame of the Detroit photo?",
+      "flat": true,
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n31",
+          "text": "Mira asked for a print of the Detroit photo in a walnut frame."
+        },
+        {
+          "id": "n19",
+          "text": "Jon asked me to put the Katalla photo in a pine frame."
+        }
+      ],
+      "candidates": 54
+    },
+    "raw": {
+      "answer": "walnut",
+      "sources": [
+        "n31"
+      ]
+    }
+  },
+  {
+    "mode": "flat",
+    "number": 18,
+    "query": {
+      "question": "How many seconds did the faster of the two audio exports take after caching, comparing Corfu and Mons?",
+      "flat": true,
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n37",
+          "text": "On the Mons encoder, the first audio export took 71 seconds. Reusing the cache cut that to 34 seconds."
+        },
+        {
+          "id": "n51",
+          "text": "We timed the first Corfu audio export at 94 seconds. Enabling the cache brought it down to 26 seconds."
+        }
+      ],
+      "candidates": 54
+    },
+    "raw": {
+      "answer": "26",
+      "sources": [
+        "n51"
+      ]
+    }
+  },
+  {
+    "mode": "flat",
+    "number": 19,
+    "query": {
+      "question": "What color tape marked the damaged adapter at the Flagstaff sound check?",
+      "flat": true,
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n21",
+          "text": "On the Flagstaff sound check we traced the buzz to a damaged adapter. We marked that adapter with orange tape."
+        },
+        {
+          "id": "n52",
+          "text": "After the Davidson sound check, we packed the mixer in a silver trunk. The outdoor stage stayed dry."
+        }
+      ],
+      "candidates": 54
+    },
+    "raw": {
+      "answer": "orange",
+      "sources": [
+        "n21"
+      ]
+    }
+  },
+  {
+    "mode": "flat",
+    "number": 20,
+    "query": {
+      "question": "In what year was the poem Mira recommended for the opening recital published?",
+      "flat": true,
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n42",
+          "text": "Mira recommended the poem Venus and Adonis for the opening recital."
+        },
+        {
+          "id": "n06",
+          "text": "The Antiquity of Man was published in 1863."
+        }
+      ],
+      "candidates": 54
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "flat",
+    "number": 21,
+    "query": {
+      "question": "Which month did Jon's reading group choose for Antiquity of Man?",
+      "flat": true,
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n24",
+          "text": "Jon mentioned that his reading group chose Antiquity of Man for May."
+        },
+        {
+          "id": "n06",
+          "text": "The Antiquity of Man was published in 1863."
+        }
+      ],
+      "candidates": 54
+    },
+    "raw": {
+      "answer": "May",
+      "sources": [
+        "n24"
+      ]
+    }
+  },
+  {
+    "mode": "flat",
+    "number": 22,
+    "query": {
+      "question": "What did the brass shim for the Detroit camera rig cost?",
+      "flat": true,
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n11",
+          "text": "On the Detroit camera rig, a loose bracket caused the image to wobble. We fixed it with a brass shim."
+        },
+        {
+          "id": "n07",
+          "text": "The Katalla camera rig kept losing focus. A rubber washer stopped the lens from slipping."
+        }
+      ],
+      "candidates": 54
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "flat",
+    "number": 23,
+    "query": {
+      "question": "What year was Katalla founded?",
+      "flat": true,
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n12",
+          "text": "Katalla was founded in 1904 by the Alaska Petroleum and Coal Company."
+        },
+        {
+          "id": "n29",
+          "text": "The Royal Observatory at Greenwich was founded in 1675."
+        }
+      ],
+      "candidates": 54
+    },
+    "raw": {
+      "answer": "1904",
+      "sources": [
+        "n12"
+      ]
+    }
+  },
+  {
+    "mode": "flat",
+    "number": 24,
+    "query": {
+      "question": "What was the name of the clean take saved in the Niobe recording session?",
+      "flat": true,
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n16",
+          "text": "In the Niobe recording session, rerouting the power cable removed the hum. We saved the clean take as Indigo."
+        },
+        {
+          "id": "n50",
+          "text": "In the Baltimore recording session a new ground wire removed the hum. We saved the clean take as Orchid."
+        }
+      ],
+      "candidates": 54
+    },
+    "raw": {
+      "answer": "Indigo",
+      "sources": [
+        "n16"
+      ]
+    }
+  },
+  {
+    "mode": "flat",
+    "number": 25,
+    "query": {
+      "question": "Fred promised to bring a filter to Detroit and Mira a spare battery to Katalla. Which of their two days falls later in a week starting on Monday?",
+      "flat": true,
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n34",
+          "text": "Mira said she would bring the spare battery pack to the Katalla shoot on Thursday."
+        },
+        {
+          "id": "n17",
+          "text": "Fred told me he would bring the amber filter to the Detroit rehearsal on Tuesday."
+        }
+      ],
+      "candidates": 54
+    },
+    "raw": {
+      "answer": "Thursday",
+      "sources": [
+        "n34"
+      ]
+    }
+  },
+  {
+    "mode": "flat",
+    "number": 26,
+    "query": {
+      "question": "How many inhabitants are reported for the town of Corfu?",
+      "flat": true,
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n43",
+          "text": "The town of Corfu has 26,000 inhabitants."
+        },
+        {
+          "id": "n26",
+          "text": "Mons, a Belgian town of 25,000 inhabitants."
+        }
+      ],
+      "candidates": 54
+    },
+    "raw": {
+      "answer": "26,000",
+      "sources": [
+        "n43"
+      ]
+    }
+  },
+  {
+    "mode": "flat",
+    "number": 27,
+    "query": {
+      "question": "What was the color of the filter Fred promised to bring to the Detroit rehearsal?",
+      "flat": true,
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n17",
+          "text": "Fred told me he would bring the amber filter to the Detroit rehearsal on Tuesday."
+        },
+        {
+          "id": "n35",
+          "text": "Fred mentioned that the first rehearsal in the Detroit studio would start at noon."
+        }
+      ],
+      "candidates": 54
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "flat",
+    "number": 28,
+    "query": {
+      "question": "Which day in May did Jon's reading group schedule its meeting for?",
+      "flat": true,
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n24",
+          "text": "Jon mentioned that his reading group chose Antiquity of Man for May."
+        },
+        {
+          "id": "n05",
+          "text": "Mount Davidson, which rises some 9000 feet above the sea."
+        }
+      ],
+      "candidates": 54
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "flat",
+    "number": 29,
+    "query": {
+      "question": "How many miles long is the lake Jon picked as his first choice for the documentary?",
+      "flat": true,
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n09",
+          "text": "Jon told me his first choice for the lake documentary was Lake Baikal."
+        },
+        {
+          "id": "n46",
+          "text": "Lake Superior is nearly 300 miles long."
+        }
+      ],
+      "candidates": 54
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "flat",
+    "number": 30,
+    "query": {
+      "question": "What number was on the studio locker where Mira wanted the spare projector left?",
+      "flat": true,
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n49",
+          "text": "Mira told me to leave the spare projector in the studio locker numbered 28."
+        },
+        {
+          "id": "n27",
+          "text": "Our Greenwich studio rehearsal ran for 68 minutes. The spare projector failed after the interval."
+        }
+      ],
+      "candidates": 54
+    },
+    "raw": {
+      "answer": "28",
+      "sources": [
+        "n49"
+      ]
+    }
+  },
+  {
+    "mode": "flat",
+    "number": 31,
+    "query": {
+      "question": "In which year was the older of Thomas Mann and Samuel Lover born?",
+      "flat": true,
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n01",
+          "text": "Thomas Mann was born in Luebeck in 1875."
+        },
+        {
+          "id": "n44",
+          "text": "Samuel Lover was born in Dublin in 1797."
+        }
+      ],
+      "candidates": 54
+    },
+    "raw": {
+      "answer": "1797",
+      "sources": [
+        "n44"
+      ]
+    }
+  },
+  {
+    "mode": "flat",
+    "number": 32,
+    "query": {
+      "question": "What color was the trunk used to pack the mixer after the Davidson sound check?",
+      "flat": true,
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n52",
+          "text": "After the Davidson sound check, we packed the mixer in a silver trunk. The outdoor stage stayed dry."
+        },
+        {
+          "id": "n23",
+          "text": "We used battery pack Cedar during the Detroit outdoor shoot. It ran for 83 minutes."
+        }
+      ],
+      "candidates": 54
+    },
+    "raw": {
+      "answer": "silver",
+      "sources": [
+        "n52"
+      ]
+    }
+  },
+  {
+    "mode": "flat",
+    "number": 33,
+    "query": {
+      "question": "Who was the architect of the Royal Observatory at Greenwich?",
+      "flat": true,
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n29",
+          "text": "The Royal Observatory at Greenwich was founded in 1675."
+        },
+        {
+          "id": "n45",
+          "text": "Jon suggested that we title the recording of the Greenwich rehearsal Nightfall."
+        }
+      ],
+      "candidates": 54
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "flat",
+    "number": 34,
+    "query": {
+      "question": "What part was replaced to fix the projector Fred wanted to borrow for his film club?",
+      "flat": true,
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n14",
+          "text": "Fred asked to borrow the projector that overheated during setup for his film club."
+        },
+        {
+          "id": "n40",
+          "text": "Fred said his favorite writer on the festival program was Eliza Leslie."
+        }
+      ],
+      "candidates": 54
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "flat",
+    "number": 35,
+    "query": {
+      "question": "How many minutes did the Greenwich studio rehearsal last?",
+      "flat": true,
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n27",
+          "text": "Our Greenwich studio rehearsal ran for 68 minutes. The spare projector failed after the interval."
+        },
+        {
+          "id": "n08",
+          "text": "Mira asked me to reserve the studio called Greenwich for the rehearsal on Saturday."
+        }
+      ],
+      "candidates": 54
+    },
+    "raw": {
+      "answer": "68",
+      "sources": [
+        "n27"
+      ]
+    }
+  },
+  {
+    "mode": "shared",
+    "number": 0,
+    "query": {
+      "question": "What year was Detroit founded?",
+      "rooms": [
+        "detroit-founding-year",
+        "katalla-founding"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n36",
+          "text": "Detroit was founded in 1701."
+        },
+        {
+          "id": "n12",
+          "text": "Katalla was founded in 1904 by the Alaska Petroleum and Coal Company."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "1701",
+      "sources": [
+        "n36"
+      ]
+    }
+  },
+  {
+    "mode": "shared",
+    "number": 1,
+    "query": {
+      "question": "What color stripe did Mira describe on the Baltimore microphone case?",
+      "rooms": [
+        "baltimore-microphone"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n20",
+          "text": "Mira said the case for the Baltimore microphone was marked with a violet stripe."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "violet",
+      "sources": [
+        "n20"
+      ]
+    }
+  },
+  {
+    "mode": "shared",
+    "number": 2,
+    "query": {
+      "question": "Which battery pack lasted longer in the outdoor shoots at Detroit and Katalla?",
+      "rooms": [
+        "battery-pack-detroit"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n23",
+          "text": "We used battery pack Cedar during the Detroit outdoor shoot. It ran for 83 minutes."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shared",
+    "number": 3,
+    "query": {
+      "question": "How many people attended the Greenwich studio rehearsal?",
+      "rooms": [
+        "greenwich-studio-rehearsal",
+        "greenwich-rehearsal-title"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n27",
+          "text": "Our Greenwich studio rehearsal ran for 68 minutes. The spare projector failed after the interval."
+        },
+        {
+          "id": "n45",
+          "text": "Jon suggested that we title the recording of the Greenwich rehearsal Nightfall."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shared",
+    "number": 4,
+    "query": {
+      "question": "What was the name of the booth used for the Mons listening test?",
+      "rooms": [
+        "mons-listening-test-booth"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n25",
+          "text": "We recorded the Mons listening test in booth Falcon. A foam panel stopped the echo."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "Falcon",
+      "sources": [
+        "n25"
+      ]
+    }
+  },
+  {
+    "mode": "shared",
+    "number": 5,
+    "query": {
+      "question": "In which city was Fred's favorite writer on the festival program born?",
+      "rooms": [
+        "corfu-inhabitants"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n43",
+          "text": "The town of Corfu has 26,000 inhabitants."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shared",
+    "number": 6,
+    "query": {
+      "question": "How many miles long is the Nashville Railroad?",
+      "rooms": [
+        "nashville-railroad-length",
+        "nashville-projector-depot"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n54",
+          "text": "The Nashville Railroad, 112 miles long."
+        },
+        {
+          "id": "n53",
+          "text": "Jon offered to collect the Nashville projector from the depot on Sunday."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "112",
+      "sources": [
+        "n54"
+      ]
+    }
+  },
+  {
+    "mode": "shared",
+    "number": 7,
+    "query": {
+      "question": "What title did Jon suggest for the recording of the Greenwich rehearsal?",
+      "rooms": [
+        "corfu-audio-export-timing"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n51",
+          "text": "We timed the first Corfu audio export at 94 seconds. Enabling the cache brought it down to 26 seconds."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shared",
+    "number": 8,
+    "query": {
+      "question": "What color was the filter that cleared the glare in the Baikal camera trial?",
+      "rooms": [
+        "baikal-camera-trial"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n03",
+          "text": "During the Baikal camera trial, switching to a green filter cleared the glare. We kept the aperture at f/8."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "green",
+      "sources": [
+        "n03"
+      ]
+    }
+  },
+  {
+    "mode": "shared",
+    "number": 9,
+    "query": {
+      "question": "How many tons did the heavier of the cruisers Niobe and Baltimore weigh?",
+      "rooms": [
+        "baltimore-protected-cruiser"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n48",
+          "text": "The battery pack on the Katalla outdoor shoot was Birch. It lasted 97 minutes."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shared",
+    "number": 10,
+    "query": {
+      "question": "What color was the projector Jon offered to collect on Sunday?",
+      "rooms": [
+        "nashville-projector",
+        "nashville-projector-depot"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n53",
+          "text": "Jon offered to collect the Nashville projector from the depot on Sunday."
+        },
+        {
+          "id": "n32",
+          "text": "The Nashville projector overheated during setup. Replacing the exhaust fan brought the temperature down to 39 degrees."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shared",
+    "number": 11,
+    "query": {
+      "question": "What is the publication year of Geikie's Textbook of Geology?",
+      "rooms": [
+        "geikie-textbook",
+        "thomas-mann-birth"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n30",
+          "text": "Professor Geikie's well-known Textbook of Geology was published in 1882."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "1882",
+      "sources": [
+        "n30"
+      ]
+    }
+  },
+  {
+    "mode": "shared",
+    "number": 12,
+    "query": {
+      "question": "According to Fred, which cabinet held the backup reel from the Corfu session?",
+      "rooms": [
+        "corfu-backup-reel"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n33",
+          "text": "Fred said he put the backup reel from the Corfu session in cabinet Rowan."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "Rowan",
+      "sources": [
+        "n33"
+      ]
+    }
+  },
+  {
+    "mode": "shared",
+    "number": 13,
+    "query": {
+      "question": "What material was the washer that stopped the lens slipping on the Katalla camera rig made of?",
+      "rooms": [
+        "katalla-camera-rig"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n07",
+          "text": "The Katalla camera rig kept losing focus. A rubber washer stopped the lens from slipping."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shared",
+    "number": 14,
+    "query": {
+      "question": "What was the name of the clean take Fred wanted for the closing credits?",
+      "rooms": [
+        "clean-take-baltimore-recording"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n13",
+          "text": "Fred told me to use the clean take from the Baltimore recording session for the closing credits."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "clean take from the Baltimore recording session",
+      "sources": [
+        "n13"
+      ]
+    }
+  },
+  {
+    "mode": "shared",
+    "number": 15,
+    "query": {
+      "question": "In what year was the Royal Observatory at Greenwich founded?",
+      "rooms": [
+        "royal-observatory-founding",
+        "detroit-founding-year"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n29",
+          "text": "The Royal Observatory at Greenwich was founded in 1675."
+        },
+        {
+          "id": "n36",
+          "text": "Detroit was founded in 1701."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "1675",
+      "sources": [
+        "n29"
+      ]
+    }
+  },
+  {
+    "mode": "shared",
+    "number": 16,
+    "query": {
+      "question": "How wide is Lake Superior in miles?",
+      "rooms": [
+        "lake-superior-dimensions",
+        "nashville-railroad-length"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n46",
+          "text": "Lake Superior is nearly 300 miles long."
+        },
+        {
+          "id": "n54",
+          "text": "The Nashville Railroad, 112 miles long."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shared",
+    "number": 17,
+    "query": {
+      "question": "What wood did Mira request for the frame of the Detroit photo?",
+      "rooms": [
+        "baltimore-recording-hum"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n50",
+          "text": "In the Baltimore recording session a new ground wire removed the hum. We saved the clean take as Orchid."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shared",
+    "number": 18,
+    "query": {
+      "question": "How many seconds did the faster of the two audio exports take after caching, comparing Corfu and Mons?",
+      "rooms": [
+        "corfu-audio-export-timing",
+        "mons-listening-test-booth"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n51",
+          "text": "We timed the first Corfu audio export at 94 seconds. Enabling the cache brought it down to 26 seconds."
+        },
+        {
+          "id": "n25",
+          "text": "We recorded the Mons listening test in booth Falcon. A foam panel stopped the echo."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "26",
+      "sources": [
+        "n51"
+      ]
+    }
+  },
+  {
+    "mode": "shared",
+    "number": 19,
+    "query": {
+      "question": "What color tape marked the damaged adapter at the Flagstaff sound check?",
+      "rooms": [
+        "flagstaff-sound-check"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n21",
+          "text": "On the Flagstaff sound check we traced the buzz to a damaged adapter. We marked that adapter with orange tape."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "orange",
+      "sources": [
+        "n21"
+      ]
+    }
+  },
+  {
+    "mode": "shared",
+    "number": 20,
+    "query": {
+      "question": "In what year was the poem Mira recommended for the opening recital published?",
+      "rooms": [
+        "poem-opening-recital"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n42",
+          "text": "Mira recommended the poem Venus and Adonis for the opening recital."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shared",
+    "number": 21,
+    "query": {
+      "question": "Which month did Jon's reading group choose for Antiquity of Man?",
+      "rooms": [
+        "antiquity-of-man-publication"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n06",
+          "text": "The Antiquity of Man was published in 1863."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shared",
+    "number": 22,
+    "query": {
+      "question": "What did the brass shim for the Detroit camera rig cost?",
+      "rooms": [
+        "antiquity-of-man-publication"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n06",
+          "text": "The Antiquity of Man was published in 1863."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shared",
+    "number": 23,
+    "query": {
+      "question": "What year was Katalla founded?",
+      "rooms": [
+        "katalla-founding"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n12",
+          "text": "Katalla was founded in 1904 by the Alaska Petroleum and Coal Company."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "1904",
+      "sources": [
+        "n12"
+      ]
+    }
+  },
+  {
+    "mode": "shared",
+    "number": 24,
+    "query": {
+      "question": "What was the name of the clean take saved in the Niobe recording session?",
+      "rooms": [
+        "niobe-recording-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n16",
+          "text": "In the Niobe recording session, rerouting the power cable removed the hum. We saved the clean take as Indigo."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "Indigo",
+      "sources": [
+        "n16"
+      ]
+    }
+  },
+  {
+    "mode": "shared",
+    "number": 25,
+    "query": {
+      "question": "Fred promised to bring a filter to Detroit and Mira a spare battery to Katalla. Which of their two days falls later in a week starting on Monday?",
+      "rooms": [
+        "baltimore-recording-hum"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n50",
+          "text": "In the Baltimore recording session a new ground wire removed the hum. We saved the clean take as Orchid."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shared",
+    "number": 26,
+    "query": {
+      "question": "How many inhabitants are reported for the town of Corfu?",
+      "rooms": [
+        "corfu-inhabitants"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n43",
+          "text": "The town of Corfu has 26,000 inhabitants."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "26,000",
+      "sources": [
+        "n43"
+      ]
+    }
+  },
+  {
+    "mode": "shared",
+    "number": 27,
+    "query": {
+      "question": "What was the color of the filter Fred promised to bring to the Detroit rehearsal?",
+      "rooms": [
+        "baltimore-recording-hum"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n50",
+          "text": "In the Baltimore recording session a new ground wire removed the hum. We saved the clean take as Orchid."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shared",
+    "number": 28,
+    "query": {
+      "question": "Which day in May did Jon's reading group schedule its meeting for?",
+      "rooms": [
+        "corfu-listening-test"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n28",
+          "text": "We recorded the Corfu listening test in booth Kestrel. Heavy curtains stopped the echo."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shared",
+    "number": 29,
+    "query": {
+      "question": "How many miles long is the lake Jon picked as his first choice for the documentary?",
+      "rooms": [
+        "jon-lake-baikal-choice"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n09",
+          "text": "Jon told me his first choice for the lake documentary was Lake Baikal."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shared",
+    "number": 30,
+    "query": {
+      "question": "What number was on the studio locker where Mira wanted the spare projector left?",
+      "rooms": [
+        "corfu-backup-reel"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n33",
+          "text": "Fred said he put the backup reel from the Corfu session in cabinet Rowan."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shared",
+    "number": 31,
+    "query": {
+      "question": "In which year was the older of Thomas Mann and Samuel Lover born?",
+      "rooms": [
+        "thomas-mann-birth"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n01",
+          "text": "Thomas Mann was born in Luebeck in 1875."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shared",
+    "number": 32,
+    "query": {
+      "question": "What color was the trunk used to pack the mixer after the Davidson sound check?",
+      "rooms": [
+        "flagstaff-sound-check"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n21",
+          "text": "On the Flagstaff sound check we traced the buzz to a damaged adapter. We marked that adapter with orange tape."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shared",
+    "number": 33,
+    "query": {
+      "question": "Who was the architect of the Royal Observatory at Greenwich?",
+      "rooms": [
+        "royal-observatory-founding"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n29",
+          "text": "The Royal Observatory at Greenwich was founded in 1675."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shared",
+    "number": 34,
+    "query": {
+      "question": "What part was replaced to fix the projector Fred wanted to borrow for his film club?",
+      "rooms": [
+        "overheated-projector-film-club"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n14",
+          "text": "Fred asked to borrow the projector that overheated during setup for his film club."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shared",
+    "number": 35,
+    "query": {
+      "question": "How many minutes did the Greenwich studio rehearsal last?",
+      "rooms": [
+        "greenwich-studio-rehearsal",
+        "greenwich-rehearsal-title"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n27",
+          "text": "Our Greenwich studio rehearsal ran for 68 minutes. The spare projector failed after the interval."
+        },
+        {
+          "id": "n45",
+          "text": "Jon suggested that we title the recording of the Greenwich rehearsal Nightfall."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "68",
+      "sources": [
+        "n27"
+      ]
+    }
+  },
+  {
+    "mode": "shuffled",
+    "number": 0,
+    "query": {
+      "question": "What year was Detroit founded?",
+      "rooms": [
+        "detroit-founding-year",
+        "katalla-founding"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled",
+    "number": 1,
+    "query": {
+      "question": "What color stripe did Mira describe on the Baltimore microphone case?",
+      "rooms": [
+        "baltimore-microphone"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n40",
+          "text": "Fred said his favorite writer on the festival program was Eliza Leslie."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled",
+    "number": 2,
+    "query": {
+      "question": "Which battery pack lasted longer in the outdoor shoots at Detroit and Katalla?",
+      "rooms": [
+        "battery-pack-detroit"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n28",
+          "text": "We recorded the Corfu listening test in booth Kestrel. Heavy curtains stopped the echo."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled",
+    "number": 3,
+    "query": {
+      "question": "How many people attended the Greenwich studio rehearsal?",
+      "rooms": [
+        "greenwich-studio-rehearsal",
+        "greenwich-rehearsal-title"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n29",
+          "text": "The Royal Observatory at Greenwich was founded in 1675."
+        },
+        {
+          "id": "n11",
+          "text": "On the Detroit camera rig, a loose bracket caused the image to wobble. We fixed it with a brass shim."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled",
+    "number": 4,
+    "query": {
+      "question": "What was the name of the booth used for the Mons listening test?",
+      "rooms": [
+        "mons-listening-test-booth"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n30",
+          "text": "Professor Geikie's well-known Textbook of Geology was published in 1882."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled",
+    "number": 5,
+    "query": {
+      "question": "In which city was Fred's favorite writer on the festival program born?",
+      "rooms": [
+        "corfu-inhabitants"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n08",
+          "text": "Mira asked me to reserve the studio called Greenwich for the rehearsal on Saturday."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled",
+    "number": 6,
+    "query": {
+      "question": "How many miles long is the Nashville Railroad?",
+      "rooms": [
+        "nashville-railroad-length",
+        "nashville-projector-depot"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n46",
+          "text": "Lake Superior is nearly 300 miles long."
+        },
+        {
+          "id": "n38",
+          "text": "The Baltimore, a protected cruiser of 4,413 tons."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled",
+    "number": 7,
+    "query": {
+      "question": "What title did Jon suggest for the recording of the Greenwich rehearsal?",
+      "rooms": [
+        "corfu-audio-export-timing"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n53",
+          "text": "Jon offered to collect the Nashville projector from the depot on Sunday."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled",
+    "number": 8,
+    "query": {
+      "question": "What color was the filter that cleared the glare in the Baikal camera trial?",
+      "rooms": [
+        "baikal-camera-trial"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n52",
+          "text": "After the Davidson sound check, we packed the mixer in a silver trunk. The outdoor stage stayed dry."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled",
+    "number": 9,
+    "query": {
+      "question": "How many tons did the heavier of the cruisers Niobe and Baltimore weigh?",
+      "rooms": [
+        "baltimore-protected-cruiser"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n16",
+          "text": "In the Niobe recording session, rerouting the power cable removed the hum. We saved the clean take as Indigo."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled",
+    "number": 10,
+    "query": {
+      "question": "What color was the projector Jon offered to collect on Sunday?",
+      "rooms": [
+        "nashville-projector",
+        "nashville-projector-depot"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n06",
+          "text": "The Antiquity of Man was published in 1863."
+        },
+        {
+          "id": "n38",
+          "text": "The Baltimore, a protected cruiser of 4,413 tons."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled",
+    "number": 11,
+    "query": {
+      "question": "What is the publication year of Geikie's Textbook of Geology?",
+      "rooms": [
+        "geikie-textbook",
+        "thomas-mann-birth"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n45",
+          "text": "Jon suggested that we title the recording of the Greenwich rehearsal Nightfall."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled",
+    "number": 12,
+    "query": {
+      "question": "According to Fred, which cabinet held the backup reel from the Corfu session?",
+      "rooms": [
+        "corfu-backup-reel"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n25",
+          "text": "We recorded the Mons listening test in booth Falcon. A foam panel stopped the echo."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled",
+    "number": 13,
+    "query": {
+      "question": "What material was the washer that stopped the lens slipping on the Katalla camera rig made of?",
+      "rooms": [
+        "katalla-camera-rig"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n19",
+          "text": "Jon asked me to put the Katalla photo in a pine frame."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled",
+    "number": 14,
+    "query": {
+      "question": "What was the name of the clean take Fred wanted for the closing credits?",
+      "rooms": [
+        "clean-take-baltimore-recording"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n21",
+          "text": "On the Flagstaff sound check we traced the buzz to a damaged adapter. We marked that adapter with orange tape."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled",
+    "number": 15,
+    "query": {
+      "question": "In what year was the Royal Observatory at Greenwich founded?",
+      "rooms": [
+        "royal-observatory-founding",
+        "detroit-founding-year"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n51",
+          "text": "We timed the first Corfu audio export at 94 seconds. Enabling the cache brought it down to 26 seconds."
+        },
+        {
+          "id": "n15",
+          "text": "The cruiser Niobe (11,000 tons)."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled",
+    "number": 16,
+    "query": {
+      "question": "How wide is Lake Superior in miles?",
+      "rooms": [
+        "lake-superior-dimensions",
+        "nashville-railroad-length"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n46",
+          "text": "Lake Superior is nearly 300 miles long."
+        },
+        {
+          "id": "n09",
+          "text": "Jon told me his first choice for the lake documentary was Lake Baikal."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled",
+    "number": 17,
+    "query": {
+      "question": "What wood did Mira request for the frame of the Detroit photo?",
+      "rooms": [
+        "baltimore-recording-hum"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n34",
+          "text": "Mira said she would bring the spare battery pack to the Katalla shoot on Thursday."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled",
+    "number": 18,
+    "query": {
+      "question": "How many seconds did the faster of the two audio exports take after caching, comparing Corfu and Mons?",
+      "rooms": [
+        "corfu-audio-export-timing",
+        "mons-listening-test-booth"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n30",
+          "text": "Professor Geikie's well-known Textbook of Geology was published in 1882."
+        },
+        {
+          "id": "n53",
+          "text": "Jon offered to collect the Nashville projector from the depot on Sunday."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled",
+    "number": 19,
+    "query": {
+      "question": "What color tape marked the damaged adapter at the Flagstaff sound check?",
+      "rooms": [
+        "flagstaff-sound-check"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n23",
+          "text": "We used battery pack Cedar during the Detroit outdoor shoot. It ran for 83 minutes."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled",
+    "number": 20,
+    "query": {
+      "question": "In what year was the poem Mira recommended for the opening recital published?",
+      "rooms": [
+        "poem-opening-recital"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n36",
+          "text": "Detroit was founded in 1701."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled",
+    "number": 21,
+    "query": {
+      "question": "Which month did Jon's reading group choose for Antiquity of Man?",
+      "rooms": [
+        "antiquity-of-man-publication"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled",
+    "number": 22,
+    "query": {
+      "question": "What did the brass shim for the Detroit camera rig cost?",
+      "rooms": [
+        "antiquity-of-man-publication"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled",
+    "number": 23,
+    "query": {
+      "question": "What year was Katalla founded?",
+      "rooms": [
+        "katalla-founding"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n07",
+          "text": "The Katalla camera rig kept losing focus. A rubber washer stopped the lens from slipping."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled",
+    "number": 24,
+    "query": {
+      "question": "What was the name of the clean take saved in the Niobe recording session?",
+      "rooms": [
+        "niobe-recording-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n32",
+          "text": "The Nashville projector overheated during setup. Replacing the exhaust fan brought the temperature down to 39 degrees."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled",
+    "number": 25,
+    "query": {
+      "question": "Fred promised to bring a filter to Detroit and Mira a spare battery to Katalla. Which of their two days falls later in a week starting on Monday?",
+      "rooms": [
+        "baltimore-recording-hum"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n34",
+          "text": "Mira said she would bring the spare battery pack to the Katalla shoot on Thursday."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled",
+    "number": 26,
+    "query": {
+      "question": "How many inhabitants are reported for the town of Corfu?",
+      "rooms": [
+        "corfu-inhabitants"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n08",
+          "text": "Mira asked me to reserve the studio called Greenwich for the rehearsal on Saturday."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled",
+    "number": 27,
+    "query": {
+      "question": "What was the color of the filter Fred promised to bring to the Detroit rehearsal?",
+      "rooms": [
+        "baltimore-recording-hum"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n34",
+          "text": "Mira said she would bring the spare battery pack to the Katalla shoot on Thursday."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled",
+    "number": 28,
+    "query": {
+      "question": "Which day in May did Jon's reading group schedule its meeting for?",
+      "rooms": [
+        "corfu-listening-test"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n18",
+          "text": "Lake Baikal is about twenty miles from Irkutsk. It is 420 miles in length."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled",
+    "number": 29,
+    "query": {
+      "question": "How many miles long is the lake Jon picked as his first choice for the documentary?",
+      "rooms": [
+        "jon-lake-baikal-choice"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n54",
+          "text": "The Nashville Railroad, 112 miles long."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled",
+    "number": 30,
+    "query": {
+      "question": "What number was on the studio locker where Mira wanted the spare projector left?",
+      "rooms": [
+        "corfu-backup-reel"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n25",
+          "text": "We recorded the Mons listening test in booth Falcon. A foam panel stopped the echo."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled",
+    "number": 31,
+    "query": {
+      "question": "In which year was the older of Thomas Mann and Samuel Lover born?",
+      "rooms": [
+        "thomas-mann-birth"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n45",
+          "text": "Jon suggested that we title the recording of the Greenwich rehearsal Nightfall."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled",
+    "number": 32,
+    "query": {
+      "question": "What color was the trunk used to pack the mixer after the Davidson sound check?",
+      "rooms": [
+        "flagstaff-sound-check"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n23",
+          "text": "We used battery pack Cedar during the Detroit outdoor shoot. It ran for 83 minutes."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled",
+    "number": 33,
+    "query": {
+      "question": "Who was the architect of the Royal Observatory at Greenwich?",
+      "rooms": [
+        "royal-observatory-founding"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n51",
+          "text": "We timed the first Corfu audio export at 94 seconds. Enabling the cache brought it down to 26 seconds."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled",
+    "number": 34,
+    "query": {
+      "question": "What part was replaced to fix the projector Fred wanted to borrow for his film club?",
+      "rooms": [
+        "overheated-projector-film-club"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n22",
+          "text": "Venus and Adonis was published in 1593."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled",
+    "number": 35,
+    "query": {
+      "question": "How many minutes did the Greenwich studio rehearsal last?",
+      "rooms": [
+        "greenwich-studio-rehearsal",
+        "greenwich-rehearsal-title"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n29",
+          "text": "The Royal Observatory at Greenwich was founded in 1675."
+        },
+        {
+          "id": "n11",
+          "text": "On the Detroit camera rig, a loose bracket caused the image to wobble. We fixed it with a brass shim."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "grouped",
+    "number": 0,
+    "query": {
+      "question": "What year was Detroit founded?",
+      "rooms": [
+        "antiquity-of-man-publication"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n06",
+          "text": "The Antiquity of Man was published in 1863."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "grouped",
+    "number": 1,
+    "query": {
+      "question": "What color stripe did Mira describe on the Baltimore microphone case?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n02",
+          "text": "Jon told me the backup reel from the Mons session was in cabinet Maple."
+        },
+        {
+          "id": "n06",
+          "text": "The Antiquity of Man was published in 1863."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "grouped",
+    "number": 2,
+    "query": {
+      "question": "Which battery pack lasted longer in the outdoor shoots at Detroit and Katalla?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n02",
+          "text": "Jon told me the backup reel from the Mons session was in cabinet Maple."
+        },
+        {
+          "id": "n06",
+          "text": "The Antiquity of Man was published in 1863."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "grouped",
+    "number": 3,
+    "query": {
+      "question": "How many people attended the Greenwich studio rehearsal?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n02",
+          "text": "Jon told me the backup reel from the Mons session was in cabinet Maple."
+        },
+        {
+          "id": "n06",
+          "text": "The Antiquity of Man was published in 1863."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "grouped",
+    "number": 4,
+    "query": {
+      "question": "What was the name of the booth used for the Mons listening test?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n02",
+          "text": "Jon told me the backup reel from the Mons session was in cabinet Maple."
+        },
+        {
+          "id": "n06",
+          "text": "The Antiquity of Man was published in 1863."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "grouped",
+    "number": 5,
+    "query": {
+      "question": "In which city was Fred's favorite writer on the festival program born?",
+      "rooms": [
+        "baltimore-protected-cruiser",
+        "baltimore-recording-hum"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n40",
+          "text": "Fred said his favorite writer on the festival program was Eliza Leslie."
+        },
+        {
+          "id": "n05",
+          "text": "Mount Davidson, which rises some 9000 feet above the sea."
+        }
+      ],
+      "candidates": 49
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "grouped",
+    "number": 6,
+    "query": {
+      "question": "How many miles long is the Nashville Railroad?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n02",
+          "text": "Jon told me the backup reel from the Mons session was in cabinet Maple."
+        },
+        {
+          "id": "n06",
+          "text": "The Antiquity of Man was published in 1863."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "grouped",
+    "number": 7,
+    "query": {
+      "question": "What title did Jon suggest for the recording of the Greenwich rehearsal?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n02",
+          "text": "Jon told me the backup reel from the Mons session was in cabinet Maple."
+        },
+        {
+          "id": "n06",
+          "text": "The Antiquity of Man was published in 1863."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "grouped",
+    "number": 8,
+    "query": {
+      "question": "What color was the filter that cleared the glare in the Baikal camera trial?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n02",
+          "text": "Jon told me the backup reel from the Mons session was in cabinet Maple."
+        },
+        {
+          "id": "n06",
+          "text": "The Antiquity of Man was published in 1863."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "grouped",
+    "number": 9,
+    "query": {
+      "question": "How many tons did the heavier of the cruisers Niobe and Baltimore weigh?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n06",
+          "text": "The Antiquity of Man was published in 1863."
+        },
+        {
+          "id": "n02",
+          "text": "Jon told me the backup reel from the Mons session was in cabinet Maple."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "grouped",
+    "number": 10,
+    "query": {
+      "question": "What color was the projector Jon offered to collect on Sunday?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n02",
+          "text": "Jon told me the backup reel from the Mons session was in cabinet Maple."
+        },
+        {
+          "id": "n06",
+          "text": "The Antiquity of Man was published in 1863."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "grouped",
+    "number": 11,
+    "query": {
+      "question": "What is the publication year of Geikie's Textbook of Geology?",
+      "rooms": [
+        "antiquity-of-man-publication"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n06",
+          "text": "The Antiquity of Man was published in 1863."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "grouped",
+    "number": 12,
+    "query": {
+      "question": "According to Fred, which cabinet held the backup reel from the Corfu session?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n02",
+          "text": "Jon told me the backup reel from the Mons session was in cabinet Maple."
+        },
+        {
+          "id": "n06",
+          "text": "The Antiquity of Man was published in 1863."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "grouped",
+    "number": 13,
+    "query": {
+      "question": "What material was the washer that stopped the lens slipping on the Katalla camera rig made of?",
+      "rooms": [
+        "antiquity-of-man-publication"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n06",
+          "text": "The Antiquity of Man was published in 1863."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "grouped",
+    "number": 14,
+    "query": {
+      "question": "What was the name of the clean take Fred wanted for the closing credits?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n06",
+          "text": "The Antiquity of Man was published in 1863."
+        },
+        {
+          "id": "n02",
+          "text": "Jon told me the backup reel from the Mons session was in cabinet Maple."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "grouped",
+    "number": 15,
+    "query": {
+      "question": "In what year was the Royal Observatory at Greenwich founded?",
+      "rooms": [
+        "antiquity-of-man-publication"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n06",
+          "text": "The Antiquity of Man was published in 1863."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "grouped",
+    "number": 16,
+    "query": {
+      "question": "How wide is Lake Superior in miles?",
+      "rooms": [
+        "antiquity-of-man-publication"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n06",
+          "text": "The Antiquity of Man was published in 1863."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "grouped",
+    "number": 17,
+    "query": {
+      "question": "What wood did Mira request for the frame of the Detroit photo?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n06",
+          "text": "The Antiquity of Man was published in 1863."
+        },
+        {
+          "id": "n02",
+          "text": "Jon told me the backup reel from the Mons session was in cabinet Maple."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "grouped",
+    "number": 18,
+    "query": {
+      "question": "How many seconds did the faster of the two audio exports take after caching, comparing Corfu and Mons?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n02",
+          "text": "Jon told me the backup reel from the Mons session was in cabinet Maple."
+        },
+        {
+          "id": "n06",
+          "text": "The Antiquity of Man was published in 1863."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "grouped",
+    "number": 19,
+    "query": {
+      "question": "What color tape marked the damaged adapter at the Flagstaff sound check?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n02",
+          "text": "Jon told me the backup reel from the Mons session was in cabinet Maple."
+        },
+        {
+          "id": "n06",
+          "text": "The Antiquity of Man was published in 1863."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "grouped",
+    "number": 20,
+    "query": {
+      "question": "In what year was the poem Mira recommended for the opening recital published?",
+      "rooms": [
+        "antiquity-of-man-publication"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n06",
+          "text": "The Antiquity of Man was published in 1863."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "grouped",
+    "number": 21,
+    "query": {
+      "question": "Which month did Jon's reading group choose for Antiquity of Man?",
+      "rooms": [
+        "antiquity-of-man-publication"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n06",
+          "text": "The Antiquity of Man was published in 1863."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "grouped",
+    "number": 22,
+    "query": {
+      "question": "What did the brass shim for the Detroit camera rig cost?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n02",
+          "text": "Jon told me the backup reel from the Mons session was in cabinet Maple."
+        },
+        {
+          "id": "n06",
+          "text": "The Antiquity of Man was published in 1863."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "grouped",
+    "number": 23,
+    "query": {
+      "question": "What year was Katalla founded?",
+      "rooms": [
+        "antiquity-of-man-publication"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n06",
+          "text": "The Antiquity of Man was published in 1863."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "grouped",
+    "number": 24,
+    "query": {
+      "question": "What was the name of the clean take saved in the Niobe recording session?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n02",
+          "text": "Jon told me the backup reel from the Mons session was in cabinet Maple."
+        },
+        {
+          "id": "n06",
+          "text": "The Antiquity of Man was published in 1863."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "grouped",
+    "number": 25,
+    "query": {
+      "question": "Fred promised to bring a filter to Detroit and Mira a spare battery to Katalla. Which of their two days falls later in a week starting on Monday?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n06",
+          "text": "The Antiquity of Man was published in 1863."
+        },
+        {
+          "id": "n02",
+          "text": "Jon told me the backup reel from the Mons session was in cabinet Maple."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "grouped",
+    "number": 26,
+    "query": {
+      "question": "How many inhabitants are reported for the town of Corfu?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n06",
+          "text": "The Antiquity of Man was published in 1863."
+        },
+        {
+          "id": "n02",
+          "text": "Jon told me the backup reel from the Mons session was in cabinet Maple."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "grouped",
+    "number": 27,
+    "query": {
+      "question": "What was the color of the filter Fred promised to bring to the Detroit rehearsal?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n06",
+          "text": "The Antiquity of Man was published in 1863."
+        },
+        {
+          "id": "n02",
+          "text": "Jon told me the backup reel from the Mons session was in cabinet Maple."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "grouped",
+    "number": 28,
+    "query": {
+      "question": "Which day in May did Jon's reading group schedule its meeting for?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n02",
+          "text": "Jon told me the backup reel from the Mons session was in cabinet Maple."
+        },
+        {
+          "id": "n06",
+          "text": "The Antiquity of Man was published in 1863."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "grouped",
+    "number": 29,
+    "query": {
+      "question": "How many miles long is the lake Jon picked as his first choice for the documentary?",
+      "rooms": [
+        "baikal-camera-trial",
+        "baltimore-recording-hum"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n09",
+          "text": "Jon told me his first choice for the lake documentary was Lake Baikal."
+        },
+        {
+          "id": "n46",
+          "text": "Lake Superior is nearly 300 miles long."
+        }
+      ],
+      "candidates": 49
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "grouped",
+    "number": 30,
+    "query": {
+      "question": "What number was on the studio locker where Mira wanted the spare projector left?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n02",
+          "text": "Jon told me the backup reel from the Mons session was in cabinet Maple."
+        },
+        {
+          "id": "n06",
+          "text": "The Antiquity of Man was published in 1863."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "grouped",
+    "number": 31,
+    "query": {
+      "question": "In which year was the older of Thomas Mann and Samuel Lover born?",
+      "rooms": [
+        "antiquity-of-man-publication"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n06",
+          "text": "The Antiquity of Man was published in 1863."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "grouped",
+    "number": 32,
+    "query": {
+      "question": "What color was the trunk used to pack the mixer after the Davidson sound check?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n02",
+          "text": "Jon told me the backup reel from the Mons session was in cabinet Maple."
+        },
+        {
+          "id": "n06",
+          "text": "The Antiquity of Man was published in 1863."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "grouped",
+    "number": 33,
+    "query": {
+      "question": "Who was the architect of the Royal Observatory at Greenwich?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n06",
+          "text": "The Antiquity of Man was published in 1863."
+        },
+        {
+          "id": "n02",
+          "text": "Jon told me the backup reel from the Mons session was in cabinet Maple."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "grouped",
+    "number": 34,
+    "query": {
+      "question": "What part was replaced to fix the projector Fred wanted to borrow for his film club?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n02",
+          "text": "Jon told me the backup reel from the Mons session was in cabinet Maple."
+        },
+        {
+          "id": "n06",
+          "text": "The Antiquity of Man was published in 1863."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "grouped",
+    "number": 35,
+    "query": {
+      "question": "How many minutes did the Greenwich studio rehearsal last?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n02",
+          "text": "Jon told me the backup reel from the Mons session was in cabinet Maple."
+        },
+        {
+          "id": "n06",
+          "text": "The Antiquity of Man was published in 1863."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-groups",
+    "number": 0,
+    "query": {
+      "question": "What year was Detroit founded?",
+      "rooms": [
+        "antiquity-of-man-publication"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n44",
+          "text": "Samuel Lover was born in Dublin in 1797."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-groups",
+    "number": 1,
+    "query": {
+      "question": "What color stripe did Mira describe on the Baltimore microphone case?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n48",
+          "text": "The battery pack on the Katalla outdoor shoot was Birch. It lasted 97 minutes."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-groups",
+    "number": 2,
+    "query": {
+      "question": "Which battery pack lasted longer in the outdoor shoots at Detroit and Katalla?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n48",
+          "text": "The battery pack on the Katalla outdoor shoot was Birch. It lasted 97 minutes."
+        },
+        {
+          "id": "n44",
+          "text": "Samuel Lover was born in Dublin in 1797."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-groups",
+    "number": 3,
+    "query": {
+      "question": "How many people attended the Greenwich studio rehearsal?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n48",
+          "text": "The battery pack on the Katalla outdoor shoot was Birch. It lasted 97 minutes."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-groups",
+    "number": 4,
+    "query": {
+      "question": "What was the name of the booth used for the Mons listening test?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n48",
+          "text": "The battery pack on the Katalla outdoor shoot was Birch. It lasted 97 minutes."
+        },
+        {
+          "id": "n44",
+          "text": "Samuel Lover was born in Dublin in 1797."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-groups",
+    "number": 5,
+    "query": {
+      "question": "In which city was Fred's favorite writer on the festival program born?",
+      "rooms": [
+        "baltimore-protected-cruiser",
+        "baltimore-recording-hum"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n05",
+          "text": "Mount Davidson, which rises some 9000 feet above the sea."
+        },
+        {
+          "id": "n01",
+          "text": "Thomas Mann was born in Luebeck in 1875."
+        }
+      ],
+      "candidates": 49
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-groups",
+    "number": 6,
+    "query": {
+      "question": "How many miles long is the Nashville Railroad?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n48",
+          "text": "The battery pack on the Katalla outdoor shoot was Birch. It lasted 97 minutes."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-groups",
+    "number": 7,
+    "query": {
+      "question": "What title did Jon suggest for the recording of the Greenwich rehearsal?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n48",
+          "text": "The battery pack on the Katalla outdoor shoot was Birch. It lasted 97 minutes."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-groups",
+    "number": 8,
+    "query": {
+      "question": "What color was the filter that cleared the glare in the Baikal camera trial?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n44",
+          "text": "Samuel Lover was born in Dublin in 1797."
+        },
+        {
+          "id": "n48",
+          "text": "The battery pack on the Katalla outdoor shoot was Birch. It lasted 97 minutes."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-groups",
+    "number": 9,
+    "query": {
+      "question": "How many tons did the heavier of the cruisers Niobe and Baltimore weigh?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n48",
+          "text": "The battery pack on the Katalla outdoor shoot was Birch. It lasted 97 minutes."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-groups",
+    "number": 10,
+    "query": {
+      "question": "What color was the projector Jon offered to collect on Sunday?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n48",
+          "text": "The battery pack on the Katalla outdoor shoot was Birch. It lasted 97 minutes."
+        },
+        {
+          "id": "n44",
+          "text": "Samuel Lover was born in Dublin in 1797."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-groups",
+    "number": 11,
+    "query": {
+      "question": "What is the publication year of Geikie's Textbook of Geology?",
+      "rooms": [
+        "antiquity-of-man-publication"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-groups",
+    "number": 12,
+    "query": {
+      "question": "According to Fred, which cabinet held the backup reel from the Corfu session?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n48",
+          "text": "The battery pack on the Katalla outdoor shoot was Birch. It lasted 97 minutes."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-groups",
+    "number": 13,
+    "query": {
+      "question": "What material was the washer that stopped the lens slipping on the Katalla camera rig made of?",
+      "rooms": [
+        "antiquity-of-man-publication"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n44",
+          "text": "Samuel Lover was born in Dublin in 1797."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-groups",
+    "number": 14,
+    "query": {
+      "question": "What was the name of the clean take Fred wanted for the closing credits?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n48",
+          "text": "The battery pack on the Katalla outdoor shoot was Birch. It lasted 97 minutes."
+        },
+        {
+          "id": "n44",
+          "text": "Samuel Lover was born in Dublin in 1797."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-groups",
+    "number": 15,
+    "query": {
+      "question": "In what year was the Royal Observatory at Greenwich founded?",
+      "rooms": [
+        "antiquity-of-man-publication"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n44",
+          "text": "Samuel Lover was born in Dublin in 1797."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-groups",
+    "number": 16,
+    "query": {
+      "question": "How wide is Lake Superior in miles?",
+      "rooms": [
+        "antiquity-of-man-publication"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n44",
+          "text": "Samuel Lover was born in Dublin in 1797."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-groups",
+    "number": 17,
+    "query": {
+      "question": "What wood did Mira request for the frame of the Detroit photo?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n48",
+          "text": "The battery pack on the Katalla outdoor shoot was Birch. It lasted 97 minutes."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-groups",
+    "number": 18,
+    "query": {
+      "question": "How many seconds did the faster of the two audio exports take after caching, comparing Corfu and Mons?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n48",
+          "text": "The battery pack on the Katalla outdoor shoot was Birch. It lasted 97 minutes."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-groups",
+    "number": 19,
+    "query": {
+      "question": "What color tape marked the damaged adapter at the Flagstaff sound check?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n48",
+          "text": "The battery pack on the Katalla outdoor shoot was Birch. It lasted 97 minutes."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-groups",
+    "number": 20,
+    "query": {
+      "question": "In what year was the poem Mira recommended for the opening recital published?",
+      "rooms": [
+        "antiquity-of-man-publication"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n44",
+          "text": "Samuel Lover was born in Dublin in 1797."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-groups",
+    "number": 21,
+    "query": {
+      "question": "Which month did Jon's reading group choose for Antiquity of Man?",
+      "rooms": [
+        "antiquity-of-man-publication"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-groups",
+    "number": 22,
+    "query": {
+      "question": "What did the brass shim for the Detroit camera rig cost?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n48",
+          "text": "The battery pack on the Katalla outdoor shoot was Birch. It lasted 97 minutes."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-groups",
+    "number": 23,
+    "query": {
+      "question": "What year was Katalla founded?",
+      "rooms": [
+        "antiquity-of-man-publication"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n44",
+          "text": "Samuel Lover was born in Dublin in 1797."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-groups",
+    "number": 24,
+    "query": {
+      "question": "What was the name of the clean take saved in the Niobe recording session?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n44",
+          "text": "Samuel Lover was born in Dublin in 1797."
+        },
+        {
+          "id": "n48",
+          "text": "The battery pack on the Katalla outdoor shoot was Birch. It lasted 97 minutes."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-groups",
+    "number": 25,
+    "query": {
+      "question": "Fred promised to bring a filter to Detroit and Mira a spare battery to Katalla. Which of their two days falls later in a week starting on Monday?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n48",
+          "text": "The battery pack on the Katalla outdoor shoot was Birch. It lasted 97 minutes."
+        },
+        {
+          "id": "n44",
+          "text": "Samuel Lover was born in Dublin in 1797."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-groups",
+    "number": 26,
+    "query": {
+      "question": "How many inhabitants are reported for the town of Corfu?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n48",
+          "text": "The battery pack on the Katalla outdoor shoot was Birch. It lasted 97 minutes."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-groups",
+    "number": 27,
+    "query": {
+      "question": "What was the color of the filter Fred promised to bring to the Detroit rehearsal?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n48",
+          "text": "The battery pack on the Katalla outdoor shoot was Birch. It lasted 97 minutes."
+        },
+        {
+          "id": "n44",
+          "text": "Samuel Lover was born in Dublin in 1797."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-groups",
+    "number": 28,
+    "query": {
+      "question": "Which day in May did Jon's reading group schedule its meeting for?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n44",
+          "text": "Samuel Lover was born in Dublin in 1797."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-groups",
+    "number": 29,
+    "query": {
+      "question": "How many miles long is the lake Jon picked as his first choice for the documentary?",
+      "rooms": [
+        "baikal-camera-trial",
+        "baltimore-recording-hum"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n09",
+          "text": "Jon told me his first choice for the lake documentary was Lake Baikal."
+        },
+        {
+          "id": "n46",
+          "text": "Lake Superior is nearly 300 miles long."
+        }
+      ],
+      "candidates": 49
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-groups",
+    "number": 30,
+    "query": {
+      "question": "What number was on the studio locker where Mira wanted the spare projector left?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n48",
+          "text": "The battery pack on the Katalla outdoor shoot was Birch. It lasted 97 minutes."
+        },
+        {
+          "id": "n44",
+          "text": "Samuel Lover was born in Dublin in 1797."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-groups",
+    "number": 31,
+    "query": {
+      "question": "In which year was the older of Thomas Mann and Samuel Lover born?",
+      "rooms": [
+        "antiquity-of-man-publication"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n44",
+          "text": "Samuel Lover was born in Dublin in 1797."
+        }
+      ],
+      "candidates": 1
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-groups",
+    "number": 32,
+    "query": {
+      "question": "What color was the trunk used to pack the mixer after the Davidson sound check?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n48",
+          "text": "The battery pack on the Katalla outdoor shoot was Birch. It lasted 97 minutes."
+        },
+        {
+          "id": "n44",
+          "text": "Samuel Lover was born in Dublin in 1797."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-groups",
+    "number": 33,
+    "query": {
+      "question": "Who was the architect of the Royal Observatory at Greenwich?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n48",
+          "text": "The battery pack on the Katalla outdoor shoot was Birch. It lasted 97 minutes."
+        },
+        {
+          "id": "n44",
+          "text": "Samuel Lover was born in Dublin in 1797."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-groups",
+    "number": 34,
+    "query": {
+      "question": "What part was replaced to fix the projector Fred wanted to borrow for his film club?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n48",
+          "text": "The battery pack on the Katalla outdoor shoot was Birch. It lasted 97 minutes."
+        },
+        {
+          "id": "n44",
+          "text": "Samuel Lover was born in Dublin in 1797."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-groups",
+    "number": 35,
+    "query": {
+      "question": "How many minutes did the Greenwich studio rehearsal last?",
+      "rooms": [
+        "antiquity-of-man-publication",
+        "backup-reel-monster-session"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n48",
+          "text": "The battery pack on the Katalla outdoor shoot was Birch. It lasted 97 minutes."
+        }
+      ],
+      "candidates": 2
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "individual",
+    "number": 0,
+    "query": {
+      "question": "What year was Detroit founded?",
+      "rooms": [
+        "geographical-dimensions"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n30",
+          "text": "Professor Geikie's well-known Textbook of Geology was published in 1882."
+        }
+      ],
+      "candidates": 5
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "individual",
+    "number": 1,
+    "query": {
+      "question": "What color stripe did Mira describe on the Baltimore microphone case?",
+      "rooms": [
+        "technical-outcomes",
+        "technical-setup"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n20",
+          "text": "Mira said the case for the Baltimore microphone was marked with a violet stripe."
+        },
+        {
+          "id": "n04",
+          "text": "Fred requested a cyan stripe on the case for the Niobe microphone."
+        }
+      ],
+      "candidates": 47
+    },
+    "raw": {
+      "answer": "violet",
+      "sources": [
+        "n20"
+      ]
+    }
+  },
+  {
+    "mode": "individual",
+    "number": 2,
+    "query": {
+      "question": "Which battery pack lasted longer in the outdoor shoots at Detroit and Katalla?",
+      "rooms": [
+        "technical-outcomes",
+        "geographical-dimensions"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n05",
+          "text": "Mount Davidson, which rises some 9000 feet above the sea."
+        },
+        {
+          "id": "n51",
+          "text": "We timed the first Corfu audio export at 94 seconds. Enabling the cache brought it down to 26 seconds."
+        }
+      ],
+      "candidates": 7
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "individual",
+    "number": 3,
+    "query": {
+      "question": "How many people attended the Greenwich studio rehearsal?",
+      "rooms": [
+        "technical-outcomes",
+        "technical-setup"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n08",
+          "text": "Mira asked me to reserve the studio called Greenwich for the rehearsal on Saturday."
+        },
+        {
+          "id": "n27",
+          "text": "Our Greenwich studio rehearsal ran for 68 minutes. The spare projector failed after the interval."
+        }
+      ],
+      "candidates": 47
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "individual",
+    "number": 4,
+    "query": {
+      "question": "What was the name of the booth used for the Mons listening test?",
+      "rooms": [
+        "geographical-dimensions"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n30",
+          "text": "Professor Geikie's well-known Textbook of Geology was published in 1882."
+        },
+        {
+          "id": "n43",
+          "text": "The town of Corfu has 26,000 inhabitants."
+        }
+      ],
+      "candidates": 5
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "individual",
+    "number": 5,
+    "query": {
+      "question": "In which city was Fred's favorite writer on the festival program born?",
+      "rooms": [
+        "geographical-dimensions"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n05",
+          "text": "Mount Davidson, which rises some 9000 feet above the sea."
+        },
+        {
+          "id": "n30",
+          "text": "Professor Geikie's well-known Textbook of Geology was published in 1882."
+        }
+      ],
+      "candidates": 5
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "individual",
+    "number": 6,
+    "query": {
+      "question": "How many miles long is the Nashville Railroad?",
+      "rooms": [
+        "geographical-dimensions",
+        "technical-outcomes"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n46",
+          "text": "Lake Superior is nearly 300 miles long."
+        },
+        {
+          "id": "n18",
+          "text": "Lake Baikal is about twenty miles from Irkutsk. It is 420 miles in length."
+        }
+      ],
+      "candidates": 7
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "individual",
+    "number": 7,
+    "query": {
+      "question": "What title did Jon suggest for the recording of the Greenwich rehearsal?",
+      "rooms": [
+        "geographical-dimensions"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n43",
+          "text": "The town of Corfu has 26,000 inhabitants."
+        },
+        {
+          "id": "n30",
+          "text": "Professor Geikie's well-known Textbook of Geology was published in 1882."
+        }
+      ],
+      "candidates": 5
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "individual",
+    "number": 8,
+    "query": {
+      "question": "What color was the filter that cleared the glare in the Baikal camera trial?",
+      "rooms": [
+        "geographical-dimensions",
+        "technical-outcomes"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n18",
+          "text": "Lake Baikal is about twenty miles from Irkutsk. It is 420 miles in length."
+        },
+        {
+          "id": "n37",
+          "text": "On the Mons encoder, the first audio export took 71 seconds. Reusing the cache cut that to 34 seconds."
+        }
+      ],
+      "candidates": 7
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "individual",
+    "number": 9,
+    "query": {
+      "question": "How many tons did the heavier of the cruisers Niobe and Baltimore weigh?",
+      "rooms": [
+        "technical-outcomes",
+        "technical-setup"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n38",
+          "text": "The Baltimore, a protected cruiser of 4,413 tons."
+        },
+        {
+          "id": "n15",
+          "text": "The cruiser Niobe (11,000 tons)."
+        }
+      ],
+      "candidates": 47
+    },
+    "raw": {
+      "answer": "11000",
+      "sources": [
+        "n15"
+      ]
+    }
+  },
+  {
+    "mode": "individual",
+    "number": 10,
+    "query": {
+      "question": "What color was the projector Jon offered to collect on Sunday?",
+      "rooms": [
+        "geographical-dimensions",
+        "technical-outcomes"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n37",
+          "text": "On the Mons encoder, the first audio export took 71 seconds. Reusing the cache cut that to 34 seconds."
+        },
+        {
+          "id": "n51",
+          "text": "We timed the first Corfu audio export at 94 seconds. Enabling the cache brought it down to 26 seconds."
+        }
+      ],
+      "candidates": 7
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "individual",
+    "number": 11,
+    "query": {
+      "question": "What is the publication year of Geikie's Textbook of Geology?",
+      "rooms": [
+        "geographical-dimensions",
+        "technical-outcomes"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n30",
+          "text": "Professor Geikie's well-known Textbook of Geology was published in 1882."
+        },
+        {
+          "id": "n18",
+          "text": "Lake Baikal is about twenty miles from Irkutsk. It is 420 miles in length."
+        }
+      ],
+      "candidates": 7
+    },
+    "raw": {
+      "answer": "1882",
+      "sources": [
+        "n30"
+      ]
+    }
+  },
+  {
+    "mode": "individual",
+    "number": 12,
+    "query": {
+      "question": "According to Fred, which cabinet held the backup reel from the Corfu session?",
+      "rooms": [
+        "geographical-dimensions"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n05",
+          "text": "Mount Davidson, which rises some 9000 feet above the sea."
+        },
+        {
+          "id": "n43",
+          "text": "The town of Corfu has 26,000 inhabitants."
+        }
+      ],
+      "candidates": 5
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "individual",
+    "number": 13,
+    "query": {
+      "question": "What material was the washer that stopped the lens slipping on the Katalla camera rig made of?",
+      "rooms": [
+        "geographical-dimensions",
+        "technical-outcomes"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n37",
+          "text": "On the Mons encoder, the first audio export took 71 seconds. Reusing the cache cut that to 34 seconds."
+        },
+        {
+          "id": "n30",
+          "text": "Professor Geikie's well-known Textbook of Geology was published in 1882."
+        }
+      ],
+      "candidates": 7
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "individual",
+    "number": 14,
+    "query": {
+      "question": "What was the name of the clean take Fred wanted for the closing credits?",
+      "rooms": [
+        "geographical-dimensions"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n30",
+          "text": "Professor Geikie's well-known Textbook of Geology was published in 1882."
+        },
+        {
+          "id": "n43",
+          "text": "The town of Corfu has 26,000 inhabitants."
+        }
+      ],
+      "candidates": 5
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "individual",
+    "number": 15,
+    "query": {
+      "question": "In what year was the Royal Observatory at Greenwich founded?",
+      "rooms": [
+        "geographical-dimensions"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n30",
+          "text": "Professor Geikie's well-known Textbook of Geology was published in 1882."
+        },
+        {
+          "id": "n18",
+          "text": "Lake Baikal is about twenty miles from Irkutsk. It is 420 miles in length."
+        }
+      ],
+      "candidates": 5
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "individual",
+    "number": 16,
+    "query": {
+      "question": "How wide is Lake Superior in miles?",
+      "rooms": [
+        "geographical-dimensions"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n46",
+          "text": "Lake Superior is nearly 300 miles long."
+        },
+        {
+          "id": "n18",
+          "text": "Lake Baikal is about twenty miles from Irkutsk. It is 420 miles in length."
+        }
+      ],
+      "candidates": 5
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "individual",
+    "number": 17,
+    "query": {
+      "question": "What wood did Mira request for the frame of the Detroit photo?",
+      "rooms": [
+        "geographical-dimensions"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n43",
+          "text": "The town of Corfu has 26,000 inhabitants."
+        },
+        {
+          "id": "n30",
+          "text": "Professor Geikie's well-known Textbook of Geology was published in 1882."
+        }
+      ],
+      "candidates": 5
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "individual",
+    "number": 18,
+    "query": {
+      "question": "How many seconds did the faster of the two audio exports take after caching, comparing Corfu and Mons?",
+      "rooms": [
+        "technical-outcomes",
+        "technical-setup"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n37",
+          "text": "On the Mons encoder, the first audio export took 71 seconds. Reusing the cache cut that to 34 seconds."
+        },
+        {
+          "id": "n51",
+          "text": "We timed the first Corfu audio export at 94 seconds. Enabling the cache brought it down to 26 seconds."
+        }
+      ],
+      "candidates": 47
+    },
+    "raw": {
+      "answer": "26",
+      "sources": [
+        "n51"
+      ]
+    }
+  },
+  {
+    "mode": "individual",
+    "number": 19,
+    "query": {
+      "question": "What color tape marked the damaged adapter at the Flagstaff sound check?",
+      "rooms": [
+        "geographical-dimensions",
+        "technical-outcomes"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n51",
+          "text": "We timed the first Corfu audio export at 94 seconds. Enabling the cache brought it down to 26 seconds."
+        },
+        {
+          "id": "n05",
+          "text": "Mount Davidson, which rises some 9000 feet above the sea."
+        }
+      ],
+      "candidates": 7
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "individual",
+    "number": 20,
+    "query": {
+      "question": "In what year was the poem Mira recommended for the opening recital published?",
+      "rooms": [
+        "geographical-dimensions",
+        "technical-outcomes"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n30",
+          "text": "Professor Geikie's well-known Textbook of Geology was published in 1882."
+        },
+        {
+          "id": "n18",
+          "text": "Lake Baikal is about twenty miles from Irkutsk. It is 420 miles in length."
+        }
+      ],
+      "candidates": 7
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "individual",
+    "number": 21,
+    "query": {
+      "question": "Which month did Jon's reading group choose for Antiquity of Man?",
+      "rooms": [
+        "geographical-dimensions"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n05",
+          "text": "Mount Davidson, which rises some 9000 feet above the sea."
+        },
+        {
+          "id": "n30",
+          "text": "Professor Geikie's well-known Textbook of Geology was published in 1882."
+        }
+      ],
+      "candidates": 5
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "individual",
+    "number": 22,
+    "query": {
+      "question": "What did the brass shim for the Detroit camera rig cost?",
+      "rooms": [
+        "geographical-dimensions",
+        "technical-outcomes"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n05",
+          "text": "Mount Davidson, which rises some 9000 feet above the sea."
+        },
+        {
+          "id": "n37",
+          "text": "On the Mons encoder, the first audio export took 71 seconds. Reusing the cache cut that to 34 seconds."
+        }
+      ],
+      "candidates": 7
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "individual",
+    "number": 23,
+    "query": {
+      "question": "What year was Katalla founded?",
+      "rooms": [
+        "geographical-dimensions"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n30",
+          "text": "Professor Geikie's well-known Textbook of Geology was published in 1882."
+        }
+      ],
+      "candidates": 5
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "individual",
+    "number": 24,
+    "query": {
+      "question": "What was the name of the clean take saved in the Niobe recording session?",
+      "rooms": [
+        "geographical-dimensions",
+        "technical-outcomes"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n30",
+          "text": "Professor Geikie's well-known Textbook of Geology was published in 1882."
+        },
+        {
+          "id": "n43",
+          "text": "The town of Corfu has 26,000 inhabitants."
+        }
+      ],
+      "candidates": 7
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "individual",
+    "number": 25,
+    "query": {
+      "question": "Fred promised to bring a filter to Detroit and Mira a spare battery to Katalla. Which of their two days falls later in a week starting on Monday?",
+      "rooms": [
+        "geographical-dimensions"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n05",
+          "text": "Mount Davidson, which rises some 9000 feet above the sea."
+        },
+        {
+          "id": "n30",
+          "text": "Professor Geikie's well-known Textbook of Geology was published in 1882."
+        }
+      ],
+      "candidates": 5
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "individual",
+    "number": 26,
+    "query": {
+      "question": "How many inhabitants are reported for the town of Corfu?",
+      "rooms": [
+        "geographical-dimensions",
+        "technical-outcomes"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n43",
+          "text": "The town of Corfu has 26,000 inhabitants."
+        },
+        {
+          "id": "n51",
+          "text": "We timed the first Corfu audio export at 94 seconds. Enabling the cache brought it down to 26 seconds."
+        }
+      ],
+      "candidates": 7
+    },
+    "raw": {
+      "answer": "26,000",
+      "sources": [
+        "n43"
+      ]
+    }
+  },
+  {
+    "mode": "individual",
+    "number": 27,
+    "query": {
+      "question": "What was the color of the filter Fred promised to bring to the Detroit rehearsal?",
+      "rooms": [
+        "geographical-dimensions",
+        "technical-outcomes"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n30",
+          "text": "Professor Geikie's well-known Textbook of Geology was published in 1882."
+        },
+        {
+          "id": "n43",
+          "text": "The town of Corfu has 26,000 inhabitants."
+        }
+      ],
+      "candidates": 7
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "individual",
+    "number": 28,
+    "query": {
+      "question": "Which day in May did Jon's reading group schedule its meeting for?",
+      "rooms": [
+        "geographical-dimensions"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n05",
+          "text": "Mount Davidson, which rises some 9000 feet above the sea."
+        },
+        {
+          "id": "n18",
+          "text": "Lake Baikal is about twenty miles from Irkutsk. It is 420 miles in length."
+        }
+      ],
+      "candidates": 5
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "individual",
+    "number": 29,
+    "query": {
+      "question": "How many miles long is the lake Jon picked as his first choice for the documentary?",
+      "rooms": [
+        "geographical-dimensions"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n46",
+          "text": "Lake Superior is nearly 300 miles long."
+        },
+        {
+          "id": "n18",
+          "text": "Lake Baikal is about twenty miles from Irkutsk. It is 420 miles in length."
+        }
+      ],
+      "candidates": 5
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "individual",
+    "number": 30,
+    "query": {
+      "question": "What number was on the studio locker where Mira wanted the spare projector left?",
+      "rooms": [
+        "geographical-dimensions",
+        "technical-outcomes"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n37",
+          "text": "On the Mons encoder, the first audio export took 71 seconds. Reusing the cache cut that to 34 seconds."
+        },
+        {
+          "id": "n30",
+          "text": "Professor Geikie's well-known Textbook of Geology was published in 1882."
+        }
+      ],
+      "candidates": 7
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "individual",
+    "number": 31,
+    "query": {
+      "question": "In which year was the older of Thomas Mann and Samuel Lover born?",
+      "rooms": [
+        "geographical-dimensions",
+        "technical-outcomes"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n05",
+          "text": "Mount Davidson, which rises some 9000 feet above the sea."
+        },
+        {
+          "id": "n30",
+          "text": "Professor Geikie's well-known Textbook of Geology was published in 1882."
+        }
+      ],
+      "candidates": 7
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "individual",
+    "number": 32,
+    "query": {
+      "question": "What color was the trunk used to pack the mixer after the Davidson sound check?",
+      "rooms": [
+        "geographical-dimensions",
+        "technical-outcomes"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n05",
+          "text": "Mount Davidson, which rises some 9000 feet above the sea."
+        },
+        {
+          "id": "n37",
+          "text": "On the Mons encoder, the first audio export took 71 seconds. Reusing the cache cut that to 34 seconds."
+        }
+      ],
+      "candidates": 7
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "individual",
+    "number": 33,
+    "query": {
+      "question": "Who was the architect of the Royal Observatory at Greenwich?",
+      "rooms": [
+        "geographical-dimensions",
+        "technical-setup"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n29",
+          "text": "The Royal Observatory at Greenwich was founded in 1675."
+        },
+        {
+          "id": "n45",
+          "text": "Jon suggested that we title the recording of the Greenwich rehearsal Nightfall."
+        }
+      ],
+      "candidates": 50
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "individual",
+    "number": 34,
+    "query": {
+      "question": "What part was replaced to fix the projector Fred wanted to borrow for his film club?",
+      "rooms": [
+        "geographical-dimensions"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n30",
+          "text": "Professor Geikie's well-known Textbook of Geology was published in 1882."
+        },
+        {
+          "id": "n05",
+          "text": "Mount Davidson, which rises some 9000 feet above the sea."
+        }
+      ],
+      "candidates": 5
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "individual",
+    "number": 35,
+    "query": {
+      "question": "How many minutes did the Greenwich studio rehearsal last?",
+      "rooms": [
+        "geographical-dimensions"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n05",
+          "text": "Mount Davidson, which rises some 9000 feet above the sea."
+        },
+        {
+          "id": "n43",
+          "text": "The town of Corfu has 26,000 inhabitants."
+        }
+      ],
+      "candidates": 5
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-individual",
+    "number": 0,
+    "query": {
+      "question": "What year was Detroit founded?",
+      "rooms": [
+        "geographical-dimensions"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [],
+      "candidates": 5
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-individual",
+    "number": 1,
+    "query": {
+      "question": "What color stripe did Mira describe on the Baltimore microphone case?",
+      "rooms": [
+        "technical-outcomes",
+        "technical-setup"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n20",
+          "text": "Mira said the case for the Baltimore microphone was marked with a violet stripe."
+        },
+        {
+          "id": "n04",
+          "text": "Fred requested a cyan stripe on the case for the Niobe microphone."
+        }
+      ],
+      "candidates": 47
+    },
+    "raw": {
+      "answer": "violet",
+      "sources": [
+        "n20"
+      ]
+    }
+  },
+  {
+    "mode": "shuffled-individual",
+    "number": 2,
+    "query": {
+      "question": "Which battery pack lasted longer in the outdoor shoots at Detroit and Katalla?",
+      "rooms": [
+        "technical-outcomes",
+        "geographical-dimensions"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n05",
+          "text": "Mount Davidson, which rises some 9000 feet above the sea."
+        },
+        {
+          "id": "n42",
+          "text": "Mira recommended the poem Venus and Adonis for the opening recital."
+        }
+      ],
+      "candidates": 7
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-individual",
+    "number": 3,
+    "query": {
+      "question": "How many people attended the Greenwich studio rehearsal?",
+      "rooms": [
+        "technical-outcomes",
+        "technical-setup"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n08",
+          "text": "Mira asked me to reserve the studio called Greenwich for the rehearsal on Saturday."
+        },
+        {
+          "id": "n35",
+          "text": "Fred mentioned that the first rehearsal in the Detroit studio would start at noon."
+        }
+      ],
+      "candidates": 47
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-individual",
+    "number": 4,
+    "query": {
+      "question": "What was the name of the booth used for the Mons listening test?",
+      "rooms": [
+        "geographical-dimensions"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n14",
+          "text": "Fred asked to borrow the projector that overheated during setup for his film club."
+        },
+        {
+          "id": "n27",
+          "text": "Our Greenwich studio rehearsal ran for 68 minutes. The spare projector failed after the interval."
+        }
+      ],
+      "candidates": 5
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-individual",
+    "number": 5,
+    "query": {
+      "question": "In which city was Fred's favorite writer on the festival program born?",
+      "rooms": [
+        "geographical-dimensions"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n05",
+          "text": "Mount Davidson, which rises some 9000 feet above the sea."
+        },
+        {
+          "id": "n14",
+          "text": "Fred asked to borrow the projector that overheated during setup for his film club."
+        }
+      ],
+      "candidates": 5
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-individual",
+    "number": 6,
+    "query": {
+      "question": "How many miles long is the Nashville Railroad?",
+      "rooms": [
+        "geographical-dimensions",
+        "technical-outcomes"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n05",
+          "text": "Mount Davidson, which rises some 9000 feet above the sea."
+        },
+        {
+          "id": "n14",
+          "text": "Fred asked to borrow the projector that overheated during setup for his film club."
+        }
+      ],
+      "candidates": 7
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-individual",
+    "number": 7,
+    "query": {
+      "question": "What title did Jon suggest for the recording of the Greenwich rehearsal?",
+      "rooms": [
+        "geographical-dimensions"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n27",
+          "text": "Our Greenwich studio rehearsal ran for 68 minutes. The spare projector failed after the interval."
+        },
+        {
+          "id": "n14",
+          "text": "Fred asked to borrow the projector that overheated during setup for his film club."
+        }
+      ],
+      "candidates": 5
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-individual",
+    "number": 8,
+    "query": {
+      "question": "What color was the filter that cleared the glare in the Baikal camera trial?",
+      "rooms": [
+        "geographical-dimensions",
+        "technical-outcomes"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n14",
+          "text": "Fred asked to borrow the projector that overheated during setup for his film club."
+        },
+        {
+          "id": "n37",
+          "text": "On the Mons encoder, the first audio export took 71 seconds. Reusing the cache cut that to 34 seconds."
+        }
+      ],
+      "candidates": 7
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-individual",
+    "number": 9,
+    "query": {
+      "question": "How many tons did the heavier of the cruisers Niobe and Baltimore weigh?",
+      "rooms": [
+        "technical-outcomes",
+        "technical-setup"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n38",
+          "text": "The Baltimore, a protected cruiser of 4,413 tons."
+        },
+        {
+          "id": "n15",
+          "text": "The cruiser Niobe (11,000 tons)."
+        }
+      ],
+      "candidates": 47
+    },
+    "raw": {
+      "answer": "11000",
+      "sources": [
+        "n15"
+      ]
+    }
+  },
+  {
+    "mode": "shuffled-individual",
+    "number": 10,
+    "query": {
+      "question": "What color was the projector Jon offered to collect on Sunday?",
+      "rooms": [
+        "geographical-dimensions",
+        "technical-outcomes"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n14",
+          "text": "Fred asked to borrow the projector that overheated during setup for his film club."
+        },
+        {
+          "id": "n27",
+          "text": "Our Greenwich studio rehearsal ran for 68 minutes. The spare projector failed after the interval."
+        }
+      ],
+      "candidates": 7
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-individual",
+    "number": 11,
+    "query": {
+      "question": "What is the publication year of Geikie's Textbook of Geology?",
+      "rooms": [
+        "geographical-dimensions",
+        "technical-outcomes"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n45",
+          "text": "Jon suggested that we title the recording of the Greenwich rehearsal Nightfall."
+        },
+        {
+          "id": "n05",
+          "text": "Mount Davidson, which rises some 9000 feet above the sea."
+        }
+      ],
+      "candidates": 7
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-individual",
+    "number": 12,
+    "query": {
+      "question": "According to Fred, which cabinet held the backup reel from the Corfu session?",
+      "rooms": [
+        "geographical-dimensions"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n05",
+          "text": "Mount Davidson, which rises some 9000 feet above the sea."
+        },
+        {
+          "id": "n51",
+          "text": "We timed the first Corfu audio export at 94 seconds. Enabling the cache brought it down to 26 seconds."
+        }
+      ],
+      "candidates": 5
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-individual",
+    "number": 13,
+    "query": {
+      "question": "What material was the washer that stopped the lens slipping on the Katalla camera rig made of?",
+      "rooms": [
+        "geographical-dimensions",
+        "technical-outcomes"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n45",
+          "text": "Jon suggested that we title the recording of the Greenwich rehearsal Nightfall."
+        },
+        {
+          "id": "n37",
+          "text": "On the Mons encoder, the first audio export took 71 seconds. Reusing the cache cut that to 34 seconds."
+        }
+      ],
+      "candidates": 7
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-individual",
+    "number": 14,
+    "query": {
+      "question": "What was the name of the clean take Fred wanted for the closing credits?",
+      "rooms": [
+        "geographical-dimensions"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n14",
+          "text": "Fred asked to borrow the projector that overheated during setup for his film club."
+        },
+        {
+          "id": "n27",
+          "text": "Our Greenwich studio rehearsal ran for 68 minutes. The spare projector failed after the interval."
+        }
+      ],
+      "candidates": 5
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-individual",
+    "number": 15,
+    "query": {
+      "question": "In what year was the Royal Observatory at Greenwich founded?",
+      "rooms": [
+        "geographical-dimensions"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n27",
+          "text": "Our Greenwich studio rehearsal ran for 68 minutes. The spare projector failed after the interval."
+        },
+        {
+          "id": "n51",
+          "text": "We timed the first Corfu audio export at 94 seconds. Enabling the cache brought it down to 26 seconds."
+        }
+      ],
+      "candidates": 5
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-individual",
+    "number": 16,
+    "query": {
+      "question": "How wide is Lake Superior in miles?",
+      "rooms": [
+        "geographical-dimensions"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [],
+      "candidates": 5
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-individual",
+    "number": 17,
+    "query": {
+      "question": "What wood did Mira request for the frame of the Detroit photo?",
+      "rooms": [
+        "geographical-dimensions"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n42",
+          "text": "Mira recommended the poem Venus and Adonis for the opening recital."
+        },
+        {
+          "id": "n14",
+          "text": "Fred asked to borrow the projector that overheated during setup for his film club."
+        }
+      ],
+      "candidates": 5
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-individual",
+    "number": 18,
+    "query": {
+      "question": "How many seconds did the faster of the two audio exports take after caching, comparing Corfu and Mons?",
+      "rooms": [
+        "technical-outcomes",
+        "technical-setup"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n37",
+          "text": "On the Mons encoder, the first audio export took 71 seconds. Reusing the cache cut that to 34 seconds."
+        },
+        {
+          "id": "n52",
+          "text": "After the Davidson sound check, we packed the mixer in a silver trunk. The outdoor stage stayed dry."
+        }
+      ],
+      "candidates": 47
+    },
+    "raw": {
+      "answer": "34",
+      "sources": [
+        "n37"
+      ]
+    }
+  },
+  {
+    "mode": "shuffled-individual",
+    "number": 19,
+    "query": {
+      "question": "What color tape marked the damaged adapter at the Flagstaff sound check?",
+      "rooms": [
+        "geographical-dimensions",
+        "technical-outcomes"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n51",
+          "text": "We timed the first Corfu audio export at 94 seconds. Enabling the cache brought it down to 26 seconds."
+        },
+        {
+          "id": "n05",
+          "text": "Mount Davidson, which rises some 9000 feet above the sea."
+        }
+      ],
+      "candidates": 7
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-individual",
+    "number": 20,
+    "query": {
+      "question": "In what year was the poem Mira recommended for the opening recital published?",
+      "rooms": [
+        "geographical-dimensions",
+        "technical-outcomes"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n42",
+          "text": "Mira recommended the poem Venus and Adonis for the opening recital."
+        },
+        {
+          "id": "n14",
+          "text": "Fred asked to borrow the projector that overheated during setup for his film club."
+        }
+      ],
+      "candidates": 7
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-individual",
+    "number": 21,
+    "query": {
+      "question": "Which month did Jon's reading group choose for Antiquity of Man?",
+      "rooms": [
+        "geographical-dimensions"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n05",
+          "text": "Mount Davidson, which rises some 9000 feet above the sea."
+        },
+        {
+          "id": "n14",
+          "text": "Fred asked to borrow the projector that overheated during setup for his film club."
+        }
+      ],
+      "candidates": 5
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-individual",
+    "number": 22,
+    "query": {
+      "question": "What did the brass shim for the Detroit camera rig cost?",
+      "rooms": [
+        "geographical-dimensions",
+        "technical-outcomes"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n14",
+          "text": "Fred asked to borrow the projector that overheated during setup for his film club."
+        },
+        {
+          "id": "n27",
+          "text": "Our Greenwich studio rehearsal ran for 68 minutes. The spare projector failed after the interval."
+        }
+      ],
+      "candidates": 7
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-individual",
+    "number": 23,
+    "query": {
+      "question": "What year was Katalla founded?",
+      "rooms": [
+        "geographical-dimensions"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [],
+      "candidates": 5
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-individual",
+    "number": 24,
+    "query": {
+      "question": "What was the name of the clean take saved in the Niobe recording session?",
+      "rooms": [
+        "geographical-dimensions",
+        "technical-outcomes"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n45",
+          "text": "Jon suggested that we title the recording of the Greenwich rehearsal Nightfall."
+        },
+        {
+          "id": "n05",
+          "text": "Mount Davidson, which rises some 9000 feet above the sea."
+        }
+      ],
+      "candidates": 7
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-individual",
+    "number": 25,
+    "query": {
+      "question": "Fred promised to bring a filter to Detroit and Mira a spare battery to Katalla. Which of their two days falls later in a week starting on Monday?",
+      "rooms": [
+        "geographical-dimensions"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n05",
+          "text": "Mount Davidson, which rises some 9000 feet above the sea."
+        },
+        {
+          "id": "n42",
+          "text": "Mira recommended the poem Venus and Adonis for the opening recital."
+        }
+      ],
+      "candidates": 5
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-individual",
+    "number": 26,
+    "query": {
+      "question": "How many inhabitants are reported for the town of Corfu?",
+      "rooms": [
+        "geographical-dimensions",
+        "technical-outcomes"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n51",
+          "text": "We timed the first Corfu audio export at 94 seconds. Enabling the cache brought it down to 26 seconds."
+        },
+        {
+          "id": "n45",
+          "text": "Jon suggested that we title the recording of the Greenwich rehearsal Nightfall."
+        }
+      ],
+      "candidates": 7
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-individual",
+    "number": 27,
+    "query": {
+      "question": "What was the color of the filter Fred promised to bring to the Detroit rehearsal?",
+      "rooms": [
+        "geographical-dimensions",
+        "technical-outcomes"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n45",
+          "text": "Jon suggested that we title the recording of the Greenwich rehearsal Nightfall."
+        },
+        {
+          "id": "n14",
+          "text": "Fred asked to borrow the projector that overheated during setup for his film club."
+        }
+      ],
+      "candidates": 7
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-individual",
+    "number": 28,
+    "query": {
+      "question": "Which day in May did Jon's reading group schedule its meeting for?",
+      "rooms": [
+        "geographical-dimensions"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n05",
+          "text": "Mount Davidson, which rises some 9000 feet above the sea."
+        },
+        {
+          "id": "n14",
+          "text": "Fred asked to borrow the projector that overheated during setup for his film club."
+        }
+      ],
+      "candidates": 5
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-individual",
+    "number": 29,
+    "query": {
+      "question": "How many miles long is the lake Jon picked as his first choice for the documentary?",
+      "rooms": [
+        "geographical-dimensions"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n14",
+          "text": "Fred asked to borrow the projector that overheated during setup for his film club."
+        },
+        {
+          "id": "n51",
+          "text": "We timed the first Corfu audio export at 94 seconds. Enabling the cache brought it down to 26 seconds."
+        }
+      ],
+      "candidates": 5
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-individual",
+    "number": 30,
+    "query": {
+      "question": "What number was on the studio locker where Mira wanted the spare projector left?",
+      "rooms": [
+        "geographical-dimensions",
+        "technical-outcomes"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n27",
+          "text": "Our Greenwich studio rehearsal ran for 68 minutes. The spare projector failed after the interval."
+        },
+        {
+          "id": "n14",
+          "text": "Fred asked to borrow the projector that overheated during setup for his film club."
+        }
+      ],
+      "candidates": 7
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-individual",
+    "number": 31,
+    "query": {
+      "question": "In which year was the older of Thomas Mann and Samuel Lover born?",
+      "rooms": [
+        "geographical-dimensions",
+        "technical-outcomes"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n05",
+          "text": "Mount Davidson, which rises some 9000 feet above the sea."
+        },
+        {
+          "id": "n42",
+          "text": "Mira recommended the poem Venus and Adonis for the opening recital."
+        }
+      ],
+      "candidates": 7
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-individual",
+    "number": 32,
+    "query": {
+      "question": "What color was the trunk used to pack the mixer after the Davidson sound check?",
+      "rooms": [
+        "geographical-dimensions",
+        "technical-outcomes"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n05",
+          "text": "Mount Davidson, which rises some 9000 feet above the sea."
+        },
+        {
+          "id": "n27",
+          "text": "Our Greenwich studio rehearsal ran for 68 minutes. The spare projector failed after the interval."
+        }
+      ],
+      "candidates": 7
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-individual",
+    "number": 33,
+    "query": {
+      "question": "Who was the architect of the Royal Observatory at Greenwich?",
+      "rooms": [
+        "geographical-dimensions",
+        "technical-setup"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n29",
+          "text": "The Royal Observatory at Greenwich was founded in 1675."
+        },
+        {
+          "id": "n08",
+          "text": "Mira asked me to reserve the studio called Greenwich for the rehearsal on Saturday."
+        }
+      ],
+      "candidates": 50
+    },
+    "raw": {
+      "answer": "",
+      "sources": []
+    }
+  },
+  {
+    "mode": "shuffled-individual",
+    "number": 34,
+    "query": {
+      "question": "What part was replaced to fix the projector Fred wanted to borrow for his film club?",
+      "rooms": [
+        "geographical-dimensions"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n14",
+          "text": "Fred asked to borrow the projector that overheated during setup for his film club."
+        },
+        {
+          "id": "n27",
+          "text": "Our Greenwich studio rehearsal ran for 68 minutes. The spare projector failed after the interval."
+        }
+      ],
+      "candidates": 5
+    },
+    "raw": {
+      "answer": "projector",
+      "sources": [
+        "n14",
+        "n27"
+      ]
+    }
+  },
+  {
+    "mode": "shuffled-individual",
+    "number": 35,
+    "query": {
+      "question": "How many minutes did the Greenwich studio rehearsal last?",
+      "rooms": [
+        "geographical-dimensions"
+      ],
+      "limit": 2
+    },
+    "result": {
+      "hits": [
+        {
+          "id": "n27",
+          "text": "Our Greenwich studio rehearsal ran for 68 minutes. The spare projector failed after the interval."
+        },
+        {
+          "id": "n05",
+          "text": "Mount Davidson, which rises some 9000 feet above the sea."
+        }
+      ],
+      "candidates": 5
+    },
+    "raw": {
+      "answer": "68",
+      "sources": [
+        "n27"
+      ]
+    }
+  }
+]

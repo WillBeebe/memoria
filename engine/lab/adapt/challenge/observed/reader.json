@@ -1,0 +1,4243 @@
+[
+  {
+    "mode": "flat",
+    "reader": "original",
+    "question": "Which species of moth visits the reserve's spotted orchid at night?",
+    "hits": [
+      {
+        "id": "x135",
+        "text": "The reserve's only orchid pollinated by a nocturnal moth is a spotted variety known as Briar Bell."
+      },
+      {
+        "id": "n118",
+        "text": "Jon chose Orchard Lights for the fruit growers' reading circle, which meets on Tuesdays."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 194,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "bridge",
+    "question": "Which species of moth visits the reserve's spotted orchid at night?",
+    "hits": [
+      {
+        "id": "x135",
+        "text": "The reserve's only orchid pollinated by a nocturnal moth is a spotted variety known as Briar Bell."
+      },
+      {
+        "id": "n118",
+        "text": "Jon chose Orchard Lights for the fruit growers' reading circle, which meets on Tuesdays."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 293,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "original",
+    "question": "When did observers first hear frogs calling this season at the pond that took in the cranberry bed colony?",
+    "hits": [
+      {
+        "id": "x677",
+        "text": "The marsh frogs in the drained cranberry beds were moved to a pond called Linen Gate."
+      },
+      {
+        "id": "n031",
+        "text": "Our trial at Ridge Radio ended when the cooling fan failed."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 191,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "bridge",
+    "question": "When did observers first hear frogs calling this season at the pond that took in the cranberry bed colony?",
+    "hits": [
+      {
+        "id": "x677",
+        "text": "The marsh frogs in the drained cranberry beds were moved to a pond called Linen Gate."
+      },
+      {
+        "id": "n031",
+        "text": "Our trial at Ridge Radio ended when the cooling fan failed."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 290,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "original",
+    "question": "At what depth did the bore near the abandoned salt pans first hit rock?",
+    "hits": [
+      {
+        "id": "x918",
+        "text": "At Amber Stair the first intact rock came up from a depth of 38 metres. Everything above was loose gravel."
+      },
+      {
+        "id": "x417",
+        "text": "A sample of the white crust on the salt pans contained mostly halite. The drillers packed it in a glass jar."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 204,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "bridge",
+    "question": "At what depth did the bore near the abandoned salt pans first hit rock?",
+    "hits": [
+      {
+        "id": "x918",
+        "text": "At Amber Stair the first intact rock came up from a depth of 38 metres. Everything above was loose gravel."
+      },
+      {
+        "id": "x417",
+        "text": "A sample of the white crust on the salt pans contained mostly halite. The drillers packed it in a glass jar."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 303,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "original",
+    "question": "In what month and year should the comet discovered during an eclipse come back?",
+    "hits": [
+      {
+        "id": "x927",
+        "text": "An amateur watching a solar eclipse spotted a new comet. It appears in the club register as Velvet Pin."
+      },
+      {
+        "id": "x129",
+        "text": "For each feeding of Blue Anvil, the baker weighs out 80 grams of flour and an equal weight of water."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 200,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "bridge",
+    "question": "In what month and year should the comet discovered during an eclipse come back?",
+    "hits": [
+      {
+        "id": "x927",
+        "text": "An amateur watching a solar eclipse spotted a new comet. It appears in the club register as Velvet Pin."
+      },
+      {
+        "id": "x129",
+        "text": "For each feeding of Blue Anvil, the baker weighs out 80 grams of flour and an equal weight of water."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 299,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "original",
+    "question": "Which reflective finish did the island's red dwarf planet hunters get on their main mirror last winter?",
+    "hits": [
+      {
+        "id": "x298",
+        "text": "The optics shop put a layer of bare aluminum on the primary mirror of Dun Aster last winter."
+      },
+      {
+        "id": "x929",
+        "text": "A film of protected silver gives Garnet Lark its reflective surface. The old mirror is now in the foyer."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 200,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "bridge",
+    "question": "Which reflective finish did the island's red dwarf planet hunters get on their main mirror last winter?",
+    "hits": [
+      {
+        "id": "x298",
+        "text": "The optics shop put a layer of bare aluminum on the primary mirror of Dun Aster last winter."
+      },
+      {
+        "id": "x929",
+        "text": "A film of protected silver gives Garnet Lark its reflective surface. The old mirror is now in the foyer."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 299,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "original",
+    "question": "How much time separates consecutive images in the search for lunar flashes?",
+    "hits": [
+      {
+        "id": "x054",
+        "text": "Every clear night the Pale Sickle camera tracks flashes on the dark side of the Moon."
+      },
+      {
+        "id": "x375",
+        "text": "The star atlas team will publish its eclipse supplement in November. Risa Vale drew all the lunar maps."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 191,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "bridge",
+    "question": "How much time separates consecutive images in the search for lunar flashes?",
+    "hits": [
+      {
+        "id": "x054",
+        "text": "Every clear night the Pale Sickle camera tracks flashes on the dark side of the Moon."
+      },
+      {
+        "id": "x375",
+        "text": "The star atlas team will publish its eclipse supplement in November. Risa Vale drew all the lunar maps."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 290,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "original",
+    "question": "How thick was the yellow deposit on the whistling vent when the crew took its second sample?",
+    "hits": [
+      {
+        "id": "x503",
+        "text": "The yellow crust around Tin Orchard proved to be native sulfur. A second scrape gave the same result."
+      },
+      {
+        "id": "x417",
+        "text": "A sample of the white crust on the salt pans contained mostly halite. The drillers packed it in a glass jar."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 204,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "bridge",
+    "question": "How thick was the yellow deposit on the whistling vent when the crew took its second sample?",
+    "hits": [
+      {
+        "id": "x503",
+        "text": "The yellow crust around Tin Orchard proved to be native sulfur. A second scrape gave the same result."
+      },
+      {
+        "id": "x417",
+        "text": "A sample of the white crust on the salt pans contained mostly halite. The drillers packed it in a glass jar."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 303,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "original",
+    "question": "Which wood are the shelves made of in the ripening room for the ridged ewe's milk cheese?",
+    "hits": [
+      {
+        "id": "x273",
+        "text": "The dairy's only cheese made entirely from ewe's milk is Birch Lantern, a little wheel with a ridged edge."
+      },
+      {
+        "id": "x694",
+        "text": "Birch Lantern spends seven weeks in the ripening room. The wheels are turned twice a day."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 207,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "bridge",
+    "question": "Which wood are the shelves made of in the ripening room for the ridged ewe's milk cheese?",
+    "hits": [
+      {
+        "id": "x273",
+        "text": "The dairy's only cheese made entirely from ewe's milk is Birch Lantern, a little wheel with a ridged edge."
+      },
+      {
+        "id": "x694",
+        "text": "Birch Lantern spends seven weeks in the ripening room. The wheels are turned twice a day."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 306,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "original",
+    "question": "Which mineral made up most of the white deposit on the salt pans?",
+    "hits": [
+      {
+        "id": "x417",
+        "text": "A sample of the white crust on the salt pans contained mostly halite. The drillers packed it in a glass jar."
+      },
+      {
+        "id": "x408",
+        "text": "Nest cameras on Hazel Rook showed that the most common fish delivered to burrows was capelin."
+      }
+    ],
+    "raw": {
+      "first": "x417",
+      "second": "",
+      "answer": "halite"
+    },
+    "input": 199,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "bridge",
+    "question": "Which mineral made up most of the white deposit on the salt pans?",
+    "hits": [
+      {
+        "id": "x417",
+        "text": "A sample of the white crust on the salt pans contained mostly halite. The drillers packed it in a glass jar."
+      },
+      {
+        "id": "x408",
+        "text": "Nest cameras on Hazel Rook showed that the most common fish delivered to burrows was capelin."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 298,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "original",
+    "question": "How long does the dairy age its all-sheep cheese?",
+    "hits": [
+      {
+        "id": "x273",
+        "text": "The dairy's only cheese made entirely from ewe's milk is Birch Lantern, a little wheel with a ridged edge."
+      },
+      {
+        "id": "x375",
+        "text": "The star atlas team will publish its eclipse supplement in November. Risa Vale drew all the lunar maps."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 198,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "bridge",
+    "question": "How long does the dairy age its all-sheep cheese?",
+    "hits": [
+      {
+        "id": "x273",
+        "text": "The dairy's only cheese made entirely from ewe's milk is Birch Lantern, a little wheel with a ridged edge."
+      },
+      {
+        "id": "x375",
+        "text": "The star atlas team will publish its eclipse supplement in November. Risa Vale drew all the lunar maps."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 297,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "original",
+    "question": "What coating is on the mirror of the telescope used to watch comets after the avalanche?",
+    "hits": [
+      {
+        "id": "x449",
+        "text": "The school telescope has a gold coating on its secondary mirror. Students use it to image lunar craters in the infrared."
+      },
+      {
+        "id": "x314",
+        "text": "Since the avalanche, the comet patrol has been using the Garnet Lark telescope. Its dome still opens by hand."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 205,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "bridge",
+    "question": "What coating is on the mirror of the telescope used to watch comets after the avalanche?",
+    "hits": [
+      {
+        "id": "x449",
+        "text": "The school telescope has a gold coating on its secondary mirror. Students use it to image lunar craters in the infrared."
+      },
+      {
+        "id": "x314",
+        "text": "Since the avalanche, the comet patrol has been using the Garnet Lark telescope. Its dome still opens by hand."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 304,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "original",
+    "question": "Who illustrated the Moon for the star atlas eclipse supplement?",
+    "hits": [
+      {
+        "id": "x375",
+        "text": "The star atlas team will publish its eclipse supplement in November. Risa Vale drew all the lunar maps."
+      },
+      {
+        "id": "x054",
+        "text": "Every clear night the Pale Sickle camera tracks flashes on the dark side of the Moon."
+      }
+    ],
+    "raw": {
+      "first": "x375",
+      "second": "",
+      "answer": "Risa Vale"
+    },
+    "input": 189,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "bridge",
+    "question": "Who illustrated the Moon for the star atlas eclipse supplement?",
+    "hits": [
+      {
+        "id": "x375",
+        "text": "The star atlas team will publish its eclipse supplement in November. Risa Vale drew all the lunar maps."
+      },
+      {
+        "id": "x054",
+        "text": "Every clear night the Pale Sickle camera tracks flashes on the dark side of the Moon."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 288,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "original",
+    "question": "Which spirit do the dairy workers use on the round wheels of goat cheese?",
+    "hits": [
+      {
+        "id": "x343",
+        "text": "Dairy staff rub the round goat cheeses with plum brandy. The square ones keep their natural rind."
+      },
+      {
+        "id": "x273",
+        "text": "The dairy's only cheese made entirely from ewe's milk is Birch Lantern, a little wheel with a ridged edge."
+      }
+    ],
+    "raw": {
+      "first": "x343",
+      "second": "",
+      "answer": "plum brandy"
+    },
+    "input": 201,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "bridge",
+    "question": "Which spirit do the dairy workers use on the round wheels of goat cheese?",
+    "hits": [
+      {
+        "id": "x343",
+        "text": "Dairy staff rub the round goat cheeses with plum brandy. The square ones keep their natural rind."
+      },
+      {
+        "id": "x273",
+        "text": "The dairy's only cheese made entirely from ewe's milk is Birch Lantern, a little wheel with a ridged edge."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 300,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "original",
+    "question": "Where does the cliff orchard send fallen apples for vinegar?",
+    "hits": [
+      {
+        "id": "x610",
+        "text": "The cliff orchard sends its windfalls to Elm Wharf for vinegar making. The late harvest goes straight to the cider house."
+      },
+      {
+        "id": "x532",
+        "text": "Of all our cider presses, only Saffron Mill can handle the hard little apples from the cliff orchard."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 200,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "bridge",
+    "question": "Where does the cliff orchard send fallen apples for vinegar?",
+    "hits": [
+      {
+        "id": "x610",
+        "text": "The cliff orchard sends its windfalls to Elm Wharf for vinegar making. The late harvest goes straight to the cider house."
+      },
+      {
+        "id": "x532",
+        "text": "Of all our cider presses, only Saffron Mill can handle the hard little apples from the cliff orchard."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 299,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "original",
+    "question": "Which mineral forms the deposit at the caldera vent that whistles in the evening?",
+    "hits": [
+      {
+        "id": "x704",
+        "text": "On the west face of the caldera, a vent known as Tin Orchard whistles at dusk."
+      },
+      {
+        "id": "n167",
+        "text": "Nora proposed Waiting for Sparrows for the evening drama group, which meets on Mondays."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 194,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "bridge",
+    "question": "Which mineral forms the deposit at the caldera vent that whistles in the evening?",
+    "hits": [
+      {
+        "id": "x704",
+        "text": "On the west face of the caldera, a vent known as Tin Orchard whistles at dusk."
+      },
+      {
+        "id": "n167",
+        "text": "Nora proposed Waiting for Sparrows for the evening drama group, which meets on Mondays."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 293,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "original",
+    "question": "Which fish topped the menu for chicks on the island in the north coast puffin study?",
+    "hits": [
+      {
+        "id": "x723",
+        "text": "From the blind at Sable Apron we could see that nearly every fish the adults brought to their chicks was a sand eel."
+      },
+      {
+        "id": "x986",
+        "text": "The north coast puffin survey covers a single islet, Hazel Rook. Visitors may land only after the breeding season."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 209,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "bridge",
+    "question": "Which fish topped the menu for chicks on the island in the north coast puffin study?",
+    "hits": [
+      {
+        "id": "x723",
+        "text": "From the blind at Sable Apron we could see that nearly every fish the adults brought to their chicks was a sand eel."
+      },
+      {
+        "id": "x986",
+        "text": "The north coast puffin survey covers a single islet, Hazel Rook. Visitors may land only after the breeding season."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 308,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "original",
+    "question": "Which fungus does the reserve's moth-pollinated orchid need in order to sprout?",
+    "hits": [
+      {
+        "id": "x135",
+        "text": "The reserve's only orchid pollinated by a nocturnal moth is a spotted variety known as Briar Bell."
+      },
+      {
+        "id": "n115",
+        "text": "Sam rode Nutmeg to collect the stationery order."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 192,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "bridge",
+    "question": "Which fungus does the reserve's moth-pollinated orchid need in order to sprout?",
+    "hits": [
+      {
+        "id": "x135",
+        "text": "The reserve's only orchid pollinated by a nocturnal moth is a spotted variety known as Briar Bell."
+      },
+      {
+        "id": "n115",
+        "text": "Sam rode Nutmeg to collect the stationery order."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 291,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "original",
+    "question": "How far below the surface did the crew strike solid rock under the flooded quarry?",
+    "hits": [
+      {
+        "id": "x496",
+        "text": "In the log for Reed Cabinet the transition from sand to solid bedrock occurs at 61 metres below ground."
+      },
+      {
+        "id": "x323",
+        "text": "Only one borehole reached bedrock beneath the flooded quarry. It is marked Amber Stair on the survey plan."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 201,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "bridge",
+    "question": "How far below the surface did the crew strike solid rock under the flooded quarry?",
+    "hits": [
+      {
+        "id": "x496",
+        "text": "In the log for Reed Cabinet the transition from sand to solid bedrock occurs at 61 metres below ground."
+      },
+      {
+        "id": "x323",
+        "text": "Only one borehole reached bedrock beneath the flooded quarry. It is marked Amber Stair on the survey plan."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 300,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "original",
+    "question": "On what date did the frogs at the new beaver pool above the dam start calling, according to the recorder?",
+    "hits": [
+      {
+        "id": "x892",
+        "text": "Above the low dam the beavers have made a new pool. Local frog watchers call it Moss Parlor."
+      },
+      {
+        "id": "x226",
+        "text": "The recorder at Moss Parlor picked up the season's earliest frog calls on May 3."
+      }
+    ],
+    "raw": {
+      "first": "x226",
+      "second": "",
+      "answer": "May 3"
+    },
+    "input": 203,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "bridge",
+    "question": "On what date did the frogs at the new beaver pool above the dam start calling, according to the recorder?",
+    "hits": [
+      {
+        "id": "x892",
+        "text": "Above the low dam the beavers have made a new pool. Local frog watchers call it Moss Parlor."
+      },
+      {
+        "id": "x226",
+        "text": "The recorder at Moss Parlor picked up the season's earliest frog calls on May 3."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 302,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "original",
+    "question": "How much time does the square cheese sold at the night market take to ripen?",
+    "hits": [
+      {
+        "id": "x921",
+        "text": "For the night market we press a goat curd into square molds and sell the resulting cheese as Copper Tern."
+      },
+      {
+        "id": "n103",
+        "text": "The tram named Night Heron terminates at Fleet Square."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 190,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "bridge",
+    "question": "How much time does the square cheese sold at the night market take to ripen?",
+    "hits": [
+      {
+        "id": "x921",
+        "text": "For the night market we press a goat curd into square molds and sell the resulting cheese as Copper Tern."
+      },
+      {
+        "id": "n103",
+        "text": "The tram named Night Heron terminates at Fleet Square."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 289,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "original",
+    "question": "What was the water temperature at the spring equinox at the spring that runs through August on the lava plain?",
+    "hits": [
+      {
+        "id": "x376",
+        "text": "The only spring on the lava plain that still runs in August is Marble Otter. Herders camp just downstream."
+      },
+      {
+        "id": "x964",
+        "text": "During the spring equinox we measured a discharge of 14 litres per minute at Marble Otter."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 205,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "bridge",
+    "question": "What was the water temperature at the spring equinox at the spring that runs through August on the lava plain?",
+    "hits": [
+      {
+        "id": "x376",
+        "text": "The only spring on the lava plain that still runs in August is Marble Otter. Herders camp just downstream."
+      },
+      {
+        "id": "x964",
+        "text": "During the spring equinox we measured a discharge of 14 litres per minute at Marble Otter."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 304,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "original",
+    "question": "What mineral coats the lip of the vent behind the bathhouse ruins?",
+    "hits": [
+      {
+        "id": "x014",
+        "text": "A steam outlet behind the ruined bathhouse goes by the name Ash Window. It falls silent at high tide."
+      },
+      {
+        "id": "x704",
+        "text": "On the west face of the caldera, a vent known as Tin Orchard whistles at dusk."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 195,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "bridge",
+    "question": "What mineral coats the lip of the vent behind the bathhouse ruins?",
+    "hits": [
+      {
+        "id": "x014",
+        "text": "A steam outlet behind the ruined bathhouse goes by the name Ash Window. It falls silent at high tide."
+      },
+      {
+        "id": "x704",
+        "text": "On the west face of the caldera, a vent known as Tin Orchard whistles at dusk."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 294,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "original",
+    "question": "What kind of fish do the young terns mainly eat at the nesting site they moved to during pier work?",
+    "hits": [
+      {
+        "id": "x363",
+        "text": "The colony of terns displaced by the pier repairs now nests on a shingle bank called Sable Apron."
+      },
+      {
+        "id": "n030",
+        "text": "The survey called Valley Census recorded 126 nesting pairs."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 197,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "bridge",
+    "question": "What kind of fish do the young terns mainly eat at the nesting site they moved to during pier work?",
+    "hits": [
+      {
+        "id": "x363",
+        "text": "The colony of terns displaced by the pier repairs now nests on a shingle bank called Sable Apron."
+      },
+      {
+        "id": "n030",
+        "text": "The survey called Valley Census recorded 126 nesting pairs."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 296,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "original",
+    "question": "How much flour goes into one refreshment of the starter reserved for the ferry's rye bread?",
+    "hits": [
+      {
+        "id": "x504",
+        "text": "The bakery keeps one sourdough culture just for the rye loaves it sends out on the morning ferry. Its name is Blue Anvil."
+      },
+      {
+        "id": "x854",
+        "text": "Mallow Drum needs 125 grams of flour at each refreshment, even on quiet mornings."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 210,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "bridge",
+    "question": "How much flour goes into one refreshment of the starter reserved for the ferry's rye bread?",
+    "hits": [
+      {
+        "id": "x504",
+        "text": "The bakery keeps one sourdough culture just for the rye loaves it sends out on the morning ferry. Its name is Blue Anvil."
+      },
+      {
+        "id": "x854",
+        "text": "Mallow Drum needs 125 grams of flour at each refreshment, even on quiet mornings."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 309,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "original",
+    "question": "How fast was water flowing at the spring equinox from the lava plain's only August water source?",
+    "hits": [
+      {
+        "id": "x376",
+        "text": "The only spring on the lava plain that still runs in August is Marble Otter. Herders camp just downstream."
+      },
+      {
+        "id": "x964",
+        "text": "During the spring equinox we measured a discharge of 14 litres per minute at Marble Otter."
+      }
+    ],
+    "raw": {
+      "first": "x964",
+      "second": "",
+      "answer": "14 litres per minute"
+    },
+    "input": 203,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "bridge",
+    "question": "How fast was water flowing at the spring equinox from the lava plain's only August water source?",
+    "hits": [
+      {
+        "id": "x376",
+        "text": "The only spring on the lava plain that still runs in August is Marble Otter. Herders camp just downstream."
+      },
+      {
+        "id": "x964",
+        "text": "During the spring equinox we measured a discharge of 14 litres per minute at Marble Otter."
+      }
+    ],
+    "proposal": {
+      "link": "Marble Otter",
+      "answer": "14",
+      "sources": [
+        "x376",
+        "x964"
+      ]
+    },
+    "input": 302,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "original",
+    "question": "When is the boat survey of south coast puffins?",
+    "hits": [
+      {
+        "id": "x713",
+        "text": "On the south coast, the puffin count is made from a boat on June 8. The terns are counted from shore the next day."
+      },
+      {
+        "id": "n031",
+        "text": "Our trial at Ridge Radio ended when the cooling fan failed."
+      }
+    ],
+    "raw": {
+      "first": "x713",
+      "second": "",
+      "answer": "June 8"
+    },
+    "input": 192,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "bridge",
+    "question": "When is the boat survey of south coast puffins?",
+    "hits": [
+      {
+        "id": "x713",
+        "text": "On the south coast, the puffin count is made from a boat on June 8. The terns are counted from shore the next day."
+      },
+      {
+        "id": "n031",
+        "text": "Our trial at Ridge Radio ended when the cooling fan failed."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 291,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "original",
+    "question": "What weight of flour do the bakers use each time they feed the culture for the railway's spelt rolls?",
+    "hits": [
+      {
+        "id": "x129",
+        "text": "For each feeding of Blue Anvil, the baker weighs out 80 grams of flour and an equal weight of water."
+      },
+      {
+        "id": "x242",
+        "text": "The spelt rolls for the overnight trains rise on a starter known in the bakehouse as Mallow Drum."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 209,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "bridge",
+    "question": "What weight of flour do the bakers use each time they feed the culture for the railway's spelt rolls?",
+    "hits": [
+      {
+        "id": "x129",
+        "text": "For each feeding of Blue Anvil, the baker weighs out 80 grams of flour and an equal weight of water."
+      },
+      {
+        "id": "x242",
+        "text": "The spelt rolls for the overnight trains rise on a starter known in the bakehouse as Mallow Drum."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 308,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "original",
+    "question": "What material filters the juice coming off the press for cliff orchard fruit?",
+    "hits": [
+      {
+        "id": "n118",
+        "text": "Jon chose Orchard Lights for the fruit growers' reading circle, which meets on Tuesdays."
+      },
+      {
+        "id": "n116",
+        "text": "A glass baffle kept rain off the Westgate weather sensor."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 185,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "bridge",
+    "question": "What material filters the juice coming off the press for cliff orchard fruit?",
+    "hits": [
+      {
+        "id": "n118",
+        "text": "Jon chose Orchard Lights for the fruit growers' reading circle, which meets on Tuesdays."
+      },
+      {
+        "id": "n116",
+        "text": "A glass baffle kept rain off the Westgate weather sensor."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 284,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "original",
+    "question": "How long does the camera in the old lighthouse wait between shots of meteors?",
+    "hits": [
+      {
+        "id": "x079",
+        "text": "We moved Brass Kettle into the old lighthouse to photograph meteor trails over the sound."
+      },
+      {
+        "id": "x302",
+        "text": "The gap between exposures on Brass Kettle is fixed at 12 seconds. A bell marks the start of each exposure."
+      }
+    ],
+    "raw": {
+      "first": "x302",
+      "second": "",
+      "answer": "12 seconds"
+    },
+    "input": 200,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "bridge",
+    "question": "How long does the camera in the old lighthouse wait between shots of meteors?",
+    "hits": [
+      {
+        "id": "x079",
+        "text": "We moved Brass Kettle into the old lighthouse to photograph meteor trails over the sound."
+      },
+      {
+        "id": "x302",
+        "text": "The gap between exposures on Brass Kettle is fixed at 12 seconds. A bell marks the start of each exposure."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 299,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "original",
+    "question": "What is the diameter of the main mirror on the telescope used by the comet patrol?",
+    "hits": [
+      {
+        "id": "x314",
+        "text": "Since the avalanche, the comet patrol has been using the Garnet Lark telescope. Its dome still opens by hand."
+      },
+      {
+        "id": "x449",
+        "text": "The school telescope has a gold coating on its secondary mirror. Students use it to image lunar craters in the infrared."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 204,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "bridge",
+    "question": "What is the diameter of the main mirror on the telescope used by the comet patrol?",
+    "hits": [
+      {
+        "id": "x314",
+        "text": "Since the avalanche, the comet patrol has been using the Garnet Lark telescope. Its dome still opens by hand."
+      },
+      {
+        "id": "x449",
+        "text": "The school telescope has a gold coating on its secondary mirror. Students use it to image lunar craters in the infrared."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 303,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "original",
+    "question": "Which lighthouse keeper first photographed a meteor over the sound?",
+    "hits": [
+      {
+        "id": "x079",
+        "text": "We moved Brass Kettle into the old lighthouse to photograph meteor trails over the sound."
+      },
+      {
+        "id": "n075",
+        "text": "The costume cupboard for The Kite Keeper is in room 509."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 185,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "bridge",
+    "question": "Which lighthouse keeper first photographed a meteor over the sound?",
+    "hits": [
+      {
+        "id": "x079",
+        "text": "We moved Brass Kettle into the old lighthouse to photograph meteor trails over the sound."
+      },
+      {
+        "id": "n075",
+        "text": "The costume cupboard for The Kite Keeper is in room 509."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 284,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "original",
+    "question": "What do the nursery workers use as a growing medium for striped orchids?",
+    "hits": [
+      {
+        "id": "x515",
+        "text": "The marsh nursery grows its spotted orchids in trays of crushed brick. It uses pine bark for the striped ones."
+      },
+      {
+        "id": "x449",
+        "text": "The school telescope has a gold coating on its secondary mirror. Students use it to image lunar craters in the infrared."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 201,
+    "failed": false
+  },
+  {
+    "mode": "flat",
+    "reader": "bridge",
+    "question": "What do the nursery workers use as a growing medium for striped orchids?",
+    "hits": [
+      {
+        "id": "x515",
+        "text": "The marsh nursery grows its spotted orchids in trays of crushed brick. It uses pine bark for the striped ones."
+      },
+      {
+        "id": "x449",
+        "text": "The school telescope has a gold coating on its secondary mirror. Students use it to image lunar craters in the infrared."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 300,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "original",
+    "question": "Which species of moth visits the reserve's spotted orchid at night?",
+    "hits": [
+      {
+        "id": "x135",
+        "text": "The reserve's only orchid pollinated by a nocturnal moth is a spotted variety known as Briar Bell."
+      },
+      {
+        "id": "x779",
+        "text": "Briar Bell seeds will germinate here only in the presence of a fungus the nursery calls ghost thread."
+      }
+    ],
+    "raw": {
+      "first": "x135",
+      "second": "",
+      "answer": "Briar Bell"
+    },
+    "input": 198,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "bridge",
+    "question": "Which species of moth visits the reserve's spotted orchid at night?",
+    "hits": [
+      {
+        "id": "x135",
+        "text": "The reserve's only orchid pollinated by a nocturnal moth is a spotted variety known as Briar Bell."
+      },
+      {
+        "id": "x779",
+        "text": "Briar Bell seeds will germinate here only in the presence of a fungus the nursery calls ghost thread."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 297,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "original",
+    "question": "When did observers first hear frogs calling this season at the pond that took in the cranberry bed colony?",
+    "hits": [
+      {
+        "id": "x677",
+        "text": "The marsh frogs in the drained cranberry beds were moved to a pond called Linen Gate."
+      },
+      {
+        "id": "x011",
+        "text": "At Linen Gate the first frog chorus of the season was heard on April 17, after a warm shower."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 203,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "bridge",
+    "question": "When did observers first hear frogs calling this season at the pond that took in the cranberry bed colony?",
+    "hits": [
+      {
+        "id": "x677",
+        "text": "The marsh frogs in the drained cranberry beds were moved to a pond called Linen Gate."
+      },
+      {
+        "id": "x011",
+        "text": "At Linen Gate the first frog chorus of the season was heard on April 17, after a warm shower."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 302,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "original",
+    "question": "At what depth did the bore near the abandoned salt pans first hit rock?",
+    "hits": [
+      {
+        "id": "x918",
+        "text": "At Amber Stair the first intact rock came up from a depth of 38 metres. Everything above was loose gravel."
+      },
+      {
+        "id": "x323",
+        "text": "Only one borehole reached bedrock beneath the flooded quarry. It is marked Amber Stair on the survey plan."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 202,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "bridge",
+    "question": "At what depth did the bore near the abandoned salt pans first hit rock?",
+    "hits": [
+      {
+        "id": "x918",
+        "text": "At Amber Stair the first intact rock came up from a depth of 38 metres. Everything above was loose gravel."
+      },
+      {
+        "id": "x323",
+        "text": "Only one borehole reached bedrock beneath the flooded quarry. It is marked Amber Stair on the survey plan."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 301,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "original",
+    "question": "In what month and year should the comet discovered during an eclipse come back?",
+    "hits": [
+      {
+        "id": "x927",
+        "text": "An amateur watching a solar eclipse spotted a new comet. It appears in the club register as Velvet Pin."
+      },
+      {
+        "id": "x746",
+        "text": "The orbit fitted to Velvet Pin predicts another visit in March 2186."
+      }
+    ],
+    "raw": {
+      "first": "x746",
+      "second": "",
+      "answer": "March 2186"
+    },
+    "input": 192,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "bridge",
+    "question": "In what month and year should the comet discovered during an eclipse come back?",
+    "hits": [
+      {
+        "id": "x927",
+        "text": "An amateur watching a solar eclipse spotted a new comet. It appears in the club register as Velvet Pin."
+      },
+      {
+        "id": "x746",
+        "text": "The orbit fitted to Velvet Pin predicts another visit in March 2186."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 291,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "original",
+    "question": "Which reflective finish did the island's red dwarf planet hunters get on their main mirror last winter?",
+    "hits": [
+      {
+        "id": "x298",
+        "text": "The optics shop put a layer of bare aluminum on the primary mirror of Dun Aster last winter."
+      },
+      {
+        "id": "x699",
+        "text": "In the quest for planets around red dwarfs, the island team relies on a telescope called Dun Aster."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 198,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "bridge",
+    "question": "Which reflective finish did the island's red dwarf planet hunters get on their main mirror last winter?",
+    "hits": [
+      {
+        "id": "x298",
+        "text": "The optics shop put a layer of bare aluminum on the primary mirror of Dun Aster last winter."
+      },
+      {
+        "id": "x699",
+        "text": "In the quest for planets around red dwarfs, the island team relies on a telescope called Dun Aster."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 297,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "original",
+    "question": "How much time separates consecutive images in the search for lunar flashes?",
+    "hits": [
+      {
+        "id": "x054",
+        "text": "Every clear night the Pale Sickle camera tracks flashes on the dark side of the Moon."
+      },
+      {
+        "id": "x983",
+        "text": "Pale Sickle writes a new frame to disk every 45 milliseconds during a run."
+      }
+    ],
+    "raw": {
+      "first": "x983",
+      "second": "",
+      "answer": "45 milliseconds"
+    },
+    "input": 188,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "bridge",
+    "question": "How much time separates consecutive images in the search for lunar flashes?",
+    "hits": [
+      {
+        "id": "x054",
+        "text": "Every clear night the Pale Sickle camera tracks flashes on the dark side of the Moon."
+      },
+      {
+        "id": "x983",
+        "text": "Pale Sickle writes a new frame to disk every 45 milliseconds during a run."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "45",
+      "sources": [
+        "x983"
+      ]
+    },
+    "input": 287,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "original",
+    "question": "How thick was the yellow deposit on the whistling vent when the crew took its second sample?",
+    "hits": [
+      {
+        "id": "x503",
+        "text": "The yellow crust around Tin Orchard proved to be native sulfur. A second scrape gave the same result."
+      },
+      {
+        "id": "x704",
+        "text": "On the west face of the caldera, a vent known as Tin Orchard whistles at dusk."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 199,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "bridge",
+    "question": "How thick was the yellow deposit on the whistling vent when the crew took its second sample?",
+    "hits": [
+      {
+        "id": "x503",
+        "text": "The yellow crust around Tin Orchard proved to be native sulfur. A second scrape gave the same result."
+      },
+      {
+        "id": "x704",
+        "text": "On the west face of the caldera, a vent known as Tin Orchard whistles at dusk."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 298,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "original",
+    "question": "Which wood are the shelves made of in the ripening room for the ridged ewe's milk cheese?",
+    "hits": [
+      {
+        "id": "x273",
+        "text": "The dairy's only cheese made entirely from ewe's milk is Birch Lantern, a little wheel with a ridged edge."
+      },
+      {
+        "id": "x694",
+        "text": "Birch Lantern spends seven weeks in the ripening room. The wheels are turned twice a day."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 207,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "bridge",
+    "question": "Which wood are the shelves made of in the ripening room for the ridged ewe's milk cheese?",
+    "hits": [
+      {
+        "id": "x273",
+        "text": "The dairy's only cheese made entirely from ewe's milk is Birch Lantern, a little wheel with a ridged edge."
+      },
+      {
+        "id": "x694",
+        "text": "Birch Lantern spends seven weeks in the ripening room. The wheels are turned twice a day."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 306,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "original",
+    "question": "Which mineral made up most of the white deposit on the salt pans?",
+    "hits": [
+      {
+        "id": "x417",
+        "text": "A sample of the white crust on the salt pans contained mostly halite. The drillers packed it in a glass jar."
+      },
+      {
+        "id": "x524",
+        "text": "The drilling crew named the test hole beside the disused salt pans Reed Cabinet after the nearby bird hide."
+      }
+    ],
+    "raw": {
+      "first": "x417",
+      "second": "",
+      "answer": "halite"
+    },
+    "input": 199,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "bridge",
+    "question": "Which mineral made up most of the white deposit on the salt pans?",
+    "hits": [
+      {
+        "id": "x417",
+        "text": "A sample of the white crust on the salt pans contained mostly halite. The drillers packed it in a glass jar."
+      },
+      {
+        "id": "x524",
+        "text": "The drilling crew named the test hole beside the disused salt pans Reed Cabinet after the nearby bird hide."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "halite",
+      "sources": [
+        "x417"
+      ]
+    },
+    "input": 298,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "original",
+    "question": "How long does the dairy age its all-sheep cheese?",
+    "hits": [
+      {
+        "id": "x273",
+        "text": "The dairy's only cheese made entirely from ewe's milk is Birch Lantern, a little wheel with a ridged edge."
+      },
+      {
+        "id": "x694",
+        "text": "Birch Lantern spends seven weeks in the ripening room. The wheels are turned twice a day."
+      }
+    ],
+    "raw": {
+      "first": "x694",
+      "second": "",
+      "answer": "seven weeks"
+    },
+    "input": 198,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "bridge",
+    "question": "How long does the dairy age its all-sheep cheese?",
+    "hits": [
+      {
+        "id": "x273",
+        "text": "The dairy's only cheese made entirely from ewe's milk is Birch Lantern, a little wheel with a ridged edge."
+      },
+      {
+        "id": "x694",
+        "text": "Birch Lantern spends seven weeks in the ripening room. The wheels are turned twice a day."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 297,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "original",
+    "question": "What coating is on the mirror of the telescope used to watch comets after the avalanche?",
+    "hits": [
+      {
+        "id": "x449",
+        "text": "The school telescope has a gold coating on its secondary mirror. Students use it to image lunar craters in the infrared."
+      },
+      {
+        "id": "x314",
+        "text": "Since the avalanche, the comet patrol has been using the Garnet Lark telescope. Its dome still opens by hand."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 205,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "bridge",
+    "question": "What coating is on the mirror of the telescope used to watch comets after the avalanche?",
+    "hits": [
+      {
+        "id": "x449",
+        "text": "The school telescope has a gold coating on its secondary mirror. Students use it to image lunar craters in the infrared."
+      },
+      {
+        "id": "x314",
+        "text": "Since the avalanche, the comet patrol has been using the Garnet Lark telescope. Its dome still opens by hand."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 304,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "original",
+    "question": "Who illustrated the Moon for the star atlas eclipse supplement?",
+    "hits": [
+      {
+        "id": "x375",
+        "text": "The star atlas team will publish its eclipse supplement in November. Risa Vale drew all the lunar maps."
+      },
+      {
+        "id": "x054",
+        "text": "Every clear night the Pale Sickle camera tracks flashes on the dark side of the Moon."
+      }
+    ],
+    "raw": {
+      "first": "x375",
+      "second": "",
+      "answer": "Risa Vale"
+    },
+    "input": 189,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "bridge",
+    "question": "Who illustrated the Moon for the star atlas eclipse supplement?",
+    "hits": [
+      {
+        "id": "x375",
+        "text": "The star atlas team will publish its eclipse supplement in November. Risa Vale drew all the lunar maps."
+      },
+      {
+        "id": "x054",
+        "text": "Every clear night the Pale Sickle camera tracks flashes on the dark side of the Moon."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 288,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "original",
+    "question": "Which spirit do the dairy workers use on the round wheels of goat cheese?",
+    "hits": [
+      {
+        "id": "x343",
+        "text": "Dairy staff rub the round goat cheeses with plum brandy. The square ones keep their natural rind."
+      },
+      {
+        "id": "x273",
+        "text": "The dairy's only cheese made entirely from ewe's milk is Birch Lantern, a little wheel with a ridged edge."
+      }
+    ],
+    "raw": {
+      "first": "x343",
+      "second": "",
+      "answer": "plum brandy"
+    },
+    "input": 201,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "bridge",
+    "question": "Which spirit do the dairy workers use on the round wheels of goat cheese?",
+    "hits": [
+      {
+        "id": "x343",
+        "text": "Dairy staff rub the round goat cheeses with plum brandy. The square ones keep their natural rind."
+      },
+      {
+        "id": "x273",
+        "text": "The dairy's only cheese made entirely from ewe's milk is Birch Lantern, a little wheel with a ridged edge."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 300,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "original",
+    "question": "Where does the cliff orchard send fallen apples for vinegar?",
+    "hits": [
+      {
+        "id": "x610",
+        "text": "The cliff orchard sends its windfalls to Elm Wharf for vinegar making. The late harvest goes straight to the cider house."
+      },
+      {
+        "id": "x532",
+        "text": "Of all our cider presses, only Saffron Mill can handle the hard little apples from the cliff orchard."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 200,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "bridge",
+    "question": "Where does the cliff orchard send fallen apples for vinegar?",
+    "hits": [
+      {
+        "id": "x610",
+        "text": "The cliff orchard sends its windfalls to Elm Wharf for vinegar making. The late harvest goes straight to the cider house."
+      },
+      {
+        "id": "x532",
+        "text": "Of all our cider presses, only Saffron Mill can handle the hard little apples from the cliff orchard."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 299,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "original",
+    "question": "Which mineral forms the deposit at the caldera vent that whistles in the evening?",
+    "hits": [
+      {
+        "id": "x704",
+        "text": "On the west face of the caldera, a vent known as Tin Orchard whistles at dusk."
+      },
+      {
+        "id": "x503",
+        "text": "The yellow crust around Tin Orchard proved to be native sulfur. A second scrape gave the same result."
+      }
+    ],
+    "raw": {
+      "first": "x503",
+      "second": "",
+      "answer": "sulfur"
+    },
+    "input": 196,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "bridge",
+    "question": "Which mineral forms the deposit at the caldera vent that whistles in the evening?",
+    "hits": [
+      {
+        "id": "x704",
+        "text": "On the west face of the caldera, a vent known as Tin Orchard whistles at dusk."
+      },
+      {
+        "id": "x503",
+        "text": "The yellow crust around Tin Orchard proved to be native sulfur. A second scrape gave the same result."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 295,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "original",
+    "question": "Which fish topped the menu for chicks on the island in the north coast puffin study?",
+    "hits": [
+      {
+        "id": "x723",
+        "text": "From the blind at Sable Apron we could see that nearly every fish the adults brought to their chicks was a sand eel."
+      },
+      {
+        "id": "x986",
+        "text": "The north coast puffin survey covers a single islet, Hazel Rook. Visitors may land only after the breeding season."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 209,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "bridge",
+    "question": "Which fish topped the menu for chicks on the island in the north coast puffin study?",
+    "hits": [
+      {
+        "id": "x723",
+        "text": "From the blind at Sable Apron we could see that nearly every fish the adults brought to their chicks was a sand eel."
+      },
+      {
+        "id": "x986",
+        "text": "The north coast puffin survey covers a single islet, Hazel Rook. Visitors may land only after the breeding season."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 308,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "original",
+    "question": "Which fungus does the reserve's moth-pollinated orchid need in order to sprout?",
+    "hits": [
+      {
+        "id": "x135",
+        "text": "The reserve's only orchid pollinated by a nocturnal moth is a spotted variety known as Briar Bell."
+      },
+      {
+        "id": "x779",
+        "text": "Briar Bell seeds will germinate here only in the presence of a fungus the nursery calls ghost thread."
+      }
+    ],
+    "raw": {
+      "first": "x779",
+      "second": "",
+      "answer": "ghost thread"
+    },
+    "input": 203,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "bridge",
+    "question": "Which fungus does the reserve's moth-pollinated orchid need in order to sprout?",
+    "hits": [
+      {
+        "id": "x135",
+        "text": "The reserve's only orchid pollinated by a nocturnal moth is a spotted variety known as Briar Bell."
+      },
+      {
+        "id": "x779",
+        "text": "Briar Bell seeds will germinate here only in the presence of a fungus the nursery calls ghost thread."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 302,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "original",
+    "question": "How far below the surface did the crew strike solid rock under the flooded quarry?",
+    "hits": [
+      {
+        "id": "x496",
+        "text": "In the log for Reed Cabinet the transition from sand to solid bedrock occurs at 61 metres below ground."
+      },
+      {
+        "id": "x524",
+        "text": "The drilling crew named the test hole beside the disused salt pans Reed Cabinet after the nearby bird hide."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 199,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "bridge",
+    "question": "How far below the surface did the crew strike solid rock under the flooded quarry?",
+    "hits": [
+      {
+        "id": "x496",
+        "text": "In the log for Reed Cabinet the transition from sand to solid bedrock occurs at 61 metres below ground."
+      },
+      {
+        "id": "x524",
+        "text": "The drilling crew named the test hole beside the disused salt pans Reed Cabinet after the nearby bird hide."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 298,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "original",
+    "question": "On what date did the frogs at the new beaver pool above the dam start calling, according to the recorder?",
+    "hits": [
+      {
+        "id": "x892",
+        "text": "Above the low dam the beavers have made a new pool. Local frog watchers call it Moss Parlor."
+      },
+      {
+        "id": "x226",
+        "text": "The recorder at Moss Parlor picked up the season's earliest frog calls on May 3."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 203,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "bridge",
+    "question": "On what date did the frogs at the new beaver pool above the dam start calling, according to the recorder?",
+    "hits": [
+      {
+        "id": "x892",
+        "text": "Above the low dam the beavers have made a new pool. Local frog watchers call it Moss Parlor."
+      },
+      {
+        "id": "x226",
+        "text": "The recorder at Moss Parlor picked up the season's earliest frog calls on May 3."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 302,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "original",
+    "question": "How much time does the square cheese sold at the night market take to ripen?",
+    "hits": [
+      {
+        "id": "x921",
+        "text": "For the night market we press a goat curd into square molds and sell the resulting cheese as Copper Tern."
+      },
+      {
+        "id": "x183",
+        "text": "Copper Tern matures for nine days on slats of beech. Longer rests make the corners brittle."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 201,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "bridge",
+    "question": "How much time does the square cheese sold at the night market take to ripen?",
+    "hits": [
+      {
+        "id": "x921",
+        "text": "For the night market we press a goat curd into square molds and sell the resulting cheese as Copper Tern."
+      },
+      {
+        "id": "x183",
+        "text": "Copper Tern matures for nine days on slats of beech. Longer rests make the corners brittle."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 300,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "original",
+    "question": "What was the water temperature at the spring equinox at the spring that runs through August on the lava plain?",
+    "hits": [
+      {
+        "id": "x376",
+        "text": "The only spring on the lava plain that still runs in August is Marble Otter. Herders camp just downstream."
+      },
+      {
+        "id": "x964",
+        "text": "During the spring equinox we measured a discharge of 14 litres per minute at Marble Otter."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 205,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "bridge",
+    "question": "What was the water temperature at the spring equinox at the spring that runs through August on the lava plain?",
+    "hits": [
+      {
+        "id": "x376",
+        "text": "The only spring on the lava plain that still runs in August is Marble Otter. Herders camp just downstream."
+      },
+      {
+        "id": "x964",
+        "text": "During the spring equinox we measured a discharge of 14 litres per minute at Marble Otter."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 304,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "original",
+    "question": "What mineral coats the lip of the vent behind the bathhouse ruins?",
+    "hits": [
+      {
+        "id": "x014",
+        "text": "A steam outlet behind the ruined bathhouse goes by the name Ash Window. It falls silent at high tide."
+      },
+      {
+        "id": "x315",
+        "text": "Lab staff identified the pale scale at Ash Window as aragonite using a fresh chip from the rim."
+      }
+    ],
+    "raw": {
+      "first": "x315",
+      "second": "",
+      "answer": "aragonite"
+    },
+    "input": 196,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "bridge",
+    "question": "What mineral coats the lip of the vent behind the bathhouse ruins?",
+    "hits": [
+      {
+        "id": "x014",
+        "text": "A steam outlet behind the ruined bathhouse goes by the name Ash Window. It falls silent at high tide."
+      },
+      {
+        "id": "x315",
+        "text": "Lab staff identified the pale scale at Ash Window as aragonite using a fresh chip from the rim."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 295,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "original",
+    "question": "What kind of fish do the young terns mainly eat at the nesting site they moved to during pier work?",
+    "hits": [
+      {
+        "id": "x363",
+        "text": "The colony of terns displaced by the pier repairs now nests on a shingle bank called Sable Apron."
+      },
+      {
+        "id": "x723",
+        "text": "From the blind at Sable Apron we could see that nearly every fish the adults brought to their chicks was a sand eel."
+      }
+    ],
+    "raw": {
+      "first": "x723",
+      "second": "",
+      "answer": "sand eel"
+    },
+    "input": 211,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "bridge",
+    "question": "What kind of fish do the young terns mainly eat at the nesting site they moved to during pier work?",
+    "hits": [
+      {
+        "id": "x363",
+        "text": "The colony of terns displaced by the pier repairs now nests on a shingle bank called Sable Apron."
+      },
+      {
+        "id": "x723",
+        "text": "From the blind at Sable Apron we could see that nearly every fish the adults brought to their chicks was a sand eel."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 310,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "original",
+    "question": "How much flour goes into one refreshment of the starter reserved for the ferry's rye bread?",
+    "hits": [
+      {
+        "id": "x504",
+        "text": "The bakery keeps one sourdough culture just for the rye loaves it sends out on the morning ferry. Its name is Blue Anvil."
+      },
+      {
+        "id": "x129",
+        "text": "For each feeding of Blue Anvil, the baker weighs out 80 grams of flour and an equal weight of water."
+      }
+    ],
+    "raw": {
+      "first": "x129",
+      "second": "",
+      "answer": "80 grams"
+    },
+    "input": 214,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "bridge",
+    "question": "How much flour goes into one refreshment of the starter reserved for the ferry's rye bread?",
+    "hits": [
+      {
+        "id": "x504",
+        "text": "The bakery keeps one sourdough culture just for the rye loaves it sends out on the morning ferry. Its name is Blue Anvil."
+      },
+      {
+        "id": "x129",
+        "text": "For each feeding of Blue Anvil, the baker weighs out 80 grams of flour and an equal weight of water."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 313,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "original",
+    "question": "How fast was water flowing at the spring equinox from the lava plain's only August water source?",
+    "hits": [
+      {
+        "id": "x376",
+        "text": "The only spring on the lava plain that still runs in August is Marble Otter. Herders camp just downstream."
+      },
+      {
+        "id": "x964",
+        "text": "During the spring equinox we measured a discharge of 14 litres per minute at Marble Otter."
+      }
+    ],
+    "raw": {
+      "first": "x964",
+      "second": "",
+      "answer": "14 litres per minute"
+    },
+    "input": 203,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "bridge",
+    "question": "How fast was water flowing at the spring equinox from the lava plain's only August water source?",
+    "hits": [
+      {
+        "id": "x376",
+        "text": "The only spring on the lava plain that still runs in August is Marble Otter. Herders camp just downstream."
+      },
+      {
+        "id": "x964",
+        "text": "During the spring equinox we measured a discharge of 14 litres per minute at Marble Otter."
+      }
+    ],
+    "proposal": {
+      "link": "Marble Otter",
+      "answer": "14",
+      "sources": [
+        "x376",
+        "x964"
+      ]
+    },
+    "input": 302,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "original",
+    "question": "When is the boat survey of south coast puffins?",
+    "hits": [
+      {
+        "id": "x713",
+        "text": "On the south coast, the puffin count is made from a boat on June 8. The terns are counted from shore the next day."
+      },
+      {
+        "id": "n168",
+        "text": "Ravi rented Cedar Arcade for the steel band practice in June."
+      }
+    ],
+    "raw": {
+      "first": "x713",
+      "second": "",
+      "answer": "June 8"
+    },
+    "input": 193,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "bridge",
+    "question": "When is the boat survey of south coast puffins?",
+    "hits": [
+      {
+        "id": "x713",
+        "text": "On the south coast, the puffin count is made from a boat on June 8. The terns are counted from shore the next day."
+      },
+      {
+        "id": "n168",
+        "text": "Ravi rented Cedar Arcade for the steel band practice in June."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 292,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "original",
+    "question": "What weight of flour do the bakers use each time they feed the culture for the railway's spelt rolls?",
+    "hits": [
+      {
+        "id": "x129",
+        "text": "For each feeding of Blue Anvil, the baker weighs out 80 grams of flour and an equal weight of water."
+      },
+      {
+        "id": "x854",
+        "text": "Mallow Drum needs 125 grams of flour at each refreshment, even on quiet mornings."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 208,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "bridge",
+    "question": "What weight of flour do the bakers use each time they feed the culture for the railway's spelt rolls?",
+    "hits": [
+      {
+        "id": "x129",
+        "text": "For each feeding of Blue Anvil, the baker weighs out 80 grams of flour and an equal weight of water."
+      },
+      {
+        "id": "x854",
+        "text": "Mallow Drum needs 125 grams of flour at each refreshment, even on quiet mornings."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 307,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "original",
+    "question": "What material filters the juice coming off the press for cliff orchard fruit?",
+    "hits": [
+      {
+        "id": "n118",
+        "text": "Jon chose Orchard Lights for the fruit growers' reading circle, which meets on Tuesdays."
+      },
+      {
+        "id": "n092",
+        "text": "The novel Orchard Lights was published in 1953."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 185,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "bridge",
+    "question": "What material filters the juice coming off the press for cliff orchard fruit?",
+    "hits": [
+      {
+        "id": "n118",
+        "text": "Jon chose Orchard Lights for the fruit growers' reading circle, which meets on Tuesdays."
+      },
+      {
+        "id": "n092",
+        "text": "The novel Orchard Lights was published in 1953."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 284,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "original",
+    "question": "How long does the camera in the old lighthouse wait between shots of meteors?",
+    "hits": [
+      {
+        "id": "x079",
+        "text": "We moved Brass Kettle into the old lighthouse to photograph meteor trails over the sound."
+      },
+      {
+        "id": "x302",
+        "text": "The gap between exposures on Brass Kettle is fixed at 12 seconds. A bell marks the start of each exposure."
+      }
+    ],
+    "raw": {
+      "first": "x302",
+      "second": "",
+      "answer": "12 seconds"
+    },
+    "input": 200,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "bridge",
+    "question": "How long does the camera in the old lighthouse wait between shots of meteors?",
+    "hits": [
+      {
+        "id": "x079",
+        "text": "We moved Brass Kettle into the old lighthouse to photograph meteor trails over the sound."
+      },
+      {
+        "id": "x302",
+        "text": "The gap between exposures on Brass Kettle is fixed at 12 seconds. A bell marks the start of each exposure."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 299,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "original",
+    "question": "What is the diameter of the main mirror on the telescope used by the comet patrol?",
+    "hits": [
+      {
+        "id": "x314",
+        "text": "Since the avalanche, the comet patrol has been using the Garnet Lark telescope. Its dome still opens by hand."
+      },
+      {
+        "id": "x929",
+        "text": "A film of protected silver gives Garnet Lark its reflective surface. The old mirror is now in the foyer."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 203,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "bridge",
+    "question": "What is the diameter of the main mirror on the telescope used by the comet patrol?",
+    "hits": [
+      {
+        "id": "x314",
+        "text": "Since the avalanche, the comet patrol has been using the Garnet Lark telescope. Its dome still opens by hand."
+      },
+      {
+        "id": "x929",
+        "text": "A film of protected silver gives Garnet Lark its reflective surface. The old mirror is now in the foyer."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 302,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "original",
+    "question": "Which lighthouse keeper first photographed a meteor over the sound?",
+    "hits": [
+      {
+        "id": "x079",
+        "text": "We moved Brass Kettle into the old lighthouse to photograph meteor trails over the sound."
+      },
+      {
+        "id": "x302",
+        "text": "The gap between exposures on Brass Kettle is fixed at 12 seconds. A bell marks the start of each exposure."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 194,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "bridge",
+    "question": "Which lighthouse keeper first photographed a meteor over the sound?",
+    "hits": [
+      {
+        "id": "x079",
+        "text": "We moved Brass Kettle into the old lighthouse to photograph meteor trails over the sound."
+      },
+      {
+        "id": "x302",
+        "text": "The gap between exposures on Brass Kettle is fixed at 12 seconds. A bell marks the start of each exposure."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 293,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "original",
+    "question": "What do the nursery workers use as a growing medium for striped orchids?",
+    "hits": [
+      {
+        "id": "x515",
+        "text": "The marsh nursery grows its spotted orchids in trays of crushed brick. It uses pine bark for the striped ones."
+      },
+      {
+        "id": "x449",
+        "text": "The school telescope has a gold coating on its secondary mirror. Students use it to image lunar craters in the infrared."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 201,
+    "failed": false
+  },
+  {
+    "mode": "fixed",
+    "reader": "bridge",
+    "question": "What do the nursery workers use as a growing medium for striped orchids?",
+    "hits": [
+      {
+        "id": "x515",
+        "text": "The marsh nursery grows its spotted orchids in trays of crushed brick. It uses pine bark for the striped ones."
+      },
+      {
+        "id": "x449",
+        "text": "The school telescope has a gold coating on its secondary mirror. Students use it to image lunar craters in the infrared."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 300,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "original",
+    "question": "Which species of moth visits the reserve's spotted orchid at night?",
+    "hits": [
+      {
+        "id": "x135",
+        "text": "The reserve's only orchid pollinated by a nocturnal moth is a spotted variety known as Briar Bell."
+      },
+      {
+        "id": "x779",
+        "text": "Briar Bell seeds will germinate here only in the presence of a fungus the nursery calls ghost thread."
+      }
+    ],
+    "raw": {
+      "first": "x135",
+      "second": "",
+      "answer": "Briar Bell"
+    },
+    "input": 198,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "bridge",
+    "question": "Which species of moth visits the reserve's spotted orchid at night?",
+    "hits": [
+      {
+        "id": "x135",
+        "text": "The reserve's only orchid pollinated by a nocturnal moth is a spotted variety known as Briar Bell."
+      },
+      {
+        "id": "x779",
+        "text": "Briar Bell seeds will germinate here only in the presence of a fungus the nursery calls ghost thread."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 297,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "original",
+    "question": "When did observers first hear frogs calling this season at the pond that took in the cranberry bed colony?",
+    "hits": [
+      {
+        "id": "x677",
+        "text": "The marsh frogs in the drained cranberry beds were moved to a pond called Linen Gate."
+      },
+      {
+        "id": "x011",
+        "text": "At Linen Gate the first frog chorus of the season was heard on April 17, after a warm shower."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 203,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "bridge",
+    "question": "When did observers first hear frogs calling this season at the pond that took in the cranberry bed colony?",
+    "hits": [
+      {
+        "id": "x677",
+        "text": "The marsh frogs in the drained cranberry beds were moved to a pond called Linen Gate."
+      },
+      {
+        "id": "x011",
+        "text": "At Linen Gate the first frog chorus of the season was heard on April 17, after a warm shower."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 302,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "original",
+    "question": "At what depth did the bore near the abandoned salt pans first hit rock?",
+    "hits": [
+      {
+        "id": "x918",
+        "text": "At Amber Stair the first intact rock came up from a depth of 38 metres. Everything above was loose gravel."
+      },
+      {
+        "id": "x323",
+        "text": "Only one borehole reached bedrock beneath the flooded quarry. It is marked Amber Stair on the survey plan."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 202,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "bridge",
+    "question": "At what depth did the bore near the abandoned salt pans first hit rock?",
+    "hits": [
+      {
+        "id": "x918",
+        "text": "At Amber Stair the first intact rock came up from a depth of 38 metres. Everything above was loose gravel."
+      },
+      {
+        "id": "x323",
+        "text": "Only one borehole reached bedrock beneath the flooded quarry. It is marked Amber Stair on the survey plan."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 301,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "original",
+    "question": "In what month and year should the comet discovered during an eclipse come back?",
+    "hits": [
+      {
+        "id": "x927",
+        "text": "An amateur watching a solar eclipse spotted a new comet. It appears in the club register as Velvet Pin."
+      },
+      {
+        "id": "x746",
+        "text": "The orbit fitted to Velvet Pin predicts another visit in March 2186."
+      }
+    ],
+    "raw": {
+      "first": "x746",
+      "second": "",
+      "answer": "March 2186"
+    },
+    "input": 192,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "bridge",
+    "question": "In what month and year should the comet discovered during an eclipse come back?",
+    "hits": [
+      {
+        "id": "x927",
+        "text": "An amateur watching a solar eclipse spotted a new comet. It appears in the club register as Velvet Pin."
+      },
+      {
+        "id": "x746",
+        "text": "The orbit fitted to Velvet Pin predicts another visit in March 2186."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 291,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "original",
+    "question": "Which reflective finish did the island's red dwarf planet hunters get on their main mirror last winter?",
+    "hits": [
+      {
+        "id": "x298",
+        "text": "The optics shop put a layer of bare aluminum on the primary mirror of Dun Aster last winter."
+      },
+      {
+        "id": "x699",
+        "text": "In the quest for planets around red dwarfs, the island team relies on a telescope called Dun Aster."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 198,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "bridge",
+    "question": "Which reflective finish did the island's red dwarf planet hunters get on their main mirror last winter?",
+    "hits": [
+      {
+        "id": "x298",
+        "text": "The optics shop put a layer of bare aluminum on the primary mirror of Dun Aster last winter."
+      },
+      {
+        "id": "x699",
+        "text": "In the quest for planets around red dwarfs, the island team relies on a telescope called Dun Aster."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 297,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "original",
+    "question": "How much time separates consecutive images in the search for lunar flashes?",
+    "hits": [
+      {
+        "id": "x054",
+        "text": "Every clear night the Pale Sickle camera tracks flashes on the dark side of the Moon."
+      },
+      {
+        "id": "x983",
+        "text": "Pale Sickle writes a new frame to disk every 45 milliseconds during a run."
+      }
+    ],
+    "raw": {
+      "first": "x983",
+      "second": "",
+      "answer": "45 milliseconds"
+    },
+    "input": 188,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "bridge",
+    "question": "How much time separates consecutive images in the search for lunar flashes?",
+    "hits": [
+      {
+        "id": "x054",
+        "text": "Every clear night the Pale Sickle camera tracks flashes on the dark side of the Moon."
+      },
+      {
+        "id": "x983",
+        "text": "Pale Sickle writes a new frame to disk every 45 milliseconds during a run."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "45",
+      "sources": [
+        "x983"
+      ]
+    },
+    "input": 287,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "original",
+    "question": "How thick was the yellow deposit on the whistling vent when the crew took its second sample?",
+    "hits": [
+      {
+        "id": "x503",
+        "text": "The yellow crust around Tin Orchard proved to be native sulfur. A second scrape gave the same result."
+      },
+      {
+        "id": "x704",
+        "text": "On the west face of the caldera, a vent known as Tin Orchard whistles at dusk."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 199,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "bridge",
+    "question": "How thick was the yellow deposit on the whistling vent when the crew took its second sample?",
+    "hits": [
+      {
+        "id": "x503",
+        "text": "The yellow crust around Tin Orchard proved to be native sulfur. A second scrape gave the same result."
+      },
+      {
+        "id": "x704",
+        "text": "On the west face of the caldera, a vent known as Tin Orchard whistles at dusk."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 298,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "original",
+    "question": "Which wood are the shelves made of in the ripening room for the ridged ewe's milk cheese?",
+    "hits": [
+      {
+        "id": "x273",
+        "text": "The dairy's only cheese made entirely from ewe's milk is Birch Lantern, a little wheel with a ridged edge."
+      },
+      {
+        "id": "x694",
+        "text": "Birch Lantern spends seven weeks in the ripening room. The wheels are turned twice a day."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 207,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "bridge",
+    "question": "Which wood are the shelves made of in the ripening room for the ridged ewe's milk cheese?",
+    "hits": [
+      {
+        "id": "x273",
+        "text": "The dairy's only cheese made entirely from ewe's milk is Birch Lantern, a little wheel with a ridged edge."
+      },
+      {
+        "id": "x694",
+        "text": "Birch Lantern spends seven weeks in the ripening room. The wheels are turned twice a day."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 306,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "original",
+    "question": "Which mineral made up most of the white deposit on the salt pans?",
+    "hits": [
+      {
+        "id": "x417",
+        "text": "A sample of the white crust on the salt pans contained mostly halite. The drillers packed it in a glass jar."
+      },
+      {
+        "id": "x524",
+        "text": "The drilling crew named the test hole beside the disused salt pans Reed Cabinet after the nearby bird hide."
+      }
+    ],
+    "raw": {
+      "first": "x417",
+      "second": "",
+      "answer": "halite"
+    },
+    "input": 199,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "bridge",
+    "question": "Which mineral made up most of the white deposit on the salt pans?",
+    "hits": [
+      {
+        "id": "x417",
+        "text": "A sample of the white crust on the salt pans contained mostly halite. The drillers packed it in a glass jar."
+      },
+      {
+        "id": "x524",
+        "text": "The drilling crew named the test hole beside the disused salt pans Reed Cabinet after the nearby bird hide."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "halite",
+      "sources": [
+        "x417"
+      ]
+    },
+    "input": 298,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "original",
+    "question": "How long does the dairy age its all-sheep cheese?",
+    "hits": [
+      {
+        "id": "x273",
+        "text": "The dairy's only cheese made entirely from ewe's milk is Birch Lantern, a little wheel with a ridged edge."
+      },
+      {
+        "id": "x694",
+        "text": "Birch Lantern spends seven weeks in the ripening room. The wheels are turned twice a day."
+      }
+    ],
+    "raw": {
+      "first": "x694",
+      "second": "",
+      "answer": "seven weeks"
+    },
+    "input": 198,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "bridge",
+    "question": "How long does the dairy age its all-sheep cheese?",
+    "hits": [
+      {
+        "id": "x273",
+        "text": "The dairy's only cheese made entirely from ewe's milk is Birch Lantern, a little wheel with a ridged edge."
+      },
+      {
+        "id": "x694",
+        "text": "Birch Lantern spends seven weeks in the ripening room. The wheels are turned twice a day."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 297,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "original",
+    "question": "What coating is on the mirror of the telescope used to watch comets after the avalanche?",
+    "hits": [
+      {
+        "id": "x449",
+        "text": "The school telescope has a gold coating on its secondary mirror. Students use it to image lunar craters in the infrared."
+      },
+      {
+        "id": "x314",
+        "text": "Since the avalanche, the comet patrol has been using the Garnet Lark telescope. Its dome still opens by hand."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 205,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "bridge",
+    "question": "What coating is on the mirror of the telescope used to watch comets after the avalanche?",
+    "hits": [
+      {
+        "id": "x449",
+        "text": "The school telescope has a gold coating on its secondary mirror. Students use it to image lunar craters in the infrared."
+      },
+      {
+        "id": "x314",
+        "text": "Since the avalanche, the comet patrol has been using the Garnet Lark telescope. Its dome still opens by hand."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 304,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "original",
+    "question": "Who illustrated the Moon for the star atlas eclipse supplement?",
+    "hits": [
+      {
+        "id": "x375",
+        "text": "The star atlas team will publish its eclipse supplement in November. Risa Vale drew all the lunar maps."
+      },
+      {
+        "id": "x054",
+        "text": "Every clear night the Pale Sickle camera tracks flashes on the dark side of the Moon."
+      }
+    ],
+    "raw": {
+      "first": "x375",
+      "second": "",
+      "answer": "Risa Vale"
+    },
+    "input": 189,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "bridge",
+    "question": "Who illustrated the Moon for the star atlas eclipse supplement?",
+    "hits": [
+      {
+        "id": "x375",
+        "text": "The star atlas team will publish its eclipse supplement in November. Risa Vale drew all the lunar maps."
+      },
+      {
+        "id": "x054",
+        "text": "Every clear night the Pale Sickle camera tracks flashes on the dark side of the Moon."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 288,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "original",
+    "question": "Which spirit do the dairy workers use on the round wheels of goat cheese?",
+    "hits": [
+      {
+        "id": "x343",
+        "text": "Dairy staff rub the round goat cheeses with plum brandy. The square ones keep their natural rind."
+      },
+      {
+        "id": "x273",
+        "text": "The dairy's only cheese made entirely from ewe's milk is Birch Lantern, a little wheel with a ridged edge."
+      }
+    ],
+    "raw": {
+      "first": "x343",
+      "second": "",
+      "answer": "plum brandy"
+    },
+    "input": 201,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "bridge",
+    "question": "Which spirit do the dairy workers use on the round wheels of goat cheese?",
+    "hits": [
+      {
+        "id": "x343",
+        "text": "Dairy staff rub the round goat cheeses with plum brandy. The square ones keep their natural rind."
+      },
+      {
+        "id": "x273",
+        "text": "The dairy's only cheese made entirely from ewe's milk is Birch Lantern, a little wheel with a ridged edge."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 300,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "original",
+    "question": "Where does the cliff orchard send fallen apples for vinegar?",
+    "hits": [
+      {
+        "id": "x610",
+        "text": "The cliff orchard sends its windfalls to Elm Wharf for vinegar making. The late harvest goes straight to the cider house."
+      },
+      {
+        "id": "x532",
+        "text": "Of all our cider presses, only Saffron Mill can handle the hard little apples from the cliff orchard."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 200,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "bridge",
+    "question": "Where does the cliff orchard send fallen apples for vinegar?",
+    "hits": [
+      {
+        "id": "x610",
+        "text": "The cliff orchard sends its windfalls to Elm Wharf for vinegar making. The late harvest goes straight to the cider house."
+      },
+      {
+        "id": "x532",
+        "text": "Of all our cider presses, only Saffron Mill can handle the hard little apples from the cliff orchard."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 299,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "original",
+    "question": "Which mineral forms the deposit at the caldera vent that whistles in the evening?",
+    "hits": [
+      {
+        "id": "x704",
+        "text": "On the west face of the caldera, a vent known as Tin Orchard whistles at dusk."
+      },
+      {
+        "id": "x503",
+        "text": "The yellow crust around Tin Orchard proved to be native sulfur. A second scrape gave the same result."
+      }
+    ],
+    "raw": {
+      "first": "x503",
+      "second": "",
+      "answer": "sulfur"
+    },
+    "input": 196,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "bridge",
+    "question": "Which mineral forms the deposit at the caldera vent that whistles in the evening?",
+    "hits": [
+      {
+        "id": "x704",
+        "text": "On the west face of the caldera, a vent known as Tin Orchard whistles at dusk."
+      },
+      {
+        "id": "x503",
+        "text": "The yellow crust around Tin Orchard proved to be native sulfur. A second scrape gave the same result."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 295,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "original",
+    "question": "Which fish topped the menu for chicks on the island in the north coast puffin study?",
+    "hits": [
+      {
+        "id": "x723",
+        "text": "From the blind at Sable Apron we could see that nearly every fish the adults brought to their chicks was a sand eel."
+      },
+      {
+        "id": "x986",
+        "text": "The north coast puffin survey covers a single islet, Hazel Rook. Visitors may land only after the breeding season."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 209,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "bridge",
+    "question": "Which fish topped the menu for chicks on the island in the north coast puffin study?",
+    "hits": [
+      {
+        "id": "x723",
+        "text": "From the blind at Sable Apron we could see that nearly every fish the adults brought to their chicks was a sand eel."
+      },
+      {
+        "id": "x986",
+        "text": "The north coast puffin survey covers a single islet, Hazel Rook. Visitors may land only after the breeding season."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 308,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "original",
+    "question": "Which fungus does the reserve's moth-pollinated orchid need in order to sprout?",
+    "hits": [
+      {
+        "id": "x135",
+        "text": "The reserve's only orchid pollinated by a nocturnal moth is a spotted variety known as Briar Bell."
+      },
+      {
+        "id": "x779",
+        "text": "Briar Bell seeds will germinate here only in the presence of a fungus the nursery calls ghost thread."
+      }
+    ],
+    "raw": {
+      "first": "x779",
+      "second": "",
+      "answer": "ghost thread"
+    },
+    "input": 203,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "bridge",
+    "question": "Which fungus does the reserve's moth-pollinated orchid need in order to sprout?",
+    "hits": [
+      {
+        "id": "x135",
+        "text": "The reserve's only orchid pollinated by a nocturnal moth is a spotted variety known as Briar Bell."
+      },
+      {
+        "id": "x779",
+        "text": "Briar Bell seeds will germinate here only in the presence of a fungus the nursery calls ghost thread."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 302,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "original",
+    "question": "How far below the surface did the crew strike solid rock under the flooded quarry?",
+    "hits": [
+      {
+        "id": "x496",
+        "text": "In the log for Reed Cabinet the transition from sand to solid bedrock occurs at 61 metres below ground."
+      },
+      {
+        "id": "x524",
+        "text": "The drilling crew named the test hole beside the disused salt pans Reed Cabinet after the nearby bird hide."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 199,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "bridge",
+    "question": "How far below the surface did the crew strike solid rock under the flooded quarry?",
+    "hits": [
+      {
+        "id": "x496",
+        "text": "In the log for Reed Cabinet the transition from sand to solid bedrock occurs at 61 metres below ground."
+      },
+      {
+        "id": "x524",
+        "text": "The drilling crew named the test hole beside the disused salt pans Reed Cabinet after the nearby bird hide."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 298,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "original",
+    "question": "On what date did the frogs at the new beaver pool above the dam start calling, according to the recorder?",
+    "hits": [
+      {
+        "id": "x892",
+        "text": "Above the low dam the beavers have made a new pool. Local frog watchers call it Moss Parlor."
+      },
+      {
+        "id": "x226",
+        "text": "The recorder at Moss Parlor picked up the season's earliest frog calls on May 3."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 203,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "bridge",
+    "question": "On what date did the frogs at the new beaver pool above the dam start calling, according to the recorder?",
+    "hits": [
+      {
+        "id": "x892",
+        "text": "Above the low dam the beavers have made a new pool. Local frog watchers call it Moss Parlor."
+      },
+      {
+        "id": "x226",
+        "text": "The recorder at Moss Parlor picked up the season's earliest frog calls on May 3."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 302,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "original",
+    "question": "How much time does the square cheese sold at the night market take to ripen?",
+    "hits": [
+      {
+        "id": "x921",
+        "text": "For the night market we press a goat curd into square molds and sell the resulting cheese as Copper Tern."
+      },
+      {
+        "id": "x183",
+        "text": "Copper Tern matures for nine days on slats of beech. Longer rests make the corners brittle."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 201,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "bridge",
+    "question": "How much time does the square cheese sold at the night market take to ripen?",
+    "hits": [
+      {
+        "id": "x921",
+        "text": "For the night market we press a goat curd into square molds and sell the resulting cheese as Copper Tern."
+      },
+      {
+        "id": "x183",
+        "text": "Copper Tern matures for nine days on slats of beech. Longer rests make the corners brittle."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 300,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "original",
+    "question": "What was the water temperature at the spring equinox at the spring that runs through August on the lava plain?",
+    "hits": [
+      {
+        "id": "x376",
+        "text": "The only spring on the lava plain that still runs in August is Marble Otter. Herders camp just downstream."
+      },
+      {
+        "id": "x964",
+        "text": "During the spring equinox we measured a discharge of 14 litres per minute at Marble Otter."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 205,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "bridge",
+    "question": "What was the water temperature at the spring equinox at the spring that runs through August on the lava plain?",
+    "hits": [
+      {
+        "id": "x376",
+        "text": "The only spring on the lava plain that still runs in August is Marble Otter. Herders camp just downstream."
+      },
+      {
+        "id": "x964",
+        "text": "During the spring equinox we measured a discharge of 14 litres per minute at Marble Otter."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 304,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "original",
+    "question": "What mineral coats the lip of the vent behind the bathhouse ruins?",
+    "hits": [
+      {
+        "id": "x014",
+        "text": "A steam outlet behind the ruined bathhouse goes by the name Ash Window. It falls silent at high tide."
+      },
+      {
+        "id": "x315",
+        "text": "Lab staff identified the pale scale at Ash Window as aragonite using a fresh chip from the rim."
+      }
+    ],
+    "raw": {
+      "first": "x315",
+      "second": "",
+      "answer": "aragonite"
+    },
+    "input": 196,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "bridge",
+    "question": "What mineral coats the lip of the vent behind the bathhouse ruins?",
+    "hits": [
+      {
+        "id": "x014",
+        "text": "A steam outlet behind the ruined bathhouse goes by the name Ash Window. It falls silent at high tide."
+      },
+      {
+        "id": "x315",
+        "text": "Lab staff identified the pale scale at Ash Window as aragonite using a fresh chip from the rim."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 295,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "original",
+    "question": "What kind of fish do the young terns mainly eat at the nesting site they moved to during pier work?",
+    "hits": [
+      {
+        "id": "x363",
+        "text": "The colony of terns displaced by the pier repairs now nests on a shingle bank called Sable Apron."
+      },
+      {
+        "id": "x723",
+        "text": "From the blind at Sable Apron we could see that nearly every fish the adults brought to their chicks was a sand eel."
+      }
+    ],
+    "raw": {
+      "first": "x723",
+      "second": "",
+      "answer": "sand eel"
+    },
+    "input": 211,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "bridge",
+    "question": "What kind of fish do the young terns mainly eat at the nesting site they moved to during pier work?",
+    "hits": [
+      {
+        "id": "x363",
+        "text": "The colony of terns displaced by the pier repairs now nests on a shingle bank called Sable Apron."
+      },
+      {
+        "id": "x723",
+        "text": "From the blind at Sable Apron we could see that nearly every fish the adults brought to their chicks was a sand eel."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 310,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "original",
+    "question": "How much flour goes into one refreshment of the starter reserved for the ferry's rye bread?",
+    "hits": [
+      {
+        "id": "x504",
+        "text": "The bakery keeps one sourdough culture just for the rye loaves it sends out on the morning ferry. Its name is Blue Anvil."
+      },
+      {
+        "id": "x129",
+        "text": "For each feeding of Blue Anvil, the baker weighs out 80 grams of flour and an equal weight of water."
+      }
+    ],
+    "raw": {
+      "first": "x129",
+      "second": "",
+      "answer": "80 grams"
+    },
+    "input": 214,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "bridge",
+    "question": "How much flour goes into one refreshment of the starter reserved for the ferry's rye bread?",
+    "hits": [
+      {
+        "id": "x504",
+        "text": "The bakery keeps one sourdough culture just for the rye loaves it sends out on the morning ferry. Its name is Blue Anvil."
+      },
+      {
+        "id": "x129",
+        "text": "For each feeding of Blue Anvil, the baker weighs out 80 grams of flour and an equal weight of water."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 313,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "original",
+    "question": "How fast was water flowing at the spring equinox from the lava plain's only August water source?",
+    "hits": [
+      {
+        "id": "x376",
+        "text": "The only spring on the lava plain that still runs in August is Marble Otter. Herders camp just downstream."
+      },
+      {
+        "id": "x964",
+        "text": "During the spring equinox we measured a discharge of 14 litres per minute at Marble Otter."
+      }
+    ],
+    "raw": {
+      "first": "x964",
+      "second": "",
+      "answer": "14 litres per minute"
+    },
+    "input": 203,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "bridge",
+    "question": "How fast was water flowing at the spring equinox from the lava plain's only August water source?",
+    "hits": [
+      {
+        "id": "x376",
+        "text": "The only spring on the lava plain that still runs in August is Marble Otter. Herders camp just downstream."
+      },
+      {
+        "id": "x964",
+        "text": "During the spring equinox we measured a discharge of 14 litres per minute at Marble Otter."
+      }
+    ],
+    "proposal": {
+      "link": "Marble Otter",
+      "answer": "14",
+      "sources": [
+        "x376",
+        "x964"
+      ]
+    },
+    "input": 302,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "original",
+    "question": "When is the boat survey of south coast puffins?",
+    "hits": [
+      {
+        "id": "x713",
+        "text": "On the south coast, the puffin count is made from a boat on June 8. The terns are counted from shore the next day."
+      },
+      {
+        "id": "n031",
+        "text": "Our trial at Ridge Radio ended when the cooling fan failed."
+      }
+    ],
+    "raw": {
+      "first": "x713",
+      "second": "",
+      "answer": "June 8"
+    },
+    "input": 192,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "bridge",
+    "question": "When is the boat survey of south coast puffins?",
+    "hits": [
+      {
+        "id": "x713",
+        "text": "On the south coast, the puffin count is made from a boat on June 8. The terns are counted from shore the next day."
+      },
+      {
+        "id": "n031",
+        "text": "Our trial at Ridge Radio ended when the cooling fan failed."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 291,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "original",
+    "question": "What weight of flour do the bakers use each time they feed the culture for the railway's spelt rolls?",
+    "hits": [
+      {
+        "id": "x129",
+        "text": "For each feeding of Blue Anvil, the baker weighs out 80 grams of flour and an equal weight of water."
+      },
+      {
+        "id": "x854",
+        "text": "Mallow Drum needs 125 grams of flour at each refreshment, even on quiet mornings."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 208,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "bridge",
+    "question": "What weight of flour do the bakers use each time they feed the culture for the railway's spelt rolls?",
+    "hits": [
+      {
+        "id": "x129",
+        "text": "For each feeding of Blue Anvil, the baker weighs out 80 grams of flour and an equal weight of water."
+      },
+      {
+        "id": "x854",
+        "text": "Mallow Drum needs 125 grams of flour at each refreshment, even on quiet mornings."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 307,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "original",
+    "question": "What material filters the juice coming off the press for cliff orchard fruit?",
+    "hits": [
+      {
+        "id": "n118",
+        "text": "Jon chose Orchard Lights for the fruit growers' reading circle, which meets on Tuesdays."
+      },
+      {
+        "id": "n092",
+        "text": "The novel Orchard Lights was published in 1953."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 185,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "bridge",
+    "question": "What material filters the juice coming off the press for cliff orchard fruit?",
+    "hits": [
+      {
+        "id": "n118",
+        "text": "Jon chose Orchard Lights for the fruit growers' reading circle, which meets on Tuesdays."
+      },
+      {
+        "id": "n092",
+        "text": "The novel Orchard Lights was published in 1953."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 284,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "original",
+    "question": "How long does the camera in the old lighthouse wait between shots of meteors?",
+    "hits": [
+      {
+        "id": "x079",
+        "text": "We moved Brass Kettle into the old lighthouse to photograph meteor trails over the sound."
+      },
+      {
+        "id": "x302",
+        "text": "The gap between exposures on Brass Kettle is fixed at 12 seconds. A bell marks the start of each exposure."
+      }
+    ],
+    "raw": {
+      "first": "x302",
+      "second": "",
+      "answer": "12 seconds"
+    },
+    "input": 200,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "bridge",
+    "question": "How long does the camera in the old lighthouse wait between shots of meteors?",
+    "hits": [
+      {
+        "id": "x079",
+        "text": "We moved Brass Kettle into the old lighthouse to photograph meteor trails over the sound."
+      },
+      {
+        "id": "x302",
+        "text": "The gap between exposures on Brass Kettle is fixed at 12 seconds. A bell marks the start of each exposure."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 299,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "original",
+    "question": "What is the diameter of the main mirror on the telescope used by the comet patrol?",
+    "hits": [
+      {
+        "id": "x314",
+        "text": "Since the avalanche, the comet patrol has been using the Garnet Lark telescope. Its dome still opens by hand."
+      },
+      {
+        "id": "x929",
+        "text": "A film of protected silver gives Garnet Lark its reflective surface. The old mirror is now in the foyer."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 203,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "bridge",
+    "question": "What is the diameter of the main mirror on the telescope used by the comet patrol?",
+    "hits": [
+      {
+        "id": "x314",
+        "text": "Since the avalanche, the comet patrol has been using the Garnet Lark telescope. Its dome still opens by hand."
+      },
+      {
+        "id": "x929",
+        "text": "A film of protected silver gives Garnet Lark its reflective surface. The old mirror is now in the foyer."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 302,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "original",
+    "question": "Which lighthouse keeper first photographed a meteor over the sound?",
+    "hits": [
+      {
+        "id": "x079",
+        "text": "We moved Brass Kettle into the old lighthouse to photograph meteor trails over the sound."
+      },
+      {
+        "id": "x302",
+        "text": "The gap between exposures on Brass Kettle is fixed at 12 seconds. A bell marks the start of each exposure."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 194,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "bridge",
+    "question": "Which lighthouse keeper first photographed a meteor over the sound?",
+    "hits": [
+      {
+        "id": "x079",
+        "text": "We moved Brass Kettle into the old lighthouse to photograph meteor trails over the sound."
+      },
+      {
+        "id": "x302",
+        "text": "The gap between exposures on Brass Kettle is fixed at 12 seconds. A bell marks the start of each exposure."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 293,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "original",
+    "question": "What do the nursery workers use as a growing medium for striped orchids?",
+    "hits": [
+      {
+        "id": "x515",
+        "text": "The marsh nursery grows its spotted orchids in trays of crushed brick. It uses pine bark for the striped ones."
+      },
+      {
+        "id": "x449",
+        "text": "The school telescope has a gold coating on its secondary mirror. Students use it to image lunar craters in the infrared."
+      }
+    ],
+    "raw": {
+      "first": "",
+      "second": "",
+      "answer": ""
+    },
+    "input": 201,
+    "failed": false
+  },
+  {
+    "mode": "step4",
+    "reader": "bridge",
+    "question": "What do the nursery workers use as a growing medium for striped orchids?",
+    "hits": [
+      {
+        "id": "x515",
+        "text": "The marsh nursery grows its spotted orchids in trays of crushed brick. It uses pine bark for the striped ones."
+      },
+      {
+        "id": "x449",
+        "text": "The school telescope has a gold coating on its secondary mirror. Students use it to image lunar craters in the infrared."
+      }
+    ],
+    "proposal": {
+      "link": "",
+      "answer": "",
+      "sources": []
+    },
+    "input": 300,
+    "failed": false
+  }
+]

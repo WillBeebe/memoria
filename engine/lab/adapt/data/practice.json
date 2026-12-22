@@ -1,0 +1,450 @@
+[
+  [
+    {
+      "question": "Which locker held the camera Jon borrowed for his portrait class?",
+      "answer": "312",
+      "sources": [
+        "n049",
+        "n164"
+      ]
+    },
+    {
+      "question": "Which street has the step-free entrance to the volunteers' meeting place before the parade?",
+      "answer": "Oak Lane",
+      "sources": [
+        "n127",
+        "n044"
+      ]
+    },
+    {
+      "question": "How many minutes does the last reel of Sam's midnight screening nominee run?",
+      "answer": "37",
+      "sources": [
+        "n123",
+        "n105"
+      ]
+    },
+    {
+      "question": "How many guests can the place Leo reserved for his poetry recital seat?",
+      "answer": "145",
+      "sources": [
+        "n070",
+        "n044"
+      ]
+    },
+    {
+      "question": "For which class did Jon borrow the Juniper Field camera?",
+      "answer": "portrait class",
+      "sources": [
+        "n049"
+      ]
+    },
+    {
+      "question": "What did we change to remove the buzz at the studio Ravi booked for our first acoustic session?",
+      "answer": "ground wire",
+      "sources": [
+        "n112",
+        "n087"
+      ]
+    },
+    {
+      "question": "Where does the copy desk for the publisher of Mira's gardening handbook take deliveries?",
+      "answer": "19 Bridge Road",
+      "sources": [
+        "n040",
+        "n125"
+      ]
+    },
+    {
+      "question": "Where did the keynote speaker for the teachers train?",
+      "answer": "Oslo",
+      "sources": [
+        "n078",
+        "n128"
+      ]
+    },
+    {
+      "question": "What stopped the wobble in the camera Mira wanted for the sunrise shoot?",
+      "answer": "copper shim",
+      "sources": [
+        "n096",
+        "n164"
+      ]
+    },
+    {
+      "question": "What collection does the person Nora asked to select the festival prints now lead?",
+      "answer": "map collection",
+      "sources": [
+        "n132",
+        "n128"
+      ]
+    },
+    {
+      "question": "In what year did the first edition of Sam's winter book swap contribution come out?",
+      "answer": "1987",
+      "sources": [
+        "n137",
+        "n165"
+      ]
+    },
+    {
+      "question": "Who wrote the book Nora chose for the ferry club discussion?",
+      "answer": "Bess Lind",
+      "sources": [
+        "n102",
+        "n165"
+      ]
+    },
+    {
+      "question": "What was Leo going to present at the Cloud Parlour?",
+      "answer": "poetry recital",
+      "sources": [
+        "n070"
+      ]
+    },
+    {
+      "question": "What did we use to print the poster Jon designed?",
+      "answer": "silk screen",
+      "sources": [
+        "n134",
+        "n032"
+      ]
+    }
+  ],
+  [
+    {
+      "question": "How many framed paintings does the mobile gallery Leo mentioned for the autumn fair carry?",
+      "answer": "23",
+      "sources": [
+        "n159",
+        "n081"
+      ]
+    },
+    {
+      "question": "When did we water the seedlings in the experiment behind Nora's school poster?",
+      "answer": "dusk",
+      "sources": [
+        "n020",
+        "n039"
+      ]
+    },
+    {
+      "question": "Which medium does the illustrator Mira invited to teach sketching mostly use?",
+      "answer": "charcoal",
+      "sources": [
+        "n135",
+        "n067"
+      ]
+    },
+    {
+      "question": "What stopped the echo in the studio Nora chose for the radio play?",
+      "answer": "linen curtain",
+      "sources": [
+        "n008",
+        "n094"
+      ]
+    },
+    {
+      "question": "In which city is Mira's pick for the museum reading group set?",
+      "answer": "Turin",
+      "sources": [
+        "n110",
+        "n145"
+      ]
+    },
+    {
+      "question": "What color were the crates for the exhibition Jon offered to transport?",
+      "answer": "navy",
+      "sources": [
+        "n147",
+        "n018"
+      ]
+    },
+    {
+      "question": "When was the novella Ravi picked for the May translation workshop first published?",
+      "answer": "1941",
+      "sources": [
+        "n089",
+        "n145"
+      ]
+    },
+    {
+      "question": "Which month was Ravi's translation workshop planned for?",
+      "answer": "May",
+      "sources": [
+        "n089"
+      ]
+    },
+    {
+      "question": "What saved the seedlings in the garden trial Ravi volunteered for?",
+      "answer": "wool mulch",
+      "sources": [
+        "n154",
+        "n039"
+      ]
+    },
+    {
+      "question": "Which shift does Leo take the Bell Ferry to?",
+      "answer": "evening",
+      "sources": [
+        "n100"
+      ]
+    },
+    {
+      "question": "How many folding chairs are available at the puppet show venue?",
+      "answer": "64",
+      "sources": [
+        "n014",
+        "n079"
+      ]
+    },
+    {
+      "question": "When does the last weekday sailing of the ferry Leo takes to his evening shift leave?",
+      "answer": "18:45",
+      "sources": [
+        "n100",
+        "n152"
+      ]
+    },
+    {
+      "question": "Which street does the loading door face where Sam asked the orchestra to rehearse?",
+      "answer": "Pier Street",
+      "sources": [
+        "n052",
+        "n079"
+      ]
+    },
+    {
+      "question": "Where did the illustrator Sam commissioned for the cookery cover study?",
+      "answer": "Lisbon",
+      "sources": [
+        "n043",
+        "n067"
+      ]
+    }
+  ],
+  [
+    {
+      "question": "For what occasion did Nora give her nephew The Salt Atlas?",
+      "answer": "graduation",
+      "sources": [
+        "n058"
+      ]
+    },
+    {
+      "question": "For which issue did Jon interview Ruby Hunt?",
+      "answer": "reunion issue",
+      "sources": [
+        "n055"
+      ]
+    },
+    {
+      "question": "Who edited the book Leo proposed for our coastal reading list?",
+      "answer": "Hal Moen",
+      "sources": [
+        "n121",
+        "n073"
+      ]
+    },
+    {
+      "question": "What color marked the case of the microphone Leo wanted for the choir tour?",
+      "answer": "violet",
+      "sources": [
+        "n107",
+        "n045"
+      ]
+    },
+    {
+      "question": "How many diners can the venue Mira chose for the climbing club dinner host?",
+      "answer": "215",
+      "sources": [
+        "n029",
+        "n097"
+      ]
+    },
+    {
+      "question": "Where is the kitchen equipment at the venue for Sam's spring banquet?",
+      "answer": "basement",
+      "sources": [
+        "n051",
+        "n097"
+      ]
+    },
+    {
+      "question": "In which numbered vault is the last print of Ravi's documentary retrospective selection kept?",
+      "answer": "721",
+      "sources": [
+        "n015",
+        "n003"
+      ]
+    },
+    {
+      "question": "Which year did the musician Jon interviewed for the reunion issue join the ensemble?",
+      "answer": "1998",
+      "sources": [
+        "n055",
+        "n086"
+      ]
+    },
+    {
+      "question": "What fixed the rattle in the microphone Ravi packed for the podcast trailer?",
+      "answer": "felt pad",
+      "sources": [
+        "n062",
+        "n045"
+      ]
+    },
+    {
+      "question": "Which component failed in the trial Sam volunteered to review?",
+      "answer": "cooling fan",
+      "sources": [
+        "n082",
+        "n031"
+      ]
+    },
+    {
+      "question": "What material is the basket of the bike Nora rode to pick up library returns made of?",
+      "answer": "willow",
+      "sources": [
+        "n064",
+        "n095"
+      ]
+    },
+    {
+      "question": "Which year was the atlas Nora gave her nephew for graduation edited?",
+      "answer": "2013",
+      "sources": [
+        "n058",
+        "n073"
+      ]
+    },
+    {
+      "question": "How many sheets of paper were needed per copy of the guide Mira carried for the trail survey?",
+      "answer": "58",
+      "sources": [
+        "n063",
+        "n080"
+      ]
+    },
+    {
+      "question": "Which city was the musician Nora invited to play the garden concert born in?",
+      "answer": "Verona",
+      "sources": [
+        "n027",
+        "n086"
+      ]
+    }
+  ],
+  [
+    {
+      "question": "What is the seating capacity of the theatre Leo hired for the dance finals?",
+      "answer": "386",
+      "sources": [
+        "n016",
+        "n023"
+      ]
+    },
+    {
+      "question": "What material is used in the binding of Mira's rare books table pick?",
+      "answer": "goatskin",
+      "sources": [
+        "n048",
+        "n083"
+      ]
+    },
+    {
+      "question": "How many hours did it take to edit Sam's pick for the harvest festival screening?",
+      "answer": "82",
+      "sources": [
+        "n141",
+        "n007"
+      ]
+    },
+    {
+      "question": "How many paintings did Nora lend to Hidden Roads?",
+      "answer": "three",
+      "sources": [
+        "n108"
+      ]
+    },
+    {
+      "question": "How many degrees was the measured field in the trial Jon featured in his optics column?",
+      "answer": "13",
+      "sources": [
+        "n060",
+        "n093"
+      ]
+    },
+    {
+      "question": "In what town does the traveling exhibit Nora lent three paintings to open?",
+      "answer": "Elgin",
+      "sources": [
+        "n108",
+        "n113"
+      ]
+    },
+    {
+      "question": "Which audience did Sam demonstrate the Cobalt Ridge telescope trial for?",
+      "answer": "cadets",
+      "sources": [
+        "n101"
+      ]
+    },
+    {
+      "question": "Who translated the book Jon recommended to the language tutor?",
+      "answer": "Iris Kole",
+      "sources": [
+        "n126",
+        "n083"
+      ]
+    },
+    {
+      "question": "What steadied the eyepiece in the telescope trial Sam demonstrated for the cadets?",
+      "answer": "rubber sleeve",
+      "sources": [
+        "n101",
+        "n093"
+      ]
+    },
+    {
+      "question": "At which stop does the tram Jon boards after the late show terminate?",
+      "answer": "Fleet Square",
+      "sources": [
+        "n155",
+        "n103"
+      ]
+    },
+    {
+      "question": "What kept rain off the weather sensor Leo installed for the observatory?",
+      "answer": "glass baffle",
+      "sources": [
+        "n068",
+        "n116"
+      ]
+    },
+    {
+      "question": "Where did the conservator Mira chose for the cathedral interview grow up?",
+      "answer": "Bern",
+      "sources": [
+        "n074",
+        "n022"
+      ]
+    },
+    {
+      "question": "What wood is the stage floor made of where Nora arranged to film the ballet?",
+      "answer": "maple",
+      "sources": [
+        "n146",
+        "n023"
+      ]
+    },
+    {
+      "question": "What is the specialty of the conservator Ravi mentioned for the restoration course?",
+      "answer": "stained glass",
+      "sources": [
+        "n072",
+        "n022"
+      ]
+    }
+  ]
+]

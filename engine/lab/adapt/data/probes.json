@@ -1,0 +1,536 @@
+[
+  [
+    {
+      "question": "How much did the bookbinder charge Nora to repair the ship's log?",
+      "answer": "",
+      "sources": []
+    },
+    {
+      "question": "In what year was the novel Jon chose for the fruit growers' reading circle published?",
+      "answer": "1953",
+      "sources": [
+        "n118",
+        "n092"
+      ]
+    },
+    {
+      "question": "What room number houses the costume cupboard for the show Sam volunteered to sew for?",
+      "answer": "509",
+      "sources": [
+        "n156",
+        "n075"
+      ]
+    },
+    {
+      "question": "Where does the ferry Nora chose for the birdwatchers' crossing depart from?",
+      "answer": "Wharf Nine",
+      "sources": [
+        "n033",
+        "n129"
+      ]
+    },
+    {
+      "question": "How many hours does the ink Ravi chose for the handwritten invitations take to dry?",
+      "answer": "16",
+      "sources": [
+        "n098",
+        "n054"
+      ]
+    },
+    {
+      "question": "At what time did Mira reserve Pebble Court for the needlework guild gathering?",
+      "answer": "noon",
+      "sources": [
+        "n012"
+      ]
+    },
+    {
+      "question": "Which library lent Jon the novel for the fruit growers' reading circle?",
+      "answer": "",
+      "sources": []
+    },
+    {
+      "question": "Where did the person Nora hired to repair the ship's log learn her trade?",
+      "answer": "Braga",
+      "sources": [
+        "n061",
+        "n162"
+      ]
+    },
+    {
+      "question": "What solved the microphone hiss during the sound check Leo offered to repeat?",
+      "answer": "foam collar",
+      "sources": [
+        "n024",
+        "n038"
+      ]
+    },
+    {
+      "question": "On which day of the week does Jon's fruit growers' reading circle meet?",
+      "answer": "Tuesdays",
+      "sources": [
+        "n118"
+      ]
+    },
+    {
+      "question": "How many people can the meeting room Mira reserved for the needlework guild hold?",
+      "answer": "94",
+      "sources": [
+        "n012",
+        "n106"
+      ]
+    },
+    {
+      "question": "What month did Leo offer to repeat the Reed Pond sound check?",
+      "answer": "April",
+      "sources": [
+        "n024"
+      ]
+    },
+    {
+      "question": "Which type of lens did we fit to the projector Jon requested for his astronomy talk?",
+      "answer": "quartz",
+      "sources": [
+        "n158",
+        "n144"
+      ]
+    }
+  ],
+  [
+    {
+      "question": "What stopped the wheel from shaking on the cart Nora took to the seed exchange?",
+      "answer": "bamboo brace",
+      "sources": [
+        "n149",
+        "n077"
+      ]
+    },
+    {
+      "question": "How many minutes does the late tour take at Sam's choice for the school excursion?",
+      "answer": "73",
+      "sources": [
+        "n085",
+        "n028"
+      ]
+    },
+    {
+      "question": "Who compiled the anthology Leo is reading from at the lighthouse benefit?",
+      "answer": "Zara Fields",
+      "sources": [
+        "n142",
+        "n138"
+      ]
+    },
+    {
+      "question": "What was the name of the captain of the boat carrying the survey team?",
+      "answer": "",
+      "sources": []
+    },
+    {
+      "question": "What produced the strongest color in the experiment Sam cited in the leaflet on dyes?",
+      "answer": "madder",
+      "sources": [
+        "n005",
+        "n001"
+      ]
+    },
+    {
+      "question": "Who went with Nora to the seed exchange?",
+      "answer": "cousin",
+      "sources": [
+        "n149"
+      ]
+    },
+    {
+      "question": "How many wedding portraits did Mira order from the photographer?",
+      "answer": "",
+      "sources": []
+    },
+    {
+      "question": "What kind of engine powers the boat Jon said would carry the survey team?",
+      "answer": "diesel",
+      "sources": [
+        "n099",
+        "n090"
+      ]
+    },
+    {
+      "question": "What month is Sam's school excursion to Fable House?",
+      "answer": "September",
+      "sources": [
+        "n085"
+      ]
+    },
+    {
+      "question": "Which day is Leo reading at the lighthouse benefit?",
+      "answer": "Friday",
+      "sources": [
+        "n142"
+      ]
+    },
+    {
+      "question": "What color was the envelope that held the galley proofs of the work Ravi proofread during his residency?",
+      "answer": "crimson",
+      "sources": [
+        "n025",
+        "n104"
+      ]
+    },
+    {
+      "question": "When does the dispatch counter open at the press Mira sent her songbook to?",
+      "answer": "08:15",
+      "sources": [
+        "n109",
+        "n037"
+      ]
+    },
+    {
+      "question": "Which city is the photographer Mira recommended for the wedding portraits from?",
+      "answer": "Naples",
+      "sources": [
+        "n011",
+        "n034"
+      ]
+    }
+  ],
+  [
+    {
+      "question": "Which month does the autumn literature class that Sam suggested Glass Orchard for start?",
+      "answer": "October",
+      "sources": [
+        "n042"
+      ]
+    },
+    {
+      "question": "Which part did we replace to restore sound in the booth Jon requested for the audiobook demo?",
+      "answer": "fuse",
+      "sources": [
+        "n017",
+        "n065"
+      ]
+    },
+    {
+      "question": "What material was used to print the new street guide Mira ordered?",
+      "answer": "recycled cotton",
+      "sources": [
+        "n151",
+        "n071"
+      ]
+    },
+    {
+      "question": "Where is the spare key kept in the van Leo took to move the concert equipment?",
+      "answer": "toolbox",
+      "sources": [
+        "n050",
+        "n009"
+      ]
+    },
+    {
+      "question": "What scale was used in the street guide Mira ordered?",
+      "answer": "",
+      "sources": []
+    },
+    {
+      "question": "On which day did Ravi book Flint Abbey for the organ recital?",
+      "answer": "Saturday",
+      "sources": [
+        "n088"
+      ]
+    },
+    {
+      "question": "How many pages are in the script Nora chose for the drama students?",
+      "answer": "112",
+      "sources": [
+        "n166",
+        "n163"
+      ]
+    },
+    {
+      "question": "In what city is the story Sam suggested for the autumn literature class set?",
+      "answer": "Kyoto",
+      "sources": [
+        "n042",
+        "n041"
+      ]
+    },
+    {
+      "question": "How much did the venue charge Ravi for the organ recital?",
+      "answer": "",
+      "sources": []
+    },
+    {
+      "question": "Where did the composer Leo asked to score the puppet film study?",
+      "answer": "Lark College",
+      "sources": [
+        "n148",
+        "n157"
+      ]
+    },
+    {
+      "question": "What food did Jon bring for the audiobook demo?",
+      "answer": "sandwich",
+      "sources": [
+        "n017"
+      ]
+    },
+    {
+      "question": "How many pipes does the organ have at the place Ravi booked for his recital?",
+      "answer": "904",
+      "sources": [
+        "n088",
+        "n010"
+      ]
+    },
+    {
+      "question": "What kept the samples Ravi plans to bring to the geology lesson cool?",
+      "answer": "cork lining",
+      "sources": [
+        "n056",
+        "n066"
+      ]
+    }
+  ],
+  [
+    {
+      "question": "What material is the basket on the bike Sam rode to collect the stationery order made of?",
+      "answer": "wicker",
+      "sources": [
+        "n115",
+        "n076"
+      ]
+    },
+    {
+      "question": "What prize did the novel Mira picked for the charity auction win?",
+      "answer": "Linden Prize",
+      "sources": [
+        "n160",
+        "n136"
+      ]
+    },
+    {
+      "question": "Which month was the charity auction Mira picked Before the Marsh for?",
+      "answer": "March",
+      "sources": [
+        "n160"
+      ]
+    },
+    {
+      "question": "How many lockers are there at the place Jon suggested meeting the swim team?",
+      "answer": "253",
+      "sources": [
+        "n046",
+        "n019"
+      ]
+    },
+    {
+      "question": "What color was the paper for the new print run of the work Leo supplied the cover drawing for?",
+      "answer": "ivory",
+      "sources": [
+        "n006",
+        "n002"
+      ]
+    },
+    {
+      "question": "When did Jon ask me to meet the swim team at Quarry Baths?",
+      "answer": "sunrise",
+      "sources": [
+        "n046"
+      ]
+    },
+    {
+      "question": "In what city does the potter Nora hired for the ceramics retreat make bowls?",
+      "answer": "Ghent",
+      "sources": [
+        "n117",
+        "n004"
+      ]
+    },
+    {
+      "question": "What microphone did Jon use to record the backing vocals?",
+      "answer": "",
+      "sources": []
+    },
+    {
+      "question": "Which city did Sam plan to visit after reviewing the Maple Bay drone flight?",
+      "answer": "Paris",
+      "sources": [
+        "n026"
+      ]
+    },
+    {
+      "question": "What is the name of the drive holding the final mix of the song Jon recorded backing vocals for?",
+      "answer": "Vega",
+      "sources": [
+        "n153",
+        "n047"
+      ]
+    },
+    {
+      "question": "How many swimmers were expected at the meeting Jon arranged?",
+      "answer": "",
+      "sources": []
+    },
+    {
+      "question": "What kept the battery from slipping on the drone flight Sam volunteered to review?",
+      "answer": "steel clip",
+      "sources": [
+        "n026",
+        "n122"
+      ]
+    },
+    {
+      "question": "How many fossils are in the display Ravi recommended to the visiting geology club?",
+      "answer": "41",
+      "sources": [
+        "n111",
+        "n021"
+      ]
+    }
+  ],
+  [
+    {
+      "question": "On which street is the workshop of the tailor Sam ordered the brass band's uniforms from?",
+      "answer": "Cherry Street",
+      "sources": [
+        "n114",
+        "n140"
+      ]
+    },
+    {
+      "question": "What kind of lamp is used in the projector where Mira arranged the slide lecture?",
+      "answer": "xenon",
+      "sources": [
+        "n084",
+        "n069"
+      ]
+    },
+    {
+      "question": "How much did the tailor charge per uniform for the brass band?",
+      "answer": "",
+      "sources": []
+    },
+    {
+      "question": "Which floor is the rehearsal space on at the venue Ravi rented for steel band practice?",
+      "answer": "sixth",
+      "sources": [
+        "n168",
+        "n131"
+      ]
+    },
+    {
+      "question": "Which month is the regatta Sam ordered a welcome banner for?",
+      "answer": "August",
+      "sources": [
+        "n150"
+      ]
+    },
+    {
+      "question": "What color was used for the base coat of the mural Nora wanted a postcard of?",
+      "answer": "ochre",
+      "sources": [
+        "n035",
+        "n143"
+      ]
+    },
+    {
+      "question": "Which instrument did Ravi play at the steel band practice?",
+      "answer": "",
+      "sources": []
+    },
+    {
+      "question": "Who wrote the play Nora proposed for the evening drama group?",
+      "answer": "",
+      "sources": []
+    },
+    {
+      "question": "On which evenings does Nora's drama group meet?",
+      "answer": "Mondays",
+      "sources": [
+        "n167"
+      ]
+    },
+    {
+      "question": "Where is the tugboat Leo said would tow the festival barge moored?",
+      "answer": "Dock Seven",
+      "sources": [
+        "n091",
+        "n139"
+      ]
+    },
+    {
+      "question": "How many nesting pairs did the survey Jon cited in his report on herons record?",
+      "answer": "126",
+      "sources": [
+        "n133",
+        "n030"
+      ]
+    },
+    {
+      "question": "How many minutes long was the first cut of the film Leo submitted to the short film contest?",
+      "answer": "89",
+      "sources": [
+        "n059",
+        "n124"
+      ]
+    },
+    {
+      "question": "Who directed the film Leo submitted to the short film contest?",
+      "answer": "",
+      "sources": []
+    },
+    {
+      "question": "When did the play Nora proposed for the evening drama group premiere?",
+      "answer": "1976",
+      "sources": [
+        "n167",
+        "n057"
+      ]
+    },
+    {
+      "question": "Where was the designer Sam asked to make the regatta welcome banner born?",
+      "answer": "Bristol",
+      "sources": [
+        "n150",
+        "n013"
+      ]
+    },
+    {
+      "question": "How many degrees of deviation did our tests show for the compass Jon took on the scouts' hike?",
+      "answer": "17",
+      "sources": [
+        "n119",
+        "n130"
+      ]
+    },
+    {
+      "question": "What month did Ravi rent Cedar Arcade for the steel band practice?",
+      "answer": "June",
+      "sources": [
+        "n168"
+      ]
+    },
+    {
+      "question": "On which day did Mira report that the Bramble Park lift stopped during the picnic?",
+      "answer": "Sunday",
+      "sources": [
+        "n161"
+      ]
+    },
+    {
+      "question": "How many ballads are in the booklet Ravi recommended for the campfire program?",
+      "answer": "47",
+      "sources": [
+        "n036",
+        "n053"
+      ]
+    },
+    {
+      "question": "What did the repair crew use to get the lift Mira reported at the picnic moving again?",
+      "answer": "nylon belt",
+      "sources": [
+        "n161",
+        "n120"
+      ]
+    }
+  ]
+]

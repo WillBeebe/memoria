@@ -1,0 +1,8 @@
+fari 4
+
+type Count = Range<0,2>
+
+# A literal match and distinct references establish provenance only.
+export decision release(citations: Count, allowed: Bool, literal: Bool) -> Bool ! {}
+    return citations > 0 and allowed and literal
+end

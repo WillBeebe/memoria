@@ -1,0 +1,34 @@
+[
+  {
+    "name": "technical-setup",
+    "description": "This is a collection of records that describe various technical setups, equipment, and their performance characteristics during filming or recording sessions. Each record includes details about the equipment used, the environment, and the technical adjustments made to achieve desired results."
+  },
+  {
+    "name": "geographical-dimensions",
+    "description": "This category covers records that describe the physical characteristics of locations, including their dimensions, distances, and geographical features. These records often provide quantitative data about places such as lakes, mountains, and cities."
+  },
+  {
+    "name": "equipment-performance",
+    "description": "This category includes records that describe the operational details of equipment, such as their specifications, performance metrics, and troubleshooting procedures. These records focus on how equipment functions in real-world scenarios."
+  },
+  {
+    "name": "temporal-context",
+    "description": "This category covers records that describe the historical or temporal context of events, including the founding years of places, publication dates of works, and the timelines of specific activities."
+  },
+  {
+    "name": "technical-adjustments",
+    "description": "This category includes records that describe the technical adjustments and modifications made to equipment or processes to resolve issues, such as filters, cables, or software settings that improve functionality."
+  },
+  {
+    "name": "technical-outcomes",
+    "description": "This category covers records that describe the outcomes or results of technical operations, including the timing of exports, the quality of recordings, and the resolution of technical problems."
+  },
+  {
+    "name": "equipment-attributes",
+    "description": "This category includes records that describe the physical attributes of equipment, such as their materials, dimensions, and the way they are stored or handled during operations."
+  },
+  {
+    "name": "equipment-location",
+    "description": "This category covers records that describe the relationships between equipment and locations, including the placement of equipment in specific venues or the movement of equipment between different sites."
+  }
+]

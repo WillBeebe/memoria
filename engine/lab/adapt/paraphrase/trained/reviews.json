@@ -1,0 +1,618 @@
+[
+  [
+    {
+      "question": "The camera Jon borrowed for his portrait class was stored under what locker number?",
+      "returned": [
+        "n049",
+        "n164"
+      ],
+      "required": [
+        "n049",
+        "n164"
+      ]
+    },
+    {
+      "question": "To get into the volunteers' meeting place before the parade without using stairs, which road should I take?",
+      "returned": [
+        "n127",
+        "n120"
+      ],
+      "required": [
+        "n127",
+        "n044"
+      ]
+    },
+    {
+      "question": "What's the duration in minutes of the final reel of the film Sam nominated for the midnight screening?",
+      "returned": [
+        "n123",
+        "n105"
+      ],
+      "required": [
+        "n123",
+        "n105"
+      ]
+    },
+    {
+      "question": "At the venue Leo reserved for his poetry recital, what's the maximum audience size?",
+      "returned": [
+        "n070",
+        "n012"
+      ],
+      "required": [
+        "n070",
+        "n044"
+      ]
+    },
+    {
+      "question": "Which course did Jon need the Juniper Field camera for?",
+      "returned": [
+        "n049",
+        "n096"
+      ],
+      "required": [
+        "n049"
+      ]
+    },
+    {
+      "question": "Which part did we swap out to silence the electrical noise where Ravi booked our first acoustic session?",
+      "returned": [
+        "n112",
+        "n165"
+      ],
+      "required": [
+        "n112",
+        "n087"
+      ]
+    },
+    {
+      "question": "What shipping address should I use to send packages to the copy desk at the firm handling Mira's gardening handbook?",
+      "returned": [
+        "n040",
+        "n125"
+      ],
+      "required": [
+        "n040",
+        "n125"
+      ]
+    },
+    {
+      "question": "Which city did the keynote speaker for the teachers receive her training in?",
+      "returned": [
+        "n078",
+        "n118"
+      ],
+      "required": [
+        "n078",
+        "n128"
+      ]
+    },
+    {
+      "question": "What did we use to steady the camera Mira wanted for the sunrise shoot?",
+      "returned": [
+        "n096",
+        "n046"
+      ],
+      "required": [
+        "n096",
+        "n164"
+      ]
+    },
+    {
+      "question": "Which holdings are now under the care of the person Nora asked to select the festival prints?",
+      "returned": [
+        "n132",
+        "n128"
+      ],
+      "required": [
+        "n132",
+        "n128"
+      ]
+    },
+    {
+      "question": "When did the book Sam brought to the winter swap first appear in print?",
+      "returned": [
+        "n137",
+        "n031"
+      ],
+      "required": [
+        "n137",
+        "n165"
+      ]
+    },
+    {
+      "question": "Who's the author of Nora's selection for the ferry club discussion?",
+      "returned": [
+        "n102",
+        "n029"
+      ],
+      "required": [
+        "n102",
+        "n165"
+      ]
+    },
+    {
+      "question": "What kind of event did Leo plan to hold at the Cloud Parlour?",
+      "returned": [
+        "n070",
+        "n044"
+      ],
+      "required": [
+        "n070"
+      ]
+    },
+    {
+      "question": "For Jon's poster design, what printing tool did we work with?",
+      "returned": [
+        "n080",
+        "n032"
+      ],
+      "required": [
+        "n134",
+        "n032"
+      ]
+    }
+  ],
+  [
+    {
+      "question": "What's the count of framed artworks on board the mobile gallery Leo mentioned for the autumn fair?",
+      "returned": [
+        "n081",
+        "n159"
+      ],
+      "required": [
+        "n159",
+        "n081"
+      ]
+    },
+    {
+      "question": "At what time of day did we irrigate the young plants in the trial that inspired Nora's school poster?",
+      "returned": [
+        "n020",
+        "n039"
+      ],
+      "required": [
+        "n020",
+        "n039"
+      ]
+    },
+    {
+      "question": "What's the preferred drawing material of the artist Mira invited to teach sketching?",
+      "returned": [
+        "n135",
+        "n043"
+      ],
+      "required": [
+        "n135",
+        "n067"
+      ]
+    },
+    {
+      "question": "How did we damp the reverberation where Nora planned to record the radio play?",
+      "returned": [
+        "n008",
+        "n094"
+      ],
+      "required": [
+        "n008",
+        "n094"
+      ]
+    },
+    {
+      "question": "Where does the story Mira suggested for the museum reading group take place?",
+      "returned": [
+        "n110",
+        "n089"
+      ],
+      "required": [
+        "n110",
+        "n145"
+      ]
+    },
+    {
+      "question": "What shade were the packing boxes for the exhibition Jon offered to transport?",
+      "returned": [
+        "n147",
+        "n018"
+      ],
+      "required": [
+        "n147",
+        "n018"
+      ]
+    },
+    {
+      "question": "What was the original release year of Ravi's selection for the May translation workshop?",
+      "returned": [
+        "n089",
+        "n110"
+      ],
+      "required": [
+        "n089",
+        "n145"
+      ]
+    },
+    {
+      "question": "In which month was the translation session Ravi chose a novella for due to take place?",
+      "returned": [
+        "n089",
+        "n145"
+      ],
+      "required": [
+        "n089"
+      ]
+    },
+    {
+      "question": "What did we use to keep the young plants alive in the garden trial Ravi volunteered for?",
+      "returned": [
+        "n154",
+        "n039"
+      ],
+      "required": [
+        "n154",
+        "n039"
+      ]
+    },
+    {
+      "question": "Which part of the day is Leo scheduled to work when he commutes by Bell Ferry?",
+      "returned": [
+        "n100",
+        "n152"
+      ],
+      "required": [
+        "n100"
+      ]
+    },
+    {
+      "question": "At the place Jon hired for the puppet show, what's the available number of foldable seats?",
+      "returned": [
+        "n014",
+        "n052"
+      ],
+      "required": [
+        "n014",
+        "n079"
+      ]
+    },
+    {
+      "question": "What time is the final departure from Monday to Friday for the boat Leo takes to his evening shift?",
+      "returned": [
+        "n100",
+        "n152"
+      ],
+      "required": [
+        "n100",
+        "n152"
+      ]
+    },
+    {
+      "question": "At the place Sam asked the orchestra to rehearse, which road is the freight entrance on?",
+      "returned": [
+        "n052",
+        "n150"
+      ],
+      "required": [
+        "n052",
+        "n079"
+      ]
+    },
+    {
+      "question": "In which city did the artist Sam commissioned for the cookery cover receive her education?",
+      "returned": [
+        "n043",
+        "n067"
+      ],
+      "required": [
+        "n043",
+        "n067"
+      ]
+    }
+  ],
+  [
+    {
+      "question": "What milestone was Nora's nephew celebrating when she gave him The Salt Atlas?",
+      "returned": [
+        "n058",
+        "n073"
+      ],
+      "required": [
+        "n058"
+      ]
+    },
+    {
+      "question": "For which edition did Jon speak to Ruby Hunt?",
+      "returned": [
+        "n055",
+        "n027"
+      ],
+      "required": [
+        "n055"
+      ]
+    },
+    {
+      "question": "Who's credited as editor of Leo's suggestion for our coastal reading list?",
+      "returned": [
+        "n121",
+        "n058"
+      ],
+      "required": [
+        "n121",
+        "n073"
+      ]
+    },
+    {
+      "question": "Which shade did we use to identify the container for the microphone Leo wanted for the choir tour?",
+      "returned": [
+        "n107",
+        "n045"
+      ],
+      "required": [
+        "n107",
+        "n045"
+      ]
+    },
+    {
+      "question": "What's the maximum head count for a meal at the place Mira booked for the climbing club dinner?",
+      "returned": [
+        "n029",
+        "n084"
+      ],
+      "required": [
+        "n029",
+        "n097"
+      ]
+    },
+    {
+      "question": "Where in the building chosen for Sam's spring banquet is the cooking gear stored?",
+      "returned": [
+        "n051",
+        "n097"
+      ],
+      "required": [
+        "n051",
+        "n097"
+      ]
+    },
+    {
+      "question": "What's the vault number assigned to the sole remaining copy of the film Ravi chose for his documentary retrospective?",
+      "returned": [
+        "n015",
+        "n003"
+      ],
+      "required": [
+        "n015",
+        "n003"
+      ]
+    },
+    {
+      "question": "When did the musician Jon interviewed for the reunion issue become part of the performing group?",
+      "returned": [
+        "n055",
+        "n027"
+      ],
+      "required": [
+        "n055",
+        "n086"
+      ]
+    },
+    {
+      "question": "What did we use to stop the shaking noise in the microphone Ravi packed for the podcast trailer?",
+      "returned": [
+        "n062",
+        "n045"
+      ],
+      "required": [
+        "n062",
+        "n045"
+      ]
+    },
+    {
+      "question": "What broke down during the test Sam volunteered to review?",
+      "returned": [
+        "n026",
+        "n082"
+      ],
+      "required": [
+        "n082",
+        "n031"
+      ]
+    },
+    {
+      "question": "What was used to make the basket on the bicycle Nora took to collect library returns?",
+      "returned": [
+        "n064",
+        "n076"
+      ],
+      "required": [
+        "n064",
+        "n095"
+      ]
+    },
+    {
+      "question": "In what year did the editor work on Nora's graduation gift to her nephew?",
+      "returned": [
+        "n058",
+        "n073"
+      ],
+      "required": [
+        "n058",
+        "n073"
+      ]
+    },
+    {
+      "question": "What's the paper requirement in sheets for one printed guide of the kind Mira carried on the trail survey?",
+      "returned": [
+        "n063",
+        "n080"
+      ],
+      "required": [
+        "n063",
+        "n080"
+      ]
+    },
+    {
+      "question": "What is the birthplace of the performer Nora invited to the garden concert?",
+      "returned": [
+        "n027",
+        "n055"
+      ],
+      "required": [
+        "n027",
+        "n086"
+      ]
+    }
+  ],
+  [
+    {
+      "question": "How many audience members can sit down in the venue Leo hired for the dance finals?",
+      "returned": [
+        "n016",
+        "n146"
+      ],
+      "required": [
+        "n016",
+        "n023"
+      ]
+    },
+    {
+      "question": "What is the book Mira put on the rare books table bound in?",
+      "returned": [
+        "n048",
+        "n083"
+      ],
+      "required": [
+        "n048",
+        "n083"
+      ]
+    },
+    {
+      "question": "What was the total editing time in hours for the film Sam wants to show at the harvest festival?",
+      "returned": [
+        "n141",
+        "n007"
+      ],
+      "required": [
+        "n141",
+        "n007"
+      ]
+    },
+    {
+      "question": "How many works of art did Nora loan to Hidden Roads?",
+      "returned": [
+        "n108",
+        "n113"
+      ],
+      "required": [
+        "n108"
+      ]
+    },
+    {
+      "question": "In the trial Jon described in his optics column, how wide was the view in degrees?",
+      "returned": [
+        "n060",
+        "n093"
+      ],
+      "required": [
+        "n060",
+        "n093"
+      ]
+    },
+    {
+      "question": "Where does the traveling show that borrowed three paintings from Nora make its first stop?",
+      "returned": [
+        "n108",
+        "n113"
+      ],
+      "required": [
+        "n108",
+        "n113"
+      ]
+    },
+    {
+      "question": "Who watched Sam's demonstration of the Cobalt Ridge telescope experiment?",
+      "returned": [
+        "n101",
+        "n093"
+      ],
+      "required": [
+        "n101"
+      ]
+    },
+    {
+      "question": "Who's credited as translator on the book Jon recommended to the language tutor?",
+      "returned": [
+        "n126",
+        "n048"
+      ],
+      "required": [
+        "n126",
+        "n083"
+      ]
+    },
+    {
+      "question": "How did we stabilize the part you look through in the telescope experiment Sam demonstrated for the cadets?",
+      "returned": [
+        "n101",
+        "n093"
+      ],
+      "required": [
+        "n101",
+        "n093"
+      ]
+    },
+    {
+      "question": "Where is the end of the line for the tram Jon takes after the late show?",
+      "returned": [
+        "n155",
+        "n103"
+      ],
+      "required": [
+        "n155",
+        "n103"
+      ]
+    },
+    {
+      "question": "What protected the weather sensor Leo installed at the observatory from getting wet?",
+      "returned": [
+        "n068",
+        "n116"
+      ],
+      "required": [
+        "n068",
+        "n116"
+      ]
+    },
+    {
+      "question": "In which city did the conservator Mira selected for the cathedral interview spend his childhood?",
+      "returned": [
+        "n074",
+        "n022"
+      ],
+      "required": [
+        "n074",
+        "n022"
+      ]
+    },
+    {
+      "question": "Which type of timber forms the surface the dancers perform on where Nora arranged to film the ballet?",
+      "returned": [
+        "n146",
+        "n023"
+      ],
+      "required": [
+        "n146",
+        "n023"
+      ]
+    },
+    {
+      "question": "What does the conservator Ravi mentioned for the restoration course specialize in?",
+      "returned": [
+        "n072",
+        "n022"
+      ],
+      "required": [
+        "n072",
+        "n022"
+      ]
+    }
+  ]
+]

@@ -1,0 +1,24 @@
+fari 4
+# Each observation has one source. Predictions and evaluation stay outside.
+type Origin = Range<0,3>
+type Index = Range<0,3>
+type Level = Range<0,7>
+type Cell = Range<0,8>
+
+export refrain admit(origin: Origin, found: Bool, matches: Bool) -> Bool ! {}
+    return origin == 1 and found and matches
+end
+
+# The ordered channels share a room, with two addresses apiece.
+export refrain address(index: Index, level: Level) -> Cell ! {}
+    return match index | level < 4
+        0 | true -> 0
+        0 | _    -> 1
+        1 | true -> 2
+        1 | _    -> 3
+        2 | true -> 4
+        2 | _    -> 5
+        3 | true -> 6
+        _ | _    -> 7
+    end
+end

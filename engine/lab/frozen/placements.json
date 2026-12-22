@@ -1,0 +1,332 @@
+{
+  "directory": {
+    "hash": "98ee259f9fe6df1a390b2809f0b395088224dae731139add23981b60a8892b5c",
+    "response": "[{\n  \"description\": \"This is a collection of records that describe various technical setups, equipment, and their performance characteristics during filming or recording sessions. Each record includes details about the equipment used, the environment, and the technical adjustments made to achieve desired results.\",\n  \"name\": \"technical-setup\"\n},\n{\n  \"description\": \"This category covers records that describe the physical characteristics of locations, including their dimensions, distances, and geographical features. These records often provide quantitative data about places such as lakes, mountains, and cities.\",\n  \"name\": \"geographical-dimensions\"\n},\n{\n  \"description\": \"This category includes records that describe the operational details of equipment, such as their specifications, performance metrics, and troubleshooting procedures. These records focus on how equipment functions in real-world scenarios.\",\n  \"name\": \"equipment-performance\"\n},\n{\n  \"description\": \"This category covers records that describe the historical or temporal context of events, including the founding years of places, publication dates of works, and the timelines of specific activities.\",\n  \"name\": \"temporal-context\"\n},\n{\n  \"description\": \"This category includes records that describe the technical adjustments and modifications made to equipment or processes to resolve issues, such as filters, cables, or software settings that improve functionality.\",\n  \"name\": \"technical-adjustments\"\n},\n{\n  \"description\": \"This category covers records that describe the outcomes or results of technical operations, including the timing of exports, the quality of recordings, and the resolution of technical problems.\",\n  \"name\": \"technical-outcomes\"\n},\n{\n  \"description\": \"This category includes records that describe the physical attributes of equipment, such as their materials, dimensions, and the way they are stored or handled during operations.\",\n  \"name\": \"equipment-attributes\"\n},\n{\n  \"description\": \"This category covers records that describe the relationships between equipment and locations, including the placement of equipment in specific venues or the movement of equipment between different sites.\",\n  \"name\": \"equipment-location\"\n}]",
+    "prompt_eval_count": 1931,
+    "eval_count": 408
+  },
+  "place-n01": {
+    "hash": "97285a50c362311910cf022205071e0653a79024c4c5653ddef57ceef20d4599",
+    "response": "\"technical-setup\"",
+    "prompt_eval_count": 427,
+    "eval_count": 5
+  },
+  "place-n02": {
+    "hash": "7eefb54d794ea11c2e1625089686e6c3858a0ffc4fc74f8d4fd7383c95738402",
+    "response": "\"technical-setup\"",
+    "prompt_eval_count": 427,
+    "eval_count": 5
+  },
+  "place-n03": {
+    "hash": "8bb10bc8a5c3de22ab6fa05ae2cd496a6cfc47ea42782d74306fbcd5d6dd30d1",
+    "response": "\"technical-setup\"",
+    "prompt_eval_count": 436,
+    "eval_count": 5
+  },
+  "place-n04": {
+    "hash": "03d34e1ce04fdf1c2891d6762fe4cdbd5df36bc910123fa5cb9afb685a0319ee",
+    "response": "\"technical-setup\"",
+    "prompt_eval_count": 428,
+    "eval_count": 5
+  },
+  "place-n05": {
+    "hash": "ad0a50a914fbf51f1d27ed94565fa55c423fdc09961b2ccb843f3ece78513a23",
+    "response": "\"geographical-dimensions\"",
+    "prompt_eval_count": 427,
+    "eval_count": 8
+  },
+  "place-n06": {
+    "hash": "1c7174d98297582c07b8069c6036fcb2a61bea8a16e05f5d430a6c0669bd0151",
+    "response": "\"technical-setup\"",
+    "prompt_eval_count": 428,
+    "eval_count": 5
+  },
+  "place-n07": {
+    "hash": "598a98aaf164765067018410171a65967410ae6f500d5fa4f7b911913319535c",
+    "response": "\"technical-setup\"",
+    "prompt_eval_count": 429,
+    "eval_count": 5
+  },
+  "place-n08": {
+    "hash": "78d8a43f99845f23655aff17095f54ca0a5b5f2705eb107da9c4ea3d4c7bdefc",
+    "response": "\"technical-setup\"",
+    "prompt_eval_count": 426,
+    "eval_count": 5
+  },
+  "place-n09": {
+    "hash": "a227bd8622f971890d47665616e5870a7181c0f999d6342b563f1c17e859a616",
+    "response": "\"technical-setup\"",
+    "prompt_eval_count": 428,
+    "eval_count": 5
+  },
+  "place-n10": {
+    "hash": "697726b1ef163b651ba4925b58e3d25a2f931b6ea42b0b3dfdf2aeac80fde1cd",
+    "response": "\"technical-setup\"",
+    "prompt_eval_count": 432,
+    "eval_count": 5
+  },
+  "place-n11": {
+    "hash": "507056424446104505b900701d7de4f1d02455f597c43c3c9877c7d0e4f5cfd3",
+    "response": "\"technical-adjustments\"",
+    "prompt_eval_count": 433,
+    "eval_count": 6
+  },
+  "place-n12": {
+    "hash": "90d06fc8fc500c935e664ca0edeec566c213a71cd721d0430b523abf1af1fdab",
+    "response": "\"technical-setup\"",
+    "prompt_eval_count": 428,
+    "eval_count": 5
+  },
+  "place-n13": {
+    "hash": "197fa2cab0d7d10e84324147a53aa7c19c446f28f9bf5a56d74769142eab6dce",
+    "response": "\"technical-setup\"",
+    "prompt_eval_count": 431,
+    "eval_count": 5
+  },
+  "place-n14": {
+    "hash": "c446934773f6be6a1f57dbea1e3972defeb1481f8c901bb923d6bce4c618b410",
+    "response": "\"technical-setup\"",
+    "prompt_eval_count": 431,
+    "eval_count": 5
+  },
+  "place-n15": {
+    "hash": "d12ad03596aec5efeea2c06930a02307dcb15d8659aaa8f2c3ec11d078a310d0",
+    "response": "\"technical-setup\"",
+    "prompt_eval_count": 426,
+    "eval_count": 5
+  },
+  "place-n16": {
+    "hash": "8d4eb441b2f052553a33747286c096fe156140ffdc70ca22c846990972e24db8",
+    "response": "\"technical-setup\"",
+    "prompt_eval_count": 436,
+    "eval_count": 5
+  },
+  "place-n17": {
+    "hash": "ac5ec1a3ef1434d121c4d725fa08c3dfcd49e86a5b9b174a1ead1c49e81b4c4b",
+    "response": "\"technical-setup\"",
+    "prompt_eval_count": 428,
+    "eval_count": 5
+  },
+  "place-n18": {
+    "hash": "c91627d56a206d769480befbe745597858de81a5de4b14419a5738ce4e2f25d3",
+    "response": "\"geographical-dimensions\"",
+    "prompt_eval_count": 434,
+    "eval_count": 8
+  },
+  "place-n19": {
+    "hash": "adce996c0bfc59697415cb8149824dd25c20d9e32df1227f4f837bd5700adb6d",
+    "response": "\"technical-setup\"",
+    "prompt_eval_count": 424,
+    "eval_count": 5
+  },
+  "place-n20": {
+    "hash": "524a614fc53e44ad9fa2f053fcbe4c330744a07ca4b6f8a7fdf082d6bad36a26",
+    "response": "\"technical-setup\"",
+    "prompt_eval_count": 427,
+    "eval_count": 5
+  },
+  "place-n21": {
+    "hash": "b7f53f556e66671ad72c05ea6911d37d83f753a3dfcc6132a9c0e940f681fce8",
+    "response": "\"technical-adjustments\"",
+    "prompt_eval_count": 434,
+    "eval_count": 6
+  },
+  "place-n22": {
+    "hash": "a56f1a5bc18f660d4273735e6dc464d3bbf8032c3d2110e6f006e13a16d3c428",
+    "response": "\"technical-setup\"",
+    "prompt_eval_count": 427,
+    "eval_count": 5
+  },
+  "place-n23": {
+    "hash": "acbbb5132f530543d1cd90a4263d041bcfc5c93e0facd5f8f370291ee8f99bd6",
+    "response": "\"technical-setup\"",
+    "prompt_eval_count": 429,
+    "eval_count": 5
+  },
+  "place-n24": {
+    "hash": "d90ce561e16bae37d34f74eecc588313ef4c7f397e7348c77c45272072dc52f3",
+    "response": "\"technical-setup\"",
+    "prompt_eval_count": 423,
+    "eval_count": 5
+  },
+  "place-n25": {
+    "hash": "35aa77aae12f72c6185f83d40500342d1fb02268d18eda5756f22fad9e647119",
+    "response": "\"technical-setup\"",
+    "prompt_eval_count": 429,
+    "eval_count": 5
+  },
+  "place-n26": {
+    "hash": "37a15295498c4c441d8fe53469d3858b5e9f7897390422d4d9da0eac3c23ca5b",
+    "response": "\"technical-setup\"",
+    "prompt_eval_count": 427,
+    "eval_count": 5
+  },
+  "place-n27": {
+    "hash": "026f4e04c3cb5c563cbbc0c9bd49407c9f3601b373ceba6324365eb6859529c1",
+    "response": "\"technical-setup\"",
+    "prompt_eval_count": 433,
+    "eval_count": 5
+  },
+  "place-n28": {
+    "hash": "aab47f7ae0e3612a6ca9d38d69368f1ce927d61c1e5331ddfe8e1e2dd63bc5e9",
+    "response": "\"technical-setup\"",
+    "prompt_eval_count": 430,
+    "eval_count": 5
+  },
+  "place-n29": {
+    "hash": "bf2f233dca9f2eac306bff24a37bfc5efd7b61d9812de1fb874a7c501a0698c9",
+    "response": "\"technical-setup\"",
+    "prompt_eval_count": 427,
+    "eval_count": 5
+  },
+  "place-n30": {
+    "hash": "70a4ed6447154d0c0047939bfa8122d176d205cf67c0f0b1d0d2b40a1d8e37e7",
+    "response": "\"geographical-dimensions\"",
+    "prompt_eval_count": 432,
+    "eval_count": 8
+  },
+  "place-n31": {
+    "hash": "9a72f96b2fc0eb022ad7ff4ceef0a1eaa637c248de8d9a56baaac486b6b28769",
+    "response": "\"technical-setup\"",
+    "prompt_eval_count": 425,
+    "eval_count": 5
+  },
+  "place-n32": {
+    "hash": "3ce9d0fe3041807ee37062ba4abe571890710d6a2f7dda99f7c77e67e74b1838",
+    "response": "\"technical-setup\"",
+    "prompt_eval_count": 434,
+    "eval_count": 5
+  },
+  "place-n33": {
+    "hash": "12e8735e4f20ca56ea1e0c0c305d0625282840929e87e7feb1e8ace304fa9c2f",
+    "response": "\"technical-setup\"",
+    "prompt_eval_count": 429,
+    "eval_count": 5
+  },
+  "place-n34": {
+    "hash": "edccddc83b79d2a278030132a9ed845e169f98dc6c573735fd3af000743d910f",
+    "response": "\"technical-setup\"",
+    "prompt_eval_count": 432,
+    "eval_count": 5
+  },
+  "place-n35": {
+    "hash": "77e6da7da4edbe808d00bad15283944ab614c6d9e9512501c2c1addcaaf27577",
+    "response": "\"technical-setup\"",
+    "prompt_eval_count": 428,
+    "eval_count": 5
+  },
+  "place-n36": {
+    "hash": "230158f9e856ddc8a8c2d621a79cd86d47c367d131b2c2b4391141b0c40e582d",
+    "response": "\"technical-setup\"",
+    "prompt_eval_count": 421,
+    "eval_count": 5
+  },
+  "place-n37": {
+    "hash": "3d0c5c638ca2db165cd7b5bc09f77539bfb9ad8322c543526112626ef636d078",
+    "response": "\"technical-outcomes\"",
+    "prompt_eval_count": 436,
+    "eval_count": 6
+  },
+  "place-n38": {
+    "hash": "8b9610887581e8b2c594caf9f64cff21f6216a9efd2e48204c3227b285593e53",
+    "response": "\"technical-setup\"",
+    "prompt_eval_count": 426,
+    "eval_count": 5
+  },
+  "place-n39": {
+    "hash": "2eaa9eab354cdbf6f8042ff54ebd0e658e0aac493f62bc00cb909d0e430ebbf8",
+    "response": "\"technical-setup\"",
+    "prompt_eval_count": 433,
+    "eval_count": 5
+  },
+  "place-n40": {
+    "hash": "0764742f0adab3444b296ab9ddd1c0a9c69d3432d1ff0634c3bd00275d5dbb81",
+    "response": "\"technical-setup\"",
+    "prompt_eval_count": 425,
+    "eval_count": 5
+  },
+  "place-n41": {
+    "hash": "72eda2856828ce6525452111ba05a37d1ba2ea6cc212c94772971bf9038259ff",
+    "response": "\"technical-setup\"",
+    "prompt_eval_count": 425,
+    "eval_count": 5
+  },
+  "place-n42": {
+    "hash": "ee9e75d91b56a2936c7b25b81071c6d7847b8353be78f5704ae6d4919eaf6467",
+    "response": "\"technical-setup\"",
+    "prompt_eval_count": 426,
+    "eval_count": 5
+  },
+  "place-n43": {
+    "hash": "addda0039acc58c9fc4e7c833f4e855ebc014d379ad7322e047fb9cb4d0955b5",
+    "response": "\"geographical-dimensions\"",
+    "prompt_eval_count": 426,
+    "eval_count": 8
+  },
+  "place-n44": {
+    "hash": "f38b5b0bb6aee97a997f4d5b4f793ecc316a528f0da1477c41dff801df503543",
+    "response": "\"technical-setup\"",
+    "prompt_eval_count": 427,
+    "eval_count": 5
+  },
+  "place-n45": {
+    "hash": "b6e64481da262c031bb9b1745e719a9e7f893ec5c92db8e3c9c9c1571e219ce6",
+    "response": "\"technical-setup\"",
+    "prompt_eval_count": 427,
+    "eval_count": 5
+  },
+  "place-n46": {
+    "hash": "ef857a505ca9263db54ba293e38439f04a374990504f1ee7098252621f580420",
+    "response": "\"geographical-dimensions\"",
+    "prompt_eval_count": 424,
+    "eval_count": 8
+  },
+  "place-n47": {
+    "hash": "f115d5a2fceed89c09d42f4046cb06bfd3d504f0c5748aa3692783180af2fa55",
+    "response": "\"technical-setup\"",
+    "prompt_eval_count": 427,
+    "eval_count": 5
+  },
+  "place-n48": {
+    "hash": "f38ad81351aa45f6562bf3a5becb39b1dd8616ce6618cb4c13a90c838c11eb3a",
+    "response": "\"technical-setup\"",
+    "prompt_eval_count": 432,
+    "eval_count": 5
+  },
+  "place-n49": {
+    "hash": "1f19a2b4d4cb356d55340b25257b53d28316db69025d5edc9c8e418d09af4d2a",
+    "response": "\"technical-setup\"",
+    "prompt_eval_count": 428,
+    "eval_count": 5
+  },
+  "place-n50": {
+    "hash": "758b4f510979113717ee88f7b2a3e9833be881d35045767cd1eee8a84d938967",
+    "response": "\"technical-setup\"",
+    "prompt_eval_count": 434,
+    "eval_count": 5
+  },
+  "place-n51": {
+    "hash": "1bb3b9176393a34f2c568922c327c89d9d199d1af6eba8e9e601a4dc848caf2c",
+    "response": "\"technical-outcomes\"",
+    "prompt_eval_count": 440,
+    "eval_count": 6
+  },
+  "place-n52": {
+    "hash": "1905981dc7c1a8372ba740edd759a10493e4239e31d9e8ff71e95e9de0c41a4b",
+    "response": "\"technical-setup\"",
+    "prompt_eval_count": 432,
+    "eval_count": 5
+  },
+  "place-n53": {
+    "hash": "4936beddb9789c479f71bf118a55e12e4430bda5f7872031ea173ea614d5e2ec",
+    "response": "\"technical-setup\"",
+    "prompt_eval_count": 426,
+    "eval_count": 5
+  },
+  "place-n54": {
+    "hash": "6ba14538aee3155e0f80359850f7a4358ab85d20b496f03977dd980f9ea13a83",
+    "response": "\"technical-setup\"",
+    "prompt_eval_count": 424,
+    "eval_count": 5
+  }
+}

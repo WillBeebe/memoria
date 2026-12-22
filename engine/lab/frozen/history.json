@@ -1,0 +1,848 @@
+[
+  {
+    "version": 1,
+    "proposals": [
+      [
+        {
+          "name": "baltimore-microphone",
+          "ids": [
+            "n20"
+          ]
+        },
+        {
+          "name": "camera-rig",
+          "ids": [
+            "n11"
+          ]
+        },
+        {
+          "name": "cruiser-niobe",
+          "ids": [
+            "n15"
+          ]
+        },
+        {
+          "name": "greenwich-studio",
+          "ids": [
+            "n27"
+          ]
+        },
+        {
+          "name": "reading-group",
+          "ids": [
+            "n24"
+          ]
+        },
+        {
+          "name": "rehearsal-detroit",
+          "ids": [
+            "n17"
+          ]
+        },
+        {
+          "name": "spare-projector",
+          "ids": [
+            "n49"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "corfu-inhabitants",
+          "ids": [
+            "n43"
+          ]
+        },
+        {
+          "name": "eliza-leslie-birth",
+          "ids": [
+            "n47"
+          ]
+        },
+        {
+          "name": "fred-cyan-stripe-niobe",
+          "ids": [
+            "n04"
+          ]
+        },
+        {
+          "name": "jon-lake-baikal-choice",
+          "ids": [
+            "n09"
+          ]
+        },
+        {
+          "name": "mons-listening-test-booth",
+          "ids": [
+            "n25"
+          ]
+        },
+        {
+          "name": "nashville-railroad-length",
+          "ids": [
+            "n54"
+          ]
+        },
+        {
+          "name": "thomas-mann-birth",
+          "ids": [
+            "n01"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "baikal-camera-trial",
+          "ids": [
+            "n03"
+          ]
+        },
+        {
+          "name": "geikie-textbook",
+          "ids": [
+            "n30"
+          ]
+        },
+        {
+          "name": "greenwich-studio",
+          "ids": [
+            "n08"
+          ]
+        },
+        {
+          "name": "mons-encoder",
+          "ids": [
+            "n37"
+          ]
+        },
+        {
+          "name": "nashville-projector",
+          "ids": [
+            "n32"
+          ]
+        },
+        {
+          "name": "nashville-projector-depot",
+          "ids": [
+            "n53"
+          ]
+        },
+        {
+          "name": "niobe-recording-session",
+          "ids": [
+            "n16"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "antiquity-of-man-publication",
+          "ids": [
+            "n06"
+          ]
+        },
+        {
+          "name": "corfu-audio-export-timing",
+          "ids": [
+            "n51"
+          ]
+        },
+        {
+          "name": "festival-program-writer",
+          "ids": [
+            "n40"
+          ]
+        },
+        {
+          "name": "katalla-founding",
+          "ids": [
+            "n12"
+          ]
+        },
+        {
+          "name": "lake-superior-dimensions",
+          "ids": [
+            "n46"
+          ]
+        },
+        {
+          "name": "royal-observatory-founding",
+          "ids": [
+            "n29"
+          ]
+        },
+        {
+          "name": "superior-camera-trial-settings",
+          "ids": [
+            "n39"
+          ]
+        }
+      ]
+    ],
+    "rooms": [
+      {
+        "name": "antiquity-of-man-publication",
+        "ids": [
+          "n06"
+        ]
+      },
+      {
+        "name": "baikal-camera-trial",
+        "ids": [
+          "n03"
+        ]
+      },
+      {
+        "name": "baltimore-microphone",
+        "ids": [
+          "n20"
+        ]
+      },
+      {
+        "name": "camera-rig",
+        "ids": [
+          "n11"
+        ]
+      },
+      {
+        "name": "corfu-audio-export-timing",
+        "ids": [
+          "n51"
+        ]
+      },
+      {
+        "name": "corfu-inhabitants",
+        "ids": [
+          "n43"
+        ]
+      },
+      {
+        "name": "cruiser-niobe",
+        "ids": [
+          "n15"
+        ]
+      },
+      {
+        "name": "eliza-leslie-birth",
+        "ids": [
+          "n47"
+        ]
+      },
+      {
+        "name": "festival-program-writer",
+        "ids": [
+          "n40"
+        ]
+      },
+      {
+        "name": "fred-cyan-stripe-niobe",
+        "ids": [
+          "n04"
+        ]
+      },
+      {
+        "name": "geikie-textbook",
+        "ids": [
+          "n30"
+        ]
+      },
+      {
+        "name": "greenwich-studio",
+        "ids": [
+          "n08"
+        ]
+      },
+      {
+        "name": "greenwich-studio-rehearsal",
+        "ids": [
+          "n27"
+        ]
+      },
+      {
+        "name": "jon-lake-baikal-choice",
+        "ids": [
+          "n09"
+        ]
+      },
+      {
+        "name": "katalla-founding",
+        "ids": [
+          "n12"
+        ]
+      },
+      {
+        "name": "lake-superior-dimensions",
+        "ids": [
+          "n46"
+        ]
+      },
+      {
+        "name": "mons-encoder",
+        "ids": [
+          "n37"
+        ]
+      },
+      {
+        "name": "mons-listening-test-booth",
+        "ids": [
+          "n25"
+        ]
+      },
+      {
+        "name": "nashville-projector",
+        "ids": [
+          "n32"
+        ]
+      },
+      {
+        "name": "nashville-projector-depot",
+        "ids": [
+          "n53"
+        ]
+      },
+      {
+        "name": "nashville-railroad-length",
+        "ids": [
+          "n54"
+        ]
+      },
+      {
+        "name": "niobe-recording-session",
+        "ids": [
+          "n16"
+        ]
+      },
+      {
+        "name": "reading-group",
+        "ids": [
+          "n24"
+        ]
+      },
+      {
+        "name": "rehearsal-detroit",
+        "ids": [
+          "n17"
+        ]
+      },
+      {
+        "name": "royal-observatory-founding",
+        "ids": [
+          "n29"
+        ]
+      },
+      {
+        "name": "spare-projector",
+        "ids": [
+          "n49"
+        ]
+      },
+      {
+        "name": "superior-camera-trial-settings",
+        "ids": [
+          "n39"
+        ]
+      },
+      {
+        "name": "thomas-mann-birth",
+        "ids": [
+          "n01"
+        ]
+      }
+    ]
+  },
+  {
+    "version": 2,
+    "proposals": [
+      [
+        {
+          "name": "baikal-camera-polarizer",
+          "ids": [
+            "n10"
+          ]
+        },
+        {
+          "name": "corfu-backup-reel",
+          "ids": [
+            "n33"
+          ]
+        },
+        {
+          "name": "detroit-founding-year",
+          "ids": [
+            "n36"
+          ]
+        },
+        {
+          "name": "katalla-camera-rig",
+          "ids": [
+            "n07"
+          ]
+        },
+        {
+          "name": "mons-belgium-population",
+          "ids": [
+            "n26"
+          ]
+        },
+        {
+          "name": "samuel-lover-birth-year",
+          "ids": [
+            "n44"
+          ]
+        },
+        {
+          "name": "venus-adonis-publication-year",
+          "ids": [
+            "n22"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "baltimore-protected-cruiser",
+          "ids": [
+            "n48"
+          ]
+        },
+        {
+          "name": "battery-pack-detroit",
+          "ids": [
+            "n23"
+          ]
+        },
+        {
+          "name": "battery-pack-katalla",
+          "ids": [
+            "n38"
+          ]
+        },
+        {
+          "name": "corfu-listening-test",
+          "ids": [
+            "n28"
+          ]
+        },
+        {
+          "name": "designated-outdoor-stage",
+          "ids": [
+            "n52"
+          ]
+        },
+        {
+          "name": "first-rehearsal-detroit",
+          "ids": [
+            "n35"
+          ]
+        },
+        {
+          "name": "spare-battery-pack-katalla",
+          "ids": [
+            "n34"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "baltimore-recording-hum",
+          "ids": [
+            "n50"
+          ]
+        },
+        {
+          "name": "detroit-photo-frame",
+          "ids": [
+            "n31"
+          ]
+        },
+        {
+          "name": "flagstaff-sound-check",
+          "ids": [
+            "n21"
+          ]
+        },
+        {
+          "name": "katalla-photo-frame",
+          "ids": [
+            "n19"
+          ]
+        },
+        {
+          "name": "lake-baikal-distance",
+          "ids": [
+            "n18"
+          ]
+        },
+        {
+          "name": "mount-davidson-height",
+          "ids": [
+            "n05"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "backup-reel-monster-session",
+          "ids": [
+            "n02"
+          ]
+        },
+        {
+          "name": "clean-take-baltimore-recording",
+          "ids": [
+            "n13"
+          ]
+        },
+        {
+          "name": "flagstaff-hill-elevation",
+          "ids": [
+            "n41"
+          ]
+        },
+        {
+          "name": "greenwich-rehearsal-title",
+          "ids": [
+            "n45"
+          ]
+        },
+        {
+          "name": "overheated-projector-film-club",
+          "ids": [
+            "n14"
+          ]
+        },
+        {
+          "name": "poem-opening-recital",
+          "ids": [
+            "n42"
+          ]
+        }
+      ]
+    ],
+    "rooms": [
+      {
+        "name": "antiquity-of-man-publication",
+        "ids": [
+          "n06"
+        ]
+      },
+      {
+        "name": "backup-reel-monster-session",
+        "ids": [
+          "n02"
+        ]
+      },
+      {
+        "name": "baikal-camera-polarizer",
+        "ids": [
+          "n10"
+        ]
+      },
+      {
+        "name": "baikal-camera-trial",
+        "ids": [
+          "n03"
+        ]
+      },
+      {
+        "name": "baltimore-microphone",
+        "ids": [
+          "n20"
+        ]
+      },
+      {
+        "name": "baltimore-protected-cruiser",
+        "ids": [
+          "n48"
+        ]
+      },
+      {
+        "name": "baltimore-recording-hum",
+        "ids": [
+          "n50"
+        ]
+      },
+      {
+        "name": "battery-pack-detroit",
+        "ids": [
+          "n23"
+        ]
+      },
+      {
+        "name": "battery-pack-katalla",
+        "ids": [
+          "n38"
+        ]
+      },
+      {
+        "name": "camera-rig",
+        "ids": [
+          "n11"
+        ]
+      },
+      {
+        "name": "clean-take-baltimore-recording",
+        "ids": [
+          "n13"
+        ]
+      },
+      {
+        "name": "corfu-audio-export-timing",
+        "ids": [
+          "n51"
+        ]
+      },
+      {
+        "name": "corfu-backup-reel",
+        "ids": [
+          "n33"
+        ]
+      },
+      {
+        "name": "corfu-inhabitants",
+        "ids": [
+          "n43"
+        ]
+      },
+      {
+        "name": "corfu-listening-test",
+        "ids": [
+          "n28"
+        ]
+      },
+      {
+        "name": "cruiser-niobe",
+        "ids": [
+          "n15"
+        ]
+      },
+      {
+        "name": "designated-outdoor-stage",
+        "ids": [
+          "n52"
+        ]
+      },
+      {
+        "name": "detroit-founding-year",
+        "ids": [
+          "n36"
+        ]
+      },
+      {
+        "name": "detroit-photo-frame",
+        "ids": [
+          "n31"
+        ]
+      },
+      {
+        "name": "eliza-leslie-birth",
+        "ids": [
+          "n47"
+        ]
+      },
+      {
+        "name": "festival-program-writer",
+        "ids": [
+          "n40"
+        ]
+      },
+      {
+        "name": "first-rehearsal-detroit",
+        "ids": [
+          "n35"
+        ]
+      },
+      {
+        "name": "flagstaff-hill-elevation",
+        "ids": [
+          "n41"
+        ]
+      },
+      {
+        "name": "flagstaff-sound-check",
+        "ids": [
+          "n21"
+        ]
+      },
+      {
+        "name": "fred-cyan-stripe-niobe",
+        "ids": [
+          "n04"
+        ]
+      },
+      {
+        "name": "geikie-textbook",
+        "ids": [
+          "n30"
+        ]
+      },
+      {
+        "name": "greenwich-rehearsal-title",
+        "ids": [
+          "n45"
+        ]
+      },
+      {
+        "name": "greenwich-studio",
+        "ids": [
+          "n08"
+        ]
+      },
+      {
+        "name": "greenwich-studio-rehearsal",
+        "ids": [
+          "n27"
+        ]
+      },
+      {
+        "name": "jon-lake-baikal-choice",
+        "ids": [
+          "n09"
+        ]
+      },
+      {
+        "name": "katalla-camera-rig",
+        "ids": [
+          "n07"
+        ]
+      },
+      {
+        "name": "katalla-founding",
+        "ids": [
+          "n12"
+        ]
+      },
+      {
+        "name": "katalla-photo-frame",
+        "ids": [
+          "n19"
+        ]
+      },
+      {
+        "name": "lake-baikal-distance",
+        "ids": [
+          "n18"
+        ]
+      },
+      {
+        "name": "lake-superior-dimensions",
+        "ids": [
+          "n46"
+        ]
+      },
+      {
+        "name": "mons-belgium-population",
+        "ids": [
+          "n26"
+        ]
+      },
+      {
+        "name": "mons-encoder",
+        "ids": [
+          "n37"
+        ]
+      },
+      {
+        "name": "mons-listening-test-booth",
+        "ids": [
+          "n25"
+        ]
+      },
+      {
+        "name": "mount-davidson-height",
+        "ids": [
+          "n05"
+        ]
+      },
+      {
+        "name": "nashville-projector",
+        "ids": [
+          "n32"
+        ]
+      },
+      {
+        "name": "nashville-projector-depot",
+        "ids": [
+          "n53"
+        ]
+      },
+      {
+        "name": "nashville-railroad-length",
+        "ids": [
+          "n54"
+        ]
+      },
+      {
+        "name": "niobe-recording-session",
+        "ids": [
+          "n16"
+        ]
+      },
+      {
+        "name": "overheated-projector-film-club",
+        "ids": [
+          "n14"
+        ]
+      },
+      {
+        "name": "poem-opening-recital",
+        "ids": [
+          "n42"
+        ]
+      },
+      {
+        "name": "reading-group",
+        "ids": [
+          "n24"
+        ]
+      },
+      {
+        "name": "rehearsal-detroit",
+        "ids": [
+          "n17"
+        ]
+      },
+      {
+        "name": "royal-observatory-founding",
+        "ids": [
+          "n29"
+        ]
+      },
+      {
+        "name": "samuel-lover-birth-year",
+        "ids": [
+          "n44"
+        ]
+      },
+      {
+        "name": "spare-battery-pack-katalla",
+        "ids": [
+          "n34"
+        ]
+      },
+      {
+        "name": "spare-projector",
+        "ids": [
+          "n49"
+        ]
+      },
+      {
+        "name": "superior-camera-trial-settings",
+        "ids": [
+          "n39"
+        ]
+      },
+      {
+        "name": "thomas-mann-birth",
+        "ids": [
+          "n01"
+        ]
+      },
+      {
+        "name": "venus-adonis-publication-year",
+        "ids": [
+          "n22"
+        ]
+      }
+    ]
+  }
+]

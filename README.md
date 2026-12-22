@@ -48,6 +48,17 @@
 | **Durable Metrics Ledger** ([`metrics/frame.go`](metrics/frame.go)) | Driver-free Go stdlib `memoria-metrics-v1` canonical wire frame with closed allowlist. | `<= 16 KiB` cap, `9` disjoint histogram buckets, `4` root elapsed/rework buckets (`UnknownBucket=3`), overflow-checked `uint64` merges. |
 | **Shared Experiment Catalog** ([`lessons/`](lessons/)) | Cross-repo verified evidence registry across Memoria, Cogitamus, and Nectere (`lessons/policy.fari`). | Returns `Withhold` on missing/mismatched digests, cross-room queries, or active holds. |
 
+## Memory experiments
+
+The [Memoria engine](engine/README.md) assigns each worker a view of selected rooms.
+The [first study](engine/lab/README.md) compares those views with flat search.
+In the [adaptation study](engine/lab/adapt/README.md), both fixed and learned links
+retrieved both notes on 14 of 20 new questions, compared with 3 for flat search.
+No answer combined the exact text with both required citations.
+
+The [Vinyl router](cogito/README.md) uses the Nectere graph to direct 96 shuffled
+measurements to the same 24 rooms as the original musical score.
+
 ## Live Catena Ecosystem Integrations
 
 | Companion Layer | Package | Strictly Advisory Scope |

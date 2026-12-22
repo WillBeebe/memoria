@@ -1,0 +1,122 @@
+{
+  "intake0-coordinator": {
+    "hash": "75668ed3efb2c069aa4b71b68f9003bc6754d20d6690cff7892d07b68946f674",
+    "response": "[\n\n  \"pebble-court-meeting-room\",\n\n  \"garden-concert\",\n\n  \"summer-arch-edit\",\n\n  \"stonehill-chapel\",\n\n  \"bramble-park-lift-repair\",\n\n  \"quarry-baths\",\n\n  \"nutmeg-stationery-order\",\n\n  \"haven-street\",\n\n  \"night-heron-boarding\",\n\n  \"lantern-loft\",\n\n  \"dario-venn-wedding-portraits\",\n\n  \"finch-crossing\",\n\n  \"pike-mill-studio-radio-play\",\n\n  \"birdwatchers-crossing\",\n\n  \"last-window-drama-students\",\n\n  \"paper-tides\",\n\n  \"reed-pond-sound-check\",\n\n  \"maple-bay-drone\",\n\n  \"hollow-tree-hall-spring-banquet\",\n\n  \"petra-yun\",\n\n  \"lantern-loft-folding-chairs\",\n\n  \"neaples-photographer\",\n\n  \"sun-room-experiment-color\",\n\n  \"reed-pond\",\n\n  \"kite-keeper-costume-cupboard\",\n\n  \"alder-gate-theatre\",\n\n  \"folio-mobile-gallery-paintings\",\n\n  \"ashlight-harbor\",\n\n  \"puffin-cargo-bicycle-basket\",\n\n  \"bell-ferry-sailing\",\n\n  \"summer-arch-harvest-festival-screening\",\n\n  \"juniper-field\",\n\n  \"della-noel-puppet-film-score\",\n\n  \"acorn-trail-compass\",\n\n  \"valley-census-nesting-pairs\",\n\n  \"sand-flowers\",\n\n  \"grove-lane-projector-astronomy-talk\",\n\n  \"hollow-tree-hall\",\n\n  \"cedar-arcade-rehearsal-space\",\n\n  \"hidden-roads\",\n\n  \"petra-yun-sketching-class\",\n\n  \"westgate-weather-sensor\"\n\n]",
+    "prompt_eval_count": 1429,
+    "eval_count": 382
+  },
+  "intake0-writer0": {
+    "hash": "59ed7fe19d311a2caa43501a643a9940990ce186e802d7f343f6cec5a17bdbae",
+    "response": "[\n  \"pebble-court-meeting-room\",\n  \"bramble-park-lift-repair\",\n  \"night-heron-boarding\",\n  \"pike-mill-studio-radio-play\",\n  \"reed-pond-sound-check\",\n  \"lantern-loft-folding-chairs\",\n  \"kite-keeper-costume-cupboard\",\n  \"puffin-cargo-bicycle-basket\",\n  \"della-noel-puppet-film-score\",\n  \"grove-lane-projector-astronomy-talk\",\n  \"petra-yun-sketching-class\"\n]",
+    "prompt_eval_count": 338,
+    "eval_count": 121
+  },
+  "intake0-writer1": {
+    "hash": "9fa86ed69985bbdd1d83f2468aa73cca1dae9a86c0605424d12a09ad521f6973",
+    "response": "[\n  \"garden-concert\",\n  \"quarry-baths\",\n  \"lantern-loft\",\n  \"birdwatchers-crossing\",\n  \"maple-bay-drone\",\n  \"neaples-photographer\",\n  \"alder-gate-theatre\",\n  \"bell-ferry-sailing\",\n  \"acorn-trail-compass\",\n  \"hollow-tree-hall\",\n  \"westgate-weather-sensor\"\n]",
+    "prompt_eval_count": 333,
+    "eval_count": 93
+  },
+  "intake0-writer2": {
+    "hash": "9041f8636a304baea3047e4c92b19dd84a5ea883c3c80900c180a689e7ceec75",
+    "response": "[\n  \"summer-arch-edit\",\n  \"nutmeg-stationery-order\",\n  \"dario-venn-wedding-portraits\",\n  \"last-window-drama-students\",\n  \"hollow-tree-hall-spring-banquet\",\n  \"sun-room-experiment-color\",\n  \"folio-mobile-gallery-paintings\",\n  \"summer-arch-harvest-festival-screening\",\n  \"valley-census-nesting-pairs\",\n  \"cedar-arcade-rehearsal-space\"\n]",
+    "prompt_eval_count": 297,
+    "eval_count": 108
+  },
+  "intake0-writer3": {
+    "hash": "fc5d83f2df1616b0f160be77445c89e2f6f67536640adb836f6dd5a6503e26f9",
+    "response": "[\n  \"stonehill-chapel\",\n  \"haven-street\",\n  \"finch-crossing\",\n  \"paper-tides\",\n  \"petra-yun\",\n  \"reed-pond\",\n  \"ashlight-harbor\",\n  \"juniper-field\",\n  \"sand-flowers\",\n  \"hidden-roads\"\n]",
+    "prompt_eval_count": 297,
+    "eval_count": 68
+  },
+  "intake1-coordinator": {
+    "hash": "cac2ca95a1cb33fd8fa8dee0b44ac8017fb2fc6238074b2183384255a7ac7aa6",
+    "response": "[\n  \"finch-crossing-reel\",\n  \"designer-birthplace\",\n  \"nora-willowmere-cart\",\n  \"puppet-show\",\n  \"silver-season-final-mix\",\n  \"person-hired\",\n  \"leo-cover-drawing\",\n  \"willowmere-cart\",\n  \"otto-vale-cathedral-interview\",\n  \"person-volunteered\",\n  \"jon-swim-team\",\n  \"tern-island-microphone\",\n  \"copper-bee-festival-barge\",\n  \"person-cited\",\n  \"grove-lane-projector\",\n  \"birch-clock\",\n  \"night-heron-tram-terminus\",\n  \"person-picked\",\n  \"fishing-boat-pearl-moth\",\n  \"fable-house-tour\",\n  \"wind-over-copper-language-tutor\",\n  \"person-learned-trade\",\n  \"leo-midnight-bridge\",\n  \"nutmeg-bicycle\",\n  \"cloud-parlour-poetry-recital\",\n  \"ferry-departure\",\n  \"juniper-field-camera\",\n  \"copper-wind-binding\",\n  \"slow-rain-exhibition-navy-crates\",\n  \"mural-base-coat\",\n  \"stonehill-chapel-projector\",\n  \"alder-gate-theatre\",\n  \"ashlight-harbor-winter-book-swap\",\n  \"book-first-edition\",\n  \"leo-river-notebook\",\n  \"otto-vale-course\",\n  \"paper-tides-poster\",\n  \"person-grew-up\",\n  \"mira-juniper-field-camera\",\n  \"tide-signal-vault\",\n  \"stillbrook-garden-trial-school-poster\",\n  \"organ-pipe-count\"\n]",
+    "prompt_eval_count": 1436,
+    "eval_count": 362
+  },
+  "intake1-writer0": {
+    "hash": "fa72458b36fc4cad7e89c1003f8548186bc891ece359e53d8b9e97a759725954",
+    "response": "[\n  \"finch-crossing-reel\",\n  \"silver-season-final-mix\",\n  \"otto-vale-cathedral-interview\",\n  \"copper-bee-festival-barge\",\n  \"night-heron-tram-terminus\",\n  \"wind-over-copper-language-tutor\",\n  \"cloud-parlour-poetry-recital\",\n  \"slow-rain-exhibition-navy-crates\",\n  \"ashlight-harbor-winter-book-swap\",\n  \"paper-tides-poster\",\n  \"stillbrook-garden-trial-school-poster\"\n]",
+    "prompt_eval_count": 316,
+    "eval_count": 120
+  },
+  "intake1-writer1": {
+    "hash": "5bf25bc0eb448400b4d33ffc837da7c1b272ab6d433ee9f5557d8e51517781d6",
+    "response": "[\n  \"designer-birthplace\",\n  \"person-hired\",\n  \"person-volunteered\",\n  \"person-cited\",\n  \"person-picked\",\n  \"person-learned-trade\",\n  \"ferry-departure\",\n  \"mural-base-coat\",\n  \"book-first-edition\",\n  \"person-grew-up\",\n  \"organ-pipe-count\"\n]",
+    "prompt_eval_count": 341,
+    "eval_count": 82
+  },
+  "intake1-writer2": {
+    "hash": "b744ff4758d269b02edddaa030d3f37f59c3162eeaf8aa2d3af5704d3be8ef37",
+    "response": "[\n  \"nora-willowmere-cart\",\n  \"leo-cover-drawing\",\n  \"jon-swim-team\",\n  \"grove-lane-projector\",\n  \"fishing-boat-pearl-moth\",\n  \"leo-midnight-bridge\",\n  \"juniper-field-camera\",\n  \"stonehill-chapel-projector\",\n  \"leo-river-notebook\",\n  \"mira-juniper-field-camera\"\n]",
+    "prompt_eval_count": 316,
+    "eval_count": 90
+  },
+  "intake1-writer3": {
+    "hash": "9fa9039e86a03d6f76882881a9ad3d22b274cf934cfa62fd56f705b26031ce3f",
+    "response": "[\n  \"puppet-show\",\n  \"willowmere-cart\",\n  \"tern-island-microphone\",\n  \"birch-clock\",\n  \"fable-house-tour\",\n  \"nutmeg-bicycle\",\n  \"copper-wind-binding\",\n  \"alder-gate-theatre\",\n  \"otto-vale-course\",\n  \"tide-signal-vault\"\n]",
+    "prompt_eval_count": 318,
+    "eval_count": 79
+  },
+  "intake2-coordinator": {
+    "hash": "ffd5ed01e1a0e633832de97e5522eb17dfdb9e5ba42645cb81bb19540e6007fb",
+    "response": "[\n  \"coastal-reading-list\",\n  \"birch-clock\",\n  \"leo-hired-alder-gate-theatre\",\n  \"swift-lake-press-dispatch\",\n  \"pike-mill-studio\",\n  \"glass-orchard\",\n  \"ravi-volunteered-stillbrook-garden\",\n  \"charity-auction-march\",\n  \"lantern-press-deliveries\",\n  \"silver-season\",\n  \"jon-said-pearl-moth-carry-survey-team\",\n  \"ravi-proofread-long-valley\",\n  \"swift-lake-press-songbook\",\n  \"haven-street\",\n  \"the-playscript-of-the-last-window\",\n  \"leo-bell-ferry-shift\",\n  \"meadow-walk-guide\",\n  \"willow-gorge\",\n  \"the-novel-before-the-marsh-won-linden-pr\",\n  \"ravi-songs-of-ferns-campfire\",\n  \"cloud-parlour-meet\",\n  \"cobalt-ridge\",\n  \"curator-cleo-may-trained-oslo\",\n  \"golden-hill-ink-dry-time\",\n  \"cloud-parlour-capacity\",\n  \"ridge-radio\",\n  \"leo-installed-westgate-weather-sensor\",\n  \"midnight-bridge-first-cut\",\n  \"orchard-lights-reading-circle\",\n  \"may-translation\",\n  \"jon-offered-transport-slow-rain-gallery\",\n  \"ravi-blue-reed-studio-acoustic\",\n  \"reunion-issue-interview\",\n  \"cleo-may-keynote\",\n  \"the-salt-atlas-edited-hal-moen-2013\",\n  \"bramble-park-lift-picnic\",\n  \"puffin-library-returns\",\n  \"waiting-for-sparrows\",\n  \"nora-gave-salt-atlas-graduation\",\n  \"cobalt-ridge-telescope-trial\",\n  \"tern-island-microphone\",\n  \"cork-lining\"\n]",
+    "prompt_eval_count": 1504,
+    "eval_count": 419
+  },
+  "intake2-writer0": {
+    "hash": "f2cc007bd7b491dc83d4716bacbdcd6db9443997d17c387ebf2b739fc7a2888e",
+    "response": "[\n  \"coastal-reading-list\",\n  \"pike-mill-studio\",\n  \"lantern-press-deliveries\",\n  \"swift-lake-press-songbook\",\n  \"meadow-walk-guide\",\n  \"cloud-parlour-meet\",\n  \"cloud-parlour-capacity\",\n  \"orchard-lights-reading-circle\",\n  \"reunion-issue-interview\",\n  \"puffin-library-returns\",\n  \"tern-island-microphone\"\n]",
+    "prompt_eval_count": 339,
+    "eval_count": 102
+  },
+  "intake2-writer1": {
+    "hash": "e03b8ab47711ca44396dcc9e93cafdbcbc00121302e9e76b03b4c893d65bb451",
+    "response": "[\n  \"birch-clock\",\n  \"glass-orchard\",\n  \"silver-season\",\n  \"haven-street\",\n  \"willow-gorge\",\n  \"cobalt-ridge\",\n  \"ridge-radio\",\n  \"may-translation\",\n  \"cleo-may-keynote\",\n  \"waiting-for-sparrows\",\n  \"cork-lining\"\n]",
+    "prompt_eval_count": 349,
+    "eval_count": 76
+  },
+  "intake2-writer2": {
+    "hash": "475fdbbfda136db9dbeb42f8dab668c8786c4c72c39dc14503ae199ec865f452",
+    "response": "[\n  \"leo-hired-alder-gate-theatre\",\n  \"ravi-volunteered-stillbrook-garden\",\n  \"jon-said-pearl-moth-carry-survey-team\",\n  \"the-playscript-of-the-last-window\",\n  \"the-novel-before-the-marsh-won-linden-pr\",\n  \"curator-cleo-may-trained-oslo\",\n  \"leo-installed-westgate-weather-sensor\",\n  \"jon-offered-transport-slow-rain-gallery\",\n  \"the-salt-atlas-edited-hal-moen-2013\",\n  \"nora-gave-salt-atlas-graduation\"\n]",
+    "prompt_eval_count": 299,
+    "eval_count": 141
+  },
+  "intake2-writer3": {
+    "hash": "6eca68e83b83aea346b72b98c04dbedb56e5f4c16e65ca10ecf7e0009a36fd4d",
+    "response": "[\n  \"swift-lake-press-dispatch\",\n  \"charity-auction-march\",\n  \"ravi-proofread-long-valley\",\n  \"leo-bell-ferry-shift\",\n  \"ravi-songs-of-ferns-campfire\",\n  \"golden-hill-ink-dry-time\",\n  \"midnight-bridge-first-cut\",\n  \"ravi-blue-reed-studio-acoustic\",\n  \"bramble-park-lift-picnic\",\n  \"cobalt-ridge-telescope-trial\"\n]",
+    "prompt_eval_count": 315,
+    "eval_count": 109
+  },
+  "intake3-coordinator": {
+    "hash": "1af4e64e0a98de2a7ae828f80ee9646208a5d6cd61018b0d9517f1e82003f8c3",
+    "response": "[\n\n  \"autumn-literature-class\",\n\n  \"needlework-guild-gathering\",\n\n  \"podcast-trailer\",\n\n  \"steel-band-practice-june\",\n\n  \"maple-bay-drone-flight\",\n\n  \"brass-band-uniforms\",\n\n  \"autumn-fair\",\n\n  \"cellist-ruby-hunt\",\n\n  \"new-street-guide\",\n\n  \"illustrator-studies\",\n\n  \"songs-of-ferns\",\n\n  \"cargo-van-otter\",\n\n  \"ridge-radio-trial\",\n\n  \"acorn-trail-compass-tests\",\n\n  \"north-pier-library-mural\",\n\n  \"concert-equipment-move\",\n\n  \"orchard-lights-publication\",\n\n  \"valley-census-report\",\n\n  \"rare-books-table\",\n\n  \"hollow-tree-hall\",\n\n  \"ghent-pottery\",\n\n  \"meadow-walk-guide-printing\",\n\n  \"gardening-handbook\",\n\n  \"stillbrook-garden-trial\",\n\n  \"autumn-riddles-print-run\",\n\n  \"hidden-roads-exhibit\",\n\n  \"lark-college\",\n\n  \"tugboat-copper-bee\",\n\n  \"sand-flowers-recommendation\",\n\n  \"regatta-welcome-banner\",\n\n  \"documentary-retrospective\",\n\n  \"tailor-opal-moss\",\n\n  \"blue-reed-studio-buzz-fix\",\n\n  \"flint-abbey-organ-recital\",\n\n  \"crimson-envelope\",\n\n  \"cobalt-ridge-telescope-trial\",\n\n  \"golden-hill-ink\",\n\n  \"festival-print-selection\",\n\n  \"ceramics-retreat\",\n\n  \"waiting-for-sparrows-drama\",\n\n  \"river-notebook-compilation\",\n\n  \"brightwell-maps-street-guide\"\n\n]",
+    "prompt_eval_count": 1437,
+    "eval_count": 360
+  },
+  "intake3-writer0": {
+    "hash": "8b5bf011a9dc1e42ae68d2d204eb59b38d2b6ec74bc5787a54f4eec08ce96cfa",
+    "response": "[\n  \"autumn-literature-class\",\n  \"maple-bay-drone-flight\",\n  \"new-street-guide\",\n  \"ridge-radio-trial\",\n  \"orchard-lights-publication\",\n  \"ghent-pottery\",\n  \"autumn-riddles-print-run\",\n  \"sand-flowers-recommendation\",\n  \"blue-reed-studio-buzz-fix\",\n  \"golden-hill-ink\",\n  \"river-notebook-compilation\"\n]",
+    "prompt_eval_count": 325,
+    "eval_count": 97
+  },
+  "intake3-writer1": {
+    "hash": "e838d38e6763baf1107e6dad6260e4843415bc311ad1e14fe23791d4d6018c4b",
+    "response": "[\n  \"needlework-guild-gathering\",\n  \"brass-band-uniforms\",\n  \"illustrator-studies\",\n  \"acorn-trail-compass-tests\",\n  \"valley-census-report\",\n  \"meadow-walk-guide-printing\",\n  \"hidden-roads-exhibit\",\n  \"regatta-welcome-banner\",\n  \"flint-abbey-organ-recital\",\n  \"festival-print-selection\",\n  \"brightwell-maps-street-guide\"\n]",
+    "prompt_eval_count": 339,
+    "eval_count": 101
+  },
+  "intake3-writer2": {
+    "hash": "bf1aaebe5ed065ea7d17d5e479a35226a4116f94bc317ed67ebb6cd076270272",
+    "response": "[\n  \"podcast-trailer\",\n  \"autumn-fair\",\n  \"songs-of-ferns\",\n  \"north-pier-library-mural\",\n  \"rare-books-table\",\n  \"gardening-handbook\",\n  \"lark-college\",\n  \"documentary-retrospective\",\n  \"crimson-envelope\",\n  \"ceramics-retreat\"\n]",
+    "prompt_eval_count": 297,
+    "eval_count": 76
+  },
+  "intake3-writer3": {
+    "hash": "1c99f263ae4193af41e2659ab1d89797e37287d3099578be93b33ef9717882af",
+    "response": "[\n  \"steel-band-practice-june\",\n  \"cellist-ruby-hunt\",\n  \"cargo-van-otter\",\n  \"concert-equipment-move\",\n  \"hollow-tree-hall\",\n  \"stillbrook-garden-trial\",\n  \"tugboat-copper-bee\",\n  \"tailor-opal-moss\",\n  \"cobalt-ridge-telescope-trial\",\n  \"waiting-for-sparrows-drama\"\n]",
+    "prompt_eval_count": 334,
+    "eval_count": 94
+  }
+}

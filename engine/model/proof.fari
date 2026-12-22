@@ -1,0 +1,7 @@
+fari 4
+
+# A second citation is optional. Every supplied ID must resolve and
+# only the cited notes can supply the literal answer.
+export decision release(first_known: Bool, has_second: Bool, second_known: Bool, distinct: Bool, literal: Bool) -> Bool ! {}
+    return first_known and (not has_second or (second_known and distinct)) and literal
+end

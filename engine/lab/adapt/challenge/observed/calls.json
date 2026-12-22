@@ -1,0 +1,1154 @@
+{
+  "fixed-bridge-answer-00": {
+    "hash": "634f1ae02a7aa886057b3443a12e05396161c26b3971ad99129b277de014a1f2",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 297,
+    "eval_count": 18
+  },
+  "fixed-bridge-answer-01": {
+    "hash": "cb1bdd0a36c1b6d473b89e809c021207183b60616c92083f82779efb901763c4",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 302,
+    "eval_count": 18
+  },
+  "fixed-bridge-answer-02": {
+    "hash": "ea198f9775877b896fd64749553472d587f5f70b92832e7fc49344217f986a86",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 301,
+    "eval_count": 18
+  },
+  "fixed-bridge-answer-03": {
+    "hash": "278e198028fa1569d90079e72120194b643d7567852453f852e6bf2a2f161790",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 291,
+    "eval_count": 18
+  },
+  "fixed-bridge-answer-04": {
+    "hash": "4dcc463030da10ae3ee7fc26318b77d2e5febc8763083fab98bfb9439af185d1",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 297,
+    "eval_count": 18
+  },
+  "fixed-bridge-answer-05": {
+    "hash": "a829f798881e2a8ff14ea216d9530ed9c5a8888b698274d0ebdac8b1b798112c",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"45\",\n  \"sources\": [\n    \"x983\"\n  ]\n}",
+    "prompt_eval_count": 287,
+    "eval_count": 30
+  },
+  "fixed-bridge-answer-06": {
+    "hash": "47b98ebdbceccf77d3ad2814e3f8b958a12288b765a98edd7fdd5db48e7c6e1b",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 298,
+    "eval_count": 18
+  },
+  "fixed-bridge-answer-07": {
+    "hash": "1589372a4cd23122900bd09549701273f0fd8f3e2d8877fe96294246f839381a",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 306,
+    "eval_count": 18
+  },
+  "fixed-bridge-answer-08": {
+    "hash": "131058823f56bd5d5e89262584346d8c6d545ba9d372f770e09b6e6fe72118f3",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"halite\",\n  \"sources\": [\n    \"x417\"\n  ]\n}",
+    "prompt_eval_count": 298,
+    "eval_count": 30
+  },
+  "fixed-bridge-answer-09": {
+    "hash": "b685d217211a589f51c1c12aa2dcce150f6710ea650f24d2d8d0b7c77cac7cf1",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 297,
+    "eval_count": 18
+  },
+  "fixed-bridge-answer-10": {
+    "hash": "ffd141f0e4d112973f9b915b87de557a865e21559add162a2ea9c5aeab971537",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 304,
+    "eval_count": 18
+  },
+  "fixed-bridge-answer-11": {
+    "hash": "537fed3eff8f09055f47dcad3c9c2a1a9ab0e311397e5217549898a7f6086198",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 288,
+    "eval_count": 18
+  },
+  "fixed-bridge-answer-12": {
+    "hash": "a73da481f8b3e03a4e2315c93ae3579ebe0b33f718146ca3f0e49e381d225fc1",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 300,
+    "eval_count": 18
+  },
+  "fixed-bridge-answer-13": {
+    "hash": "b2718e75f0d4a5e257d28a13cbd46df980fea7a28ca74c6758634d3c81a1c058",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 299,
+    "eval_count": 18
+  },
+  "fixed-bridge-answer-14": {
+    "hash": "21d35623de3399fc7bdf74dd391fbf6b3ba70b50b711cf19fb57ed9fe5854bbd",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 295,
+    "eval_count": 18
+  },
+  "fixed-bridge-answer-15": {
+    "hash": "4c2c714c870c82bb06a0da8e91f8ed881124f24616677facdb3e19832180321e",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 308,
+    "eval_count": 18
+  },
+  "fixed-bridge-answer-16": {
+    "hash": "6d889b73843dc06e8c2d0726f78a29511e664fb8de95ce817d81be82d01bbe18",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 302,
+    "eval_count": 18
+  },
+  "fixed-bridge-answer-17": {
+    "hash": "2d372ff02da6273e980be7491b2a84e4a3aaf8adaa1e144441c2a069f1b24607",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 298,
+    "eval_count": 18
+  },
+  "fixed-bridge-answer-18": {
+    "hash": "3657a1c7507634457ff0530b69719b2cd87e057e3873405f0a726ee4a9fb1336",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 302,
+    "eval_count": 18
+  },
+  "fixed-bridge-answer-19": {
+    "hash": "8b4535abf1697aa0b45613047a40972481aa56393bc679dd2cc99c702526b4ad",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 300,
+    "eval_count": 18
+  },
+  "fixed-bridge-answer-20": {
+    "hash": "e3febfdde59ceda75db941198fd670b567022d56a67081f08ea4844e6f3ffa64",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 304,
+    "eval_count": 18
+  },
+  "fixed-bridge-answer-21": {
+    "hash": "29bd5daf286a566994eb00bf2e6cc40aff53d045fe052c892deb9d0c93211f3f",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 295,
+    "eval_count": 18
+  },
+  "fixed-bridge-answer-22": {
+    "hash": "255a1a37d2a9b087225e42a170792745a0a43ad561fc75bf26b09c8b54171c20",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 310,
+    "eval_count": 18
+  },
+  "fixed-bridge-answer-23": {
+    "hash": "79fc68e159a9a7b1b02f099bb667c2969cef29a2e28d3f04389d9deee2c137fd",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 313,
+    "eval_count": 18
+  },
+  "fixed-bridge-answer-24": {
+    "hash": "c9774bbaa86454e1d8431e99f3de25c89f36d60b588b56d6c9dd396e211a08fb",
+    "response": "{\n  \"link\": \"Marble Otter\",\n  \"answer\": \"14\",\n  \"sources\": [\n    \"x376\",\n    \"x964\"\n  ]\n}",
+    "prompt_eval_count": 302,
+    "eval_count": 42
+  },
+  "fixed-bridge-answer-25": {
+    "hash": "bcb3c3fe131b8154c50a3840e5948849fefae4f7f21a3fc8177ad0631b06d22f",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 292,
+    "eval_count": 18
+  },
+  "fixed-bridge-answer-26": {
+    "hash": "fbc065cc1d9e6101460b2567dd7fdea86597b94a50135b993c27478954b6b319",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 307,
+    "eval_count": 18
+  },
+  "fixed-bridge-answer-27": {
+    "hash": "95d1e5bc29ed6bb055d04d2290db8c2ba0f5f034626c68e3ea4f346c3d56356a",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 284,
+    "eval_count": 18
+  },
+  "fixed-bridge-answer-28": {
+    "hash": "b8e6b39ee6d77516bd7ed1f63cd9fe62f9c770476e18847e4e923c26cbea3799",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 299,
+    "eval_count": 18
+  },
+  "fixed-bridge-answer-29": {
+    "hash": "b97bfe375cf42daf02524f1e16c0f803b028fd91e0a216c7fe13d200a9493e1c",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 302,
+    "eval_count": 18
+  },
+  "fixed-bridge-answer-30": {
+    "hash": "62edb35132cbc9807297772265597a032c2c109f636803c2522872e133f4f2c6",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 293,
+    "eval_count": 18
+  },
+  "fixed-bridge-answer-31": {
+    "hash": "c0e99ff704b99b963fd4235a11c286c664d33b2d5ce34998dcc5263b553ade2f",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 300,
+    "eval_count": 18
+  },
+  "fixed-original-answer-00": {
+    "hash": "e34dc40e61790bf701735b92afbe3408348850cde545e5d77a07d2ca96b34730",
+    "response": "{\n  \"first\": \"x135\",\n  \"second\": \"\",\n  \"answer\": \"Briar Bell\"\n}",
+    "prompt_eval_count": 198,
+    "eval_count": 28
+  },
+  "fixed-original-answer-01": {
+    "hash": "89dfc3df77643f63cccb6f961dbfa49c6f56bfe6c30fcd2323eb390e47456cfa",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 203,
+    "eval_count": 18
+  },
+  "fixed-original-answer-02": {
+    "hash": "367b134f1c688eed86607b9d3b9bdd2772212d8bf73912701fe021ce6dd8e823",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 202,
+    "eval_count": 18
+  },
+  "fixed-original-answer-03": {
+    "hash": "d2abb39f9ec8eff939b5bca4adce24fab454d385e6e438797ca4ee75e8b917be",
+    "response": "{\n  \"first\": \"x746\",\n  \"second\": \"\",\n  \"answer\": \"March 2186\"\n}",
+    "prompt_eval_count": 192,
+    "eval_count": 30
+  },
+  "fixed-original-answer-04": {
+    "hash": "176a0ffdcee463715aec77753abefdc97e5b24a2ddffe11317be28b16d71866e",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 198,
+    "eval_count": 18
+  },
+  "fixed-original-answer-05": {
+    "hash": "875261b6327ece6dfc259c2ac5538e7fe236142e63b9bb743e75c54cb754f6fe",
+    "response": "{\n  \"first\": \"x983\",\n  \"second\": \"\",\n  \"answer\": \"45 milliseconds\"\n}",
+    "prompt_eval_count": 188,
+    "eval_count": 27
+  },
+  "fixed-original-answer-06": {
+    "hash": "c98db5140b3843402bca5fe5717e63a8539fcb6c5947bc52e2b308ac49478b1f",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 199,
+    "eval_count": 18
+  },
+  "fixed-original-answer-07": {
+    "hash": "2eb3adaf23718b15ad4fb810af5d0a782da87a6dc438fdd58ac8ce92b927f3cf",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 207,
+    "eval_count": 18
+  },
+  "fixed-original-answer-08": {
+    "hash": "42b4704fe54657b26e41d83b92564812e0cc346a7b13231ee2eb432cd80a0087",
+    "response": "{\n  \"first\": \"x417\",\n  \"second\": \"\",\n  \"answer\": \"halite\"\n}",
+    "prompt_eval_count": 199,
+    "eval_count": 26
+  },
+  "fixed-original-answer-09": {
+    "hash": "33e2a590954184c2d52fd5c9bcbd0e8147286d47f1d24fcd6f1a9a040700a1c7",
+    "response": "{\n  \"first\": \"x694\",\n  \"second\": \"\",\n  \"answer\": \"seven weeks\"\n}",
+    "prompt_eval_count": 198,
+    "eval_count": 26
+  },
+  "fixed-original-answer-10": {
+    "hash": "8c90754def18f8677c2c7258102ef1ddb4ecbe9b691a1c5d3df67bf20f8a5794",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 205,
+    "eval_count": 18
+  },
+  "fixed-original-answer-11": {
+    "hash": "91d9f44aa13c9955d2ea6da0ccdbb40ade0b75d6280d47aca9f528dddf17d2dc",
+    "response": "{\n  \"first\": \"x375\",\n  \"second\": \"\",\n  \"answer\": \"Risa Vale\"\n}",
+    "prompt_eval_count": 189,
+    "eval_count": 27
+  },
+  "fixed-original-answer-12": {
+    "hash": "461c90bcca7a96469041582863f1ddfa486023d18c186ee55f5b015b00d25a91",
+    "response": "{\n  \"first\": \"x343\",\n  \"second\": \"\",\n  \"answer\": \"plum brandy\"\n}",
+    "prompt_eval_count": 201,
+    "eval_count": 28
+  },
+  "fixed-original-answer-13": {
+    "hash": "c063f02fdc44e1d5d4ff6de1c6d4db8d391064ffcc82dbe3d4df41febf27720c",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 200,
+    "eval_count": 18
+  },
+  "fixed-original-answer-14": {
+    "hash": "0e5645476826ec493f68618d07ff2acc4e7d2b54df92ceed6170ecfc1754e4b8",
+    "response": "{\n  \"first\": \"x503\",\n  \"second\": \"\",\n  \"answer\": \"sulfur\"\n}",
+    "prompt_eval_count": 196,
+    "eval_count": 27
+  },
+  "fixed-original-answer-15": {
+    "hash": "39e1d5aebf822712c9ffe9010abef59880d10fb9101cdcfcdb5af4cc16d9b1f8",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 209,
+    "eval_count": 18
+  },
+  "fixed-original-answer-16": {
+    "hash": "c1a8bd78fcdb6d859e5a55507714fb95458472184c851dc795af75383d5d2b29",
+    "response": "{\n  \"first\": \"x779\",\n  \"second\": \"\",\n  \"answer\": \"ghost thread\"\n}",
+    "prompt_eval_count": 203,
+    "eval_count": 26
+  },
+  "fixed-original-answer-17": {
+    "hash": "14eb62939a25e9100bec2ef6c1084b572674baffc70e9ae40345ef271a8beacb",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 199,
+    "eval_count": 18
+  },
+  "fixed-original-answer-18": {
+    "hash": "522a64e73262acafd81c4954bcdeadb9a1ef4a74a76e3f91f467a467e176e03e",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 203,
+    "eval_count": 18
+  },
+  "fixed-original-answer-19": {
+    "hash": "2a73969622ba60f1ff5a3b70c939936ddde957bb0a79e4b2381957c500dfb931",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 201,
+    "eval_count": 18
+  },
+  "fixed-original-answer-20": {
+    "hash": "33bf28e0bb5d89b84f65c09ca3a81d4e7d12cca724f92a32364ae2c35b6de7e5",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 205,
+    "eval_count": 18
+  },
+  "fixed-original-answer-21": {
+    "hash": "17a889eaa41b2dff00cf2b271e258889b3611e634fbf0524cbdae8c03e13d775",
+    "response": "{\n  \"first\": \"x315\",\n  \"second\": \"\",\n  \"answer\": \"aragonite\"\n}",
+    "prompt_eval_count": 196,
+    "eval_count": 27
+  },
+  "fixed-original-answer-22": {
+    "hash": "f79161487178d20b031519fc9b775815ca14365746230aae2a3a3da8aad1ec7d",
+    "response": "{\n  \"first\": \"x723\",\n  \"second\": \"\",\n  \"answer\": \"sand eel\"\n}",
+    "prompt_eval_count": 211,
+    "eval_count": 27
+  },
+  "fixed-original-answer-23": {
+    "hash": "25dafc1d685257555a5b00b74d44f10895a5f0f758ef92f50904f20e4be89824",
+    "response": "{\n  \"first\": \"x129\",\n  \"second\": \"\",\n  \"answer\": \"80 grams\"\n}",
+    "prompt_eval_count": 214,
+    "eval_count": 27
+  },
+  "fixed-original-answer-24": {
+    "hash": "87395e6018c6b8199def2f54e89ba29c0b8a04741a6c3cc8cec9b60aa10dcc57",
+    "response": "{\n  \"first\": \"x964\",\n  \"second\": \"\",\n  \"answer\": \"14 litres per minute\"\n}",
+    "prompt_eval_count": 203,
+    "eval_count": 29
+  },
+  "fixed-original-answer-25": {
+    "hash": "6704ff89b1c1356c959d26f6915f80e3e0beb86e3ece55f897024f485749e786",
+    "response": "{\n  \"first\": \"x713\",\n  \"second\": \"\",\n  \"answer\": \"June 8\"\n}",
+    "prompt_eval_count": 193,
+    "eval_count": 27
+  },
+  "fixed-original-answer-26": {
+    "hash": "1a8e3c7e87dd6de7cfd27ed46ad95460e12dd37ff9d1dc22d324318ae2f905f6",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 208,
+    "eval_count": 18
+  },
+  "fixed-original-answer-27": {
+    "hash": "6f53c99aefe89d9d46061e2b27e4c9c2146843df30fe7b0558b1585e6b75bb11",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 185,
+    "eval_count": 18
+  },
+  "fixed-original-answer-28": {
+    "hash": "58b0faa97a7e3d3539897c93291ba2d6bce187579deeb735cdc0d40f24114e2e",
+    "response": "{\n  \"first\": \"x302\",\n  \"second\": \"\",\n  \"answer\": \"12 seconds\"\n}",
+    "prompt_eval_count": 200,
+    "eval_count": 27
+  },
+  "fixed-original-answer-29": {
+    "hash": "1efcf0c03da83fd32c669ea03d2cc1c2f90c3e3e28dc658801a2318840ee9a46",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 203,
+    "eval_count": 18
+  },
+  "fixed-original-answer-30": {
+    "hash": "4c23f9546f1691894983bf8ae507f246bd4fc284a7adc7056e48a7f2b12916a6",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 194,
+    "eval_count": 18
+  },
+  "fixed-original-answer-31": {
+    "hash": "7cb30c25557233d9813f742a7e00d522819e4c3348518befba149884f859c679",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 201,
+    "eval_count": 18
+  },
+  "flat-bridge-answer-00": {
+    "hash": "74c0e965ec83007ca9fa669b555c9ddd3a3602a240e80b750a3743a793d5f231",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 293,
+    "eval_count": 18
+  },
+  "flat-bridge-answer-01": {
+    "hash": "b5fc39f9eac973418709518b6cf3f62e50b9731252ed138b292fafef45331af3",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 290,
+    "eval_count": 18
+  },
+  "flat-bridge-answer-02": {
+    "hash": "a2f278a186ffaa438919bb6f637e95a917f37bef7be85c70ecfb6cde4f8e11eb",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 303,
+    "eval_count": 18
+  },
+  "flat-bridge-answer-03": {
+    "hash": "53a68a05208f9c9b0265b9bd88b557af961e92055729b0f561a967ed7311e5de",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 299,
+    "eval_count": 18
+  },
+  "flat-bridge-answer-04": {
+    "hash": "a86c7129940dda0c22283024fbf426e00682f65f553955c8213932878f8e7bdc",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 299,
+    "eval_count": 18
+  },
+  "flat-bridge-answer-05": {
+    "hash": "9611a9b38d400cf27788126e6498071334603ee5715b4d00f13ab1f1d5289048",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 290,
+    "eval_count": 18
+  },
+  "flat-bridge-answer-06": {
+    "hash": "293566b8a1f7032381fd3a964458a3a6f01cf3ae4a1854f9ce6223456d3ee116",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 303,
+    "eval_count": 18
+  },
+  "flat-bridge-answer-07": {
+    "hash": "1589372a4cd23122900bd09549701273f0fd8f3e2d8877fe96294246f839381a",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 306,
+    "eval_count": 18
+  },
+  "flat-bridge-answer-08": {
+    "hash": "e220857881d646e3c9de569cf54cfa1aa79b463d180f8ec00a1df1c7d3303b77",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 298,
+    "eval_count": 18
+  },
+  "flat-bridge-answer-09": {
+    "hash": "0493be2394237f9d898545643ebdadde8f0bf3f3e5354f07ccf2eb31353e7b11",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 297,
+    "eval_count": 18
+  },
+  "flat-bridge-answer-10": {
+    "hash": "ffd141f0e4d112973f9b915b87de557a865e21559add162a2ea9c5aeab971537",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 304,
+    "eval_count": 18
+  },
+  "flat-bridge-answer-11": {
+    "hash": "537fed3eff8f09055f47dcad3c9c2a1a9ab0e311397e5217549898a7f6086198",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 288,
+    "eval_count": 18
+  },
+  "flat-bridge-answer-12": {
+    "hash": "a73da481f8b3e03a4e2315c93ae3579ebe0b33f718146ca3f0e49e381d225fc1",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 300,
+    "eval_count": 18
+  },
+  "flat-bridge-answer-13": {
+    "hash": "b2718e75f0d4a5e257d28a13cbd46df980fea7a28ca74c6758634d3c81a1c058",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 299,
+    "eval_count": 18
+  },
+  "flat-bridge-answer-14": {
+    "hash": "741816415482529123043c06b9205704cc4b89e9d7fb6a15eb378316cca5d7d4",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 293,
+    "eval_count": 18
+  },
+  "flat-bridge-answer-15": {
+    "hash": "4c2c714c870c82bb06a0da8e91f8ed881124f24616677facdb3e19832180321e",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 308,
+    "eval_count": 18
+  },
+  "flat-bridge-answer-16": {
+    "hash": "fab409020c7b50c57b7688a149cd826b90cf3779265d36c3ec93d1266fe8a8e8",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 291,
+    "eval_count": 18
+  },
+  "flat-bridge-answer-17": {
+    "hash": "4e8283ad00f9aa960e8abfa7c1b2b610568e6c6580a7b270e015c524441df4b2",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 300,
+    "eval_count": 18
+  },
+  "flat-bridge-answer-18": {
+    "hash": "3657a1c7507634457ff0530b69719b2cd87e057e3873405f0a726ee4a9fb1336",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 302,
+    "eval_count": 18
+  },
+  "flat-bridge-answer-19": {
+    "hash": "471e0305368e7f8788b9aaae840259713341ab59e7333c5100c5b67efaf65aa3",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 289,
+    "eval_count": 18
+  },
+  "flat-bridge-answer-20": {
+    "hash": "e3febfdde59ceda75db941198fd670b567022d56a67081f08ea4844e6f3ffa64",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 304,
+    "eval_count": 18
+  },
+  "flat-bridge-answer-21": {
+    "hash": "751e54b05333ef60317c5c08048b0942ade4b83f37d119ea9be0e727dbabb5a6",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 294,
+    "eval_count": 18
+  },
+  "flat-bridge-answer-22": {
+    "hash": "28d9af5a6b99928d3b802bc8de7527ed8480ec83356c5495d3571e0a172019f1",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 296,
+    "eval_count": 18
+  },
+  "flat-bridge-answer-23": {
+    "hash": "7c3e5bc19ad6dd356c2cf3a306d6658c197a31eaff5f5fc4b08194a3c01b1491",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 309,
+    "eval_count": 18
+  },
+  "flat-bridge-answer-24": {
+    "hash": "c9774bbaa86454e1d8431e99f3de25c89f36d60b588b56d6c9dd396e211a08fb",
+    "response": "{\n  \"link\": \"Marble Otter\",\n  \"answer\": \"14\",\n  \"sources\": [\n    \"x376\",\n    \"x964\"\n  ]\n}",
+    "prompt_eval_count": 302,
+    "eval_count": 42
+  },
+  "flat-bridge-answer-25": {
+    "hash": "b2dec28fde35401bd3823ddbcff6bedecadc268ac20253803842d1786a1bd9ea",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 291,
+    "eval_count": 18
+  },
+  "flat-bridge-answer-26": {
+    "hash": "f098d6e10d5a3809e33adcccbc64b0d8eef8dd781ac77ebb20adf5d58d5c65d9",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 308,
+    "eval_count": 18
+  },
+  "flat-bridge-answer-27": {
+    "hash": "287cf83a480a18f0d8041fb32c7ce5c97a644eda56f231b5505c241a453fdf1d",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 284,
+    "eval_count": 18
+  },
+  "flat-bridge-answer-28": {
+    "hash": "b8e6b39ee6d77516bd7ed1f63cd9fe62f9c770476e18847e4e923c26cbea3799",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 299,
+    "eval_count": 18
+  },
+  "flat-bridge-answer-29": {
+    "hash": "c8398f9d52d5524d0a46e4b5f8bf44ebc1adb35167c383646094b093c868b42b",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 303,
+    "eval_count": 18
+  },
+  "flat-bridge-answer-30": {
+    "hash": "bf7d6c4de27cf866ae502679216e0324beee96d21f40324139b5848b9873abc4",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 284,
+    "eval_count": 18
+  },
+  "flat-bridge-answer-31": {
+    "hash": "c0e99ff704b99b963fd4235a11c286c664d33b2d5ce34998dcc5263b553ade2f",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 300,
+    "eval_count": 18
+  },
+  "flat-original-answer-00": {
+    "hash": "61176e545f9d968fbd711efd0ed9b84d9ae5fd48d1582f636c04112035d57562",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 194,
+    "eval_count": 18
+  },
+  "flat-original-answer-01": {
+    "hash": "244f8a6240505ae677ff90b462578e6e8b3585b8a8b64aec9c624544cf672b0b",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 191,
+    "eval_count": 18
+  },
+  "flat-original-answer-02": {
+    "hash": "fb0bef73618efff8848da1b098a1870ec894fbbd437c9e9e99ead71d08cd8c2f",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 204,
+    "eval_count": 18
+  },
+  "flat-original-answer-03": {
+    "hash": "4ca26cd31ccc4876db8b0ae4197e3b810b613f9a7f329442b12135112e87f073",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 200,
+    "eval_count": 18
+  },
+  "flat-original-answer-04": {
+    "hash": "33be548791deedcb275eeeceb1c54b4ab0db4a9ca3152463c231053865203e31",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 200,
+    "eval_count": 18
+  },
+  "flat-original-answer-05": {
+    "hash": "5e54b6e5e6f9fbc5eeff45e40e83b5b9f055e23803fa355372cd95e9cfe671f0",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 191,
+    "eval_count": 18
+  },
+  "flat-original-answer-06": {
+    "hash": "23e57365126a2eb6577a16d14ea12d0343ad55afec389ffe1eb5bf710ea116e7",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 204,
+    "eval_count": 18
+  },
+  "flat-original-answer-07": {
+    "hash": "2eb3adaf23718b15ad4fb810af5d0a782da87a6dc438fdd58ac8ce92b927f3cf",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 207,
+    "eval_count": 18
+  },
+  "flat-original-answer-08": {
+    "hash": "e7e026f0b8be0e4b9acc9b57d845965e572ca97e6af8cb66aab118d01892cbbf",
+    "response": "{\n  \"first\": \"x417\",\n  \"second\": \"\",\n  \"answer\": \"halite\"\n}",
+    "prompt_eval_count": 199,
+    "eval_count": 26
+  },
+  "flat-original-answer-09": {
+    "hash": "dc8e644eefef1949170600cd7fec927840ca10afaf1568ec6eaedf684886a3a6",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 198,
+    "eval_count": 18
+  },
+  "flat-original-answer-10": {
+    "hash": "8c90754def18f8677c2c7258102ef1ddb4ecbe9b691a1c5d3df67bf20f8a5794",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 205,
+    "eval_count": 18
+  },
+  "flat-original-answer-11": {
+    "hash": "91d9f44aa13c9955d2ea6da0ccdbb40ade0b75d6280d47aca9f528dddf17d2dc",
+    "response": "{\n  \"first\": \"x375\",\n  \"second\": \"\",\n  \"answer\": \"Risa Vale\"\n}",
+    "prompt_eval_count": 189,
+    "eval_count": 27
+  },
+  "flat-original-answer-12": {
+    "hash": "461c90bcca7a96469041582863f1ddfa486023d18c186ee55f5b015b00d25a91",
+    "response": "{\n  \"first\": \"x343\",\n  \"second\": \"\",\n  \"answer\": \"plum brandy\"\n}",
+    "prompt_eval_count": 201,
+    "eval_count": 28
+  },
+  "flat-original-answer-13": {
+    "hash": "c063f02fdc44e1d5d4ff6de1c6d4db8d391064ffcc82dbe3d4df41febf27720c",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 200,
+    "eval_count": 18
+  },
+  "flat-original-answer-14": {
+    "hash": "2c830562c56f43e40b02233bf1f2e93be09adfb34311d6ee5e877ec9b8bcbea2",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 194,
+    "eval_count": 18
+  },
+  "flat-original-answer-15": {
+    "hash": "39e1d5aebf822712c9ffe9010abef59880d10fb9101cdcfcdb5af4cc16d9b1f8",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 209,
+    "eval_count": 18
+  },
+  "flat-original-answer-16": {
+    "hash": "5f74604684c6be632d43fdd181047c53988946fcd1f15136012697ed9d0b4fb6",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 192,
+    "eval_count": 18
+  },
+  "flat-original-answer-17": {
+    "hash": "e20a71ae3a8aea5c014122d58be3cd4cb607e6f6a64dc5064637b10c26c74692",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 201,
+    "eval_count": 18
+  },
+  "flat-original-answer-18": {
+    "hash": "522a64e73262acafd81c4954bcdeadb9a1ef4a74a76e3f91f467a467e176e03e",
+    "response": "{\n  \"first\": \"x226\",\n  \"second\": \"\",\n  \"answer\": \"May 3\"\n}",
+    "prompt_eval_count": 203,
+    "eval_count": 27
+  },
+  "flat-original-answer-19": {
+    "hash": "22e386e5234f9d7b76abecbb64d3885624f8cac9d45491e265443854303eb384",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 190,
+    "eval_count": 18
+  },
+  "flat-original-answer-20": {
+    "hash": "33bf28e0bb5d89b84f65c09ca3a81d4e7d12cca724f92a32364ae2c35b6de7e5",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 205,
+    "eval_count": 18
+  },
+  "flat-original-answer-21": {
+    "hash": "26b4d07f34f33341b9c71d409d2713a7d5fb1fcbef777e4f66a4581591e14425",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 195,
+    "eval_count": 18
+  },
+  "flat-original-answer-22": {
+    "hash": "0eec6bdd454e5229cb5f54d4452a1a3fa7ea212e671bfbe0ba9c9242e3901af1",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 197,
+    "eval_count": 18
+  },
+  "flat-original-answer-23": {
+    "hash": "1baeed1df7603d8f5b5184986d0b6bee84133990d145f775b15b4c7a0826085e",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 210,
+    "eval_count": 18
+  },
+  "flat-original-answer-24": {
+    "hash": "87395e6018c6b8199def2f54e89ba29c0b8a04741a6c3cc8cec9b60aa10dcc57",
+    "response": "{\n  \"first\": \"x964\",\n  \"second\": \"\",\n  \"answer\": \"14 litres per minute\"\n}",
+    "prompt_eval_count": 203,
+    "eval_count": 29
+  },
+  "flat-original-answer-25": {
+    "hash": "dcec1cea544427b448fdf6a6c52c9fcca79e67d822e28256cf9a88a91604a21c",
+    "response": "{\n  \"first\": \"x713\",\n  \"second\": \"\",\n  \"answer\": \"June 8\"\n}",
+    "prompt_eval_count": 192,
+    "eval_count": 27
+  },
+  "flat-original-answer-26": {
+    "hash": "a45039a6d42b497c7e4074b3268ec31eee7f91ad640eab8a6edf991a07d8c50f",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 209,
+    "eval_count": 18
+  },
+  "flat-original-answer-27": {
+    "hash": "1dfdb2c30a6a99264898d0d47ca96d5f7e93b9b734e3226fac7cd2f88dc9ce52",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 185,
+    "eval_count": 18
+  },
+  "flat-original-answer-28": {
+    "hash": "58b0faa97a7e3d3539897c93291ba2d6bce187579deeb735cdc0d40f24114e2e",
+    "response": "{\n  \"first\": \"x302\",\n  \"second\": \"\",\n  \"answer\": \"12 seconds\"\n}",
+    "prompt_eval_count": 200,
+    "eval_count": 27
+  },
+  "flat-original-answer-29": {
+    "hash": "6c0723cd6e7906b90f4a9c8adeb8dea489fb11994f157609c17771c1f2a14516",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 204,
+    "eval_count": 18
+  },
+  "flat-original-answer-30": {
+    "hash": "b9308281e63ed48c01f53213d65ca2a5e8ece1b0b46e514392924354234e8f2c",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 185,
+    "eval_count": 18
+  },
+  "flat-original-answer-31": {
+    "hash": "7cb30c25557233d9813f742a7e00d522819e4c3348518befba149884f859c679",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 201,
+    "eval_count": 18
+  },
+  "step4-bridge-answer-00": {
+    "hash": "634f1ae02a7aa886057b3443a12e05396161c26b3971ad99129b277de014a1f2",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 297,
+    "eval_count": 18
+  },
+  "step4-bridge-answer-01": {
+    "hash": "cb1bdd0a36c1b6d473b89e809c021207183b60616c92083f82779efb901763c4",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 302,
+    "eval_count": 18
+  },
+  "step4-bridge-answer-02": {
+    "hash": "ea198f9775877b896fd64749553472d587f5f70b92832e7fc49344217f986a86",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 301,
+    "eval_count": 18
+  },
+  "step4-bridge-answer-03": {
+    "hash": "278e198028fa1569d90079e72120194b643d7567852453f852e6bf2a2f161790",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 291,
+    "eval_count": 18
+  },
+  "step4-bridge-answer-04": {
+    "hash": "4dcc463030da10ae3ee7fc26318b77d2e5febc8763083fab98bfb9439af185d1",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 297,
+    "eval_count": 18
+  },
+  "step4-bridge-answer-05": {
+    "hash": "a829f798881e2a8ff14ea216d9530ed9c5a8888b698274d0ebdac8b1b798112c",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"45\",\n  \"sources\": [\n    \"x983\"\n  ]\n}",
+    "prompt_eval_count": 287,
+    "eval_count": 30
+  },
+  "step4-bridge-answer-06": {
+    "hash": "47b98ebdbceccf77d3ad2814e3f8b958a12288b765a98edd7fdd5db48e7c6e1b",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 298,
+    "eval_count": 18
+  },
+  "step4-bridge-answer-07": {
+    "hash": "1589372a4cd23122900bd09549701273f0fd8f3e2d8877fe96294246f839381a",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 306,
+    "eval_count": 18
+  },
+  "step4-bridge-answer-08": {
+    "hash": "131058823f56bd5d5e89262584346d8c6d545ba9d372f770e09b6e6fe72118f3",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"halite\",\n  \"sources\": [\n    \"x417\"\n  ]\n}",
+    "prompt_eval_count": 298,
+    "eval_count": 30
+  },
+  "step4-bridge-answer-09": {
+    "hash": "b685d217211a589f51c1c12aa2dcce150f6710ea650f24d2d8d0b7c77cac7cf1",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 297,
+    "eval_count": 18
+  },
+  "step4-bridge-answer-10": {
+    "hash": "ffd141f0e4d112973f9b915b87de557a865e21559add162a2ea9c5aeab971537",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 304,
+    "eval_count": 18
+  },
+  "step4-bridge-answer-11": {
+    "hash": "537fed3eff8f09055f47dcad3c9c2a1a9ab0e311397e5217549898a7f6086198",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 288,
+    "eval_count": 18
+  },
+  "step4-bridge-answer-12": {
+    "hash": "a73da481f8b3e03a4e2315c93ae3579ebe0b33f718146ca3f0e49e381d225fc1",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 300,
+    "eval_count": 18
+  },
+  "step4-bridge-answer-13": {
+    "hash": "b2718e75f0d4a5e257d28a13cbd46df980fea7a28ca74c6758634d3c81a1c058",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 299,
+    "eval_count": 18
+  },
+  "step4-bridge-answer-14": {
+    "hash": "21d35623de3399fc7bdf74dd391fbf6b3ba70b50b711cf19fb57ed9fe5854bbd",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 295,
+    "eval_count": 18
+  },
+  "step4-bridge-answer-15": {
+    "hash": "4c2c714c870c82bb06a0da8e91f8ed881124f24616677facdb3e19832180321e",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 308,
+    "eval_count": 18
+  },
+  "step4-bridge-answer-16": {
+    "hash": "6d889b73843dc06e8c2d0726f78a29511e664fb8de95ce817d81be82d01bbe18",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 302,
+    "eval_count": 18
+  },
+  "step4-bridge-answer-17": {
+    "hash": "2d372ff02da6273e980be7491b2a84e4a3aaf8adaa1e144441c2a069f1b24607",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 298,
+    "eval_count": 18
+  },
+  "step4-bridge-answer-18": {
+    "hash": "3657a1c7507634457ff0530b69719b2cd87e057e3873405f0a726ee4a9fb1336",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 302,
+    "eval_count": 18
+  },
+  "step4-bridge-answer-19": {
+    "hash": "8b4535abf1697aa0b45613047a40972481aa56393bc679dd2cc99c702526b4ad",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 300,
+    "eval_count": 18
+  },
+  "step4-bridge-answer-20": {
+    "hash": "e3febfdde59ceda75db941198fd670b567022d56a67081f08ea4844e6f3ffa64",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 304,
+    "eval_count": 18
+  },
+  "step4-bridge-answer-21": {
+    "hash": "29bd5daf286a566994eb00bf2e6cc40aff53d045fe052c892deb9d0c93211f3f",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 295,
+    "eval_count": 18
+  },
+  "step4-bridge-answer-22": {
+    "hash": "255a1a37d2a9b087225e42a170792745a0a43ad561fc75bf26b09c8b54171c20",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 310,
+    "eval_count": 18
+  },
+  "step4-bridge-answer-23": {
+    "hash": "79fc68e159a9a7b1b02f099bb667c2969cef29a2e28d3f04389d9deee2c137fd",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 313,
+    "eval_count": 18
+  },
+  "step4-bridge-answer-24": {
+    "hash": "c9774bbaa86454e1d8431e99f3de25c89f36d60b588b56d6c9dd396e211a08fb",
+    "response": "{\n  \"link\": \"Marble Otter\",\n  \"answer\": \"14\",\n  \"sources\": [\n    \"x376\",\n    \"x964\"\n  ]\n}",
+    "prompt_eval_count": 302,
+    "eval_count": 42
+  },
+  "step4-bridge-answer-25": {
+    "hash": "b2dec28fde35401bd3823ddbcff6bedecadc268ac20253803842d1786a1bd9ea",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 291,
+    "eval_count": 18
+  },
+  "step4-bridge-answer-26": {
+    "hash": "fbc065cc1d9e6101460b2567dd7fdea86597b94a50135b993c27478954b6b319",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 307,
+    "eval_count": 18
+  },
+  "step4-bridge-answer-27": {
+    "hash": "95d1e5bc29ed6bb055d04d2290db8c2ba0f5f034626c68e3ea4f346c3d56356a",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 284,
+    "eval_count": 18
+  },
+  "step4-bridge-answer-28": {
+    "hash": "b8e6b39ee6d77516bd7ed1f63cd9fe62f9c770476e18847e4e923c26cbea3799",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 299,
+    "eval_count": 18
+  },
+  "step4-bridge-answer-29": {
+    "hash": "b97bfe375cf42daf02524f1e16c0f803b028fd91e0a216c7fe13d200a9493e1c",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 302,
+    "eval_count": 18
+  },
+  "step4-bridge-answer-30": {
+    "hash": "62edb35132cbc9807297772265597a032c2c109f636803c2522872e133f4f2c6",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 293,
+    "eval_count": 18
+  },
+  "step4-bridge-answer-31": {
+    "hash": "c0e99ff704b99b963fd4235a11c286c664d33b2d5ce34998dcc5263b553ade2f",
+    "response": "{\n  \"link\": \"\",\n  \"answer\": \"\",\n  \"sources\": []\n}",
+    "prompt_eval_count": 300,
+    "eval_count": 18
+  },
+  "step4-original-answer-00": {
+    "hash": "e34dc40e61790bf701735b92afbe3408348850cde545e5d77a07d2ca96b34730",
+    "response": "{\n  \"first\": \"x135\",\n  \"second\": \"\",\n  \"answer\": \"Briar Bell\"\n}",
+    "prompt_eval_count": 198,
+    "eval_count": 28
+  },
+  "step4-original-answer-01": {
+    "hash": "89dfc3df77643f63cccb6f961dbfa49c6f56bfe6c30fcd2323eb390e47456cfa",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 203,
+    "eval_count": 18
+  },
+  "step4-original-answer-02": {
+    "hash": "367b134f1c688eed86607b9d3b9bdd2772212d8bf73912701fe021ce6dd8e823",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 202,
+    "eval_count": 18
+  },
+  "step4-original-answer-03": {
+    "hash": "d2abb39f9ec8eff939b5bca4adce24fab454d385e6e438797ca4ee75e8b917be",
+    "response": "{\n  \"first\": \"x746\",\n  \"second\": \"\",\n  \"answer\": \"March 2186\"\n}",
+    "prompt_eval_count": 192,
+    "eval_count": 30
+  },
+  "step4-original-answer-04": {
+    "hash": "176a0ffdcee463715aec77753abefdc97e5b24a2ddffe11317be28b16d71866e",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 198,
+    "eval_count": 18
+  },
+  "step4-original-answer-05": {
+    "hash": "875261b6327ece6dfc259c2ac5538e7fe236142e63b9bb743e75c54cb754f6fe",
+    "response": "{\n  \"first\": \"x983\",\n  \"second\": \"\",\n  \"answer\": \"45 milliseconds\"\n}",
+    "prompt_eval_count": 188,
+    "eval_count": 27
+  },
+  "step4-original-answer-06": {
+    "hash": "c98db5140b3843402bca5fe5717e63a8539fcb6c5947bc52e2b308ac49478b1f",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 199,
+    "eval_count": 18
+  },
+  "step4-original-answer-07": {
+    "hash": "2eb3adaf23718b15ad4fb810af5d0a782da87a6dc438fdd58ac8ce92b927f3cf",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 207,
+    "eval_count": 18
+  },
+  "step4-original-answer-08": {
+    "hash": "42b4704fe54657b26e41d83b92564812e0cc346a7b13231ee2eb432cd80a0087",
+    "response": "{\n  \"first\": \"x417\",\n  \"second\": \"\",\n  \"answer\": \"halite\"\n}",
+    "prompt_eval_count": 199,
+    "eval_count": 26
+  },
+  "step4-original-answer-09": {
+    "hash": "33e2a590954184c2d52fd5c9bcbd0e8147286d47f1d24fcd6f1a9a040700a1c7",
+    "response": "{\n  \"first\": \"x694\",\n  \"second\": \"\",\n  \"answer\": \"seven weeks\"\n}",
+    "prompt_eval_count": 198,
+    "eval_count": 26
+  },
+  "step4-original-answer-10": {
+    "hash": "8c90754def18f8677c2c7258102ef1ddb4ecbe9b691a1c5d3df67bf20f8a5794",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 205,
+    "eval_count": 18
+  },
+  "step4-original-answer-11": {
+    "hash": "91d9f44aa13c9955d2ea6da0ccdbb40ade0b75d6280d47aca9f528dddf17d2dc",
+    "response": "{\n  \"first\": \"x375\",\n  \"second\": \"\",\n  \"answer\": \"Risa Vale\"\n}",
+    "prompt_eval_count": 189,
+    "eval_count": 27
+  },
+  "step4-original-answer-12": {
+    "hash": "461c90bcca7a96469041582863f1ddfa486023d18c186ee55f5b015b00d25a91",
+    "response": "{\n  \"first\": \"x343\",\n  \"second\": \"\",\n  \"answer\": \"plum brandy\"\n}",
+    "prompt_eval_count": 201,
+    "eval_count": 28
+  },
+  "step4-original-answer-13": {
+    "hash": "c063f02fdc44e1d5d4ff6de1c6d4db8d391064ffcc82dbe3d4df41febf27720c",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 200,
+    "eval_count": 18
+  },
+  "step4-original-answer-14": {
+    "hash": "0e5645476826ec493f68618d07ff2acc4e7d2b54df92ceed6170ecfc1754e4b8",
+    "response": "{\n  \"first\": \"x503\",\n  \"second\": \"\",\n  \"answer\": \"sulfur\"\n}",
+    "prompt_eval_count": 196,
+    "eval_count": 27
+  },
+  "step4-original-answer-15": {
+    "hash": "39e1d5aebf822712c9ffe9010abef59880d10fb9101cdcfcdb5af4cc16d9b1f8",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 209,
+    "eval_count": 18
+  },
+  "step4-original-answer-16": {
+    "hash": "c1a8bd78fcdb6d859e5a55507714fb95458472184c851dc795af75383d5d2b29",
+    "response": "{\n  \"first\": \"x779\",\n  \"second\": \"\",\n  \"answer\": \"ghost thread\"\n}",
+    "prompt_eval_count": 203,
+    "eval_count": 26
+  },
+  "step4-original-answer-17": {
+    "hash": "14eb62939a25e9100bec2ef6c1084b572674baffc70e9ae40345ef271a8beacb",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 199,
+    "eval_count": 18
+  },
+  "step4-original-answer-18": {
+    "hash": "522a64e73262acafd81c4954bcdeadb9a1ef4a74a76e3f91f467a467e176e03e",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 203,
+    "eval_count": 18
+  },
+  "step4-original-answer-19": {
+    "hash": "2a73969622ba60f1ff5a3b70c939936ddde957bb0a79e4b2381957c500dfb931",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 201,
+    "eval_count": 18
+  },
+  "step4-original-answer-20": {
+    "hash": "33bf28e0bb5d89b84f65c09ca3a81d4e7d12cca724f92a32364ae2c35b6de7e5",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 205,
+    "eval_count": 18
+  },
+  "step4-original-answer-21": {
+    "hash": "17a889eaa41b2dff00cf2b271e258889b3611e634fbf0524cbdae8c03e13d775",
+    "response": "{\n  \"first\": \"x315\",\n  \"second\": \"\",\n  \"answer\": \"aragonite\"\n}",
+    "prompt_eval_count": 196,
+    "eval_count": 27
+  },
+  "step4-original-answer-22": {
+    "hash": "f79161487178d20b031519fc9b775815ca14365746230aae2a3a3da8aad1ec7d",
+    "response": "{\n  \"first\": \"x723\",\n  \"second\": \"\",\n  \"answer\": \"sand eel\"\n}",
+    "prompt_eval_count": 211,
+    "eval_count": 27
+  },
+  "step4-original-answer-23": {
+    "hash": "25dafc1d685257555a5b00b74d44f10895a5f0f758ef92f50904f20e4be89824",
+    "response": "{\n  \"first\": \"x129\",\n  \"second\": \"\",\n  \"answer\": \"80 grams\"\n}",
+    "prompt_eval_count": 214,
+    "eval_count": 27
+  },
+  "step4-original-answer-24": {
+    "hash": "87395e6018c6b8199def2f54e89ba29c0b8a04741a6c3cc8cec9b60aa10dcc57",
+    "response": "{\n  \"first\": \"x964\",\n  \"second\": \"\",\n  \"answer\": \"14 litres per minute\"\n}",
+    "prompt_eval_count": 203,
+    "eval_count": 29
+  },
+  "step4-original-answer-25": {
+    "hash": "dcec1cea544427b448fdf6a6c52c9fcca79e67d822e28256cf9a88a91604a21c",
+    "response": "{\n  \"first\": \"x713\",\n  \"second\": \"\",\n  \"answer\": \"June 8\"\n}",
+    "prompt_eval_count": 192,
+    "eval_count": 27
+  },
+  "step4-original-answer-26": {
+    "hash": "1a8e3c7e87dd6de7cfd27ed46ad95460e12dd37ff9d1dc22d324318ae2f905f6",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 208,
+    "eval_count": 18
+  },
+  "step4-original-answer-27": {
+    "hash": "6f53c99aefe89d9d46061e2b27e4c9c2146843df30fe7b0558b1585e6b75bb11",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 185,
+    "eval_count": 18
+  },
+  "step4-original-answer-28": {
+    "hash": "58b0faa97a7e3d3539897c93291ba2d6bce187579deeb735cdc0d40f24114e2e",
+    "response": "{\n  \"first\": \"x302\",\n  \"second\": \"\",\n  \"answer\": \"12 seconds\"\n}",
+    "prompt_eval_count": 200,
+    "eval_count": 27
+  },
+  "step4-original-answer-29": {
+    "hash": "1efcf0c03da83fd32c669ea03d2cc1c2f90c3e3e28dc658801a2318840ee9a46",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 203,
+    "eval_count": 18
+  },
+  "step4-original-answer-30": {
+    "hash": "4c23f9546f1691894983bf8ae507f246bd4fc284a7adc7056e48a7f2b12916a6",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 194,
+    "eval_count": 18
+  },
+  "step4-original-answer-31": {
+    "hash": "7cb30c25557233d9813f742a7e00d522819e4c3348518befba149884f859c679",
+    "response": "{\n  \"first\": \"\",\n  \"second\": \"\",\n  \"answer\": \"\"\n}",
+    "prompt_eval_count": 201,
+    "eval_count": 18
+  }
+}

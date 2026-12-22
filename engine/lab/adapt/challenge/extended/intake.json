@@ -1,0 +1,591 @@
+{
+  "version": 1,
+  "proposals": [
+    [
+      {
+        "name": "briar-bell-seeds-germinate",
+        "ids": [
+          "x779"
+        ]
+      },
+      {
+        "name": "drilling-crew-test-hole",
+        "ids": [
+          "x524"
+        ]
+      },
+      {
+        "name": "flour-refreshment-quiet-mornings",
+        "ids": [
+          "x854"
+        ]
+      },
+      {
+        "name": "marsh-frogs-drained-cranberry-beds",
+        "ids": [
+          "x677"
+        ]
+      },
+      {
+        "name": "north-coast-puffin-survey",
+        "ids": [
+          "x986"
+        ]
+      },
+      {
+        "name": "only-spring-lava-plain",
+        "ids": [
+          "x376"
+        ]
+      },
+      {
+        "name": "school-telescope-gold-coating",
+        "ids": [
+          "x449"
+        ]
+      },
+      {
+        "name": "spring-equinox-discharge-marble-otter",
+        "ids": [
+          "x964"
+        ]
+      },
+      {
+        "name": "star-atlas-eclipse-supplement",
+        "ids": [
+          "x375"
+        ]
+      },
+      {
+        "name": "steam-outlet-ruined-bathhouse",
+        "ids": [
+          "x014"
+        ]
+      },
+      {
+        "name": "terns-displaced-pier-repairs",
+        "ids": [
+          "x363"
+        ]
+      },
+      {
+        "name": "west-face-caldera-vent",
+        "ids": [
+          "x704"
+        ]
+      }
+    ],
+    [
+      {
+        "name": "beaver-pool-moss-parlor",
+        "ids": [
+          "x892"
+        ]
+      },
+      {
+        "name": "birch-lantern-ripening",
+        "ids": [
+          "x694"
+        ]
+      },
+      {
+        "name": "brass-kettle-exposure-gap",
+        "ids": [
+          "x302"
+        ]
+      },
+      {
+        "name": "copper-tern-maturation",
+        "ids": [
+          "x183"
+        ]
+      },
+      {
+        "name": "dairy-ewe-milk-cheese",
+        "ids": [
+          "x273"
+        ]
+      },
+      {
+        "name": "dun-aster-red-dwarf-planets",
+        "ids": [
+          "x699"
+        ]
+      },
+      {
+        "name": "flooded-quarry-borehole",
+        "ids": [
+          "x323"
+        ]
+      },
+      {
+        "name": "pale-sickle-moon-flashes",
+        "ids": [
+          "x054"
+        ]
+      },
+      {
+        "name": "reed-cabinet-bedrock-depth",
+        "ids": [
+          "x496"
+        ]
+      },
+      {
+        "name": "sourdough-rye-bakery-culture",
+        "ids": [
+          "x504"
+        ]
+      },
+      {
+        "name": "spelt-overnight-train-starter",
+        "ids": [
+          "x242"
+        ]
+      },
+      {
+        "name": "tin-orchard-sulfur-crust",
+        "ids": [
+          "x503"
+        ]
+      }
+    ],
+    [
+      {
+        "name": "amber-stair-rock-38-metres",
+        "ids": [
+          "x918"
+        ]
+      },
+      {
+        "name": "brass-kettle-lighthouse",
+        "ids": [
+          "x079"
+        ]
+      },
+      {
+        "name": "dun-aster-aluminum",
+        "ids": [
+          "x298"
+        ]
+      },
+      {
+        "name": "garnet-lark-reflective-surface",
+        "ids": [
+          "x929"
+        ]
+      },
+      {
+        "name": "hazel-rook-capelin",
+        "ids": [
+          "x408"
+        ]
+      },
+      {
+        "name": "moss-parlor-earliest-frog",
+        "ids": [
+          "x226"
+        ]
+      },
+      {
+        "name": "night-market-goat-curds",
+        "ids": [
+          "x921"
+        ]
+      },
+      {
+        "name": "pale-sickle-45ms",
+        "ids": [
+          "x983"
+        ]
+      },
+      {
+        "name": "sable-apron-sand-eel",
+        "ids": [
+          "x723"
+        ]
+      },
+      {
+        "name": "saffron-mill-cliff-apples",
+        "ids": [
+          "x532"
+        ]
+      },
+      {
+        "name": "south-coast-puffin-june-8",
+        "ids": [
+          "x713"
+        ]
+      },
+      {
+        "name": "velvet-pin-march-2186",
+        "ids": [
+          "x746"
+        ]
+      }
+    ],
+    [
+      {
+        "name": "ash-window-pale-scale-aragonite",
+        "ids": [
+          "x315"
+        ]
+      },
+      {
+        "name": "avalanche-garnet-lark-telescope",
+        "ids": [
+          "x314"
+        ]
+      },
+      {
+        "name": "bathhouse-well-yellow-stain",
+        "ids": [
+          "x859"
+        ]
+      },
+      {
+        "name": "blue-anvil-flour-water-feeding",
+        "ids": [
+          "x129"
+        ]
+      },
+      {
+        "name": "briar-bell-orchid-moth",
+        "ids": [
+          "x135"
+        ]
+      },
+      {
+        "name": "cliff-orchard-windfalls-vinegar",
+        "ids": [
+          "x610"
+        ]
+      },
+      {
+        "name": "linen-gate-frog-chorus-april",
+        "ids": [
+          "x011"
+        ]
+      },
+      {
+        "name": "marsh-nursery-spotted-orchids-brick",
+        "ids": [
+          "x515"
+        ]
+      },
+      {
+        "name": "round-goat-cheeses-plum-brandy",
+        "ids": [
+          "x343"
+        ]
+      },
+      {
+        "name": "saffron-mill-flax-settling",
+        "ids": [
+          "x059"
+        ]
+      },
+      {
+        "name": "salt-pans-white-crust-halite",
+        "ids": [
+          "x417"
+        ]
+      },
+      {
+        "name": "velvet-pin-comet-solar-eclipse",
+        "ids": [
+          "x927"
+        ]
+      }
+    ]
+  ],
+  "rooms": [
+    {
+      "name": "amber-stair-rock-38-metres",
+      "ids": [
+        "x918"
+      ]
+    },
+    {
+      "name": "ash-window-pale-scale-aragonite",
+      "ids": [
+        "x315"
+      ]
+    },
+    {
+      "name": "avalanche-garnet-lark-telescope",
+      "ids": [
+        "x314"
+      ]
+    },
+    {
+      "name": "bathhouse-well-yellow-stain",
+      "ids": [
+        "x859"
+      ]
+    },
+    {
+      "name": "beaver-pool-moss-parlor",
+      "ids": [
+        "x892"
+      ]
+    },
+    {
+      "name": "birch-lantern-ripening",
+      "ids": [
+        "x694"
+      ]
+    },
+    {
+      "name": "blue-anvil-flour-water-feeding",
+      "ids": [
+        "x129"
+      ]
+    },
+    {
+      "name": "brass-kettle-exposure-gap",
+      "ids": [
+        "x302"
+      ]
+    },
+    {
+      "name": "brass-kettle-lighthouse",
+      "ids": [
+        "x079"
+      ]
+    },
+    {
+      "name": "briar-bell-orchid-moth",
+      "ids": [
+        "x135"
+      ]
+    },
+    {
+      "name": "briar-bell-seeds-germinate",
+      "ids": [
+        "x779"
+      ]
+    },
+    {
+      "name": "cliff-orchard-windfalls-vinegar",
+      "ids": [
+        "x610"
+      ]
+    },
+    {
+      "name": "copper-tern-maturation",
+      "ids": [
+        "x183"
+      ]
+    },
+    {
+      "name": "dairy-ewe-milk-cheese",
+      "ids": [
+        "x273"
+      ]
+    },
+    {
+      "name": "drilling-crew-test-hole",
+      "ids": [
+        "x524"
+      ]
+    },
+    {
+      "name": "dun-aster-aluminum",
+      "ids": [
+        "x298"
+      ]
+    },
+    {
+      "name": "dun-aster-red-dwarf-planets",
+      "ids": [
+        "x699"
+      ]
+    },
+    {
+      "name": "flooded-quarry-borehole",
+      "ids": [
+        "x323"
+      ]
+    },
+    {
+      "name": "flour-refreshment-quiet-mornings",
+      "ids": [
+        "x854"
+      ]
+    },
+    {
+      "name": "garnet-lark-reflective-surface",
+      "ids": [
+        "x929"
+      ]
+    },
+    {
+      "name": "hazel-rook-capelin",
+      "ids": [
+        "x408"
+      ]
+    },
+    {
+      "name": "linen-gate-frog-chorus-april",
+      "ids": [
+        "x011"
+      ]
+    },
+    {
+      "name": "marsh-frogs-drained-cranberry-beds",
+      "ids": [
+        "x677"
+      ]
+    },
+    {
+      "name": "marsh-nursery-spotted-orchids-brick",
+      "ids": [
+        "x515"
+      ]
+    },
+    {
+      "name": "moss-parlor-earliest-frog",
+      "ids": [
+        "x226"
+      ]
+    },
+    {
+      "name": "night-market-goat-curds",
+      "ids": [
+        "x921"
+      ]
+    },
+    {
+      "name": "north-coast-puffin-survey",
+      "ids": [
+        "x986"
+      ]
+    },
+    {
+      "name": "only-spring-lava-plain",
+      "ids": [
+        "x376"
+      ]
+    },
+    {
+      "name": "pale-sickle-45ms",
+      "ids": [
+        "x983"
+      ]
+    },
+    {
+      "name": "pale-sickle-moon-flashes",
+      "ids": [
+        "x054"
+      ]
+    },
+    {
+      "name": "reed-cabinet-bedrock-depth",
+      "ids": [
+        "x496"
+      ]
+    },
+    {
+      "name": "round-goat-cheeses-plum-brandy",
+      "ids": [
+        "x343"
+      ]
+    },
+    {
+      "name": "sable-apron-sand-eel",
+      "ids": [
+        "x723"
+      ]
+    },
+    {
+      "name": "saffron-mill-cliff-apples",
+      "ids": [
+        "x532"
+      ]
+    },
+    {
+      "name": "saffron-mill-flax-settling",
+      "ids": [
+        "x059"
+      ]
+    },
+    {
+      "name": "salt-pans-white-crust-halite",
+      "ids": [
+        "x417"
+      ]
+    },
+    {
+      "name": "school-telescope-gold-coating",
+      "ids": [
+        "x449"
+      ]
+    },
+    {
+      "name": "sourdough-rye-bakery-culture",
+      "ids": [
+        "x504"
+      ]
+    },
+    {
+      "name": "south-coast-puffin-june-8",
+      "ids": [
+        "x713"
+      ]
+    },
+    {
+      "name": "spelt-overnight-train-starter",
+      "ids": [
+        "x242"
+      ]
+    },
+    {
+      "name": "spring-equinox-discharge-marble-otter",
+      "ids": [
+        "x964"
+      ]
+    },
+    {
+      "name": "star-atlas-eclipse-supplement",
+      "ids": [
+        "x375"
+      ]
+    },
+    {
+      "name": "steam-outlet-ruined-bathhouse",
+      "ids": [
+        "x014"
+      ]
+    },
+    {
+      "name": "terns-displaced-pier-repairs",
+      "ids": [
+        "x363"
+      ]
+    },
+    {
+      "name": "tin-orchard-sulfur-crust",
+      "ids": [
+        "x503"
+      ]
+    },
+    {
+      "name": "velvet-pin-comet-solar-eclipse",
+      "ids": [
+        "x927"
+      ]
+    },
+    {
+      "name": "velvet-pin-march-2186",
+      "ids": [
+        "x746"
+      ]
+    },
+    {
+      "name": "west-face-caldera-vent",
+      "ids": [
+        "x704"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "new-coordinator": {
+    "hash": "e35cf74253b8dad8fcc06a10fdd5337233d4104bfd519acd497d6734e26db166",
+    "response": "[\n  \"flour-refreshment-quiet-mornings\",\n  \"brass-kettle-exposure-gap\",\n  \"velvet-pin-march-2186\",\n  \"saffron-mill-flax-settling\",\n  \"star-atlas-eclipse-supplement\",\n  \"pale-sickle-moon-flashes\",\n  \"amber-stair-rock-38-metres\",\n  \"briar-bell-orchid-moth\",\n  \"marsh-frogs-drained-cranberry-beds\",\n  \"copper-tern-maturation\",\n  \"night-market-goat-curds\",\n  \"ash-window-pale-scale-aragonite\",\n  \"spring-equinox-discharge-marble-otter\",\n  \"beaver-pool-moss-parlor\",\n  \"brass-kettle-lighthouse\",\n  \"blue-anvil-flour-water-feeding\",\n  \"steam-outlet-ruined-bathhouse\",\n  \"sourdough-rye-bakery-culture\",\n  \"pale-sickle-45ms\",\n  \"velvet-pin-comet-solar-eclipse\",\n  \"north-coast-puffin-survey\",\n  \"dun-aster-red-dwarf-planets\",\n  \"saffron-mill-cliff-apples\",\n  \"marsh-nursery-spotted-orchids-brick\",\n  \"briar-bell-seeds-germinate\",\n  \"tin-orchard-sulfur-crust\",\n  \"hazel-rook-capelin\",\n  \"bathhouse-well-yellow-stain\",\n  \"west-face-caldera-vent\",\n  \"flooded-quarry-borehole\",\n  \"dun-aster-aluminum\",\n  \"salt-pans-white-crust-halite\",\n  \"terns-displaced-pier-repairs\",\n  \"birch-lantern-ripening\",\n  \"south-coast-puffin-june-8\",\n  \"cliff-orchard-windfalls-vinegar\",\n  \"drilling-crew-test-hole\",\n  \"reed-cabinet-bedrock-depth\",\n  \"sable-apron-sand-eel\",\n  \"linen-gate-frog-chorus-april\",\n  \"school-telescope-gold-coating\",\n  \"dairy-ewe-milk-cheese\",\n  \"garnet-lark-reflective-surface\",\n  \"round-goat-cheeses-plum-brandy\",\n  \"only-spring-lava-plain\",\n  \"spelt-overnight-train-starter\",\n  \"moss-parlor-earliest-frog\",\n  \"avalanche-garnet-lark-telescope\"\n]",
+    "prompt_eval_count": 2204,
+    "eval_count": 554
+  },
+  "new-writer-a": {
+    "hash": "b0b4b31a5346cfa7d67432c782346543a19e02e929f6a3e41e912a206a2d3f88",
+    "response": "[\n  \"flour-refreshment-quiet-mornings\",\n  \"star-atlas-eclipse-supplement\",\n  \"marsh-frogs-drained-cranberry-beds\",\n  \"spring-equinox-discharge-marble-otter\",\n  \"steam-outlet-ruined-bathhouse\",\n  \"north-coast-puffin-survey\",\n  \"briar-bell-seeds-germinate\",\n  \"west-face-caldera-vent\",\n  \"terns-displaced-pier-repairs\",\n  \"drilling-crew-test-hole\",\n  \"school-telescope-gold-coating\",\n  \"only-spring-lava-plain\"\n]",
+    "prompt_eval_count": 460,
+    "eval_count": 136
+  },
+  "new-writer-b": {
+    "hash": "1e6105a64a32fb50f1c27d7372eabb0667fad2942e29bcdf2763eec6032dfb05",
+    "response": "[\n  \"brass-kettle-exposure-gap\",\n  \"pale-sickle-moon-flashes\",\n  \"copper-tern-maturation\",\n  \"beaver-pool-moss-parlor\",\n  \"sourdough-rye-bakery-culture\",\n  \"dun-aster-red-dwarf-planets\",\n  \"tin-orchard-sulfur-crust\",\n  \"flooded-quarry-borehole\",\n  \"birch-lantern-ripening\",\n  \"reed-cabinet-bedrock-depth\",\n  \"dairy-ewe-milk-cheese\",\n  \"spelt-overnight-train-starter\"\n]",
+    "prompt_eval_count": 470,
+    "eval_count": 138
+  },
+  "new-writer-c": {
+    "hash": "5855e495ac51bcee6e393c09dca3ef9720f91a478e9afab4c286a6a3e2d9afe5",
+    "response": "[\n  \"velvet-pin-march-2186\",\n  \"amber-stair-rock-38-metres\",\n  \"night-market-goat-curds\",\n  \"brass-kettle-lighthouse\",\n  \"pale-sickle-45ms\",\n  \"saffron-mill-cliff-apples\",\n  \"hazel-rook-capelin\",\n  \"dun-aster-aluminum\",\n  \"south-coast-puffin-june-8\",\n  \"sable-apron-sand-eel\",\n  \"garnet-lark-reflective-surface\",\n  \"moss-parlor-earliest-frog\"\n]",
+    "prompt_eval_count": 461,
+    "eval_count": 137
+  },
+  "new-writer-d": {
+    "hash": "95cc0a21f7f27e79aaf2f0343a6e31416366cc0239dd95d7b7fb74e6bf67ba00",
+    "response": "[\n  \"saffron-mill-flax-settling\",\n  \"briar-bell-orchid-moth\",\n  \"ash-window-pale-scale-aragonite\",\n  \"blue-anvil-flour-water-feeding\",\n  \"velvet-pin-comet-solar-eclipse\",\n  \"marsh-nursery-spotted-orchids-brick\",\n  \"bathhouse-well-yellow-stain\",\n  \"salt-pans-white-crust-halite\",\n  \"cliff-orchard-windfalls-vinegar\",\n  \"linen-gate-frog-chorus-april\",\n  \"round-goat-cheeses-plum-brandy\",\n  \"avalanche-garnet-lark-telescope\"\n]",
+    "prompt_eval_count": 476,
+    "eval_count": 152
+  }
+}
