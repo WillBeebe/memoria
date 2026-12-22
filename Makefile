@@ -13,6 +13,18 @@ verify: native test
 	CGO_ENABLED=0 $(GO) vet ./...
 	CGO_ENABLED=0 $(GO) run ./cmd/replay -fari > build/replay.fari
 
+.PHONY: reach reach-policy conditional
+reach:
+	mkdir -p build
+	CGO_ENABLED=0 $(GO) run ./reach/cmd/replay
+	cmp reach/summary.csv build/reach/summary.csv
+reach-policy:
+	mkdir -p build
+	"$${FARIC:-faric}" go -package policy reach/policy.fari > build/reach-policy.go.txt
+	cmp reach/internal/policy/policy_gen.go build/reach-policy.go.txt
+conditional: beam
+	$(NODE) beam/conditional/replay.cjs
+
 # Optional historical studies and website generation.
 NODE ?= node
 .PHONY: budget-fit budget curiosity shift domains trust flash beam retrieve compose handoff runtime

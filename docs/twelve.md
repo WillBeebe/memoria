@@ -4,6 +4,8 @@ Memoria can keep twelve alternatives open, update their scores as observations a
 
 [Try the reader](../beam/README.md) · [Frozen protocol](../beam/protocol.md) · [Recorded metrics](../beam/results/summary.json) · [Fari priority queue](../beam/frontier.fari)
 
+[When to widen a narrow search](../beam/conditional/README.md) · [How many linked facts fit a read budget?](../reach/README.md)
+
 ## One decision, step by step
 
 Root 1 asks for an animal sheared for wool, a palm fruit and an orchestral brass instrument with a telescoping tube. The goal is to trace a shipment upstream.

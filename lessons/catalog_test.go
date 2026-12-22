@@ -46,6 +46,15 @@ func TestCatalog(t *testing.T) {
 	}
 }
 
+func TestLocalContextStudies(t *testing.T) {
+	for _, id := range []string{"local-context", "conditional-search"} {
+		use, err := Check(id, "paths", map[string]fs.FS{"memoria": os.DirFS("..")})
+		if err != nil || use != Study {
+			t.Fatalf("%s expected verified study, got %v, %v", id, use, err)
+		}
+	}
+}
+
 func TestScopeAndIntegrity(t *testing.T) {
 	b := []byte("archived result")
 	files := fstest.MapFS{"results": {Data: b}}

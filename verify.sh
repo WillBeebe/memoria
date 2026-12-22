@@ -32,6 +32,7 @@ bash handoff/verify.sh
 bash compose/verify.sh
 bash retrieve/verify.sh
 bash beam/verify.sh
+"${NODE:-node}" beam/conditional/replay.cjs
 bash flash/verify.sh
 bash trust/verify.sh
 bash domains/verify.sh

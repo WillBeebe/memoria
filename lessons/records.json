@@ -755,6 +755,28 @@
     "sha256": "6eef8d9a4970c453b465a647a89e9492a35d8ed3063d961cf87256322412e731"
   },
   {
+    "id": "local-context",
+    "room": "paths",
+    "status": "Study",
+    "finding": "On five million-record rings with 64 candidate reads, scaling the directory and pooling the read budget supported 16–17 verified links at 95% per length. Fixed per-hop quotas supported seven. Exact key checks assume trusted records. No model or network latency was measured.",
+    "library": "memoria/reach",
+    "source": "memoria",
+    "protocol": "reach/protocol.md",
+    "evidence": "reach/summary.csv",
+    "sha256": "670e3bb0088dc7694f4c8bed2e4994b95b9371ef30902a8b43095166cdf77dac"
+  },
+  {
+    "id": "conditional-search",
+    "room": "paths",
+    "status": "Study",
+    "finding": "With simulated receipts, a bounded search that widened only when unresolved matched 108/128 on reworded clues with 881 vs 4,608 reads and 668 vs 384 rounds. Shifted signals cost more reads than three-wide search. Test latency and signal quality before reuse.",
+    "library": "memoria/beam/conditional/replay.cjs",
+    "source": "memoria",
+    "protocol": "beam/conditional/README.md",
+    "evidence": "beam/conditional/results.csv",
+    "sha256": "46756c9e8e449e13c87d0f70363f46d6adb165ddc21c5146dcd5bf888ce9a88b"
+  },
+  {
     "id": "flash",
     "room": "paths",
     "status": "Hold",
