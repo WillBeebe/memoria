@@ -1,5 +1,5 @@
 GO ?= go
-.PHONY: all native test replay verify legacy-test legacy-verify legacy-replay legacy-runtime
+.PHONY: all native test replay verify test-mater legacy-test legacy-verify legacy-replay legacy-runtime
 all: native
 runtime: native
 native:
@@ -12,6 +12,9 @@ replay:
 verify: native test
 	CGO_ENABLED=0 $(GO) vet ./...
 	CGO_ENABLED=0 $(GO) run ./cmd/replay -fari > build/replay.fari
+test-mater:
+	GOWORK=off GOPROXY=off $(GO) -C mater test -race -count=1 ./...
+	GOWORK=off GOPROXY=off CGO_ENABLED=0 $(GO) -C mater vet ./...
 
 .PHONY: reach reach-policy conditional
 reach:
