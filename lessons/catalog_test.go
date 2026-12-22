@@ -41,7 +41,7 @@ func TestCatalog(t *testing.T) {
 			}
 		}
 	}
-	if seen["nectere"] < 111 || seen["memoria"] < 32 || seen["cogitamus"] < 27 {
+	if seen["nectere"] < 111 || seen["memoria"] < 32 || seen["cogitamus"] < 34 {
 		t.Fatal("lost evidence", seen)
 	}
 }
