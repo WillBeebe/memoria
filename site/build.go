@@ -231,7 +231,15 @@ func Build(repoRoot string, predict PredictFunc, stdout io.Writer) error {
 
 	scaleOK := scale.Fari4096.Natural == 191 && scale.Qwen4096.Natural == 155
 	noPlaceholders := !placeholderRe.MatchString(template)
-	assetsPresent := strings.Contains(template, "./memoria.svg") && strings.Contains(template, "./replay.html")
+	assetsPresent := strings.Contains(template, "./memoria.svg") &&
+		strings.Contains(template, "./replay.html") &&
+		strings.Contains(template, "./engineering.html") &&
+		strings.Contains(template, "./tokens.css") &&
+		strings.Contains(template, "./shell.css") &&
+		strings.Contains(template, "./blueprint.css") &&
+		strings.Contains(template, "./style.css") &&
+		strings.Contains(template, "./ecosystem.js") &&
+		strings.Contains(template, "./site.js")
 
 	baseMatch := baseHrefRe.FindStringSubmatch(template)
 	baseURLsOK := len(baseMatch) == 2
@@ -266,6 +274,8 @@ func Build(repoRoot string, predict PredictFunc, stdout io.Writer) error {
 		return err
 	}
 	for _, name := range []string{
+		"engineering.html", "tokens.css", "shell.css", "blueprint.css",
+		"style.css", "ecosystem.js", "site.js",
 		"identity.css", "identity.js", "favicon.svg", "favicon.png", "favicon.ico",
 		"device-dark.svg", "device-light.svg",
 	} {

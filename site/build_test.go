@@ -52,7 +52,12 @@ func TestBuildSyntheticSite(t *testing.T) {
 		return string(data)
 	}
 	mustWrite("site/index.html", read("index.html"))
-	assets := []string{"identity.css", "identity.js", "favicon.svg", "favicon.png", "favicon.ico", "device-dark.svg", "device-light.svg"}
+	assets := []string{
+		"engineering.html", "tokens.css", "shell.css", "blueprint.css",
+		"style.css", "ecosystem.js", "site.js",
+		"identity.css", "identity.js", "favicon.svg", "favicon.png", "favicon.ico",
+		"device-dark.svg", "device-light.svg",
+	}
 	for _, name := range assets {
 		mustWrite("site/"+name, read(name))
 	}
@@ -77,9 +82,38 @@ func TestBuildSyntheticSite(t *testing.T) {
 			t.Errorf("got %d occurrences of %q, want 6", n, fragment)
 		}
 	}
-	for _, want := range []string{`4,155`, `id="p2" name="places" type="radio" checked`, `data-cid-mount="memoria"`, `./memoria.svg`, `./replay.html`} {
+	for _, want := range []string{
+		`4,155`,
+		`id="p2" name="places" type="radio" checked`,
+		`data-cid-mount="memoria"`,
+		`./memoria.svg`,
+		`./replay.html`,
+		`Lineup (19)`,
+		`https://conspectus.fyi/`,
+		`https://eventum.fyi/`,
+		`https://catena.fyi/`,
+		`https://nectere.fyi/`,
+		`https://cogitamus.fyi/`,
+		`https://fari.fyi/`,
+		`https://comlink.fyi/`,
+		`https://nexum.fyi/`,
+	} {
 		if !strings.Contains(rendered, want) {
 			t.Errorf("rendered page missing %q", want)
+		}
+	}
+	eng := read(filepath.Join(outDir, "engineering.html"))
+	for _, plate := range []string{"CAT-MEM-001", "CAT-MEM-002", "CAT-MEM-003", "CAT-MEM-004"} {
+		if !strings.Contains(eng, plate) {
+			t.Errorf("engineering.html missing plate %s", plate)
+		}
+	}
+	for _, forbidden := range []string{"memoria.fyi", "topnav-preview", "Mock Hub", "Catena 1.0 Mock", "../shared/"} {
+		if strings.Contains(rendered, forbidden) {
+			t.Errorf("rendered index.html contains forbidden string %q", forbidden)
+		}
+		if strings.Contains(eng, forbidden) {
+			t.Errorf("published engineering.html contains forbidden string %q", forbidden)
 		}
 	}
 	for _, name := range assets {
