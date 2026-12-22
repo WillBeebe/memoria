@@ -1,0 +1,6 @@
+fari 4
+# A lookup needs budget for this candidate and at least one for every later link.
+# A fixed allocation cannot borrow unused slots. A local reader cannot leave home.
+decision may_read(spare: Bool, pooled: Bool, in_slot: Bool, local_only: Bool, at_home: Bool) -> Bool ! {}
+    return spare and (pooled or in_slot) and (not local_only or at_home)
+end
