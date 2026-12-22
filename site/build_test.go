@@ -53,12 +53,25 @@ func TestBuildSyntheticSite(t *testing.T) {
 	}
 	mustWrite("site/index.html", read("index.html"))
 	assets := []string{
-		"engineering.html", "tokens.css", "shell.css", "blueprint.css",
+		"engineering.html", "fonts.css", "tokens.css", "shell.css", "blueprint.css",
 		"style.css", "ecosystem.js", "site.js",
 		"identity.css", "identity.js", "favicon.svg", "favicon.png", "favicon.ico",
 		"device-dark.svg", "device-light.svg",
 	}
 	for _, name := range assets {
+		mustWrite("site/"+name, read(name))
+	}
+	fontAssets := []string{
+		"fonts/newsreader-italic.woff2",
+		"fonts/instrument-sans.woff2",
+		"fonts/ibm-plex-mono-400.woff2",
+		"fonts/ibm-plex-mono-500.woff2",
+		"fonts/ibm-plex-mono-600.woff2",
+		"fonts/newsreader-OFL.txt",
+		"fonts/instrument-sans-OFL.txt",
+		"fonts/ibm-plex-mono-OFL.txt",
+	}
+	for _, name := range fontAssets {
 		mustWrite("site/"+name, read(name))
 	}
 
@@ -77,19 +90,23 @@ func TestBuildSyntheticSite(t *testing.T) {
 	}
 	outDir := filepath.Join(dir, "build", "site")
 	rendered := read(filepath.Join(outDir, "index.html"))
-	for _, fragment := range []string{`name="places"`, `<label for="p`, `class="rates d`, `:checked~.readings`, `<th scope="row">`} {
+	for _, fragment := range []string{`name="places"`, `<label for="p`, `class="rates d`, `<th scope="row">`} {
 		if n := strings.Count(rendered, fragment); n != 6 {
 			t.Errorf("got %d occurrences of %q, want 6", n, fragment)
 		}
 	}
+	styleCSS := read(filepath.Join(outDir, "style.css"))
+	if n := strings.Count(styleCSS, `:checked~.readings`); n != 6 {
+		t.Errorf("got %d occurrences of :checked~.readings in style.css, want 6", n)
+	}
 	for _, want := range []string{
 		`4,155`,
 		`id="p2" name="places" type="radio" checked`,
+		`id="loop"`,
 		`data-cid-mount="memoria"`,
-		`./memoria.svg`,
 		`./replay.html`,
-		`Lineup (19)`,
-		`https://conspectus.fyi/`,
+		`./engineering.html`,
+		`./fonts.css`,
 		`https://eventum.fyi/`,
 		`https://catena.fyi/`,
 		`https://nectere.fyi/`,
@@ -103,12 +120,16 @@ func TestBuildSyntheticSite(t *testing.T) {
 		}
 	}
 	eng := read(filepath.Join(outDir, "engineering.html"))
-	for _, plate := range []string{"CAT-MEM-001", "CAT-MEM-002", "CAT-MEM-003", "CAT-MEM-004"} {
-		if !strings.Contains(eng, plate) {
-			t.Errorf("engineering.html missing plate %s", plate)
+	for _, want := range []string{
+		"CAT-MEM-001", "CAT-MEM-002", "CAT-MEM-003", "CAT-MEM-004",
+		`data-bp-id="cat-mem-001"`, `data-bp-id="cat-mem-002"`, `data-bp-id="cat-mem-003"`, `data-bp-id="cat-mem-004"`,
+		`id="loop"`, `./blueprint.css`, `./fonts.css`,
+	} {
+		if !strings.Contains(eng, want) {
+			t.Errorf("engineering.html missing %q", want)
 		}
 	}
-	for _, forbidden := range []string{"memoria.fyi", "topnav-preview", "Mock Hub", "Catena 1.0 Mock", "../shared/"} {
+	for _, forbidden := range []string{"memoria.fyi", "topnav-preview", "Mock Hub", "Catena 1.0 Mock", "../shared/", "<style", ` style="`} {
 		if strings.Contains(rendered, forbidden) {
 			t.Errorf("rendered index.html contains forbidden string %q", forbidden)
 		}
@@ -117,9 +138,16 @@ func TestBuildSyntheticSite(t *testing.T) {
 		}
 	}
 	for _, name := range assets {
-		if !strings.Contains(rendered, `./`+name) {
-			t.Errorf("rendered page missing reference to %s", name)
+		if name != "blueprint.css" && name != "device-dark.svg" && name != "device-light.svg" {
+			if !strings.Contains(rendered, `./`+name) {
+				t.Errorf("rendered page missing reference to %s", name)
+			}
 		}
+		if got := read(filepath.Join(outDir, name)); got == "" || got != read(name) {
+			t.Errorf("published %s is empty or differs from the source", name)
+		}
+	}
+	for _, name := range fontAssets {
 		if got := read(filepath.Join(outDir, name)); got == "" || got != read(name) {
 			t.Errorf("published %s is empty or differs from the source", name)
 		}

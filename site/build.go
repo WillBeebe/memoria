@@ -206,7 +206,7 @@ func Build(repoRoot string, predict PredictFunc, stdout io.Writer) error {
 		var contents strings.Builder
 		for i, sym := range symbols {
 			n := sample.Counts[i]
-			fmt.Fprintf(&contents, `<b>%c</b><span>%s</span><i style="--n:%.3f%%"></i><strong>%s</strong>`,
+			fmt.Fprintf(&contents, `<b>%c</b><span>%s</span><i data-pct="%.3f"></i><strong>%s</strong>`,
 				sym, formatWithCommas(n), 100.0*float64(n)/sample.Evidence, rates[i])
 		}
 		cards = append(cards, fmt.Sprintf(`<div class="rates d%d">%s</div>`, d, contents.String()))
@@ -231,14 +231,15 @@ func Build(repoRoot string, predict PredictFunc, stdout io.Writer) error {
 
 	scaleOK := scale.Fari4096.Natural == 191 && scale.Qwen4096.Natural == 155
 	noPlaceholders := !placeholderRe.MatchString(template)
-	assetsPresent := strings.Contains(template, "./memoria.svg") &&
-		strings.Contains(template, "./replay.html") &&
+	assetsPresent := strings.Contains(template, "./replay.html") &&
 		strings.Contains(template, "./engineering.html") &&
+		strings.Contains(template, "./fonts.css") &&
 		strings.Contains(template, "./tokens.css") &&
 		strings.Contains(template, "./shell.css") &&
-		strings.Contains(template, "./blueprint.css") &&
+		strings.Contains(template, "./identity.css") &&
 		strings.Contains(template, "./style.css") &&
 		strings.Contains(template, "./ecosystem.js") &&
+		strings.Contains(template, "./identity.js") &&
 		strings.Contains(template, "./site.js")
 
 	baseMatch := baseHrefRe.FindStringSubmatch(template)
@@ -274,12 +275,29 @@ func Build(repoRoot string, predict PredictFunc, stdout io.Writer) error {
 		return err
 	}
 	for _, name := range []string{
-		"engineering.html", "tokens.css", "shell.css", "blueprint.css",
+		"engineering.html", "fonts.css", "tokens.css", "shell.css", "blueprint.css",
 		"style.css", "ecosystem.js", "site.js",
 		"identity.css", "identity.js", "favicon.svg", "favicon.png", "favicon.ico",
 		"device-dark.svg", "device-light.svg",
 	} {
 		if err := copyFile(filepath.Join(repoRoot, "site", name), filepath.Join(outDir, name)); err != nil {
+			return err
+		}
+	}
+	if err := os.MkdirAll(filepath.Join(outDir, "fonts"), 0o755); err != nil {
+		return err
+	}
+	for _, fontName := range []string{
+		"newsreader-italic.woff2",
+		"instrument-sans.woff2",
+		"ibm-plex-mono-400.woff2",
+		"ibm-plex-mono-500.woff2",
+		"ibm-plex-mono-600.woff2",
+		"newsreader-OFL.txt",
+		"instrument-sans-OFL.txt",
+		"ibm-plex-mono-OFL.txt",
+	} {
+		if err := copyFile(filepath.Join(repoRoot, "site", "fonts", fontName), filepath.Join(outDir, "fonts", fontName)); err != nil {
 			return err
 		}
 	}
