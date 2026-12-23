@@ -199,7 +199,7 @@ func TestP03ReconcileRecoversMissedSignal(t *testing.T) {
 		startWatcher(t, w)
 
 		// Set desired pin without calling Signal() to simulate a missed wakeup hint.
-		w.state.setPin(pinFirst)
+		w.view.ApproveSilent(pinFirst)
 		synctest.Wait()
 		if _, ok := w.Current(); ok {
 			t.Fatal("forecast appeared before missed-signal reconciliation")
