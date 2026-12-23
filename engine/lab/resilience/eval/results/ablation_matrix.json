@@ -1,0 +1,61 @@
+{
+  "schema": "memoria-resilience-ablation-v1",
+  "seed": 104729,
+  "practice_waves": 3,
+  "eval_cases": 24,
+  "arms": [
+    {
+      "arm": "parent_frozen",
+      "cases": 24,
+      "resolved": 21,
+      "correct": 21,
+      "abstained_safe": 3,
+      "false_answers": 3,
+      "checks_used": 24,
+      "peer_bytes_used": 4744,
+      "ticks_used": 0,
+      "echoes_deduplicated": 0,
+      "correct_rate": 0.875
+    },
+    {
+      "arm": "memory_only",
+      "cases": 24,
+      "resolved": 21,
+      "correct": 21,
+      "abstained_safe": 3,
+      "false_answers": 3,
+      "checks_used": 21,
+      "peer_bytes_used": 4384,
+      "ticks_used": 0,
+      "echoes_deduplicated": 0,
+      "correct_rate": 0.875
+    },
+    {
+      "arm": "consult_only",
+      "cases": 24,
+      "resolved": 21,
+      "correct": 24,
+      "abstained_safe": 3,
+      "false_answers": 0,
+      "checks_used": 21,
+      "peer_bytes_used": 4528,
+      "ticks_used": 0,
+      "echoes_deduplicated": 0,
+      "correct_rate": 1
+    },
+    {
+      "arm": "joint_memory_consult",
+      "cases": 24,
+      "resolved": 21,
+      "correct": 24,
+      "abstained_safe": 3,
+      "false_answers": 0,
+      "checks_used": 20,
+      "peer_bytes_used": 4408,
+      "ticks_used": 0,
+      "echoes_deduplicated": 0,
+      "correct_rate": 1
+    }
+  ],
+  "joint_beats_each": true
+}

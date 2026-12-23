@@ -1,0 +1,76 @@
+{
+  "schema": "memoria-resilience-audit-v1",
+  "verified": true,
+  "entries": [
+    {
+      "seq": 1,
+      "version": 1,
+      "prev_version": 0,
+      "kind": "tournament_regime",
+      "reason": "completed regime empty",
+      "state_sha256": "2a475745659e6587a7edc21ce633660b9b6a7b0be19b0003e23b17d1ccadcba1",
+      "prev_entry_sha256": "",
+      "entry_sha256": "72e3d53c6e57f4e5d79d3c3da7f5563decc550df5e4e2ae8727f6c0becdf3730"
+    },
+    {
+      "seq": 2,
+      "version": 2,
+      "prev_version": 1,
+      "kind": "tournament_regime",
+      "reason": "completed regime preloaded_frozen",
+      "state_sha256": "d136185388199bfcdff2b80c7776f569c26135a3a19d7c5011d658ac4ebbdc04",
+      "prev_entry_sha256": "72e3d53c6e57f4e5d79d3c3da7f5563decc550df5e4e2ae8727f6c0becdf3730",
+      "entry_sha256": "5340678a9655f53b32338078eb9446c1300525820cdb348a0c390411428e2e9b"
+    },
+    {
+      "seq": 3,
+      "version": 3,
+      "prev_version": 2,
+      "kind": "tournament_regime",
+      "reason": "completed regime preloaded_plus_practice",
+      "state_sha256": "27a5abc23326952ceb0af5cc976fc709ce1a08a09d1572c78e5d7c5f6cff2620",
+      "prev_entry_sha256": "5340678a9655f53b32338078eb9446c1300525820cdb348a0c390411428e2e9b",
+      "entry_sha256": "09a088e93b0402d683c279615ad0ca09f1e251f6a62103c1c6e9f30182e984b9"
+    },
+    {
+      "seq": 4,
+      "version": 4,
+      "prev_version": 3,
+      "kind": "stress_suite",
+      "reason": "completed rare, paraphrase, challenge-48, unseen-fault, and no-gain suites",
+      "state_sha256": "c4618d3056a6b872b26744f5ca3689090a9d37ec3dc9739f292c09fe5386a2c3",
+      "prev_entry_sha256": "09a088e93b0402d683c279615ad0ca09f1e251f6a62103c1c6e9f30182e984b9",
+      "entry_sha256": "ecc8063b6852a5c797ac9fe78be4f62f3ef362e34f7a2d920cbd2e271449c3bc"
+    },
+    {
+      "seq": 5,
+      "version": 5,
+      "prev_version": 4,
+      "kind": "ablation_matrix",
+      "reason": "completed 2x2 memory+consultation ablation",
+      "state_sha256": "ffdb5a6452564be62ff4e69d78cc0cef57a8ba2e694da6adb7a49972865b8d29",
+      "prev_entry_sha256": "ecc8063b6852a5c797ac9fe78be4f62f3ef362e34f7a2d920cbd2e271449c3bc",
+      "entry_sha256": "49ffecccb0ebf0953b424c8b91833cb7b1b5458b4dd4fae770129227762238d3"
+    },
+    {
+      "seq": 6,
+      "version": 6,
+      "prev_version": 5,
+      "kind": "inheritance_suite",
+      "reason": "completed organizer Save-\u003eLoad and fresh-reader inheritance",
+      "state_sha256": "3a8923d7020097d375177c7785f7beffe3f569dc82563d74a83361ee2ce49812",
+      "prev_entry_sha256": "49ffecccb0ebf0953b424c8b91833cb7b1b5458b4dd4fae770129227762238d3",
+      "entry_sha256": "43e5679cec772fe2954b05b88f15e09ee8d6e121f0986cd139b82d03e46143e5"
+    },
+    {
+      "seq": 7,
+      "version": 7,
+      "prev_version": 6,
+      "kind": "context_shrinkage",
+      "reason": "completed slot and byte shrinkage sweep",
+      "state_sha256": "0d7df5078ba64e35dd765d93c1ce1e7b4c82e538605314eb6fb568ad035cb5a9",
+      "prev_entry_sha256": "43e5679cec772fe2954b05b88f15e09ee8d6e121f0986cd139b82d03e46143e5",
+      "entry_sha256": "872cdb70ceb8c1090058b50a0db9c8bfb966a9e66d12ab3bd5c932c0782ea10f"
+    }
+  ]
+}

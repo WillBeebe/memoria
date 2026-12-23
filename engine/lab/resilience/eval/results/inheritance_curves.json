@@ -1,0 +1,67 @@
+{
+  "schema": "memoria-resilience-inheritance-v1",
+  "panel_id": "adapt_probes_inheritance",
+  "points": [
+    {
+      "variant": "inherited_graph",
+      "version": 5,
+      "organizer_replaced": true,
+      "fresh_reader_replaced": true,
+      "leakage_check_passed": true,
+      "stale_version_rejected": true,
+      "evaluated": 72,
+      "recalled": 60,
+      "joins_recalled": 44,
+      "cited_exact": 27,
+      "cited_exact_rate": 0.45,
+      "persisted_bytes": 47715,
+      "snapshot_sha256": "c796a506a218044afb12842f664d1e496c34dbedc250045bc248982225b4e46e"
+    },
+    {
+      "variant": "prior_revision",
+      "version": 1,
+      "organizer_replaced": true,
+      "fresh_reader_replaced": true,
+      "leakage_check_passed": true,
+      "stale_version_rejected": true,
+      "evaluated": 72,
+      "recalled": 60,
+      "joins_recalled": 44,
+      "cited_exact": 27,
+      "cited_exact_rate": 0.45,
+      "persisted_bytes": 47776,
+      "snapshot_sha256": "bcbe0fd0264e5ba3e612469fa578846672c40d80abc2e095c325e6a939bca656"
+    },
+    {
+      "variant": "raw_facts_fresh",
+      "version": 1,
+      "organizer_replaced": true,
+      "fresh_reader_replaced": true,
+      "leakage_check_passed": true,
+      "stale_version_rejected": true,
+      "evaluated": 72,
+      "recalled": 55,
+      "joins_recalled": 39,
+      "cited_exact": 25,
+      "cited_exact_rate": 0.4167,
+      "persisted_bytes": 29756,
+      "snapshot_sha256": "e18422cac6eeba9e814d0b891252f9ed7f7f7b4c3d588bb37403eff28cb348aa"
+    },
+    {
+      "variant": "fixed_baseline",
+      "version": 1,
+      "organizer_replaced": true,
+      "fresh_reader_replaced": true,
+      "leakage_check_passed": true,
+      "stale_version_rejected": true,
+      "evaluated": 72,
+      "recalled": 60,
+      "joins_recalled": 44,
+      "cited_exact": 27,
+      "cited_exact_rate": 0.45,
+      "persisted_bytes": 45732,
+      "snapshot_sha256": "4a2e6a717590e0809bac12b21e0aab59ced0855eb0194699e3743e12adbf0b21"
+    }
+  ],
+  "zero_leakage_all": true
+}
