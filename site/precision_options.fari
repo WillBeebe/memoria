@@ -1,0 +1,24 @@
+fari 4
+# Checked Fari 4 HTML surface for the Memoria decimal-place option labels.
+# Compiled via: faric go -html -package precisionoptions -o site/internal/precisionoptions/precisionoptions_gen.go site/precision_options.fari
+
+choice OptionIntent
+    Idle
+end
+
+record PrecisionOption
+    for_id : Ascii<2,8>
+    text   : Ascii<1,4>
+end
+
+record OptionsModel
+    options : Window<PrecisionOption,6>
+end
+
+export surface precision_options(m: OptionsModel) emits OptionIntent profile "surface-v3"
+    group(label="Decimal places options", class="options")
+        each o in m.options key o.for_id
+            label(for_key=o.for_id, text=o.text)
+        end
+    end
+end

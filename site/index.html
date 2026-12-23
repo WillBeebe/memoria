@@ -127,7 +127,7 @@
       <fieldset>
         <legend>Decimal places</legend>
         @inputs@
-        <div class="options">@labels@</div>
+        @options@
         <div class="readings" aria-live="polite">@cards@</div>
       </fieldset>
     </div>
@@ -137,12 +137,7 @@
       <details class="scores">
         <summary>See every score</summary>
         <p>Right answers out of 256 for two sizes of the Qwen3 model. “Even width” means the shorter numbers were filled out with zeros, so every prompt was the same length. <a href="https://github.com/WillBeebe/memoria/blob/main/docs/precision.md">Read the study</a>.</p>
-        <table class="sweep-tbl">
-          <thead>
-            <tr><th scope="col">Decimals</th><th scope="col">Prompt tokens</th><th scope="col">8B</th><th scope="col">8B, even width</th><th scope="col">14B</th><th scope="col">14B, even width</th></tr>
-          </thead>
-          <tbody>@rows@</tbody>
-        </table>
+        @sweeptable@
       </details>
     </div>
   </div>

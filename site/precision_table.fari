@@ -1,0 +1,52 @@
+fari 4
+# Checked Fari 4 HTML surface for the Memoria precision sweep table.
+# Compiled via: faric go -html -package precisiontable -o site/internal/precisiontable/precisiontable_gen.go site/precision_table.fari
+
+choice TableIntent
+    Idle
+end
+
+record SweepRow
+    decimals          : Ascii<1,4>
+    mean_tokens       : Ascii<1,16>
+    small_correct     : Ascii<1,8>
+    small_pad_correct : Ascii<1,8>
+    large_correct     : Ascii<1,8>
+    large_pad_correct : Ascii<1,8>
+end
+
+record SweepModel
+    rows : Window<SweepRow,6>
+end
+
+export surface sweep_table(m: SweepModel) emits TableIntent profile "surface-v3"
+    table(label="Precision sweep scores", class="sweep-tbl")
+        thead()
+            tr()
+                th(scope="col", text="Decimals")
+                th(scope="col", text="Prompt tokens")
+                th(scope="col", text="8B")
+                th(scope="col", text="8B, even width")
+                th(scope="col", text="14B")
+                th(scope="col", text="14B, even width")
+            end
+        end
+        tbody()
+            each r in m.rows key r.decimals
+                tr()
+                    th(scope="row", text=r.decimals)
+                    td(text=r.mean_tokens)
+                    end
+                    td(text=r.small_correct)
+                    end
+                    td(text=r.small_pad_correct)
+                    end
+                    td(text=r.large_correct)
+                    end
+                    td(text=r.large_pad_correct)
+                    end
+                end
+            end
+        end
+    end
+end

@@ -15,6 +15,8 @@ import (
 	"strings"
 
 	"github.com/WillBeebe/memoria/site/internal/policy"
+	"github.com/WillBeebe/memoria/site/internal/precisionoptions"
+	"github.com/WillBeebe/memoria/site/internal/precisiontable"
 )
 
 var (
@@ -175,7 +177,9 @@ func Build(repoRoot string, predict PredictFunc, stdout io.Writer) error {
 	}
 	template := string(tplBytes)
 
-	var widths, labels, cards, rules, rows []string
+	var widths, cards []string
+	var optRows []precisionoptions.PrecisionOption
+	var sweepRows []precisiontable.SweepRow
 	symbols := [3]byte{'A', 'B', 'C'}
 	for d := 0; d < 6; d++ {
 		sample, err := predict(repoRoot, snapshotRoot, d)
@@ -183,7 +187,13 @@ func Build(repoRoot string, predict PredictFunc, stdout io.Writer) error {
 			return err
 		}
 		rates := rateRe.FindAllString(sample.Prompt, -1)
-		countsMatch := len(sample.Counts) == 3 && sample.Counts[0] == 4155 && sample.Counts[1] == 667 && sample.Counts[2] == 648
+		countsMatch := false
+		if len(sample.Counts) == 3 && sample.Counts[0] >= 0 && sample.Counts[1] >= 0 && sample.Counts[2] >= 0 {
+			countsMatch, err = policy.EvaluateSampleCounts(uint64(len(sample.Counts)), uint64(sample.Counts[0]), uint64(sample.Counts[1]), uint64(sample.Counts[2]))
+			if err != nil {
+				countsMatch = false
+			}
+		}
 		sv, err := policy.EvaluateSamplePrediction(countsMatch, sample.Prediction == "A", len(rates) == 3)
 		if err != nil {
 			return err
@@ -193,15 +203,22 @@ func Build(repoRoot string, predict PredictFunc, stdout io.Writer) error {
 			return errors.New("site sample check failed: " + reason.String())
 		}
 
+		isDef, err := policy.IsDefaultDecimalPlace(uint64(d))
+		if err != nil {
+			return err
+		}
 		checked := ""
-		if d == 2 {
+		if isDef {
 			checked = " checked"
 		}
-		widths = append(widths, fmt.Sprintf(`<input id="p%d" name="places" type="radio"%s>`, d, checked))
-		labels = append(labels, fmt.Sprintf(`<label for="p%d">%d</label>`, d, d))
-		rules = append(rules, fmt.Sprintf(
-			`#p%d:checked~.options [for=p%d]{color:#102824;background:#9aeaca}#p%d:checked~.readings .d%d{display:grid}#p%d:focus-visible~.options [for=p%d]{outline:3px solid #ffc577}`,
-			d, d, d, d, d, d))
+		decStr := strconv.Itoa(d)
+		forID := "p" + decStr
+		widths = append(widths, fmt.Sprintf(`<input id="%s" name="places" type="radio"%s>`, forID, checked))
+		optRow, err := precisionoptions.NewPrecisionOption(forID, decStr)
+		if err != nil {
+			return err
+		}
+		optRows = append(optRows, optRow)
 
 		var contents strings.Builder
 		for i, sym := range symbols {
@@ -213,23 +230,54 @@ func Build(repoRoot string, predict PredictFunc, stdout io.Writer) error {
 
 		small := summary["8b-bf16"].Rows[d]
 		large := summary["14b-bf16"].Rows[d]
-		rows = append(rows, fmt.Sprintf(
-			`<tr><th scope="row">%d</th><td>%s</td><td>%d</td><td>%d</td><td>%d</td><td>%d</td></tr>`,
-			d, formatMeanTokens(small.MeanTokens), small.Correct, small.Padding.Correct, large.Correct, large.Padding.Correct))
+		sweepRow, err := precisiontable.NewSweepRow(
+			decStr,
+			formatMeanTokens(small.MeanTokens),
+			strconv.Itoa(small.Correct),
+			strconv.Itoa(small.Padding.Correct),
+			strconv.Itoa(large.Correct),
+			strconv.Itoa(large.Padding.Correct),
+		)
+		if err != nil {
+			return err
+		}
+		sweepRows = append(sweepRows, sweepRow)
+	}
+
+	optModel, err := precisionoptions.NewOptionsModel(optRows)
+	if err != nil {
+		return err
+	}
+	optFrame, err := precisionoptions.Render(optModel)
+	if err != nil {
+		return err
+	}
+	sweepModel, err := precisiontable.NewSweepModel(sweepRows)
+	if err != nil {
+		return err
+	}
+	sweepFrame, err := precisiontable.Render(sweepModel)
+	if err != nil {
+		return err
 	}
 
 	replacements := map[string]string{
-		"@inputs@": strings.Join(widths, "\n"),
-		"@labels@": strings.Join(labels, "\n"),
-		"@cards@":  strings.Join(cards, "\n"),
-		"@rules@":  strings.Join(rules, "\n"),
-		"@rows@":   strings.Join(rows, "\n"),
+		"@inputs@":     strings.Join(widths, "\n"),
+		"@options@":    optFrame.HTML,
+		"@cards@":      strings.Join(cards, "\n"),
+		"@sweeptable@": sweepFrame.HTML,
 	}
 	for placeholder, val := range replacements {
 		template = strings.ReplaceAll(template, placeholder, val)
 	}
 
-	scaleOK := scale.Fari4096.Natural == 191 && scale.Qwen4096.Natural == 155
+	scaleOK := false
+	if scale.Fari4096.Natural >= 0 && scale.Qwen4096.Natural >= 0 {
+		scaleOK, err = policy.EvaluateScaleScores(uint64(scale.Fari4096.Natural), uint64(scale.Qwen4096.Natural))
+		if err != nil {
+			scaleOK = false
+		}
+	}
 	noPlaceholders := !placeholderRe.MatchString(template)
 	assetsPresent := strings.Contains(template, "./replay.html") &&
 		strings.Contains(template, "./engineering.html") &&

@@ -10,16 +10,27 @@ import (
 	"testing"
 
 	"github.com/WillBeebe/memoria/site/internal/policy"
+	"github.com/WillBeebe/memoria/site/internal/precisionoptions"
+	"github.com/WillBeebe/memoria/site/internal/precisiontable"
 )
 
 func TestPolicySourceHashSync(t *testing.T) {
-	raw, err := os.ReadFile("policy.fari")
-	if err != nil {
-		t.Fatal(err)
-	}
-	sum := sha256.Sum256(raw)
-	if got := hex.EncodeToString(sum[:]); got != policy.SourceSHA256 {
-		t.Fatalf("policy_gen.go out of sync with policy.fari: got %s want %s", got, policy.SourceSHA256)
+	for _, tc := range []struct {
+		src  string
+		want string
+	}{
+		{"policy.fari", policy.SourceSHA256},
+		{"precision_table.fari", precisiontable.SourceSHA256},
+		{"precision_options.fari", precisionoptions.SourceSHA256},
+	} {
+		raw, err := os.ReadFile(tc.src)
+		if err != nil {
+			t.Fatal(err)
+		}
+		sum := sha256.Sum256(raw)
+		if got := hex.EncodeToString(sum[:]); got != tc.want {
+			t.Fatalf("%s generated Go code out of sync: got %s want %s", tc.src, got, tc.want)
+		}
 	}
 }
 

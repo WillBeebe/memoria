@@ -36,3 +36,23 @@ export decision evaluate_rendered_site(
         true  | true  | true  | true  -> SitePass
     end
 end
+
+export decision is_default_decimal_place(d: Range<0,5>) -> Bool ! {}
+    return d == 2
+end
+
+export decision evaluate_sample_counts(
+    count_len: Range<0,16>,
+    c0: Range<0,100000>,
+    c1: Range<0,100000>,
+    c2: Range<0,100000>
+) -> Bool ! {}
+    return count_len == 3 and c0 == 4155 and c1 == 667 and c2 == 648
+end
+
+export decision evaluate_scale_scores(
+    fari_natural: Range<0,4096>,
+    qwen_natural: Range<0,4096>
+) -> Bool ! {}
+    return fari_natural == 191 and qwen_natural == 155
+end
