@@ -23,7 +23,7 @@
 </p>
 
 > [!NOTE]
-> **Layer 06 of Catena 1.0.1** (commit `8b7bb890`, alongside Nectere 2.0.0 and Fari 5.0.0) · **[Apache-2.0](LICENSE)** · Pure Go `1.26+` stdlib (zero third-party deps in `go.mod`) + Fari 4 policies. Offline verification via `make verify` and `go test -race -short ./...` with zero GPU or network calls. No independent security audit has been completed yet.
+> **[v0.2.0](https://github.com/WillBeebe/memoria/tree/v0.2.0)** · **Layer 06 of Catena 1.0.1** (commit `8b7bb890`, alongside Nectere 2.0.0 and Fari 5.0.0) · **[Apache-2.0](LICENSE)** · Pure Go `1.26+` stdlib (zero third-party deps in `go.mod`; the optional [`mater/`](mater) adapter is its own module) + Fari 4 policies. Offline verification via `make verify` and `go test -race -short ./...` with zero GPU or network calls. No independent security audit has been completed yet.
 
 ---
 
@@ -49,7 +49,7 @@ In detail: the loop (`TurnLoop`) also runs on five non-turn triggers, the note i
 | **Adaptive Pruning &amp; Async Clocks** ([`speculate/`](speculate/), [`pulse/`](pulse/), [`neighborhood/`](neighborhood/)) | Sleeping observers compare neighbor progress against stored forecasts; independent per-neighborhood evidence clocks (simulated benchmarks). | `3B -> 308.87M` edges (`-89.704%`), frontier `2,001 -> 198`, `99.9938%` mass, `99.99442%` asleep, `999/1,000` caught; `-76.15%` time on `4,194,304` jobs. |
 | **Fari 4 Routing &amp; Precision** ([`routing/policy.fari`](routing/policy.fari), [`precision/policy.fari`](precision/policy.fari)) | Pure Fari 4 refrains (`consult`, `switch_source`, `next_stage`, `restart`, `continue_trial`) + adaptive `0..5` decimal precision (`Auto`). | `4` SHA-256-pinned training tables; sealed 8-topic rounds; Qwen 8B `169/256` (5dp == 0dp padded), Fari counter `191/256`. |
 | **Durable Metrics Ledger** ([`metrics/frame.go`](metrics/frame.go)) | Driver-free Go stdlib `memoria-metrics-v1` canonical wire frame with closed allowlist. | `<= 16 KiB` cap, `9` disjoint histogram buckets, `4` root elapsed/rework buckets (`UnknownBucket=3`), overflow-checked `uint64` merges. |
-| **Linked facts** ([`reach/`](reach/)) | A reader follows exact references one record at a time under a hard cap on reads. Newer than the Catena 1.0.1 pin. | `64` reads: `16` linked records at `95%` or better in all five million-record trials; `17` in four of five. |
+| **Linked facts** ([`reach/`](reach/)) | A reader follows exact references one record at a time under a hard cap on reads. In v0.2.0, newer than the Catena 1.0.1 pin. | `64` reads: `16` linked records at `95%` or better in all five million-record trials; `17` in four of five. |
 | **Shared Experiment Catalog** ([`lessons/`](lessons/)) | Cross-repo verified evidence registry across Memoria, Cogitamus, and Nectere (`lessons/policy.fari`). | Returns `Withhold` on missing/mismatched digests, cross-room queries, or active holds. |
 
 ## Memory experiments
