@@ -2,7 +2,7 @@
 
 Keep exact counts. Give each reader its own view. The original game has a clear favorite in all 256 cases, so even whole percentages preserve every winner. When a downstream language model needs a prompt, two decimals are a reasonable starting point to test. Measure again for each new domain.
 
-[Reader settings](usage.md#3-choose-a-reader) · [Machine-readable results](../precision/results/summary.json) · [Study design](experiments.md)
+[Reader settings](usage.md#3-choose-a-reader) · [Machine-readable results](../precision/results/summary.json) · [Study design](https://github.com/WillBeebe/catena-docs/blob/main/memoria/experiments.md)
 
 ## Six ways to read one snapshot
 
@@ -62,6 +62,6 @@ Run `make replay` with Node 22+ and Python 3.11+ from the repository root. It re
 Only to collect **new** inference, use a separate working copy. The optional GPU run downloads two checkpoints and requires an appropriate CUDA environment. Recorded runs used PyTorch 2.8.0+cu128, Transformers 4.56.1 and an A100 80 GB. Revisions and input digests are pinned in [run.py](../precision/run.py). Never upload the answer files.
 
 1. Copy `precision/{bench.sh,fetch.py,run.py,zeros.py}` and `build/precision/jobs.json` into a scratch directory. Run `bash bench.sh` there. Copy the four outputs into `precision/results/` using the names `8b-bf16.jsonl`, `14b-bf16.jsonl`, `8b-bf16-zeros.jsonl` and `14b-bf16-zeros.jsonl`.
-2. On Apple silicon use the [pinned 4-bit model and MLX versions](experiments.md#testing-immediate-transfer). Set MODEL to its absolute directory. Run `python3 precision/run.py mlx8 build/precision/jobs.json precision/results/8b-4bit.jsonl --folder "$MODEL"`.
+2. On Apple silicon use the [pinned 4-bit model and MLX versions](https://github.com/WillBeebe/catena-docs/blob/main/memoria/experiments.md#testing-immediate-transfer). Set MODEL to its absolute directory. Run `python3 precision/run.py mlx8 build/precision/jobs.json precision/results/8b-4bit.jsonl --folder "$MODEL"`.
 3. Run `node precision/transfer.cjs` to regenerate a distinct teacher library and prompts. Run `(cd build/precision && HF_HUB_OFFLINE=1 python3 ../../qwen.py "$MODEL")`. Copy `build/precision/build/logits.jsonl` to `precision/results/student.jsonl`.
 4. Run `python3 precision/summarize.py` and review `build/precision/summary.json`. Timing and logits can vary between runs. Retain the original comparison for reference.
