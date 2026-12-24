@@ -1,0 +1,49 @@
+fari 5
+export application memoria_build_policy
+
+profile
+    name "memoria_build_policy"
+    max_loop_steps 65536
+    max_alloc_bytes 2097152
+    allow_float64 false
+end
+
+pure fn digit_char(d: Int64) -> Utf8<1, 1>
+    match d
+        0i64 -> "0" 1i64 -> "1" 2i64 -> "2" 3i64 -> "3" 4i64 -> "4"
+        5i64 -> "5" 6i64 -> "6" 7i64 -> "7" 8i64 -> "8" _ -> "9"
+    end
+end
+
+export pure fn format_with_commas(n: Int64) -> Utf8<0, 32>
+    if n == 0i64 then
+        return "0"
+    end
+    let neg: Bool = n < 0i64
+    let mag: UInt64 = if neg then ((-(n + 1i64)) as UInt64) + 1u64 else n as UInt64 end
+    let out: Utf8<0, 32> = repeat max_iters 28 with cur: UInt64 = mag, cnt: Int32 = 0i32, acc: Utf8<0, 32> = ""
+        if cur == 0u64 then
+            break acc
+        end
+        let sep: Utf8<0, 2> = if cnt > 0i32 && (cnt % 3i32) == 0i32 then "," else "" end
+        let d: Int64 = (cur % 10u64) as Int64
+        let nxt: Utf8<0, 32> = str_byte_slice(str_concat(digit_char(d), str_concat(sep, acc)), 0u64, 32u64)
+        continue(cur / 10u64, cnt + 1i32, nxt)
+    end
+    if neg then str_byte_slice(str_concat("-", out), 0u64, 32u64) else out end
+end
+
+export pure fn commas_invariants_ok(n: Int64) -> Bool
+    let s: Utf8<0, 32> = format_with_commas(n)
+    let sign_ok: Bool = (n < 0i64) == str_starts_with(s, "-")
+    let has_comma: Bool = (n >= 1000i64 || n <= -1000i64) == str_contains(s, ",")
+    str_byte_len(s) >= 1u64 && sign_ok && has_comma
+end
+
+export pure fn build_policy_boundaries_ok() -> Bool
+    let b0: Bool = format_with_commas(0i64) == "0" && format_with_commas(999i64) == "999" && format_with_commas(-999i64) == "-999"
+    let b1: Bool = format_with_commas(1000i64) == "1,000" && format_with_commas(-1000i64) == "-1,000" && format_with_commas(5470i64) == "5,470"
+    let b2: Bool = format_with_commas(1234567i64) == "1,234,567" && format_with_commas(-1234i64) == "-1,234"
+    let b3: Bool = format_with_commas(9223372036854775807i64) == "9,223,372,036,854,775,807" && format_with_commas(-9223372036854775807i64 - 1i64) == "-9,223,372,036,854,775,808"
+    b0 && b1 && b2 && b3
+end

@@ -1,0 +1,92 @@
+fari 5
+export application memoria_site_policy
+
+profile
+    name "memoria_site_policy"
+    max_loop_steps 65536
+    max_alloc_bytes 2097152
+    allow_float64 false
+end
+
+export record PinCheckOut
+    code: Utf8<0, 32>
+    phase: Utf8<0, 16>
+    detail: Utf8<0, 256>
+end
+
+pure fn digit_char(d: Int64) -> Utf8<1, 1>
+    match d
+        0i64 -> "0" 1i64 -> "1" 2i64 -> "2" 3i64 -> "3" 4i64 -> "4"
+        5i64 -> "5" 6i64 -> "6" 7i64 -> "7" 8i64 -> "8" _ -> "9"
+    end
+end
+
+pure fn int64_to_str(v: Int64) -> Utf8<0, 32>
+    if v == 0i64 then
+        return "0"
+    end
+    let neg: Bool = v < 0i64
+    let mag: UInt64 = if neg then ((-(v + 1i64)) as UInt64) + 1u64 else v as UInt64 end
+    let digits: Utf8<0, 32> = repeat max_iters 24 with cur: UInt64 = mag, acc: Utf8<0, 32> = ""
+        if cur == 0u64 then
+            break acc
+        end
+        let d: Int64 = (cur % 10u64) as Int64
+        continue(cur / 10u64, str_byte_slice(str_concat(digit_char(d), acc), 0u64, 32u64))
+    end
+    if neg then str_byte_slice(str_concat("-", digits), 0u64, 32u64) else digits end
+end
+
+export pure fn share_pct(count: Int64, total: Int64) -> Int64
+    if total <= 0i64 then
+        return 0i64
+    end
+    (200i64 * count + total) / (2i64 * total)
+end
+
+export pure fn check_pin_abstain(present: Bool, room: Bool, hex: Bool, trusted: Bool, clock: Bool, age: Int64, max_age: Int64, tied: Bool) -> PinCheckOut
+    if !present then
+        return PinCheckOut { code: "missing_evidence", phase: "new", detail: "There’s no note. The loop carries on with its own rules." }
+    end
+    if !room then
+        return PinCheckOut { code: "missing_evidence", phase: "thin", detail: "The note doesn’t say which room it’s about. The loop won’t guess." }
+    end
+    if !hex then
+        return PinCheckOut { code: "missing_evidence", phase: "thin", detail: "That isn’t a proper fingerprint, so there’s no telling which tally it means. The loop won’t fall back to “the latest one.”" }
+    end
+    if !trusted then
+        return PinCheckOut { code: "missing_evidence", phase: "wax", detail: "The sender isn’t trusted here. The loop leaves the note unopened." }
+    end
+    if !clock then
+        return PinCheckOut { code: "missing_evidence", phase: "half", detail: "There’s no date on it. No date never counts as fresh." }
+    end
+    if age < 0i64 then
+        let msg: Utf8<0, 256> = str_byte_slice(str_concat("The note says it was written ", str_concat(int64_to_str(-age), " seconds from now. A clock is wrong somewhere, so the loop ignores it.")), 0u64, 256u64)
+        return PinCheckOut { code: "stale_authority", phase: "gibbous", detail: msg }
+    end
+    if age > max_age then
+        let msg: Utf8<0, 256> = str_byte_slice(str_concat("The note is ", str_concat(int64_to_str(age), str_concat(" seconds old and the limit here is ", str_concat(int64_to_str(max_age), ". Things may have changed since.")))), 0u64, 256u64)
+        return PinCheckOut { code: "stale_authority", phase: "gibbous", detail: msg }
+    end
+    if tied then
+        return PinCheckOut { code: "no_change", phase: "split", detail: "The tally is tied for first place. The loop keeps its own choice." }
+    end
+    let ok_msg: Utf8<0, 256> = str_byte_slice(str_concat("The note is ", str_concat(int64_to_str(age), str_concat(" seconds old and the limit here is ", str_concat(int64_to_str(max_age), ". The loop may read it as advice. It still checks its own permissions before it acts.")))), 0u64, 256u64)
+    PinCheckOut { code: "ok", phase: "full", detail: ok_msg }
+end
+
+export pure fn share_pct_bounded(count: Int64) -> Bool
+    let p: Int64 = share_pct(count, 100i64)
+    p == count && p >= 0i64 && p <= 100i64
+end
+
+export pure fn memoria_site_boundaries_ok() -> Bool
+    let b0: Bool = share_pct(4155i64, 5470i64) == 76i64 && share_pct(1i64, 2i64) == 50i64 && share_pct(10i64, 0i64) == 0i64 && share_pct(10i64, -5i64) == 0i64
+    let c0: PinCheckOut = check_pin_abstain(false, true, true, true, true, 0i64, 300i64, false)
+    let c1: PinCheckOut = check_pin_abstain(true, true, true, true, true, -1i64, 300i64, false)
+    let c_at_cap: PinCheckOut = check_pin_abstain(true, true, true, true, true, 300i64, 300i64, false)
+    let c_over_cap: PinCheckOut = check_pin_abstain(true, true, true, true, true, 301i64, 300i64, false)
+    let c3: PinCheckOut = check_pin_abstain(true, true, true, true, true, 60i64, 300i64, true)
+    let c4: PinCheckOut = check_pin_abstain(true, true, true, true, true, 0i64, 300i64, false)
+    b0 && c0.phase == "new" && c1.code == "stale_authority" && c_at_cap.code == "ok" && c_at_cap.phase == "full" && c_over_cap.code == "stale_authority" && c_over_cap.phase == "gibbous" && c3.code == "no_change" && c4.code == "ok"
+end

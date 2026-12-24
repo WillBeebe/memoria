@@ -4,11 +4,14 @@ import (
 	"bytes"
 	"crypto/sha256"
 	"encoding/hex"
+	"math"
 	"os"
+	"os/exec"
 	"path/filepath"
 	"strings"
 	"testing"
 
+	"github.com/WillBeebe/memoria/site/internal/buildpolicy"
 	"github.com/WillBeebe/memoria/site/internal/policy"
 	"github.com/WillBeebe/memoria/site/internal/precisionoptions"
 	"github.com/WillBeebe/memoria/site/internal/precisiontable"
@@ -22,6 +25,7 @@ func TestPolicySourceHashSync(t *testing.T) {
 		{"policy.fari", policy.SourceSHA256},
 		{"precision_table.fari", precisiontable.SourceSHA256},
 		{"precision_options.fari", precisionoptions.SourceSHA256},
+		{"build_policy.fari", buildpolicy.FariSourceDigest},
 	} {
 		raw, err := os.ReadFile(tc.src)
 		if err != nil {
@@ -30,6 +34,101 @@ func TestPolicySourceHashSync(t *testing.T) {
 		sum := sha256.Sum256(raw)
 		if got := hex.EncodeToString(sum[:]); got != tc.want {
 			t.Fatalf("%s generated Go code out of sync: got %s want %s", tc.src, got, tc.want)
+		}
+	}
+
+	// Verify build_policy.fari formatting boundaries including MinInt64/MaxInt64.
+	for _, tc := range []struct {
+		in   int64
+		want string
+	}{
+		{0, "0"},
+		{999, "999"},
+		{-999, "-999"},
+		{1000, "1,000"},
+		{-1000, "-1,000"},
+		{5470, "5,470"},
+		{1234567, "1,234,567"},
+		{math.MaxInt64, "9,223,372,036,854,775,807"},
+		{math.MinInt64, "-9,223,372,036,854,775,808"},
+	} {
+		if got := buildpolicy.FormatWithCommas(tc.in); got != tc.want {
+			t.Fatalf("FormatWithCommas(%d) = %q, want %q", tc.in, got, tc.want)
+		}
+	}
+	if !buildpolicy.BuildPolicyBoundariesOk() {
+		t.Fatal("buildpolicy.BuildPolicyBoundariesOk() returned false")
+	}
+
+	// Verify embedded site_policy.fari SHA-256 sync in site.js and run GJS parity checks.
+	fariRaw, err := os.ReadFile("site_policy.fari")
+	if err != nil {
+		t.Fatal(err)
+	}
+	fariSum := sha256.Sum256(fariRaw)
+	wantHeader := "// Source SHA256: " + hex.EncodeToString(fariSum[:])
+	siteJS, err := os.ReadFile("site.js")
+	if err != nil {
+		t.Fatal(err)
+	}
+	if !strings.Contains(string(siteJS), "/* BEGIN faric app -experimental-app -profile js -global __memoriaSitePolicy site_policy.fari */") ||
+		!strings.Contains(string(siteJS), wantHeader) ||
+		!strings.Contains(string(siteJS), "/* END faric app */") {
+		t.Fatalf("site.js embedded site_policy.fari block out of sync (want %s)", wantHeader)
+	}
+	if gjs, err := exec.LookPath("gjs"); err == nil {
+		script := `
+const listeners = {};
+function mkEl() {
+  const ev = {};
+  return {
+    checked: true, value: "120", textContent: "", innerHTML: "", className: "", hidden: false,
+    attrs: {}, style: { setProperty() {} },
+    setAttribute(k, v) { this.attrs[k] = String(v); },
+    getAttribute(k) { return this.attrs[k] || null; },
+    querySelectorAll() { return []; },
+    addEventListener(k, fn) { (ev[k] = ev[k] || []).push(fn); },
+    fire(k) { (ev[k] || []).forEach(fn => fn()); },
+  };
+}
+const els = {
+  "pin-lab": mkEl(), "pin-present": mkEl(), "pin-room": mkEl(), "pin-hex": mkEl(),
+  "pin-trusted": mkEl(), "pin-clock": mkEl(), "pin-tied": Object.assign(mkEl(), { checked: false }),
+  "age-sec": mkEl(), "age-sec-out": mkEl(),
+  "pin-verdict": mkEl(), "pin-why": mkEl(), "pin-reason": mkEl(), "pin-moon": mkEl(),
+};
+globalThis.window = globalThis;
+globalThis.document = {
+  getElementById: (id) => els[id] || null,
+  querySelector: () => null,
+  querySelectorAll: () => [],
+  readyState: "loading",
+  addEventListener: (k, fn) => { (listeners[k] = listeners[k] || []).push(fn); },
+};
+` + string(siteJS) + `
+const P = globalThis.__memoriaSitePolicy;
+function assert(c, m) { if (!c) throw new Error("FAIL: " + m); }
+assert(P.memoria_site_boundaries_ok() === true, "boundaries");
+assert(Number(P.share_pct(BigInt(4155), BigInt(5470))) === 76, "share 76");
+assert(Number(P.share_pct(BigInt(1), BigInt(0))) === 0, "share div0");
+assert(P.check_pin_abstain(true, true, true, true, true, BigInt(300), BigInt(300), false).code === "ok", "cap ok");
+assert(P.check_pin_abstain(true, true, true, true, true, BigInt(301), BigInt(300), false).code === "stale_authority", "cap+1 stale");
+// Exercise DOMContentLoaded -> initPinLab + safeAge on NaN/Infinity/overflow
+listeners["DOMContentLoaded"].forEach(fn => fn());
+assert(els["pin-reason"].textContent === "ok", "initial pin ok");
+for (const bad of ["NaN", "Infinity", "-Infinity", "1e30"]) {
+  els["age-sec"].value = bad;
+  els["age-sec"].fire("input");
+  assert(els["pin-verdict"].textContent.length > 0, "bad age handled: " + bad);
+}
+`
+		tmp := filepath.Join(t.TempDir(), "check.js")
+		if err := os.WriteFile(tmp, []byte(script), 0o600); err != nil {
+			t.Fatal(err)
+		}
+		out, err := exec.Command(gjs, tmp).CombinedOutput()
+		if err != nil {
+			t.Fatalf("gjs memoria site.js parity failed: %v\n%s", err, out)
 		}
 	}
 }

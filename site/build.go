@@ -14,6 +14,7 @@ import (
 	"strconv"
 	"strings"
 
+	"github.com/WillBeebe/memoria/site/internal/buildpolicy"
 	"github.com/WillBeebe/memoria/site/internal/policy"
 	"github.com/WillBeebe/memoria/site/internal/precisionoptions"
 	"github.com/WillBeebe/memoria/site/internal/precisiontable"
@@ -54,25 +55,7 @@ type predictSample struct {
 }
 
 func formatWithCommas(n int) string {
-	s := strconv.Itoa(n)
-	if len(s) <= 3 {
-		return s
-	}
-	var b strings.Builder
-	rem := len(s) % 3
-	if rem > 0 {
-		b.WriteString(s[:rem])
-		if len(s) > rem {
-			b.WriteByte(',')
-		}
-	}
-	for i := rem; i < len(s); i += 3 {
-		if i > rem {
-			b.WriteByte(',')
-		}
-		b.WriteString(s[i : i+3])
-	}
-	return b.String()
+	return buildpolicy.FormatWithCommas(int64(n))
 }
 
 func formatMeanTokens(v any) string {
