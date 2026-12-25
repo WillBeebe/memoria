@@ -5,13 +5,13 @@ package bank
 
 import (
 	"bytes"
-	"crypto/sha256"
 	"encoding/json"
 	"errors"
 	"fmt"
-	"io"
 	"io/fs"
 	"regexp"
+
+	"github.com/WillBeebe/memoria/pinned"
 )
 
 // Schema is the digest of the supported shared.fari program.
@@ -41,21 +41,16 @@ func (r *Reader) Writers() int { return r.bank.Writers }
 // Open reads exactly the requested version. It never follows the current
 // pointer. Pass a trusted pin independently of the snapshot directory.
 func Open(root fs.FS, room, version string) (*Reader, error) {
-	if !roomName.MatchString(room) || !digest.MatchString(version) {
-		return nil, errors.New("memoria: invalid room or missing version pin")
-	}
-	f, err := root.Open(room + "/" + version + ".json")
+	raw, err := pinned.Read(root, room, version, pinned.Options{MaxBytes: pinned.DefaultMaxBytes})
 	if err != nil {
-		return nil, err
-	}
-	defer f.Close()
-	const maxSize = 4096
-	raw, err := io.ReadAll(io.LimitReader(f, maxSize+1))
-	if err != nil {
-		return nil, err
-	}
-	if len(raw) > maxSize || fmt.Sprintf("%x", sha256.Sum256(raw)) != version {
-		return nil, errors.New("memoria: snapshot digest mismatch or excessive size")
+		switch {
+		case errors.Is(err, pinned.ErrNilFS), errors.Is(err, pinned.ErrInvalidRoom), errors.Is(err, pinned.ErrInvalidPin):
+			return nil, fmt.Errorf("memoria: invalid room or missing version pin: %w", err)
+		case errors.Is(err, pinned.ErrTooLarge), errors.Is(err, pinned.ErrDigestMismatch):
+			return nil, fmt.Errorf("memoria: snapshot digest mismatch or excessive size: %w", err)
+		default:
+			return nil, err
+		}
 	}
 	var s snapshot
 	if err := json.Unmarshal(raw, &s); err != nil {
@@ -65,7 +60,7 @@ func Open(root fs.FS, room, version string) (*Reader, error) {
 	// duplicate keys, unknown fields and null counters.
 	canonical, err := json.Marshal(s)
 	if err != nil || !bytes.Equal(canonical, raw) || s.Schema != Schema || s.Group != room ||
-		!digest.MatchString(s.Registry) || (s.Previous != nil && !digest.MatchString(*s.Previous)) {
+		!pinned.IsValidPin(s.Registry) || (s.Previous != nil && !pinned.IsValidPin(*s.Previous)) {
 		return nil, errors.New("memoria: unsupported snapshot or wrong room")
 	}
 	if s.Writers < 1 || s.Writers > 1_000_000 || len(s.Counts) != 27 {

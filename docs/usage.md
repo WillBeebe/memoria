@@ -44,6 +44,54 @@ In a Nectere graph, fan out independent learners, collect their JSON lines at on
 
 The [teacher study](precision.md) stores model guesses in a separate vote file. The live publisher accepts a trusted source of observed outcomes. It cannot establish whether an outcome actually occurred. Never recycle forecasts as observations.
 
-## Operating limits
+## 5. Pinned byte reader (`github.com/WillBeebe/memoria/pinned`)
 
-This is a trusted, local filesystem prototype. Protect the directory and contributor registry. SHA-256 detects accidental changes but does not authenticate writers. The directory lock can remain after a crash. Before recovery, check for a live publisher, back up the folder, verify the expected snapshot and inspect the registry. Use a pinned known-good digest for reads during recovery. The implementation offers no distributed locking, encrypted storage, automatic expiry or general cross-task mapping.
+Under Memoria's Design-B pin-only invariant ([advisory boundary](advisory-boundary.md#6-pinning-architecture-under-partial-rollout--failed-retry)), runtime readers must never consult mutable `<room>/current` pointers or silently fall back to an older snapshot on failure. Package `pinned` provides the shared bounded SHA-256 snapshot reader used by `bank.Open` and downstream snapshot callers:
+
+- **Entrypoint & options:** `pinned.Read(root fs.FS, room, version string, opts pinned.Options) ([]byte, error)` with `Options{MaxBytes int64, RoomCheck func(string) bool}` (`DefaultMaxBytes = 4096`).
+- **Two-layer room validation:** A non-overridable path-safety floor rejects empty rooms, lengths `> 64`, non-alphanumeric leading bytes, characters outside `[A-Za-z0-9._:-]`, `".."`, and invalid `fs.ValidPath("<room>/<version>.json")` paths before invoking `opts.RoomCheck` (which defaults to `pinned.DefaultRoomCheck`: `^[a-z0-9][a-z0-9_-]{0,62}$`, max `63` bytes).
+- **Strict 64-hex pin & overflow-free read:** `pinned.IsValidPin` requires exact 64 lowercase hex characters (`"current"` and uppercase hex fail at `StageValidate`). `Read` reads via `io.LimitReader(er, opts.MaxBytes)` without computing `MaxBytes + 1` (safe up to `math.MaxInt64`), performs a single 1-byte oversize probe guarded by `len(raw) == opts.MaxBytes && !sawEOF` (zero post-EOF reads), and checks `sha256(raw) == version`.
+- **Stage-preserving fail-closed errors:** Every failure returns `*pinned.Error{Stage, Sentinel, Room, Pin, Path, Limit, Err}` implementing `Error() string` (without echoing unvalidated `Room`/`Pin`) and `Unwrap() []error`:
+  - `StageValidate`: `ErrNilFS`, `ErrInvalidLimit` (`MaxBytes <= 0`), `ErrInvalidRoom`, `ErrInvalidPin`.
+  - `StageOpen`: `ErrNotFound`, `ErrIO` (including nil `fs.File`).
+  - `StageRead`: `ErrIO`, `ErrTooLarge` (snapshot exceeds `opts.MaxBytes`).
+  - `StageDigest`: `ErrDigestMismatch`.
+- **Caller-owned decoding:** `pinned.Read` returns verified raw bytes only; JSON canonical round-trip, schema checks, writer registries (`bank`), and epoch freshness stay in the caller.
+
+### Normal vs. Exception Path (Synthetic Go Example)
+
+```go
+// Normal path: immutable snapshot verified against explicit 64-hex pin.
+payload := []byte(`{"schema":"example/v1","ok":true}`)
+pin := contracttest.PinBytes(payload)
+root := fstest.MapFS{"room-alpha/" + pin + ".json": {Data: payload}}
+
+raw, err := pinned.Read(root, "room-alpha", pin, pinned.Options{MaxBytes: pinned.DefaultMaxBytes})
+if err != nil || !bytes.Equal(raw, payload) {
+    t.Fatalf("unexpected read failure: err=%v len=%d", err, len(raw))
+}
+
+// Exception path: mutable pointer, tampered bytes, or oversize payload fail closed.
+// Expect errors.Is(err, pinned.ErrInvalidPin) at Stage == pinned.StageValidate with zero FS access.
+if _, err := pinned.Read(root, "room-alpha", "current", pinned.Options{MaxBytes: pinned.DefaultMaxBytes}); !errors.Is(err, pinned.ErrInvalidPin) {
+    t.Fatalf("expected pinned.ErrInvalidPin, got %v", err)
+}
+```
+
+At the higher `bank` layer, `bank.Open(root, room, pin)` delegates byte reading to `pinned.Read` at `DefaultMaxBytes`, maps `ErrNilFS`/`ErrInvalidRoom`/`ErrInvalidPin` and `ErrTooLarge`/`ErrDigestMismatch` to structured errors, and separately verifies canonical JSON and `12 * Writers` totals. Note the three distinct outcomes: a missing/tampered/oversized snapshot returns a non-nil `error` (fail closed to `unavailable`/`abstain`), a valid tied `Reader.Query(a, b)` returns `err == nil` with `Prediction == nil`, and valid older pinned snapshots remain readable whenever a caller intentionally selects an older pin under partial rollout.
+
+## 6. Reusable Pinned Contract Suite (`github.com/WillBeebe/memoria/contracttest`)
+
+Callers wrapping or extending `pinned.Read` or custom `RoomCheck` callbacks can import `github.com/WillBeebe/memoria/contracttest`:
+
+- `contracttest.PinBytes(raw []byte) string`: computes the canonical lowercase 64-hex SHA-256 pin for synthetic fixtures.
+- `contracttest.RunReadContract(t, readFn)`: verifies 4 KiB / 4 MiB / `MaxBytes=1` / exact-limit reads, `math.MaxInt64`/`math.MaxInt` overflow safety, zero post-EOF probe reads, strict stage validation order, open/nil-file/read/probe error propagation, `ErrDigestMismatch`, the Design-B `<room>/current` trap, `*pinned.Error` formatting & `Unwrap()`, real `os.DirFS`, and concurrent `-race` safety (exercised by both `pinned_test.go` and `bank/pinned_test.go`).
+- `contracttest.RunNectereRoomPolicy(t, roomCheck)`: tests synthetic allowed labels (including 64-byte non-hex rooms) against path traversal, whitespace, `swm-`/`conv:` prefixes, transcript-leakage keys, UUIDs, `>= 16`-char hex runs, and `>= 7`-digit runs (`TestContractSuiteSelfCheck`).
+
+## 7. Design-B Invariants & Operating Limits
+
+This is a trusted, local filesystem prototype. Protect the directory and contributor registry. SHA-256 detects accidental or unpinned alteration but does not authenticate writers or grant runtime authority. Under Design B:
+
+- Never read `<room>/current` inside an advisory decision path or watcher loop; distribute explicit 64-hex version pins through the caller's own control plane or configuration.
+- Keep `error != nil` (`unavailable`/tampered), `Prediction == nil` (`unseen`/tied, `err == nil`), and caller-enforced freshness checks strictly separate.
+- The directory lock (`.publishing`) can remain after a crash. Before recovery, check for a live publisher, back up the folder, verify the expected snapshot, and inspect the registry using a pinned known-good digest. The implementation offers no distributed locking, encrypted storage, automatic expiry, or general cross-task mapping.
