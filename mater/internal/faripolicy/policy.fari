@@ -1,0 +1,245 @@
+fari 5
+
+export application mater_l01_policy
+
+profile
+    name "mater_l01_policy"
+    max_loop_steps 4096
+    max_alloc_bytes 1048576
+    max_call_depth 16
+end
+
+export record ViewPolicyInput
+    attached: Bool
+    closed: Bool
+    revoked: Bool
+    revoked_gen: UInt64
+    current_gen: UInt64
+    candidate_gen: UInt64
+    epoch_matches: Bool
+    pin_valid: Bool
+    policy_match: Bool
+    authority_match: Bool
+    required_claims_ok: Bool
+    required_inputs_verified: Bool
+    support_reconstructible: Bool
+    has_contested_inputs: Bool
+end
+
+export record ViewPolicyDecision
+    allowed: Bool
+    revoked: Bool
+    revoked_gen: UInt64
+    code: Utf8<0, 64>
+end
+
+pure fn deny_view(revoked: Bool, revoked_gen: UInt64, code: Utf8<0, 64>) -> ViewPolicyDecision
+    ViewPolicyDecision {
+        allowed: false,
+        revoked: revoked,
+        revoked_gen: revoked_gen,
+        code: code,
+    }
+end
+
+pure fn allow_view(revoked_gen: UInt64) -> ViewPolicyDecision
+    ViewPolicyDecision {
+        allowed: true,
+        revoked: false,
+        revoked_gen: revoked_gen,
+        code: "ok",
+    }
+end
+
+export pure fn admit_revocation(cur_revoked_gen: UInt64, trigger_gen: UInt64) -> UInt64
+    if trigger_gen > cur_revoked_gen then
+        trigger_gen
+    else
+        cur_revoked_gen
+    end
+end
+
+export pure fn can_approve_view(in: ViewPolicyInput) -> ViewPolicyDecision
+    if in.closed then
+        deny_view(true, in.revoked_gen, "closed")
+    else
+        if !in.attached then
+            deny_view(in.revoked, in.revoked_gen, "not_attached")
+        else
+            if !in.policy_match then
+                deny_view(in.revoked, in.revoked_gen, "policy_mismatch")
+            else
+                if !in.authority_match then
+                    deny_view(in.revoked, in.revoked_gen, "authority_mismatch")
+                else
+                    if in.candidate_gen == 0u64 || in.candidate_gen < in.current_gen then
+                        deny_view(in.revoked, in.revoked_gen, "generation_rollback")
+                    else
+                        if (in.revoked || in.revoked_gen > 0u64) && in.candidate_gen <= in.revoked_gen then
+                            deny_view(true, in.revoked_gen, "revoked_generation")
+                        else
+                            if !in.pin_valid then
+                                deny_view(in.revoked, in.revoked_gen, "invalid_pin")
+                            else
+                                if !in.required_claims_ok then
+                                    deny_view(in.revoked, in.revoked_gen, "claim_revision_mismatch")
+                                else
+                                    if !in.required_inputs_verified then
+                                        deny_view(in.revoked, in.revoked_gen, "inputs_unverified")
+                                    else
+                                        allow_view(in.revoked_gen)
+                                    end
+                                end
+                            end
+                        end
+                    end
+                end
+            end
+        end
+    end
+end
+
+export pure fn can_publish_view(in: ViewPolicyInput) -> ViewPolicyDecision
+    let approve: ViewPolicyDecision = can_approve_view(in)
+    if !approve.allowed then
+        approve
+    else
+        if !in.epoch_matches then
+            deny_view(in.revoked, in.revoked_gen, "stale_epoch")
+        else
+            if !in.support_reconstructible then
+                deny_view(in.revoked, in.revoked_gen, "unreconstructible_support")
+            else
+                if in.has_contested_inputs then
+                    deny_view(in.revoked, in.revoked_gen, "contested_support")
+                else
+                    allow_view(in.revoked_gen)
+                end
+            end
+        end
+    end
+end
+
+export record IntakeInput
+    valid_kind: Bool
+    is_forecast: Bool
+    is_correction: Bool
+    valid_coords: Bool
+    valid_ids: Bool
+    known_event: Bool
+    same_revision: Bool
+    same_payload: Bool
+    revision_rollback: Bool
+    target_exists: Bool
+    target_already_corrected: Bool
+    valid_supersede_rev: Bool
+    at_capacity: Bool
+end
+
+export record IntakeVerdict
+    action: UInt8
+    code: Utf8<0, 64>
+end
+
+pure fn make_intake(action: UInt8, code: Utf8<0, 64>) -> IntakeVerdict
+    IntakeVerdict {
+        action: action,
+        code: code,
+    }
+end
+
+export pure fn classify_intake(in: IntakeInput) -> IntakeVerdict
+    if !in.valid_kind || (in.is_forecast && in.is_correction) then
+        make_intake(5u8, "contested_invalid_kind")
+    else
+        if in.is_forecast then
+            make_intake(4u8, "excluded_forecast")
+        else
+            if !in.valid_ids || !in.valid_coords then
+                make_intake(5u8, "contested_invalid")
+            else
+                if in.revision_rollback then
+                    make_intake(5u8, "contested_rollback")
+                else
+                    if in.known_event then
+                        if in.same_revision && in.same_payload then
+                            make_intake(3u8, "source_duplicate")
+                        else
+                            make_intake(5u8, "contested_conflict")
+                        end
+                    else
+                        if in.is_correction then
+                            if !in.target_exists then
+                                make_intake(5u8, "contested_missing_target")
+                            else
+                                if in.target_already_corrected then
+                                    make_intake(5u8, "contested_double_correction")
+                                else
+                                    if !in.valid_supersede_rev then
+                                        make_intake(5u8, "contested_revision_order")
+                                    else
+                                        if in.at_capacity then
+                                            make_intake(5u8, "contested_capacity")
+                                        else
+                                            make_intake(2u8, "accept_correction")
+                                        end
+                                    end
+                                end
+                            end
+                        else
+                            if in.at_capacity then
+                                make_intake(5u8, "contested_capacity")
+                            else
+                                make_intake(1u8, "accept_observed")
+                            end
+                        end
+                    end
+                end
+            end
+        end
+    end
+end
+
+export record SupportDecision
+    abstain: Bool
+    leader: Int64
+    reason: Utf8<0, 64>
+end
+
+export pure fn evaluate_support(reconstructible: Bool, has_contested: Bool, a: UInt64, b: UInt64, c: UInt64, max_total: UInt64) -> SupportDecision
+    if !reconstructible || has_contested then
+        SupportDecision { abstain: true, leader: -1i64, reason: "unavailable" }
+    else
+        if a > max_total || b > max_total || c > max_total then
+            SupportDecision { abstain: true, leader: -1i64, reason: "unavailable" }
+        else
+            if a > max_total - b then
+                SupportDecision { abstain: true, leader: -1i64, reason: "unavailable" }
+            else
+                let ab: UInt64 = a + b
+                if c > max_total - ab then
+                    SupportDecision { abstain: true, leader: -1i64, reason: "unavailable" }
+                else
+                    let total: UInt64 = ab + c
+                    if total == 0u64 then
+                        SupportDecision { abstain: true, leader: -1i64, reason: "unseen" }
+                    else
+                        if a > b && a > c then
+                            SupportDecision { abstain: false, leader: 0i64, reason: "leader" }
+                        else
+                            if b > a && b > c then
+                                SupportDecision { abstain: false, leader: 1i64, reason: "leader" }
+                            else
+                                if c > a && c > b then
+                                    SupportDecision { abstain: false, leader: 2i64, reason: "leader" }
+                                else
+                                    SupportDecision { abstain: true, leader: -1i64, reason: "tie" }
+                                end
+                            end
+                        end
+                    end
+                end
+            end
+        end
+    end
+end

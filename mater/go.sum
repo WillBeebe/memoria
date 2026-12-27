@@ -1,4 +1,6 @@
-github.com/WillBeebe/mater v0.3.0 h1:l5nkQiLXRKVsSQ7S2W9cTmF7O0sS2DOwR8TKq5BX5Tk=
-github.com/WillBeebe/mater v0.3.0/go.mod h1:WunKY2clP0Gg+21lRbF5ikLtvwl4oBdN3toZSYBQ1Vs=
-github.com/WillBeebe/memoria v0.2.0 h1:8qcJei2JfieIpc8MDeSv+9ofmMGOLpUfHR8bLShKiMs=
-github.com/WillBeebe/memoria v0.2.0/go.mod h1:TfWytuMo+p6R+0d0Fd/tXbWElkLdm1F+NgFH6rNTPWY=
+github.com/WillBeebe/mater v0.5.0 h1:jY1OjRSS09tBLQYM+zat1UUg1v6lY1X+pZN07RbD0CY=
+github.com/WillBeebe/mater v0.5.0/go.mod h1:7KIPTtOAQWPzAtQFQSeh2UUhLZqKW0ByboOUu28Ondo=
+github.com/WillBeebe/memoria v0.2.1-0.20261225181841-48678821fb09 h1:BMgy+34Pn54CvyGEiI+uNg1u+crZ/wgB1aZ8PeOTEDg=
+github.com/WillBeebe/memoria v0.2.1-0.20261225181841-48678821fb09/go.mod h1:TfWytuMo+p6R+0d0Fd/tXbWElkLdm1F+NgFH6rNTPWY=
+github.com/WillBeebe/pgwire v0.1.1 h1:YtF10gm8AExI7pt51K1VBn+JJ+Ej3sBio7GJXnvnP80=
+github.com/WillBeebe/pgwire v0.1.1/go.mod h1:11pTRzPd98t8C991pjJNmnobsdtFYqMRSnnbVx0qdZs=
