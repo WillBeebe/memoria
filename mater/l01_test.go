@@ -53,8 +53,17 @@ func awaitNextPublish(t *testing.T, label string, ch <-chan struct{}, runErr <-c
 func drainViewCleanly(t *testing.T, label string, v *mmater.ManagedView, runErr <-chan error, cancel context.CancelFunc) {
 	t.Helper()
 	defer cancel()
-	if err := v.Drain(t.Context()); err != nil {
-		t.Fatalf("%s: Drain: %v", label, err)
+	deadline := time.Now().Add(2 * time.Second)
+	var drainErr error
+	for {
+		drainErr = v.Drain(t.Context())
+		if drainErr == nil || drainErr.Error() != "mater: Run has not started" || time.Now().After(deadline) {
+			break
+		}
+		time.Sleep(time.Millisecond)
+	}
+	if drainErr != nil {
+		t.Fatalf("%s: Drain: %v", label, drainErr)
 	}
 	select {
 	case err := <-runErr:
