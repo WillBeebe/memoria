@@ -1,0 +1,116 @@
+[
+  {
+    "id": "newyear01",
+    "ask": "Which came first, the establishment of the Bank of Norway or the charter of the Bank of England?",
+    "rule": "min",
+    "parts": [
+      {
+        "book": 324,
+        "clue": "In what year was the Bank of Norway established at Thronedjem?",
+        "value": 1816,
+        "quote": "The Bank of Norway was established at Thronedjem in 1816."
+      },
+      {
+        "book": 1105,
+        "clue": "In what year was the Bank of England chartered on advances made to the government?",
+        "value": 1694,
+        "quote": "the great Bank of England. It was chartered in 1694, on advances made to the government;"
+      }
+    ]
+  },
+  {
+    "id": "newyear02",
+    "ask": "Which canal was completed later, the Corinth Canal or the Suez Canal?",
+    "rule": "max",
+    "parts": [
+      {
+        "book": 2458,
+        "clue": "In what year was the Corinth canal completed?",
+        "value": 1893,
+        "quote": "The Corinth canal was completed in 1893.]"
+      },
+      {
+        "book": 3945,
+        "clue": "In what year was the Suez Canal completed mainly with French capital?",
+        "value": 1869,
+        "quote": "the Suez Canal, which was completed in 1869, mainly with French capital."
+      }
+    ]
+  },
+  {
+    "id": "newyear03",
+    "ask": "Which work appeared in print first, Orlando Furioso or Lives of the Painters?",
+    "rule": "min",
+    "parts": [
+      {
+        "book": 6881,
+        "clue": "In what year was the romantic epic Orlando Furioso first published?",
+        "value": 1516,
+        "quote": "romantic epic, \"Orlando Furioso,\" was first published in 1516,"
+      },
+      {
+        "book": 5989,
+        "clue": "In what year was Vasari's Lives of the Painters first published in Florence?",
+        "value": 1550,
+        "quote": "Vasari's \"Lives of the Painters\" was first published in Florence in 1550,"
+      }
+    ]
+  },
+  {
+    "id": "newyear04",
+    "ask": "Which society was founded later, the Royal Jennerian Society or the first Folklore Society?",
+    "rule": "max",
+    "parts": [
+      {
+        "book": 7777,
+        "clue": "In what year was the Royal Jennerian Society established with the King as patron?",
+        "value": 1803,
+        "quote": "The Royal Jennerian Society was established in 1803, and had the King for the patron,"
+      },
+      {
+        "book": 9900,
+        "clue": "In what year was the first Folklore Society founded in London?",
+        "value": 1878,
+        "quote": "The first Folklore Society was founded in London in 1878;"
+      }
+    ]
+  },
+  {
+    "id": "newyear05",
+    "ask": "Which was founded earlier, Wadham College or St. John's College?",
+    "rule": "min",
+    "parts": [
+      {
+        "book": 4334,
+        "clue": "In what year was Wadham College founded and its foundation-stone laid?",
+        "value": 1610,
+        "quote": "Wadham College was founded in 1610, when on July 31st the foundation-stone was laid;"
+      },
+      {
+        "book": 4673,
+        "clue": "In what year was St. John's College founded in accordance with the intentions of Lady Margaret Beaufort?",
+        "value": 1511,
+        "quote": "St. John's College was founded in 1511, in pursuance of the intentions of the Lady Margaret Beaufort,"
+      }
+    ]
+  },
+  {
+    "id": "newyear06",
+    "ask": "Which battle took place later, La Chipotte or Manila?",
+    "rule": "max",
+    "parts": [
+      {
+        "book": 2266,
+        "clue": "In what year was the battle of La Chipotte fought?",
+        "value": 1914,
+        "quote": "The battle of La Chipotte was fought in 1914."
+      },
+      {
+        "book": 3312,
+        "clue": "In what year was the battle of Manila fought on the first of May?",
+        "value": 1898,
+        "quote": "the battle of Manila was fought on May 1, 1898;"
+      }
+    ]
+  }
+]

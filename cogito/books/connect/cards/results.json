@@ -1,0 +1,79 @@
+{
+  "passages_per_writer": [
+    6,
+    7,
+    7,
+    5,
+    7
+  ],
+  "initial_work_labels": 32,
+  "initial_pairs_returned": 0,
+  "lexically_supported_after_rule": 31,
+  "conditions": [
+    {
+      "mode": "prior",
+      "questions": 8,
+      "reader_calls": 8,
+      "reference_books_in_order": 0,
+      "exact_stored_pair": 0,
+      "reader_joint": 0,
+      "reader_joint_with_reference_books": 0,
+      "invalid_json": 3,
+      "abstained": 0,
+      "median_evidence_words_when_called": 0,
+      "median_input_tokens_when_called": 56.5
+    },
+    {
+      "mode": "all",
+      "questions": 8,
+      "reader_calls": 8,
+      "reference_books_in_order": 7,
+      "exact_stored_pair": 0,
+      "reader_joint": 1,
+      "reader_joint_with_reference_books": 1,
+      "invalid_json": 0,
+      "abstained": 0,
+      "median_evidence_words_when_called": 61.5,
+      "median_input_tokens_when_called": 193
+    },
+    {
+      "mode": "pair",
+      "questions": 8,
+      "reader_calls": 7,
+      "reference_books_in_order": 7,
+      "exact_stored_pair": 6,
+      "reader_joint": 1,
+      "reader_joint_with_reference_books": 1,
+      "invalid_json": 0,
+      "abstained": 1,
+      "median_evidence_words_when_called": 3,
+      "median_input_tokens_when_called": 67
+    },
+    {
+      "mode": "omit_link",
+      "questions": 8,
+      "reader_calls": 0,
+      "reference_books_in_order": 0,
+      "exact_stored_pair": 0,
+      "reader_joint": 0,
+      "reader_joint_with_reference_books": 0,
+      "invalid_json": 0,
+      "abstained": 8,
+      "median_evidence_words_when_called": 0,
+      "median_input_tokens_when_called": 0
+    },
+    {
+      "mode": "omit_target",
+      "questions": 8,
+      "reader_calls": 0,
+      "reference_books_in_order": 0,
+      "exact_stored_pair": 0,
+      "reader_joint": 0,
+      "reader_joint_with_reference_books": 0,
+      "invalid_json": 0,
+      "abstained": 8,
+      "median_evidence_words_when_called": 0,
+      "median_input_tokens_when_called": 0
+    }
+  ]
+}

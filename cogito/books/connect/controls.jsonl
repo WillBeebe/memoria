@@ -1,0 +1,92 @@
+{"hash":"c30b89963a5212f1aa946037a7a8c6753ca4d440085bc0e40f0f09b46e178d95","reply":"{\n    \"A\": 0,\n    \"B\": 0,\n    \"winner\": \"?\"\n  }","tokens":86,"generated":24}
+{"hash":"c187e25a54ee79333846498d6deaf809db0ffa29e20abc877cfbf7b33b88a50e","reply":"{\n    \"A\": 56,\n    \"B\": 1889,\n    \"winner\": \"B\"\n  }","tokens":87,"generated":29}
+{"hash":"ea078ee7ceadd9e6c5e1e6537a2f4644b5c5bea770ff9f87ae0f7bf74949c713","reply":"{\n    \"A\": 1855,\n    \"B\": 0,\n    \"winner\": \"B\"\n  }","tokens":79,"generated":28}
+{"hash":"5bfedf840f6ade9673dcf6ec8c5e8510b8999da5f05785b97b051acabbce59a2","reply":"{\n    \"A\": 1873,\n    \"B\": 1813,\n    \"winner\": \"B\"\n  }","tokens":92,"generated":31}
+{"hash":"2072db051a436582c873a9fb825a44f7f8936c37fa39cd3c8861e2728c7c6dc8","reply":"{\n  \"A\": 1816,\n  \"B\": 140,\n  \"winner\": \"B\"\n}","tokens":93,"generated":30}
+{"hash":"8d70c83338e42a6cc51cc5e442ef1e568f3094038f3cf6ca109faefb2e576739","reply":"{ \"A\": 0, \"B\": 0, \"C\": 0, \"winner\": \"?\" }","tokens":108,"generated":25}
+{"hash":"764713e13b0e22b8883ffdb58a50d8cee36be6d2213943a15756e3ecfa2892ce","reply":"{\n    \"A\": 1845,\n    \"B\": 1822,\n    \"C\": 1788,\n    \"winner\": \"C\"\n  }","tokens":121,"generated":41}
+{"hash":"9e3206b8c5a66954221efee1c9e72af20bafab00904d5b35458f066174200173","reply":"{\n    \"A\": 1825,\n    \"B\": 1825,\n    \"C\": 1837,\n    \"winner\": \"C\"\n  }","tokens":101,"generated":42}
+{"hash":"1406214e999b840af4fb02fec0432aedd053f5eb0097de2881b16d2401ca680a","reply":"{\n    \"A\": 1858,\n    \"B\": 1831,\n    \"C\": 1858,\n    \"winner\": \"A\"\n  }","tokens":116,"generated":42}
+{"hash":"63304f2e8f119305d9ab91ea38299e598e3bc8aff7bb2eaad04935b8232806a0","reply":"{\n    \"A\": 311,\n    \"B\": 1538,\n    \"winner\": \"B\"\n  }","tokens":94,"generated":30}
+{"hash":"32f3a2cafb185618ce0bcca082c1c8cc7516b17b976f1ad1df7e440cdef0cb6f","reply":"{\n    \"A\": 216,\n    \"B\": 0,\n    \"winner\": \"B\"\n  }","tokens":100,"generated":27}
+{"hash":"1e831a504585d47668f37a46a68e7f276781e1fe68f7e2162b00c0500d3a6ef8","reply":"{\n    \"A\": 1850,\n    \"B\": 1857,\n    \"winner\": \"B\"\n  }","tokens":103,"generated":32}
+{"hash":"4fc032506b28ac9bb741f1a5246f63706324e2cb8c04fd4ff48a78570cbe91a7","reply":"{\n  \"A\": 0,\n  \"B\": 0,\n  \"winner\": \"?\"\n}","tokens":89,"generated":23}
+{"hash":"ea31321298f18e7d9ea706d0e84b381c1085d567d113b59c1951cd3181547d1f","reply":"{\n  \"A\": 0,\n  \"B\": 0,\n  \"winner\": \"?\"\n}","tokens":91,"generated":24}
+{"hash":"5178b826cb65d85afbdfd85d29d6d4950251c2215734b87ee0630640b1f67bdf","reply":"{ \"A\": 400, \"B\": 0, \"winner\": \"?\" }","tokens":89,"generated":21}
+{"hash":"eb861b9bb442eccd7d7cb0512a05f3d7cc4b19eeeac1d63a98189e09a58e148a","reply":"{\n  \"A\": 552,\n  \"B\": 325,\n  \"winner\": \"B\"\n}","tokens":91,"generated":28}
+{"hash":"466d66e452de29cb3be486e1e1cd97e97fd0f59c6e9478f7647eb25bd1532ae3","reply":"{\n    \"A\": 253,\n    \"B\": 0,\n    \"winner\": \"A\"\n  }","tokens":95,"generated":27}
+{"hash":"aa87c60ab9c848d81b72fd7c276e6be60af8407db2140511e63e2f2900f1f95f","reply":"{ \"A\": 0, \"B\": 0, \"C\": 0, \"winner\": \"?\" }","tokens":110,"generated":25}
+{"hash":"3c62284a6ceab2e14d4c66f01706d92514af91d676981ca78fa9fdba10fe1049","reply":"{\n    \"A\": 1570,\n    \"B\": 1713,\n    \"C\": 1806,\n    \"winner\": \"B\"\n  }","tokens":111,"generated":42}
+{"hash":"a44f26b398bd6752ecfe91b031302a97e57da78db14b8a301da84e7e46e742bc","reply":"{\n    \"A\": 1643,\n    \"B\": 1513,\n    \"C\": 0,\n    \"winner\": \"B\"\n  }","tokens":115,"generated":38}
+{"hash":"d5628c6425e99d235498f0de5cef4055fe9077b75829354824a435082cd87260","reply":"{\n  \"A\": 1845,\n  \"B\": 1822,\n  \"C\": 1597,\n  \"winner\": \"B\"\n}","tokens":111,"generated":42}
+{"hash":"f197719372dd649bf9ed057cd4b66a8031db6d7e1834ba52eb18780a27636e64","reply":"{\n    \"A\": 1825,\n    \"B\": 1825,\n    \"C\": 1905,\n    \"winner\": \"B\"\n  }","tokens":103,"generated":42}
+{"hash":"310c9c596b08a118c50a735496b4fa316797539b3e1e497270fb35ce54dbc8d7","reply":"{\n    \"A\": 1818,\n    \"B\": 1819,\n    \"C\": 1824,\n    \"winner\": \"B\"\n  }","tokens":109,"generated":42}
+{"hash":"53e74c648c436a5f43988a6183fbe58c78a0935db65dbf11e50927087fbb5b43","reply":"{\n    \"A\": 1858,\n    \"B\": 1834,\n    \"C\": 1858,\n    \"winner\": \"A\"\n  }","tokens":114,"generated":42}
+{"hash":"491487ede51347f1273337b5b95d9ad27b9ab88b6dd43d93bc6a82bda65bb38f","reply":"{\n    \"A\": 0,\n    \"B\": 0,\n    \"winner\": \"?\"\n  }","tokens":79,"generated":24}
+{"hash":"05aab33aad30e7cf6a30b4c51dc2af49b4a31435e3fbf109a93973a3841064e0","reply":"{\n  \"A\": 311,\n  \"B\": 1574,\n  \"winner\": \"B\"\n}","tokens":94,"generated":29}
+{"hash":"0875b212f40c5ea3811912c2ac9d21606aaff82f43042af47a5aebd24005de82","reply":"{\n  \"A\": 368,\n  \"B\": 169,\n  \"winner\": \"B\"\n}","tokens":116,"generated":29}
+{"hash":"f9a14ac183f2601c2d692e046c2ed659f3e69e3687794f91183d7c1505f1ce31","reply":"{\n  \"A\": 2100,\n  \"B\": 0,\n  \"winner\": \"A\"\n}","tokens":93,"generated":28}
+{"hash":"b7e2fa932ce361a27d52f7ec067d2bdf21a4c08aaa3013a04a520d1504b5aa7a","reply":"{\n    \"A\": 235,\n    \"B\": 0,\n    \"winner\": \"A\"\n  }","tokens":85,"generated":27}
+{"hash":"0600538311bf424be5741bc8f219684b8219de3d88aa94af1c4a61aec93817aa","reply":"{\n  \"A\": 60000,\n  \"B\": 240,\n  \"winner\": \"B\"\n}","tokens":95,"generated":31}
+{"hash":"43fc1997e2677fb35a97f6c74ebb999ce954ee8e1824fdb5dec0c4859574adbd","reply":"{\n  \"A\": 550,\n  \"B\": 487,\n  \"winner\": \"A\"\n}","tokens":96,"generated":29}
+{"hash":"a07c472fe3af1ac820f176841ca482a1b5130b95d707cf0c1dd6d9b95dadfec9","reply":"{ \"A\": 0, \"B\": 0, \"C\": 0, \"winner\": \"?\" }","tokens":113,"generated":25}
+{"hash":"3cd67805c12d428f1b8598eb0ea668d86652886c4425771b2e491a0b0d307cef","reply":"{\n    \"A\": 1570,\n    \"B\": 1913,\n    \"C\": 1794,\n    \"winner\": \"C\"\n  }","tokens":113,"generated":42}
+{"hash":"4470afd28c5b028452f0bbc91b92eaf8477463f1114c4ec33838b9db5375bf06","reply":"{\n  \"A\": 1854,\n  \"B\": 1513,\n  \"C\": 1620,\n  \"winner\": \"B\"\n}","tokens":112,"generated":41}
+{"hash":"db20c6fd530f383368dadabc7309bbeda154743d5eda96c160b39ebd080391fb","reply":"{\n    \"A\": 1825,\n    \"B\": 1825,\n    \"C\": 1837,\n    \"winner\": \"B\"\n  }","tokens":104,"generated":42}
+{"hash":"52c36de6db8e69e7862e65a2a58d4c3fc43169067fff64fee1093f2b629bf3f1","reply":"{\n    \"A\": 1818,\n    \"B\": 1755,\n    \"C\": 0,\n    \"winner\": \"B\"\n  }","tokens":104,"generated":39}
+{"hash":"ed60d06a5205d577ef440deadd565c3784792fd3d37451d0f539d29773abe383","reply":"{\n    \"A\": 1769,\n    \"B\": 134,\n    \"C\": 1834,\n    \"winner\": \"C\"\n  }","tokens":117,"generated":41}
+{"hash":"9ce28c7b7635eb23b89bcfd09f2beff2e6a9c00e789b93dd32903358c2e27ac1","reply":"{\n  \"A\": 301,\n  \"B\": 1782,\n  \"winner\": \"B\"\n}","tokens":103,"generated":30}
+{"hash":"7326a9baaed2a12184637e9d14f763349363c828be4acde5f6709078e926f344","reply":"{\n    \"A\": 1,\n    \"B\": 2,\n    \"winner\": \"A\"\n}","tokens":90,"generated":25}
+{"hash":"c326c0078f95cbd8a83962edce7b3efc056b1af3c36710af5ba1222e15d423cf","reply":"{\n    \"A\": 1,\n    \"B\": 2,\n    \"winner\": \"B\"\n  }","tokens":101,"generated":26}
+{"hash":"3f836df7753cec1a42b5e92862bc5f624d45383d64845d50a3abe62b04205f8c","reply":"{\n  \"A\": 40000,\n  \"B\": 5400,\n  \"winner\": \"B\"\n}","tokens":95,"generated":32}
+{"hash":"689da168bc1e49f1b3593eaa8097f42425c0908202cc750b9b88cb0ade736c49","reply":"{ \"A\": 0, \"B\": 0, \"C\": 0, \"winner\": \"?\" }","tokens":111,"generated":25}
+{"hash":"e8b3400286a942163d6545acd92bcd7b444097c5fbaef8df936c31a463ae9358","reply":"{ \"A\": 0, \"B\": 0, \"C\": 0, \"winner\": \"?\" }","tokens":107,"generated":25}
+{"hash":"ed8c56ea165fe029170e10eb54cb5668066d17dbe9439d90a13881c1abd25cef","reply":"{\n    \"A\": 1713,\n    \"B\": 1, \"C\": 1794,\n    \"winner\": \"B\"\n  }","tokens":107,"generated":38}
+{"hash":"08e52fc435740761a7c23d665bc4748fa50f85a666cd4b69dbf3c0ba6c790fde","reply":"{\n    \"A\": 1757,\n    \"B\": 249,\n    \"winner\": \"A\"\n  }","tokens":88,"generated":31}
+{"hash":"5142a1bd8a83b582eb86b3ea3dd4188c635a0fcc4f8650776f7460707785dd2c","reply":"{\n\t\"A\": 301,\n\t\"B\": 1826,\n\t\"winner\": \"B\"\n}","tokens":95,"generated":28}
+{"hash":"d706433390e7bf0f330420816ba175f012d10384a46d7f65eea22d21f4dfe9fe","reply":"{\n    \"A\": 1,\n    \"B\": 2,\n    \"winner\": \"A\"\n  }","tokens":84,"generated":26}
+{"hash":"3c7246c1f14e06bc3b3462333e8eddb9090b50cfea31c7880613edcb246cd606","reply":"{\n    \"A\": 7000,\n    \"B\": 10000,\n    \"winner\": \"B\"\n  }","tokens":92,"generated":32}
+{"hash":"88f900c29010ebc4941beee15839c6c9a1b4838c0f631fef1c334e0ae0585f3a","reply":"{ \"A\": 310, \"B\": 0, \"winner\": \"B\" }","tokens":91,"generated":23}
+{"hash":"ff0e3a3d5b16e1878f03970ef042eecd32a4305a48061ec943842183680aab4c","reply":"{\n    \"A\": 107,\n    \"B\": 250,\n    \"winner\": \"B\"\n  }","tokens":92,"generated":29}
+{"hash":"bb0eb03a2423dfcb170a56d8735ac4ca062d94bb3667f4200a2aee21093b2424","reply":"{\"A\": 0, \"B\": 0, \"winner\": \"?\"}","tokens":99,"generated":18}
+{"hash":"c740a75cd2c8a8edb0973aeb2cb858232ae86801f8c06b8b98d896646630f48a","reply":"{\n  \"A\": 550,\n  \"B\": 0,\n  \"winner\": \"A\"\n}","tokens":93,"generated":27}
+{"hash":"bbeda13d61214449516c740fb170a8f683951e318e5570baed840c0b63f02d9b","reply":"{ \"A\": 0, \"B\": 0, \"C\": 0, \"winner\": \"?\" }","tokens":105,"generated":25}
+{"hash":"910a5826a40cf816050359b9bc9c34edda39a17c3ef64cf735c808bfe0d4676a","reply":"{ \"A\": 1643, \"B\": 1862, \"C\": 1620, \"winner\": \"C\" }","tokens":115,"generated":36}
+{"hash":"d23a194ae0b3ed6bc286d5779b1c02e3fbc62776d839d95552c5a1e8a5f73dbf","reply":"{\n  \"A\": 1797,\n  \"B\": 1822,\n  \"C\": 1788,\n  \"winner\": \"C\"\n}","tokens":110,"generated":41}
+{"hash":"906ee8d78c607cfe55365076ea1a9cdd8cd450f6ca15aa08d6900a4b9c1a568e","reply":"{\n    \"A\": 1810,\n    \"B\": 1755,\n    \"C\": 1824,\n    \"winner\": \"B\"\n  }","tokens":103,"generated":42}
+{"hash":"b35f9f9829e05a6510a40b4f926fa65101f9ad5d8428303e88905593b1e5a1b7","reply":"{\n  \"operation\": \"min\"\n}","tokens":55,"generated":10}
+{"hash":"7423f7ada4261a064b2691cba9ea9e243011044187fa941a43fb5e2d8ec33101","reply":"{\n  \"operation\": \"max\"\n}","tokens":62,"generated":10}
+{"hash":"36704a34e11dbbd3ea6791de74158d5929910139df41cc241fbf6bebf5b8cf60","reply":"{\n  \"operation\": \"min\"\n}","tokens":55,"generated":10}
+{"hash":"9106f646c324c3d49f64e359ff2797f90b5274c7a8ee40204b51da7950c9caf9","reply":"{\n  \"operation\": \"max\"\n}","tokens":52,"generated":10}
+{"hash":"f13f6ff3687b8cccc80d9e3d7c878d2f97beb16e978f31a281715a77bc6133d3","reply":"{\n  \"operation\": \"min\"\n}","tokens":55,"generated":10}
+{"hash":"2307e03e7666e9dd17a62a1892c228b4edd474598cd5309dc4da0ff5da7b7613","reply":"{\n  \"operation\": \"max\"\n}","tokens":58,"generated":10}
+{"hash":"b9ba7661dc8ba2e90979f4d534b6bc535452c24ac7e894ccf037274782b01da6","reply":"{\n  \"operation\": \"min\"\n}","tokens":59,"generated":10}
+{"hash":"02f4e98558fb9f06d99be52ff70078a06a7c11e750fe94565aacc2c228393392","reply":"{\n  \"operation\": \"max\"\n}","tokens":64,"generated":10}
+{"hash":"76de18e6914da9cc8760ebb3dc90aa82546ee404d6acd86a663b2ea7b0408785","reply":"{\n  \"operation\": \"max\"\n}","tokens":60,"generated":10}
+{"hash":"662b46ab8913854a144d0ee1cd4bda62568c0014b0d5fecb5d6738f5e2ea07c5","reply":"{\n  \"operation\": \"min\"\n}","tokens":60,"generated":10}
+{"hash":"eaa986d34c54f0cf42924ec87c3520aa917ec25d33635587ae55527cdcf0f786","reply":"{\n  \"operation\": \"min\"\n}","tokens":61,"generated":10}
+{"hash":"7f7c2d3020aacb6500ebf5a47be63b84c07dbe17a7c521c5f17aa81351abbe58","reply":"{\n  \"operation\": \"min\"\n}","tokens":59,"generated":10}
+{"hash":"fb0d54abea07701a3650e6af75bb1e1b881487fabec46e11c86a0fb88416694a","reply":"{\n  \"operation\": \"max\"\n}","tokens":67,"generated":10}
+{"hash":"8409c25299e12427fb9efdbb67f396ed8613a265aa2e6a37f146bdb3e0207909","reply":"{\n  \"operation\": \"max\"\n}","tokens":59,"generated":10}
+{"hash":"0de3176cdfc2f1e18a4fbab46f19dada17189b88a5c1eb972302ca8db5917d06","reply":"{\n  \"operation\": \"min\"\n}","tokens":65,"generated":10}
+{"hash":"45feaa8c8bb35e0f1b8b1ac1d8ba049ae39ea17d185195b0b8dc10140c4bd599","reply":"{\n  \"operation\": \"max\"\n}","tokens":65,"generated":10}
+{"hash":"77488e4ab8aeb1e391a9efacd04dbf1bec495c08d4307393f5464a047b22bd72","reply":"{\n  \"operation\": \"max\"\n}","tokens":70,"generated":10}
+{"hash":"c1e5d1569bd77148da29ab32bc3ae8d884422cf1e53d7dc175a996ddfced080e","reply":"{\n  \"operation\": \"max\"\n}","tokens":60,"generated":10}
+{"hash":"013c53ed6c50be5c6d3f1ada695d21f3c344da3c5718ad0785831401a0a0b7c0","reply":"{\n  \"operation\": \"min\"\n}","tokens":66,"generated":10}
+{"hash":"3c1b11c11aa2dfe006d6ffdaf28620090bfe49fe805dc343ba9b26398de3a52c","reply":"{\n  \"operation\": \"min\"\n}","tokens":63,"generated":10}
+{"hash":"4dbf8dcdd60028a482c51ff7f0d84f99956698b186cd78382457487752168d3e","reply":"{\n  \"operation\": \"min\"\n}","tokens":61,"generated":10}
+{"hash":"ff62dd1eb43a653abcf22f9b1a78946934b30d16f5fd607fd8eb537c1ad84ae7","reply":"{\n  \"operation\": \"max\"\n}","tokens":59,"generated":10}
+{"hash":"351080f9ccf607b8f14d17e2aa2adfcd9afd4d66984f9b96bfed2976fad708fd","reply":"{\n  \"operation\": \"min\"\n}","tokens":59,"generated":10}
+{"hash":"a27eb469cc78c92f26d787dfbe221a697a1b3b4e95277bf1f2cd93eff9b6bdf9","reply":"{\n  \"operation\": \"max\"\n}","tokens":67,"generated":10}
+{"hash":"3ada37963f2d2d6551de5068767cf2420e5dcf47806080ccb770c642c60d17c5","reply":"{\n  \"operation\": \"min\"\n}","tokens":61,"generated":10}
+{"hash":"4a69c6c87dd4b1447169ac90f34ff2cc6c8b19b8a1e474443430d4a16c68adfd","reply":"{\n  \"operation\": \"max\"\n}","tokens":56,"generated":10}
+{"hash":"42c3442905d6add67a693b22a5c0dec8ca55334ed2edaee7cdc97de1740247ab","reply":"{\n  \"operation\": \"min\"\n}","tokens":58,"generated":10}
+{"hash":"a21fa5da19e021d278c18ac3847ba4fd6f0d2d2b2839de126c4878711f1a6ff4","reply":"{\n  \"operation\": \"max\"\n}","tokens":59,"generated":10}
+{"hash":"7622cc1c60856f1b1b34b9dd19097766927026e3508a9d2a1a6fb82b2fb21cd7","reply":"{\n  \"operation\": \"min\"\n}","tokens":57,"generated":10}
+{"hash":"56adab77ce73d33f6ac2b84fee79e0839ee7ffc36c7a1308ce5c4b6548de2648","reply":"{\n  \"operation\": \"max\"\n}","tokens":53,"generated":10}
+{"hash":"5eae11d411d552a0e8ea4c797e59365cd9c7005c2e7e3479a16a40d28fe03805","reply":"{\n  \"operation\": \"max\"\n}","tokens":62,"generated":10}
+{"hash":"5ff8163771573b069cb66cded90ac375c885cc576e8af15856e3c7455953e9d3","reply":"{\n  \"operation\": \"min\"\n}","tokens":64,"generated":10}
+{"hash":"669b5d93b34a97781235fc6c6251e2ffb3b2015ca468cc1bc29f900cbed5d5b9","reply":"{\n  \"operation\": \"max\"\n}","tokens":57,"generated":10}
+{"hash":"3e6921ef67cf3b694c3de2decd14965a343a548f27aa8b1d0acb61e4bef79f39","reply":"{\n  \"operation\": \"min\"\n}","tokens":69,"generated":10}
+{"hash":"15272d93c4246ba4114feb522173e03758572ed61556b65ef078fbd7785f5577","reply":"{\n  \"operation\": \"min\"\n}","tokens":63,"generated":10}
+{"hash":"7eb5212f822c896cd127bcfe601d3cff06c0d6db5eb4bc5764fd219732717d0c","reply":"{\n  \"operation\": \"max\"\n}","tokens":56,"generated":10}

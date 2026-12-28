@@ -1,0 +1,40 @@
+{"hash":"52748e7fde20cecd55abec315bdee3093f70638b8ce22a7340ce7231af803e7d","reply":"{\n  \"answer\": \"Indianapolis\",\n  \"winner\": \"B\"\n}","tokens":173,"generated":18}
+{"hash":"2936eab6e000f3b35c4c53b095d975bc9a5e35a3ed3b3eca0f8ce5edf1ff87db","reply":"{\n  \"answer\": \"Indianapolis\",\n  \"winner\": \"B\"\n}","tokens":112,"generated":18}
+{"hash":"50822a201a603f7ee5183841a01d0614f932e491dca85562dfde3a5ae4cfa44f","reply":"{\n  \"answer\": \"New York\",\n  \"winner\": \"C\"\n}","tokens":111,"generated":18}
+{"hash":"76f69ecdefff16240a4f05d7f80e9ee69fd4b5d2e21bee690cf98c2b2fe417c5","reply":"{\n  \"answer\": \"Cambridge\",\n  \"winner\": \"A\"\n}","tokens":165,"generated":18}
+{"hash":"c916f9ec6b07b219f9656a8dc1c775d374c7d4176a2d8a0db8c1da571ccef17e","reply":"{\n  \"answer\": \"Cambridge\",\n  \"winner\": \"A\"\n}","tokens":154,"generated":18}
+{"hash":"76cdb66044cbd9224f1167a2dcc9459a0e480ec78f45fffcd20bb60540ae104a","reply":"{\n  \"answer\": \"King Street, Manchester\",\n  \"winner\": \"C\"\n}","tokens":202,"generated":20}
+{"hash":"fc181cc821a2569e011cad7851f6cd58ef43976da25748ca6af0d936285a0c51","reply":"{\n  \"answer\": \"Manchester\",\n  \"winner\": \"C\"\n}","tokens":128,"generated":17}
+{"hash":"0b93a2f8d4b85f2b38e95c4eb049d734df1b62b1882a0eb28fa8135684ddbfc9","reply":"{\n  \"answer\": \"Ottery St. Mary\",\n  \"winner\": \"A\"\n}","tokens":128,"generated":21}
+{"hash":"3e9ad56941ee04806a5dfce7b240cedef9331632f829eec820d618203786d646","reply":"{\n    \"answer\": \"Ottery St. Mary\",\n    \"winner\": \"A\"\n  }","tokens":175,"generated":22}
+{"hash":"409323b4137628517821d81b8f073e8d293022aeea80775651878b4176f9d7be","reply":"{\n  \"answer\": \"?\",\n  \"winner\": \"?\"\n}","tokens":182,"generated":15}
+{"hash":"e1e9874c0b39308e2de4d11919c3adfc7f99a03147b6a434673c2b513c041a37","reply":"{\n\t\"answer\": \"Paris\",\n\t\"winner\": \"A\"\n}","tokens":183,"generated":17}
+{"hash":"7589305bd5837bb83663132ec45fc3ba786f50fb2b130b587439a084316a1fa2","reply":"{\n  \"answer\": \"Nimes\",\n  \"winner\": \"C\"\n}","tokens":122,"generated":18}
+{"hash":"0cdadcef7231b0b460b3ddf313e4339055fbb5a21de47ffc920074b7b49d41c4","reply":"{\n  \"answer\": \"Ghent\",\n  \"winner\": \"B\"\n}","tokens":123,"generated":19}
+{"hash":"47b88bf156ec3a8db58295b1495c087e8e8eef0190e019ad8446f8e649faa48a","reply":"{\n\t\"answer\": \"Nimes\",\n\t\"winner\": \"C\"\n}","tokens":170,"generated":18}
+{"hash":"6947cb047b8cd4792155a2602eaf36563ffaf0360425829b4967763f91f9dfde","reply":"{\n\t\"answer\": \"Carmen\",\n\t\"winner\": \"C\"\n}","tokens":166,"generated":19}
+{"hash":"2b6e04fa7c48e699cc9869fbdb01dbcfefc5b22de170da608fc9ecd41e9e2790","reply":"{\n  \"answer\": \"THE GOLDEN LEGEND\",\n  \"winner\": \"C\"\n}","tokens":176,"generated":21}
+{"hash":"4416ac0bd4abfbe26d45896303997304f7048cf065d06a257cd251ef95e415d4","reply":"{\n  \"answer\": \"The Golden Legend\",\n  \"winner\": \"C\"\n}","tokens":135,"generated":19}
+{"hash":"7fa7532ae0e896133ffd266fecc3d9efc281e8329c89629e2551767501377380","reply":"{\n\t\"answer\": \"Lowell\",\n\t\"winner\": \"A\"\n}","tokens":133,"generated":18}
+{"hash":"54bc71939491f47a3e797efcb545541bf3fa62329965c661f2cfee4fbe15b016","reply":"{\n\t\"answer\": \"Portland\",\n\t\"winner\": \"A\"\n}","tokens":154,"generated":17}
+{"hash":"e1ba21b9330662b555c95acf135882dc08fc5bc21ff5dac36eb25338e497781d","reply":"{\n  \"answer\": \"SWORD BLADES AND POPPY SEED\",\n  \"winner\": \"A\"\n}","tokens":162,"generated":26}
+{"hash":"3fc381ab2f7c7f9d9c8c018fe9e06a0f23ea776afa29761e702e186b4d6287b3","reply":"{\n\t\"answer\": \"SOME RAMBLING NOTES OF AN IDLE EXCURSION\",\n\t\"winner\": \"A\"\n}","tokens":187,"generated":29}
+{"hash":"545696810bdeb951bf726524538c57a7333f232ca348344b90943038e10748da","reply":"{\n\t\"answer\": \"Letters of Travel\",\n\t\"winner\": \"B\"\n}","tokens":138,"generated":19}
+{"hash":"7e0493cc3612ffc835b3ff5ea13fbfbd1980668c9683d567ecf3317cb5025e9a","reply":"{\n\t\"answer\": \"Lisbon\",\n\t\"winner\": \"C\"\n}","tokens":137,"generated":19}
+{"hash":"dd1d2e5ed965ef3016a1c9493d8f8c98c6ac0ca85bbbfaa3cafeb5b4a0459e67","reply":"{\n\t\"answer\": \"Lisbon\",\n\t\"winner\": \"C\"\n}","tokens":166,"generated":19}
+{"hash":"6b3e20c9579e7345ef42d72fd7477f041b947a769d01c9564b33f956a30c32ca","reply":"{\n  \"answer\": \"SOME RAMBLING NOTES OF AN IDLE EXCURSION\",\n  \"winner\": \"A\"\n}","tokens":163,"generated":29}
+{"hash":"bedf4fec916f5756db9864d1d279cbf2083c82184814f8951f142971b7a3d8b3","reply":"{\n  \"answer\": \"GREAT EXPECTATIONS\",\n  \"winner\": \"A\"\n}","tokens":178,"generated":20}
+{"hash":"ffb0c01fea733bce7a8b8f30c0b44fcc423f42872b6c615024fbff8124f9b261","reply":"{\n\t\"answer\": \"Portsea\",\n\t\"winner\": \"A\"\n}","tokens":130,"generated":18}
+{"hash":"412665c4b38428ff216c5bd1c46d10d73571c35e436bcd7e2312171d068a1c0a","reply":"{\n\t\"answer\": \"Portsea\",\n\t\"winner\": \"B\"\n}","tokens":130,"generated":18}
+{"hash":"46694a7b4ca1a5500111866fdd3a259fc72b0b59de3a0ebb3df6b9cee37a3733","reply":"{\n\t\"answer\": \"Portsea\",\n\t\"winner\": \"A\"\n}","tokens":156,"generated":18}
+{"hash":"5f4e459368fe8f0c224e2bf21afc66af8952588ad7a4a43bbc0ab308d9a47ff8","reply":"{\n\t\"answer\": \"THE MOONSTONE A Romance\",\n\t\"winner\": \"B\"\n}","tokens":167,"generated":22}
+{"hash":"bd3bc37fffa9a6875dfd963c5e1df6ab0ca1d79b6b60cd0cce7f4dda74f5ebf5","reply":"{\n  \"answer\": \"Boston\",\n  \"winner\": \"B\"\n}","tokens":168,"generated":17}
+{"hash":"014e03d68e70ec7631c9f829a2fef5314acfb654984bdd3224375a4a21f853d4","reply":"{\n  \"answer\": \"Boston\",\n  \"winner\": \"B\"\n}","tokens":112,"generated":17}
+{"hash":"58228a4e4b94865ec5749848e878bde62ba8774eb3d92fe0681a7d522a449f3d","reply":"{\n  \"answer\": \"Whitman\",\n  \"winner\": \"C\"\n}","tokens":112,"generated":19}
+{"hash":"8468ee04792db196b8aa900aa30e15014e89108269046ea44ba9073ece466eb7","reply":"{\n  \"answer\": \"Macon\",\n  \"winner\": \"A\"\n}","tokens":158,"generated":18}
+{"hash":"4a322116aeefe5f0fd449612deed0581a9f26f2c643cc4b9ab66b2b126581cc4","reply":"{\n  \"answer\": \"Macon\",\n  \"winner\": \"A\"\n}","tokens":152,"generated":18}
+{"hash":"fdfaebf05b7ebd2ddb235928c00ae8b17cf37aef3fae91e51671047dca5d5459","reply":"{\n\t\"answer\": \"A NEW ENGLAND GIRLHOOD OUTLINED FROM MEMORY\",\n\t\"winner\": \"A\"\n}","tokens":173,"generated":30}
+{"hash":"69617ed22f1e0d3dd73448bbed42dadfae7dd333012c689b5bfbbf38cc402169","reply":"{\n\t\"answer\": \"A New England Girlhood\",\n\t\"winner\": \"A\"\n}","tokens":130,"generated":21}
+{"hash":"6a118abfffffadd5d734ac81e11cf5f533b7f60f11ad7b6c250fdce322ab9b7c","reply":"{\n\t\"answer\": \"Beverly\",\n\t\"winner\": \"B\"\n}","tokens":129,"generated":19}
+{"hash":"baaae687d2814599fc4fafa741e5930829d5e8b22766e4ef61c6428daa19e811","reply":"{\n\t\"answer\": \"A NEW ENGLAND GIRLHOOD OUTLINED FROM MEMORY\",\n\t\"winner\": \"A\"\n}","tokens":159,"generated":30}
+{"hash":"068fc62c7c3ad81bf77f4d39c02398c9f55371a7feefa0606db150ec4b98ae6e","reply":"{\n\t\"answer\": \"Beverly\",\n\t\"winner\": \"A\"\n}","tokens":154,"generated":19}

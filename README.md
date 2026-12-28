@@ -55,13 +55,22 @@ In detail: the loop (`TurnLoop`) also runs on five non-turn triggers, the note i
 ## Memory experiments
 
 The [Memoria engine](engine/README.md) assigns each worker a view of selected rooms.
-The [first study](engine/lab/README.md) compares those views with flat search.
+It can export just those memories for another process. The [example](engine/example_test.go) shares a book index and one reader's progress while keeping another reader's progress private.
+In the [first study](engine/lab/README.md), four Cogitos gave 54 mixed notes to a coordinator. A fresh reader queried Memoria over signed Fari on a local Comlink call from Nectere. It got 14 of 30 answerable questions right with learned labels and 23 with flat search. None of the ten two-note questions had a correct answer with both citations.
 In the [adaptation study](engine/lab/adapt/README.md), both fixed and learned links
 retrieved both notes on 14 of 20 new questions, compared with 3 for flat search.
-No answer combined the exact text with both required citations.
+A fresh Cogito gave 9 exact answers with either graph and 3 with flat search. No answer combined the exact text with both required citations.
 
 The [Vinyl router](cogito/README.md) uses the Nectere graph to direct 96 shuffled
-measurements to the same 24 rooms as the original musical score.
+measurements to the same 24 rooms as the original musical score. A missing edge blocked the batch.
+
+[A library from memory](cogito/books/README.md) follows one collection from 1 to 10,000 books. Fresh readers recovered every archived text. A separate native count room predicts word lengths. The study measures the cost of finding a passage when its address is unknown.
+
+[How little context can a fresh reader use?](cogito/books/connect/README.md) Five writers share disjoint books. Compare 24 questions across 10,000 books, then inspect what happens when five local model writers extract authors and birthplaces from 32 selected passages.
+
+[Can Cogito choose its own searches?](cogito/books/connect/ask/README.md) A fresh planner sees the question alone. Memoria searches the library and Fari chooses the answer. Compare 29 median input tokens with two longer prompts on the final 12 questions.
+
+[Can Memoria learn the vocabulary and when to answer?](cogito/books/connect/learn/README.md) On 30 comparisons from 70 other books, the learned vocabulary produced 15 complete answers. The learned trust rule released 11 answers, ten correct. Counting repeated words without model suggestions yielded the same released answers.
 
 ## Live Catena Ecosystem Integrations
 

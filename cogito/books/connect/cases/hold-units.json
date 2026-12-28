@@ -1,0 +1,116 @@
+[
+  {
+    "id": "newunit01",
+    "ask": "Which summit is reported to stand higher above sea level, Mt. Fujiyama or Aconcagua?",
+    "rule": "max",
+    "parts": [
+      {
+        "book": 3297,
+        "clue": "How many feet above the sea is Mt. Fujiyama in the account of the excursion to Lake Hakone?",
+        "value": 12000,
+        "quote": "the hoped-for view of Mt. Fujiyama, 12,000 feet above the sea."
+      },
+      {
+        "book": 4379,
+        "clue": "How many feet above the level of the sea is the summit of the volcano Aconcagua?",
+        "value": 23000,
+        "quote": "the summit of the volcano Aconcagua, which is 23,000 feet above the level of the sea,"
+      }
+    ]
+  },
+  {
+    "id": "newunit02",
+    "ask": "Which reported distance is shorter in miles, Marshall to Kalamazoo or Madras to Kanchipuram?",
+    "rule": "min",
+    "parts": [
+      {
+        "book": 8948,
+        "clue": "When the travelers continued their journey by rail to Kalamazoo, how many miles was it from Marshall?",
+        "value": 35,
+        "quote": "continued our journey by rail to Kalamazoo, 35 miles from Marshall."
+      },
+      {
+        "book": 7462,
+        "clue": "When the little force reached Kanchipuram, how many miles was it from Madras?",
+        "value": 42,
+        "quote": "the little force reached Kanchipuram, 42 miles from Madras"
+      }
+    ]
+  },
+  {
+    "id": "newunit03",
+    "ask": "Which Philippine island has the larger reported area, Cebu or Masbate?",
+    "rule": "max",
+    "parts": [
+      {
+        "book": 6451,
+        "clue": "What area in square miles is given for the island of Cebu in the list that also mentions Bohol?",
+        "value": 1762,
+        "quote": "The island of Cebu has an area of 1,762 square miles;"
+      },
+      {
+        "book": 6479,
+        "clue": "How many square miles does the mountainous island of Masbate cover?",
+        "value": 1236,
+        "quote": "The island of Masbate has an area of 1,236 square miles."
+      }
+    ]
+  },
+  {
+    "id": "newunit04",
+    "ask": "Which tract is reported to cover fewer acres, Logan's land at Matjesfontein or the Chickamauga and Chattanooga National Military Park?",
+    "rule": "min",
+    "parts": [
+      {
+        "book": 7897,
+        "clue": "How many acres of the Karroo did John D. Logan buy at Matjesfontein?",
+        "value": 100000,
+        "quote": "John D. Logan when he bought 100,000 acres of the Karroo at Matjesfontein"
+      },
+      {
+        "book": 8865,
+        "clue": "How many acres does the military park contain altogether, including land at Chickamauga and Orchard Knob?",
+        "value": 6965,
+        "quote": "The Park contains 6965 acres, mostly at Chickamauga, but also at Orchard Knob,"
+      }
+    ]
+  },
+  {
+    "id": "newunit05",
+    "ask": "Which tower has the smaller reported height, the Asinelli or the clock tower at the Houses of Parliament?",
+    "rule": "min",
+    "parts": [
+      {
+        "book": 634,
+        "clue": "How many feet in height is the Asinelli tower, described as a parallelipipedon beside a leaning tower?",
+        "value": 310,
+        "quote": "The other tower, the strait one, is called _Asinelli_ and is a parallelipipedon of 310 feet in height"
+      },
+      {
+        "book": 3935,
+        "clue": "How many feet high is the clock tower at the northwest corner of the Houses of Parliament?",
+        "value": 318,
+        "quote": "The clock tower at the northwest corner is 318 feet high,"
+      }
+    ]
+  },
+  {
+    "id": "newunit06",
+    "ask": "Which lake is reported to be longer, Lake Huron or Lake Erie?",
+    "rule": "max",
+    "parts": [
+      {
+        "book": 9470,
+        "clue": "How many miles long is Lake Huron in the passage comparing its width to Lake Superior's?",
+        "value": 218,
+        "quote": "Lake Huron is 218 miles long"
+      },
+      {
+        "book": 386,
+        "clue": "How many miles long is Lake Erie from Buffalo to Detroit?",
+        "value": 265,
+        "quote": "Lake Erie is a fine piece of water, being 265 miles long, from Buffalo to Detroit,"
+      }
+    ]
+  }
+]

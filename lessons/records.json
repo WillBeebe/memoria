@@ -1914,5 +1914,203 @@
     "protocol": "lab/synthesis/README.md",
     "evidence": "lab/synthesis/memoria/fari-name-context-v1/1be31cffd0f8bed7b081a83ab12e8d9de226de1b54d26ffdb11cd2926a883733.json",
     "sha256": "1be31cffd0f8bed7b081a83ab12e8d9de226de1b54d26ffdb11cd2926a883733"
+  },
+  {
+    "id": "lab-optical-listening",
+    "room": "teaching",
+    "status": "Study",
+    "finding": "One synthetic melody reached waveform correlation 0.995 after delayed alignment checks versus 0.854 without calibration. Moving the crop reversed the advantage. Keep the covered lens and wrong-record controls. Physical audio recovery remains untested.",
+    "library": "cogitamus/lab/vinyl",
+    "source": "cogitamus",
+    "protocol": "lab/vinyl/README.md",
+    "evidence": "lab/vinyl/results.json",
+    "sha256": "ea27678d3396d29703bfda192c24bfec41a6c3a9397ebf556d454ed5d1ab4eea"
+  },
+  {
+    "id": "lab-finding-the-needle",
+    "room": "teaching",
+    "status": "Study",
+    "finding": "A complete symbolic score reproduced 199 of 200 steady blocks exactly after visual alignment. A hidden speed change broke clock-only replay. Continued visual tracking restored agreement. Retain the false match on a different record and test ambiguous repeats.",
+    "library": "cogitamus/lab/vinyl/position",
+    "source": "cogitamus",
+    "protocol": "lab/vinyl/position/README.md",
+    "evidence": "lab/vinyl/position/results.json",
+    "sha256": "1562e6612b8f926f57275d7575d0499df6324c659e7f2eb4c6d4db6fbc454a14"
+  },
+  {
+    "id": "lab-song-graph",
+    "room": "teaching",
+    "status": "Study",
+    "finding": "Starting with zero nodes, the organizer reused one 1.5-second phrase twice. A fresh player reached 0.99469 correlation with the synthetic source versus 0.34060 for reversed joins. Keep the shared synthesizer and the temporal control explicit.",
+    "library": "cogitamus/lab/vinyl/induction",
+    "source": "cogitamus",
+    "protocol": "lab/vinyl/induction/README.md",
+    "evidence": "lab/vinyl/induction/results.json",
+    "sha256": "b1743c0923c15c6346c6a65aaf3697ec3c307e2df6215633b8ed49efce94ea5f"
+  },
+  {
+    "id": "book-handoff",
+    "room": "teaching",
+    "status": "Study",
+    "finding": "A fresh reader matched live replies at 1, 1,000 and 10,000 texts. All 10,000 reconstructed exactly. At the largest size 36-word cues located 7,918 passages. Distinguish page offsets, phrase discovery and native prediction.",
+    "library": "memoria/cogito/books",
+    "source": "memoria",
+    "protocol": "cogito/books/README.md",
+    "evidence": "cogito/books/results.json",
+    "sha256": "03f1d3493e6ab914e558c875448a48ad8bd769ec46fbd6a696df4b7a1405437d"
+  },
+  {
+    "id": "book-selection",
+    "room": "teaching",
+    "status": "Study",
+    "finding": "With the same 100 words and 64-candidate cap, selecting rare aligned phrases located 9,850 passages versus 4,263 scanning all groups on a second seed. Preserve abstentions and separately count extra index work. Only literal quotations were tested.",
+    "library": "memoria/cogito/books",
+    "source": "memoria",
+    "protocol": "cogito/books/README.md",
+    "evidence": "cogito/books/extension.json",
+    "sha256": "8ce6c219d30d2f656feb354740107310735d35ef880456f130c4a06bb98c7242"
+  },
+  {
+    "id": "book-context",
+    "room": "teaching",
+    "status": "Study",
+    "finding": "Using separate clues to search 10,000 books, seven words per source was the shortest tested budget tied for best. The reader got all values and the conclusion right 17 of 24 times. Only 13 also matched every marked location. The 22-answer target remained unmet.",
+    "library": "memoria/cogito/books/connect",
+    "source": "memoria",
+    "protocol": "cogito/books/connect/README.md",
+    "evidence": "cogito/books/connect/results.json",
+    "sha256": "74093725571387adea7042842e81c1104b3538e62fa5ce8c675de958ead98dba"
+  },
+  {
+    "id": "book-unit-routing",
+    "room": "teaching",
+    "status": "Study",
+    "finding": "On 12 new comparisons, favoring years and nearby measurement units raised one-number joint answers from seven to nine. Exact locations fell from 21 to 20 of 24. Retain the original ranking and score sources separately.",
+    "library": "memoria/cogito/books/connect",
+    "source": "memoria",
+    "protocol": "cogito/books/connect/README.md",
+    "evidence": "cogito/books/connect/follow.json",
+    "sha256": "92be8e5698c0c6c3b2292b7f63cce64171a4ddc244d0f1502a2f4dae170ea31d"
+  },
+  {
+    "id": "book-writer-removal",
+    "room": "teaching",
+    "status": "Study",
+    "finding": "Excluding a required writer from search left two complete answers and 12 abstentions in 56 trials. In an exploratory rerun with all writers, defining min and max and sending numbers separately to Fari produced 30 complete answers in 36 comparisons.",
+    "library": "memoria/cogito/books/connect",
+    "source": "memoria",
+    "protocol": "cogito/books/connect/README.md",
+    "evidence": "cogito/books/connect/controls.json",
+    "sha256": "fb8ef5613c8ba41b73b047fc138bb8bf5d0dce8d56db4b21a3ec1b085997081b"
+  },
+  {
+    "id": "book-authorship",
+    "room": "teaching",
+    "status": "Study",
+    "finding": "Five model writers labeled all 32 selected excerpts as works. A host rule for birth notices enabled a surname join across the right books on seven of eight questions. Six stored pairs matched exactly. A fresh model returned one exact pair. With either required writer excluded the lookup abstained in all 16 trials.",
+    "library": "memoria/cogito/books/connect",
+    "source": "memoria",
+    "protocol": "cogito/books/connect/README.md",
+    "evidence": "cogito/books/connect/cards/results.json",
+    "sha256": "a5097fe5dc6067d3ea4d8963b4fd5b4c819bfd97d2686030f81a8c783db75258"
+  },
+  {
+    "id": "book-question-planning",
+    "room": "teaching",
+    "status": "Study",
+    "finding": "A fresh Qwen3 4B planner received no book text. Its best free-form prompt produced five complete answers on 36 comparisons versus 30 with supplied clues. Separate autonomous searches from choosing the operation.",
+    "library": "memoria/cogito/books/connect/ask",
+    "source": "memoria",
+    "protocol": "cogito/books/connect/ask/README.md",
+    "evidence": "cogito/books/connect/ask/results.json",
+    "sha256": "95153ced77e767a71255d84c753c244573e69fcac02452f369f2088e25ff0acc"
+  },
+  {
+    "id": "book-property-lookup",
+    "room": "teaching",
+    "status": "Study",
+    "finding": "After mapping property names to search terms, the question alone matched two longer prompts at seven complete answers on 12 new comparisons. Five matched every marked location. Median input was 29 tokens and median total was 77.5. Search inspected more text. Missing operands blocked all 25 interventions.",
+    "library": "memoria/cogito/books/connect/ask",
+    "source": "memoria",
+    "protocol": "cogito/books/connect/ask/README.md",
+    "evidence": "cogito/books/connect/ask/alias-validation-results.json",
+    "sha256": "3adb88c06d19daf4268debd3cc7573d33889dc6d962bda39ea3dedc0e84b1f75"
+  },
+  {
+    "id": "book-learned-mappings",
+    "room": "teaching",
+    "status": "Study",
+    "finding": "Five writers proposed words for 136 verified passages. Of their proposals, 91 passed the literal check. Distinct-source counts with advice learned 61 property and token mappings. Literal occurrence alone cannot verify meaning.",
+    "library": "memoria/cogito/books/connect/learn",
+    "source": "memoria",
+    "protocol": "cogito/books/connect/learn/README.md",
+    "evidence": "cogito/books/connect/learn/training.json",
+    "sha256": "970e01d1d7a48cd5814b342d6e846816ba6b970c2b1829ae1ad4c90647b3d5aa"
+  },
+  {
+    "id": "book-learned-trust",
+    "room": "teaching",
+    "status": "Study",
+    "finding": "On 30 comparisons using 70 other books, learned mappings gave 15 complete answers, the same as counting words without advice. A rule fitted on prior questions accepted 11 answers. Ten were complete and nine matched every marked location. Strong search results can still support a malformed plan.",
+    "library": "memoria/cogito/books/connect/learn",
+    "source": "memoria",
+    "protocol": "cogito/books/connect/learn/README.md",
+    "evidence": "cogito/books/connect/learn/results.json",
+    "sha256": "8423d24ae4e780e98e7e17792d40e83744298a37c2ced518ace8ca860be1f8c5"
+  },
+  {
+    "id": "memoria-room-discovery",
+    "room": "teaching",
+    "status": "Study",
+    "finding": "Four writers and a coordinator organized 54 mixed notes in two intakes. Each note received its own label. The coordinator changed one of 54 new proposals and kept all 28 earlier labels. Learned names alone do not establish useful grouping or authority.",
+    "library": "memoria/engine",
+    "source": "memoria",
+    "protocol": "engine/lab/README.md",
+    "evidence": "engine/lab/frozen/history.json",
+    "sha256": "1147ec5c117d0a5ed5bd7924b9b37e1b2d7165b48cd93e9162b2910f46a3cc27"
+  },
+  {
+    "id": "memoria-room-recall",
+    "room": "teaching",
+    "status": "Study",
+    "finding": "A fresh Cogito querying Memoria through Nectere got 23 of 30 answerable questions right with flat search, 14 with learned labels and zero with their contents shuffled. None of ten two-note questions had a correct answer with both citations. Verify every operand independently.",
+    "library": "memoria/engine",
+    "source": "memoria",
+    "protocol": "engine/lab/README.md",
+    "evidence": "engine/lab/results.json",
+    "sha256": "32e446525d70715caab20e5cc5435e19cf072de972489feab9c3467be70470c1"
+  },
+  {
+    "id": "memoria-miss-links",
+    "room": "teaching",
+    "status": "Study",
+    "finding": "After three practice misses on 168 fictional notes, the learned graph found both required sources on 31 of 32 periodic questions. Flat search found 28 and fixed links found 32. All rooms stayed unchanged and no exact two-source answer included both citations.",
+    "library": "memoria/engine/adaptive",
+    "source": "memoria",
+    "protocol": "engine/lab/adapt/README.md",
+    "evidence": "engine/lab/adapt/results.json",
+    "sha256": "80a09b47b6bacd21adec0489eaac48c4d02b9ce4b3200c977b8999fda932cd56"
+  },
+  {
+    "id": "memoria-miss-reword",
+    "room": "teaching",
+    "status": "Study",
+    "finding": "Rephrasing the same facts yielded 21 practice misses and a reduction from 162 rooms to 114. Learned and fixed links each found both sources on 27 of 32 periodic questions versus 15 with flat search. The first wave already reached the final matched score. Count retrieval separately from fully cited answers.",
+    "library": "memoria/engine/adaptive",
+    "source": "memoria",
+    "protocol": "engine/lab/adapt/README.md",
+    "evidence": "engine/lab/adapt/paraphrase/results.json",
+    "sha256": "03f114f8b45b325d17ed1fdd256751cca895c992fadfb5d8cca12ebf0a18fc66"
+  },
+  {
+    "id": "memoria-miss-transfer",
+    "room": "teaching",
+    "status": "Study",
+    "finding": "After adding 48 unseen notes without new feedback, learned and fixed links each recovered 14 of 20 pairs versus 3 with flat search. The original reader answered 9 versus 3 correctly but never with both citations. It also guessed on one of six unsupported questions with either graph. An explicit connection prompt lost units and did not solve the citation problem.",
+    "library": "memoria/engine/adaptive",
+    "source": "memoria",
+    "protocol": "engine/lab/adapt/README.md",
+    "evidence": "engine/lab/adapt/challenge/results.json",
+    "sha256": "5f1e2ab73a0a5f86d545f6bc0e35f9f4fec4c54dab5b42d0e73de8e02add1253"
   }
 ]

@@ -1,0 +1,5 @@
+{"hash":"30f56fb1e6a8b700dac98716743adb5363e699d14c7491e5854be21e74b92fb1","reply":"{\n  \"kind\": \"work\",\n  \"person\": \"Francis Parkman, Jr.\",\n  \"value\": \"THE OREGON TRAIL\"\n}","tokens":85,"generated":34}
+{"hash":"1927c277e104350db1689bc76c58375435bb884b8922d63b7fa0e009e641958f","reply":"{\n  \"kind\": \"work\",\n  \"person\": \"Samuel Taylor Coleridge\",\n  \"value\": \"The Rime of the Ancient Mariner\"\n}","tokens":105,"generated":36}
+{"hash":"13d47db28311b2caef8807ee5aeada3edd691c8cd49961e81f2b834df670f606","reply":"{\n  \"kind\": \"work\",\n  \"person\": \"Charles Dickens\",\n  \"value\": \"GREAT EXPECTATIONS\"\n}","tokens":86,"generated":28}
+{"hash":"05dad676d7f28fac3847605d0bf50e5d742bd42dee2cd104c12159c6b7661e93","reply":"{\n  \"kind\": \"work\",\n  \"person\": \"Herman Melville\",\n  \"value\": \"Moby Dick\"\n}","tokens":100,"generated":29}
+{"hash":"3af319b00607ca42f00a9099e450167d1479b02018d76499b3d5bb36924b60fc","reply":"{\n  \"kind\": \"work\",\n  \"person\": \"Henry Wadsworth Longfellow\",\n  \"value\": \"Poems\"\n}","tokens":97,"generated":31}

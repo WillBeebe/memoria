@@ -29,6 +29,37 @@ Each study name links to its saved evidence. Entries marked “Fari study” sti
 | [Intrinsic](../intrinsic/results/long-score.json) | Lifetime counts detected 1,085/3,746 improvements vs 546 for alarms. | `Lifelong` uses the [longer horizon](../intrinsic/interest.fari) with shrinkage and sparse-cell suppression. |
 | [Targeting](../targeting/results/score.json) | 1,258 prior misses recovered and 136 successes lost. Accuracy fell with randomly changing recipients. | `Targeted` preserves [conditional revisits](../targeting/rank.fari) as a comparison policy. |
 | [Adaptive](../adaptive/results/score.json) | Across both switching orders 47,305 extra correct forecasts out of 40,960,000 vs the equal blend. Adoption fell from 49.94% to 48.53%. Equal blend also won on constant recurring worlds. | `Adaptive` mixes [two frozen estimates](../adaptive/adapt.fari) using private evidence. Keep `FixedHalf`, `FixedRandom` and `FixedRecurring` for comparison. |
+| [Library handoff](../cogito/books/results.json) | A fresh reader matched live recall at 1, 1,000 and 10,000 books. Eight-word cues returned 60 wrong locations at the largest size. | [Store verified pages](../cogito/books/README.md) separately from predictive counts. |
+| [Passage selection](../cogito/books/extension.json) | Rarest aligned phrases found 9,850 of 10,000 continuations on a second set of starts. All 150 remaining probes abstained. | [Bound candidate reads](../cogito/books/search.go) and check the original bytes. These are literal quotations. |
+| [Cross-book comparisons](../cogito/books/connect/results.json) | Seven words per book yielded 17 complete answers in 24 trials. Thirteen used every marked location. | [Separate search from reader context](../cogito/books/connect/README.md). The search had a written clue per fact. |
+| [Units and dates](../cogito/books/connect/follow.json) | Matching units improved one-number answers on 12 new questions from seven to nine. Exact address matches fell by one. | Preserve [both rankings](../cogito/books/connect/follow-routes.json) and test fresh books. |
+| [Missing writers](../cogito/books/connect/controls.json) | Removing a required writer left two complete answers in 56 trials. The reader abstained 12 times. | [Check missing inputs](../cogito/books/connect/trial/reduce.go) before comparing values. A plausible substitute can still slip through. |
+| [Shared authorship records](../cogito/books/connect/cards/results.json) | After the host recognized birth notices, six of eight stored answers matched exactly. The reader returned one exact answer. | [Inspect both source books](../cogito/books/connect/cards/room.json) and keep generated answers separate from stored evidence. |
+| [Planning from the question](../cogito/books/connect/ask/results.json) | Qwen3 4B wrote free-form queries and got at most 5/36 complete answers. The assisted control got 30/36. | [Check the cost of planning](../cogito/books/connect/ask/protocol.md) alongside the prompt and keep the clue source explicit. |
+| [Property lookup](../cogito/books/connect/ask/alias-validation-results.json) | The shortest 4B input used 29 median tokens, with 7/12 complete answers and 5/12 at every marked address. | [Compare identical plans](../cogito/books/connect/ask/validation-results.json) before and after translating property names. Default units can mislead. |
+| [Learning a vocabulary](../cogito/books/connect/learn/training.json) | Five writers proposed terms from 136 verified passages. Of 136 suggestions, 91 were usable literal words. Even a copied word can refer to the wrong property. | [Count distinct sources](../cogito/association/README.md) and keep suggestions separate from observations. |
+| [Trust on new books](../cogito/books/connect/learn/results.json) | Of 30 questions, 11 were answered, ten correctly. Repeated words without model suggestions led to the same releases. | [Fit trust](../cogito/reliability/README.md) on prior cases. [Check the resulting plan](../cogito/books/connect/learn/README.md) independently of the strength of its passages. |
+
+## Coordinating learned rooms
+
+The [Memoria runtime trial](../engine/lab/README.md) tested 54 notes over
+two intakes. The [coordinator](../engine/lab/frozen/history.json) left
+each note in its own room. A [fresh reader](../engine/lab/results.json)
+got 14/30 with those labels, 0/30 with the contents shuffled and 23/30
+with flat search. No comparison cited both required sources correctly.
+Use [catalog grants](../engine/catalog/README.md) for trusted boundaries.
+Treat learned rooms as search suggestions. Check every required operand
+before accepting a comparison.
+
+In the [follow-up](../engine/lab/adapt/README.md), a trusted host supplied
+ordered source IDs for practice misses. The [reworded trial](../engine/lab/adapt/paraphrase/results.json)
+recovered both notes on 27/32 questions with either learned or fixed
+links and 15/32 with flat search. The [new intake](../engine/lab/adapt/challenge/results.json)
+gave 14/20, 14/20 and 3/20 respectively. Neither reader produced an
+exact two-source answer with both citations on that intake. Treat links
+as retrieval aids. Keep citations and exact units when verifying answers.
+Use [adaptive.Learn](../engine/adaptive/learn.go) only with independently
+resolved source pairs. A model answer alone cannot authorize a correction.
 
 ## Choosing a reader
 

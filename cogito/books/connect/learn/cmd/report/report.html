@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When should Cogito answer? · Memoria</title>
+<style>
+:root{--paper:#f7f4e9;--ink:#132e28;--muted:#52655d;--rule:#c8cfc1;--mint:#95e4c8;--rust:#a24324;--mono:ui-monospace,"Liberation Mono",monospace;--serif:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.48 system-ui,sans-serif}
+main{max-width:1120px;margin:auto;padding:24px 34px}
+header,footer,.row,.controls,.key,.tags,.metric{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header,footer,.label{font:12px/1.4 var(--mono);letter-spacing:.07em;text-transform:uppercase}
+header{padding-bottom:15px;border-bottom:1px solid var(--ink)}
+header strong{font-size:15px;display:flex;align-items:center;gap:12px;letter-spacing:.16em}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font:normal 35px/1.1 var(--serif);letter-spacing:-.035em}
+h1{font-size:clamp(38px,5.3vw,64px);margin:26px 0 10px;text-wrap:balance}
+h3{font-size:clamp(23px,2.6vw,31px);line-height:1.22;margin:17px 0 8px}
+em{color:#27735b}
+p{color:var(--muted)}
+.lead{font-size:17px;max-width:915px;margin-bottom:22px}
+button,select{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
+button{padding:8px 12px;border-radius:7px}
+button:focus-visible,select:focus-visible,summary:focus-visible,input:focus-visible,.vocabulary:focus-visible{outline:3px solid #cb7336;outline-offset:3px}
+.label{color:var(--rust);font-weight:600}
+.panel{color:var(--paper);background:#142d27;border-radius:16px;padding:23px 27px}
+.panel .label{color:#c2d6cd}
+.key{font-size:13px;justify-content:flex-start;gap:7px 18px;color:var(--muted)}
+.key i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px}
+.panel .key{color:#dceae2;font-size:13px}
+.hit{background:var(--mint)}
+.error{background:#ffae7b}
+.empty{background:#647c73}
+.layout{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(242px,1fr);gap:28px;border-top:1px solid #ffffff30;margin-top:16px;padding-top:15px}
+.columns{display:grid;grid-template-columns:minmax(127px,1fr) minmax(96px,1.65fr) 54px 45px 60px;gap:10px;align-items:center;text-align:right;width:100%;padding:9px 10px}
+.columns>:first-child{text-align:left}
+.head{font-size:12px;color:#c1d6cd;padding-block:0 7px}
+.head>:first-child{grid-column:1/3}
+#modes button{font-size:14px;font-weight:500;border:1px solid transparent;color:#e2eee7;margin-bottom:2px}
+#modes button:hover{background:#33564c}
+#modes button[aria-pressed=true]{background:#254b3f;border-color:#78b79d;color:white}
+#modes b{font:15px var(--mono);color:var(--mint)}
+#modes b+b{color:#ffc69f}
+#modes b:last-child{color:#d6e0dd}
+.track{display:flex;height:12px;border-radius:3px;overflow:hidden;background:#ffffff24}
+#summary{border-left:1px solid #ffffff30;padding-left:23px}
+#summary .metric{padding:6px 0;border-bottom:1px solid #ffffff22;gap:4px;font-size:14px}
+.metric small{display:block;color:#c3d6cd;font-size:12px}
+.metric strong{font:32px/1.25 var(--serif);color:var(--mint);font-variant-numeric:lining-nums}
+#summary p{color:#d5e7dd;font-size:14px;margin-top:10px}
+#summary .label{display:block;margin:1px 0 4px}
+#rule{border-top:1px solid #ffffff30;padding-top:14px;margin-top:14px;color:#d2dfd7;font-size:14px}
+#rule strong{color:var(--mint)}
+#cost{color:#c2d6cd;font:12px/1.5 var(--mono);margin:10px 0 0 11px}
+.info{margin:16px 0 27px;display:grid;grid-template-columns:1fr 1fr;gap:30px;font-size:14px}
+.info strong{color:var(--ink)}
+section+section,.explore{border-top:1px solid var(--ink);padding-top:22px}
+.controls{gap:6px;min-width:0;flex-wrap:nowrap}
+select,.arrow{border:1px solid #b7c2b6;border-radius:7px;font-size:14px;height:39px;padding:5px 9px;background:#fcfaf1;min-width:0}
+.arrow{font-size:19px;width:39px;padding:2px;flex:none}
+.arrow:hover,#index button:hover{border-color:var(--ink)}
+#question{width:240px}
+#index{display:grid;grid-template-columns:repeat(15,1fr);gap:5px;margin:18px 0 10px}
+#index button{display:flex;align-items:center;justify-content:center;gap:4px;padding:7px 0;border-radius:5px;font:13px var(--mono);border:1px solid transparent}
+#index button[aria-pressed=true]{outline:2px solid var(--ink);outline-offset:-2px;font-weight:700}
+#index button[aria-pressed=true]:focus-visible{box-shadow:0 0 0 3px #cb7336}
+.ok{background:#d1e8db;color:#174637}
+.miss{background:#efd8c8;color:#793517}
+.skip{background:#e1e3da;color:#47524d}
+.key b{margin-right:4px;font:700 14px var(--mono);background:none}
+.tags{gap:7px;justify-content:flex-start;margin:9px 0 16px}
+.badge{font-size:13px;font-weight:550;border-radius:5px;padding:4px 9px}
+#size{font:12px/1.5 var(--mono);color:var(--muted);margin-left:auto}
+.boxes{display:grid;gap:13px;grid-template-columns:repeat(auto-fit,minmax(min(100%,232px),1fr))}
+.box{padding:14px 16px;min-width:0;overflow-wrap:anywhere;border-radius:9px;background:#e7eee4}
+.box .label{display:block;color:#2b6753;font-size:11px;margin-bottom:6px}
+.box p{color:var(--ink);font:19px/1.38 var(--serif);white-space:pre-wrap}
+.box small:not([hidden]){display:block;font-size:13px;color:var(--muted);margin-top:9px}
+#result .box{border:1px solid #cbd9ca}
+#result .box+.box{background:#efeade;border-color:#ded7c8}
+#result .box+.box .label{color:var(--rust)}
+#gate{margin:15px 0;padding:14px 17px;border:1px solid #cbd9ca;border-radius:9px;background:#fbfaf3}
+#signals{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;margin:12px 0 10px}
+.signal{font-size:13px}
+.signal b{display:block;font:22px var(--serif);margin-bottom:4px}
+.signal .track{background:#d7e1d7;height:6px;margin-top:6px}
+.signal i{background:#7c968b}
+.signal.active{color:#20674e;font-weight:650}
+.signal.active i{background:#287556}
+.note{font-size:14px}
+#mapping{padding:18px 0 12px;font-size:15px;overflow-wrap:anywhere}
+#mapping strong{color:var(--ink)}
+#evidence .box{background:#fdfbf3;border:1px solid #ced4c6}
+#evidence p{font-size:17px}
+#evidence details{margin:11px 0 0}
+#evidence summary{font-size:13px}
+#evidence details p{font-size:15px;margin-top:7px}
+.request{display:block;font-size:15px;font-weight:600;margin:2px 0 10px;border-bottom:1px solid var(--rule);padding-bottom:10px}
+details{margin:18px 0 24px}
+summary{font-weight:600;color:#2b6753;cursor:pointer;font-size:14px}
+.raw{margin-top:10px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.raw div{min-width:0}
+pre{font:13px/1.55 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere;margin:4px 0;padding:14px;background:#edece2;border-radius:7px}
+.terms{display:grid;grid-template-columns:1fr 1.7fr;gap:34px}
+.terms p{font-size:15px;margin-top:12px}
+.terms>div{min-width:0}
+.vocabulary{max-height:410px;overflow-y:auto;scrollbar-gutter:stable}
+.filter{display:flex;gap:12px;align-items:center;justify-content:space-between;margin-bottom:6px}
+.filter input{font:14px system-ui,sans-serif;min-width:0;flex:1;background:#fcfaf1;border:1px solid #b7c2b6;border-radius:7px;padding:9px 10px;color:var(--ink)}
+#matches{font:12px var(--mono);color:var(--muted)}
+table{border-spacing:0;width:100%;font-size:14px;text-align:left}
+th,td{border-bottom:1px solid var(--rule);padding:8px 10px}
+th{font:12px var(--mono);color:var(--rust);background:var(--paper);position:sticky;top:0;white-space:nowrap}
+td{overflow-wrap:break-word}
+td:nth-child(2){white-space:nowrap}
+td:nth-child(2){font-weight:600;color:#20674e}
+th:nth-child(n+3),td:nth-child(n+3){text-align:right;font-family:var(--mono)}
+footer{border-top:1px solid var(--rule);margin-top:22px;padding:14px 0;color:var(--muted);letter-spacing:0}
+@media(max-width:950px){
+ main{padding:20px}.layout{gap:18px}.panel{padding:19px}#summary{padding-left:15px}
+ .columns{padding-inline:7px;gap:6px;grid-template-columns:minmax(118px,1.05fr) minmax(66px,1.4fr) 46px 40px 56px}
+ #modes button,#modes b{font-size:13px}#question{width:195px}
+ .info{gap:15px}.terms{gap:18px}
+}
+@media(max-width:800px){
+ .layout,.terms{grid-template-columns:1fr;gap:12px}
+ #summary{border-left:none;border-top:1px solid #ffffff30;padding:13px 0 0;display:grid;gap:7px 21px;grid-template-columns:1fr 1fr}
+ #summary .label,#summary p{grid-column:1/-1;margin:0}#summary .metric{padding-top:0}
+ #index{grid-template-columns:repeat(10,1fr)}.controls{width:100%}#question{flex:1;width:0}
+}
+@media(max-width:590px){
+ main{padding:15px}.small{display:none}header,footer{font-size:10px}h1{margin-top:21px}h2{font-size:30px}.lead{font-size:15px;margin-bottom:18px}
+ .panel{padding:15px 12px}.panel .label{font-size:11px}.panel .key{font-size:12px;gap:9px}
+ #cost{margin:8px 6px 0;font-size:11px}
+ .layout{margin-top:12px;padding-top:12px}.columns{padding-inline:6px;gap:5px;grid-template-columns:minmax(83px,1fr) 41px 39px 51px}
+ .head{font-size:11px}.head>:first-child{grid-column:1}
+ #modes button{position:relative;margin-bottom:4px;padding-block:9px 13px}
+ #modes button,#modes b{font-size:12px}#modes .track{position:absolute;left:6px;right:6px;bottom:4px;height:5px}
+ #summary{gap:6px 11px}#summary .metric{display:block;font-size:13px}.metric strong{font-size:27px}.metric small{font-size:11px}#summary p,#rule{font-size:13px}
+ .info,.raw{grid-template-columns:1fr;gap:9px}.info{font-size:13px;margin-bottom:22px}
+ .explore{padding-top:17px}.controls{flex-wrap:wrap;gap:5px}.arrow{width:35px}#mode{width:100%}
+ #index{grid-template-columns:repeat(6,1fr)}#index button{gap:3px;font-size:12px}.key{font-size:12px;gap:6px 12px}
+ .tags{margin-bottom:13px}.badge{font-size:12px}#size{width:100%;margin-left:0}
+ .boxes{grid-template-columns:1fr;gap:7px}.box{padding:11px 13px}.box p{font-size:17px}#evidence p{font-size:16px}
+ #gate{padding:12px}#signals{grid-template-columns:repeat(3,1fr);gap:12px}.signal{font-size:12px}.signal b{font-size:19px}
+ .note,.terms p{font-size:13px}th,td{padding:7px 4px;font-size:12px}th{font-size:11px}
+}
+</style>
+</head>
+<body>
+<main>
+<header><strong><svg width="32" height="27" viewBox="0 0 32 27" aria-hidden="true"><path stroke="currentColor" stroke-width="4" d="M3 3v21M10 7v17M17 1v23"/><path stroke="#b55225" stroke-width="5" d="M22 5l6 19"/></svg>MEMORIA</strong><span>Cogito <span class="small">research </span>/ Books</span></header>
+<h1>When should Cogito <em>answer?</em></h1>
+<p class="lead">Five writers learned search terms from 60 earlier questions. A fresh Cogito planned lookups for 30 new questions across 70 different books. See what changes when Fari can withhold an answer.</p>
+<section class="panel" aria-label="Compare search and trust decisions">
+  <div class="row">
+    <span class="label">30 questions · 10,000 books</span>
+    <div class="key"><span><i class="hit"></i>Correct</span><span><i class="error"></i>Wrong</span><span><i class="empty"></i>Withheld</span></div>
+  </div>
+  <div class="layout">
+    <div>
+      <div class="columns head" aria-hidden="true"><span>Choose a method</span><span>Correct</span><span>Wrong</span><span>Withheld</span></div>
+      <div id="modes" role="group" aria-label="Method"></div>
+      <p id="cost"></p>
+    </div>
+    <div id="summary" aria-live="polite">
+      <span id="current" class="label"></span>
+      <div class="metric"><span>Coverage<small id="answered"></small></span><strong id="coverage"></strong></div>
+      <div class="metric"><span>Precision<small id="right"></small></span><strong id="precision"></strong></div>
+      <p id="grounded"></p>
+      <p id="condition"></p>
+    </div>
+  </div>
+  <p id="rule"></p>
+</section>
+<div class="info">
+  <p><strong>Coverage and precision.</strong> Coverage measures how often the system answers. Precision measures how often those answers are correct. An abstention reduces coverage and stays outside the precision calculation.</p>
+  <p><strong>Scoring.</strong> A correct answer needs the right operation, every supporting value in order and the winning option. The stricter check also requires each marked book and word position. Every method starts with the same saved plans.</p>
+</div>
+<section class="explore" aria-label="Inspect an individual answer">
+  <div class="row">
+    <h2>Follow one decision</h2>
+    <div class="controls">
+      <button class="arrow" id="prev" aria-label="Previous question">←</button>
+      <select id="question" aria-label="Question"></select>
+      <button class="arrow" id="next" aria-label="Next question">→</button>
+      <select id="mode" aria-label="Method for this question"></select>
+    </div>
+  </div>
+  <div id="index" role="group" aria-label="Question outcomes"></div>
+  <div class="key"><span><b class="ok">✓</b>Correct</span><span><b class="miss">×</b>Wrong</span><span><b class="skip">–</b>Withheld</span></div>
+  <div aria-live="polite">
+    <h3 id="ask"></h3>
+    <div class="tags"><span id="status"></span><span id="size"></span></div>
+  </div>
+  <div class="boxes" id="result">
+    <div class="box"><span class="label">Fari decision</span><p id="answer"></p><small id="proposed"></small></div>
+    <div class="box"><span class="label">Answer key</span><p id="expected"></p><small id="location"></small></div>
+  </div>
+  <div id="gate">
+    <div class="row"><span class="label">Evidence for this decision</span><strong id="cut"></strong></div>
+    <div id="signals"></div>
+    <p class="note" id="gateNote"></p>
+  </div>
+  <p id="mapping"></p>
+  <div id="evidence" class="boxes"></div>
+  <p class="note" style="margin-top:9px">Open a reference to check the source behind the answer key. Word positions start at zero.</p>
+  <details>
+    <summary>Inspect the planner’s input and output</summary>
+    <div class="raw">
+      <div><span class="label">Question only</span><pre id="prompt"></pre></div>
+      <div><span class="label">Raw plan</span><pre id="reply"></pre></div>
+    </div>
+    <p class="note">Qwen3 4B received the question and a fixed response format. Input tokens include the chat wrapper. The planner saw no book text. Memoria searched after the model returned its plan.</p>
+  </details>
+</section>
+<section class="terms" aria-label="Learned terms">
+  <div>
+    <h2>What the writers learned</h2>
+    <p>Five Qwen3 4B writers split 136 earlier passages. A term needed evidence from a majority of the relevant books and at least two distinct books. The table counts distinct books and writers for each association.</p>
+    <p id="advice"></p>
+    <p>The search vocabulary and decision rule were fixed before the new questions were opened. The 30 questions include 20 comparisons between two books and 10 between three books.</p>
+  </div>
+  <div>
+    <div class="filter">
+      <input type="search" id="filter" placeholder="Find a property or term" aria-label="Find a property or term" aria-controls="terms">
+      <span id="matches" aria-live="polite"></span>
+    </div>
+    <div class="vocabulary" tabindex="0" role="region" aria-label="Scroll through learned terms">
+      <table aria-label="Property, learned term and distinct support">
+        <thead><tr><th>Property</th><th>Term</th><th>Books</th><th>Writers</th></tr></thead>
+        <tbody id="terms"></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+<footer><span>Memoria / Learning to trust</span><span>Recorded trials · Offline replay</span></footer>
+</main>
+<script>
+"use strict";
+const data=__DATA__;
+const el=id=>document.getElementById(id);
+const put=(id,text)=>el(id).textContent=text;
+function add(parent,tag,text,style=""){
+  const item=document.createElement(tag);
+  item.className=style;
+  item.textContent=text;
+  parent.append(item);
+  return item;
+}
+const methods={
+  raw:["Original terms","Search uses the planner’s original wording."],
+  manual:["Manual terms","Search uses the earlier hand-written aliases."],
+  single:["One writer","Only writer 0 contributes terms from its share of the practice books."],
+  counts:["Word counts","Repeated words in all five sets supply the terms. The writers’ suggestions are omitted."],
+  learned:["Five writers","Search combines repeated words with suggestions from five Qwen3 4B writers. The learned trust rule is off."],
+  trusted:["Five + trust","Fari applies the learned trust rule to the same answers proposed by the five-writer method."]
+};
+const signalNames={coverage:"Term coverage",margin:"Value margin",agreement:"Agreement",support:"Word support",proximity:"Proximity"};
+const model=data.model;
+const rule=model.feature==="none"?"Withhold every answer":signalNames[model.feature]+" ≥ "+model.threshold+"%";
+const scores=new Map(data.summaries.map(s=>[s.mode,s]));
+const modes=Object.keys(methods).filter(k=>scores.has(k));
+const buttons=new Map();
+const percent=(n,total)=>total?(100*n/total).toFixed(1).replace(/\.0$/,"")+"%":"—";
+const plural=(n,word)=>n+" "+word+(n===1?"":"s");
+let rows=[],position=0;
+function setup(){
+  put("cost","Median tokens per call · "+data.median_input_tokens+" input · "+data.median_plan_tokens+" plan · "+data.median_combined_tokens+" combined");
+  put("advice","Compared with word counts alone, the writers’ suggestions changed "+plural(data.advice_changed_mappings,"association")+", altered searches for "+plural(data.advice_changed_lookups,"question")+" and changed "+plural(data.advice_changed_answers,"answer")+".");
+  const note=el("rule");
+  add(note,"strong","Learned rule · "+rule+". ");
+  add(note,"span","On "+model.samples+" earlier questions, the rule accepted "+model.accepted+" answers and "+model.correct+" of those were correct. Each practice prediction used a vocabulary trained without that question. A wrong answer cost two points, a correct answer earned one and abstaining scored zero.");
+  for(const mode of modes){
+    const s=scores.get(mode),name=methods[mode][0];
+    const b=add(el("modes"),"button","","columns");
+    add(b,"span",name);
+    const track=add(b,"span","","track");
+    for(const [field,color] of [["correct","hit"],["wrong","error"],["withheld","empty"]]){
+      add(track,"i","",color).style.width=(s.total?100*s[field]/s.total:0)+"%";
+      add(b,"b",s[field]);
+    }
+    b.setAttribute("aria-label",name+", "+s.correct+" correct, "+s.wrong+" wrong, "+s.withheld+" withheld.");
+    b.onclick=()=>selectMode(mode);
+    buttons.set(mode,b);
+    el("mode").add(new Option(name,mode));
+  }
+  for(const mapping of data.mappings||[]){
+    const tr=add(el("terms"),"tr","");
+    for(const key of ["property","term","books","writers"])add(tr,"td",mapping[key]);
+  }
+  const empty=add(el("terms"),"tr","");
+  add(empty,"td","No matching terms.").colSpan=4;
+  const list=[...el("terms").children].slice(0,-1);
+  el("filter").oninput=()=>{
+    const term=el("filter").value.trim().toLowerCase().replaceAll("_"," ");
+    for(const row of list)row.hidden=![row.cells[0],row.cells[1]].some(cell=>cell.textContent.toLowerCase().includes(term));
+    const visible=list.filter(r=>!r.hidden).length;
+    put("matches",visible+" of "+list.length);
+    empty.hidden=visible>0;
+    el("terms").closest(".vocabulary").scrollTop=0;
+  };
+  el("filter").oninput();
+}
+function outcome(r){
+  if(r.withheld)return ["skip","–","Withheld"];
+  if(r.correct)return ["ok","✓","Correct"];
+  return ["miss","×","Wrong"];
+}
+function selectMode(mode){
+  const id=rows[position]?.id;
+  rows=data.rows.filter(r=>r.mode===mode);
+  const s=scores.get(mode);
+  const answered=s.correct+s.wrong;
+  for(const [key,b] of buttons)b.setAttribute("aria-pressed",key===mode);
+  el("mode").value=mode;
+  put("current",methods[mode][0]);
+  put("coverage",percent(answered,s.total));
+  put("answered",answered+" of "+s.total+" answered");
+  put("precision",percent(s.correct,answered));
+  put("right",answered?s.correct+" of "+answered+" correct":"No answers");
+  put("grounded",s.grounded+" of "+s.total+" matched both the full answer and every marked location.");
+  put("condition",methods[mode][1]);
+  el("index").replaceChildren();
+  el("question").replaceChildren();
+  rows.forEach((r,i)=>{
+    const [style,icon,label]=outcome(r);
+    const b=add(el("index"),"button",i+1,style);
+    add(b,"span",icon);
+    b.title=r.question;
+    b.setAttribute("aria-label","Question "+(i+1)+", "+label+". "+r.question);
+    b.onclick=()=>selectQuestion(i);
+    el("question").add(new Option((i+1)+". "+r.question,i));
+  });
+  selectQuestion(Math.max(0,rows.findIndex(r=>r.id===id)));
+}
+function inspectRule(r){
+  el("gate").hidden=!(r.mode==="trusted"||r.mode==="learned");
+  if(el("gate").hidden)return;
+  put("cut",r.mode==="trusted"?rule:"Trust rule off");
+  const signals=el("signals");
+  signals.replaceChildren();
+  for(const [key,label] of Object.entries(signalNames)){
+    const value=r.signals?.[key];
+    const block=add(signals,"div","",key===model.feature?"signal active":"signal");
+    add(block,"b",value==null?"—":value+"%");
+    add(block,"span",label);
+    add(add(block,"div","","track"),"i","").style.width=(value||0)+"%";
+  }
+  put("gateNote","Value margin is the search score lead over the best rival with a different value, as a share of the top score. Margin, term coverage and proximity use the weakest fact. Agreement measures how often both searches return the same number. Word support measures how often practice books back the term.");
+}
+function inspectEvidence(r){
+  const mapping=el("mapping");
+  mapping.replaceChildren();
+  add(mapping,"span","Requested property · ");
+  add(mapping,"strong",r.property||"Missing");
+  if(r.term){
+    add(mapping,"span"," → ");
+    add(mapping,"strong",r.term);
+    if(r.support>0)add(mapping,"span"," · "+plural(r.support,"supporting book"));
+  }else if(r.mode==="raw"){
+    add(mapping,"span"," · Original wording");
+  }else if(r.mode==="manual"){
+    add(mapping,"span"," · Manual search");
+  }else{
+    add(mapping,"span"," · No learned substitution");
+  }
+  const list=el("evidence");
+  list.replaceChildren();
+  const n=Math.max(r.queries?.length||0,r.evidence?.length||0);
+  if(!n)add(list,"p","No evidence returned.");
+  for(let i=0;i<n;i++){
+    const e=r.evidence?.[i]||{};
+    const name=String.fromCharCode(65+i);
+    const item=add(list,"div","","box");
+    add(item,"span",name+" · "+(r.queries?.[i]||"No query"),"request");
+    let address=e.book>0?"Book "+e.book:"No book";
+    if(e.book>0&&e.word>=0)address+=" · Word "+e.word;
+    if(e.value)address+=" · "+e.value;
+    add(item,"span",address,"label");
+    add(item,"p",e.text||"No matching passage.");
+    const original=data.reference[e.expected_book];
+    if(original){
+      const check=add(item,"details","");
+      add(check,"summary","Reference · Book "+e.expected_book+" · "+e.expected_value);
+      add(check,"small",original.title+" · Word "+original.oracle.word);
+      add(check,"p",original.oracle.text);
+    }
+  }
+}
+function selectQuestion(index){
+  position=(index+rows.length)%rows.length;
+  const r=rows[position];
+  el("question").value=position;
+  [...el("index").children].forEach((b,i)=>b.setAttribute("aria-pressed",i===position));
+  const [style,icon,label]=outcome(r);
+  put("ask",r.question);
+  el("status").className="badge "+style;
+  put("status",icon+" "+label);
+  put("size",r.tokens+" input tokens · "+r.generated+" plan tokens");
+  put("answer",r.withheld?"Withheld":r.answer||"No answer");
+  const proposal=r.withheld&&r.proposed&&r.proposed!=="Withheld";
+  el("proposed").hidden=!proposal;
+  put("proposed",proposal?"Candidate before trust check · "+r.proposed:"");
+  put("expected",r.expected||"Answer key unavailable");
+  put("location",r.grounded?"The full answer and all marked locations match.":r.correct?"The answer matches. At least one location differs.":"");
+  inspectRule(r);
+  inspectEvidence(r);
+  put("prompt",r.question);
+  put("reply",r.reply||"No reply");
+}
+el("question").onchange=e=>selectQuestion(Number(e.target.value));
+el("mode").onchange=e=>selectMode(e.target.value);
+el("prev").onclick=()=>selectQuestion(position-1);
+el("next").onclick=()=>selectQuestion(position+1);
+setup();
+selectMode(scores.has("trusted")?"trusted":modes[0]);
+</script>
+</body>
+</html>

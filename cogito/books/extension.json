@@ -1,0 +1,58 @@
+[
+  {
+    "unavailable_100_word_cues": 1,
+    "seed": 35831,
+    "original_36": {
+      "correct_location_and_continuation": 7918,
+      "wrong": 0,
+      "abstained": 2082,
+      "candidate_visits": 240681,
+      "pages_read": 259438
+    },
+    "plain_100": {
+      "correct_location_and_continuation": 4265,
+      "wrong": 0,
+      "abstained": 5735,
+      "candidate_visits": 483628,
+      "pages_read": 549959
+    },
+    "selective_100": {
+      "correct_location_and_continuation": 9844,
+      "wrong": 0,
+      "abstained": 156,
+      "candidate_visits": 11359,
+      "pages_read": 13321
+    },
+    "selection_index_steps": 353567,
+    "previous_abstentions_recovered": 1927,
+    "previous_successes_lost": 1
+  },
+  {
+    "unavailable_100_word_cues": 0,
+    "seed": 83297,
+    "original_36": {
+      "correct_location_and_continuation": 7936,
+      "wrong": 0,
+      "abstained": 2064,
+      "candidate_visits": 240319,
+      "pages_read": 258790
+    },
+    "plain_100": {
+      "correct_location_and_continuation": 4263,
+      "wrong": 0,
+      "abstained": 5737,
+      "candidate_visits": 484170,
+      "pages_read": 550171
+    },
+    "selective_100": {
+      "correct_location_and_continuation": 9850,
+      "wrong": 0,
+      "abstained": 150,
+      "candidate_visits": 11148,
+      "pages_read": 13005
+    },
+    "selection_index_steps": 358926,
+    "previous_abstentions_recovered": 1914,
+    "previous_successes_lost": 0
+  }
+]

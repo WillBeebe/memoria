@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A library from memory · Memoria</title>
+<style>
+:root{--ink:#132e28;--muted:#556760;--paper:#f7f4e9;--mint:#93e1c8;--rule:#c9cec2;--rust:#aa4726;--mono:ui-monospace,"Liberation Mono",monospace}
+*{box-sizing:border-box}body{background:var(--paper);color:var(--ink);margin:0;font:16px/1.48 system-ui,sans-serif}main{max-width:1120px;margin:auto;padding:24px 34px}
+header,footer,.line,.legend,.barhead,.actions{display:flex;justify-content:space-between;gap:14px;align-items:center;flex-wrap:wrap}
+header,footer,.label,.legend,.unit{font:12px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase}
+header{padding-bottom:15px;border-bottom:1px solid var(--ink)}header strong{font-size:15px;display:flex;align-items:center;gap:12px;letter-spacing:.16em}
+h1,h2,h3{font:normal 42px/1.05 Georgia,"Times New Roman",serif;letter-spacing:-.035em;margin:0}
+h1{font-size:clamp(40px,6.9vw,79px);margin-top:28px}em{color:#27735b}p{margin:10px 0;color:var(--muted)}.lead{max-width:755px;font-size:17px;margin-bottom:23px}
+.actions{border-top:1px solid var(--rule);padding:15px 0}.tabs{display:flex;gap:4px;border-radius:9px;background:#e6e7db;padding:4px}
+button{font:600 14px/1.2 system-ui,sans-serif;color:inherit;cursor:pointer;background:transparent;border:0;padding:9px 18px;border-radius:6px}
+button[aria-pressed=true]{color:white;background:var(--ink)}button:focus-visible{outline:3px solid #c87137;outline-offset:2px}
+.panel{background:#142c27;border-radius:15px;color:var(--paper);padding:26px}
+.panel .label,.panel .unit{color:#b0ccbf}.figures{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.big{font:clamp(27px,4vw,42px)/1.3 Georgia,serif;color:var(--mint);display:block;letter-spacing:-.02em}
+.panel .line{font-size:14px;padding-top:15px;border-top:1px solid #ffffff38;margin-top:16px}
+.panel .line span{color:var(--mint);font-weight:600}.split{display:grid;grid-template-columns:1fr 1fr;gap:5%;margin:34px 0 28px}
+h2{font-size:33px;margin-bottom:12px}h3{font-size:26px;margin:16px 0 6px}.label{font-weight:600;color:var(--rust)}
+.split p{font-size:14px;min-height:42px}.barhead{font-size:14px;gap:4px;margin:15px 0 5px}.barhead b{font:600 14px var(--mono)}
+.bar{height:14px;border-radius:3px;display:flex;background:#dcddd2;overflow:hidden}.hit{background:#2d8066}.wrong{background:#cb623a}
+.legend{color:var(--muted);justify-content:flex-start;margin-top:14px;letter-spacing:0;text-transform:none}
+.legend i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:5px}.miss{background:#dcddd2}
+#lookup{font-size:14px}.follow{border-top:1px solid var(--rule);padding-top:18px}.follow .tabs button{font-size:12px;padding:8px 11px}
+#insight{padding-left:14px;border-left:3px solid var(--rust);margin:20px 0}.note{font-size:14px;max-width:900px}
+footer{border-top:1px solid var(--rule);margin-top:24px;padding:13px 0;color:var(--muted);letter-spacing:0}
+@media(max-width:740px){main{padding:15px}.figures{grid-template-columns:1fr 1fr}.panel{padding:16px}.panel .label,.panel .unit{font-size:10px}.split{display:block;margin:24px 0}.split section+section{margin-top:22px}.lead{font-size:15px}.split p{min-height:0}h2{font-size:29px}.tabs{width:100%}button{flex:1;padding:10px 7px}.follow .tabs{width:auto}.small{display:none}.big{font-size:28px}.legend{gap:10px}.panel .line{gap:4px}header,footer{font-size:10px}}
+</style>
+<main>
+<header><strong><svg width="32" height="27" viewBox="0 0 32 27" aria-hidden="true"><path stroke="currentColor" stroke-width="4" d="M3 3v21M10 7v17M17 1v23"/><path stroke="#b55225" stroke-width="5" d="M22 5l6 19"/></svg>MEMORIA</strong><span>Cogito <span class="small">research </span>/ Books</span></header>
+<h1>A library <em>from memory</em></h1>
+<p class="lead">One reader built a library over time. A fresh reader opened each checkpoint. Both gave identical replies, including their mistakes.</p>
+<div class="actions"><span class="label">Collection size</span><div class="tabs" id="scale" aria-label="Number of books"><button>1 book</button><button>1,000</button><button>10,000</button></div></div>
+<div class="panel" aria-live="polite">
+<div class="figures"><div><span class="label">Archive + index</span><strong class="big" id="size"></strong></div>
+<div><span class="label">Reader heap</span><strong class="big" id="heap"></strong></div>
+<div><span class="label">Open memory</span><strong class="big" id="open"></strong></div>
+<div><span class="label">Read a page</span><strong class="big" id="page"></strong></div></div>
+<div class="line"><div id="pages"></div><span>Live and fresh replies match</span></div></div>
+<div class="split">
+<section><h2>Finding the address</h2><p>Without a title, can a reader identify the book, the exact byte position and the next 128 bytes?</p><div id="bars"></div><div class="legend"><span><i class="hit"></i>Correct</span><span><i class="wrong"></i>Wrong</span><span><i class="miss"></i>Abstained</span></div></section>
+<section><h2>What grew with the library?</h2><p id="lookup"></p><h3>Learning a pattern</h3><p id="predict"></p></section></div>
+<section class="follow">
+<div class="line"><span class="label">Follow-up · 10,000 books</span><div class="tabs" id="seed" aria-label="Set of passage locations"><button>First locations</button><button>Second set</button></div></div>
+<h2>Which phrases are worth checking?</h2>
+<p class="note">Both searches get 100 words and can check 64 candidate locations. The selective reader uses the rarest phrase for each possible alignment with the index.</p>
+<div id="more"></div><p id="insight"></p>
+</section>
+<p class="note">The full collection passed a byte-for-byte reconstruction. Page times are medians from 4,096 warm reads of up to 4 KiB each. The book archive holds exact text. The native Memoria count room learns word-length patterns separately. Neither task measures comprehension.</p>
+<footer><span>PG-19 · English texts · Saved measurements</span><span>Go + Fari / Memoria</span></footer>
+</main>
+<script>
+const data={{.study}}, follow={{.follow}};
+const el=id=>document.getElementById(id), number=n=>n.toLocaleString('en-US'), put=(id,v)=>el(id).textContent=v;
+function bytes(n){return n>=1e9?(n/1e9).toFixed(2)+' GB':(n/1e6).toFixed(2)+' MB'}
+function row(label,a,n){
+ const c=a.correct_location_and_continuation;
+ return '<div class="barhead"><span>'+label+'</span><b>'+number(c)+' / '+number(n)+'</b></div><div class="bar" role="img" aria-label="'+c+' correct, '+a.wrong+' wrong, '+a.abstained+' abstained"><div class="hit" style="width:'+100*c/n+'%"></div><div class="wrong" style="width:'+100*a.wrong/n+'%"></div></div>';
+}
+function tabs(id,initial,draw){
+ const buttons=Array.from(el(id).children);
+ function select(i){buttons.forEach((b,j)=>b.setAttribute('aria-pressed',j===i));draw(i)}
+ buttons.forEach((b,j)=>b.onclick=()=>select(j));select(initial)
+}
+tabs('scale',2,i=>{
+ const d=data.checkpoints[i],s=d.after_learning,n=d.books,p=d.held_out_word_length;
+ put('size',bytes(d.text_bytes+d.anchor_bytes+d.manifest_bytes));put('heap',bytes(d.fresh_reader_heap_bytes));
+ put('open',d.fresh_open_ms>=1000?(d.fresh_open_ms/1000).toFixed(2)+' s':d.fresh_open_ms.toFixed(2)+' ms');
+ put('page',(d.fresh_warm.median_page_ns/1000).toFixed(2)+' µs');
+ put('pages',number(s.pages_correct)+' / '+number(n)+' known page addresses verified');
+ el('bars').innerHTML=row('8 words',s.eight_words,n)+row('36 words',s.thirty_six_words,n);
+ put('lookup','Opening the checkpoint rebuilt '+number(d.anchor_count)+' phrase pointers. A known page took one read. Finding a passage from 36 words took a median of '+(d.fresh_warm.median_36_word_ns/1000).toFixed(2)+' µs. The 8-word probes gave '+number(s.eight_words.wrong)+' wrong returns.');
+ put('predict','Across '+number(p.probes)+' held-out words, two preceding word lengths gave a prediction cost of '+p.context_bits.toFixed(3)+' bits per word, compared with '+p.global_bits.toFixed(3)+' for pooled frequencies. Lower is better.');
+});
+tabs('seed',1,i=>{
+ const p=follow[i],a=p.plain_100,b=p.selective_100;
+ el('more').innerHTML=row('Check all phrases in sequence',a,10000)+row('Choose rare phrases',b,10000);
+ put('insight','Selection cut page reads from '+number(a.pages_read)+' to '+number(b.pages_read)+' using '+number(p.selection_index_steps)+' extra in-memory index steps. It abstained '+number(b.abstained)+' times and returned '+b.wrong+' wrong passages.');
+});
+</script></html>

@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How much evidence is enough? · Memoria</title>
+<style>
+:root{--paper:#f7f4e9;--ink:#132e28;--muted:#54655e;--rule:#c9cec2;--mint:#93e1c8;--rust:#a84523;--mono:ui-monospace,"Liberation Mono",monospace}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);margin:0;font:16px/1.48 system-ui,sans-serif}
+main{max-width:1120px;margin:auto;padding:24px 34px}
+header,footer,.row,.summary,.navigator,.charthead,.key,.judgment{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header,footer,.label,.meta,.stamp{font:12px/1.4 var(--mono);letter-spacing:.075em;text-transform:uppercase}
+header{padding-bottom:15px;border-bottom:1px solid var(--ink)}
+header strong{font-size:15px;display:flex;align-items:center;gap:12px;letter-spacing:.16em}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font:normal 42px/1.08 Georgia,"Times New Roman",serif;letter-spacing:-.035em}
+h1{font-size:clamp(37px,5.55vw,67px);margin:26px 0 10px;text-wrap:balance}
+h1 em{white-space:nowrap}
+h2{font-size:35px}h3{font-size:clamp(23px,2.6vw,30px);line-height:1.19;max-width:900px;margin:18px 0}
+em{color:#27735b}p{color:var(--muted)}
+.lead{font-size:17px;max-width:860px;margin-bottom:23px}
+button,select{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
+button{padding:8px 12px;border-radius:7px;font-size:14px;font-weight:600}
+button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #c87137;outline-offset:3px}
+.panel{color:var(--paper);background:#142d27;border-radius:16px;padding:24px 28px}
+.panel .label,.panel .meta{color:#bfd0c9}
+.route{display:flex;gap:6px;flex-wrap:wrap}
+.route button{display:flex;align-items:center;gap:9px;line-height:1.3;background:#213e36;border:1px solid transparent;color:#e9f1e9}
+.route button:hover,.scores button:hover,.budgets button:hover{background:#33564c}
+.route button[aria-pressed=true]{border-color:var(--series);background:#26473d;color:var(--series)}
+.symbol{width:10px;height:10px;background:var(--series);display:inline-block;flex:none}
+.oracle{border-radius:50%}.global{transform:rotate(45deg);width:9px;height:9px}
+.layout{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(268px,1fr);gap:40px;border-top:1px solid #ffffff30;margin-top:20px;padding-top:19px}
+#plot{position:relative;cursor:pointer}
+#plot svg{display:block;width:100%;height:186px}
+.charthead,.summary{font-size:13px}
+.charthead span:last-child{color:#b3cfc3}
+.budgets{display:grid;grid-template-columns:repeat(5,1fr);margin-left:31px}
+.budgets button{font:15px var(--mono);padding:7px 2px;margin:0 3px;color:var(--mint)}
+.budgets button[aria-pressed=true]{color:#142d27;background:var(--mint);font-weight:700}
+.axis{text-align:center;color:#c0d3ca;font-size:13px;margin:7px 0 0 31px}
+.scores{display:grid;gap:3px;margin:12px 0}
+.scores button{display:flex;align-items:center;justify-content:space-between;text-align:left;padding:8px 12px;gap:6px;border:1px solid transparent;color:#dbe7de;font-weight:500}
+.scores button[aria-pressed=true]{background:#26493f;color:white;border-color:#598171}
+.scores b{font:25px/1 Georgia,serif;color:var(--mint);font-variant-numeric:lining-nums}
+.scores small{font:12px var(--mono);color:#cbdbd2}
+.summary{justify-content:flex-start;gap:24px;border-top:1px solid #ffffff2d;padding-top:11px;color:#c3d4cd}
+.summary strong{display:block;color:#f4f7ee;font:27px Georgia,serif;font-variant-numeric:lining-nums}
+.panel p{color:#d2dfd7;font-size:14px}
+#scope{border-top:1px solid #ffffff30;padding-top:15px;margin-top:17px}
+#threshold{color:var(--mint);margin-top:4px}
+.info{margin:17px 0 30px;display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.info p,.note{font-size:14px}
+.info strong,.note strong{color:var(--ink)}
+.explore{border-top:1px solid var(--ink);padding-top:25px}
+.label{color:var(--rust);font-weight:600}
+.navigator{gap:6px;min-width:0}
+select,.arrow{border:1px solid #b7c2b6;border-radius:7px;font-size:14px;height:39px;padding:5px 9px;background:#fcfaf1}
+.arrow{font-size:19px;width:39px;padding:2px}
+.arrow:hover,.index button:hover{border-color:var(--ink)}
+#question{max-width:238px}
+.index{display:grid;grid-template-columns:repeat(24,1fr);gap:4px;margin:18px 0 10px}
+.index button{padding:9px 0;border-radius:5px;font:13px var(--mono);background:#efd8c8;color:#793517;border:1px solid transparent}
+.index button.correct{background:#d1e8db;color:#174637}
+.index button[aria-pressed=true]{color:white;background:var(--ink);font-weight:700}
+.key{font-size:13px;color:var(--muted);justify-content:flex-start;gap:17px}
+.key i{display:inline-block;width:10px;height:10px;border-radius:2px;background:#b5ddc9;margin-right:6px}
+.key span+span i{background:#ecc3aa}
+.choice{display:flex;gap:6px;align-items:center;margin-left:auto}
+.choice select{height:34px;font-size:13px}
+.judgment{justify-content:flex-start;gap:8px;margin-bottom:18px}
+.badge{padding:5px 10px;background:#eedaca;color:#853917;border-radius:5px;font-size:13px;font-weight:550}
+.badge.ok{background:#d5e8da;color:#205740}
+#trialSize,#bridgeSize{font:12px var(--mono);color:var(--muted);margin-left:auto}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.pair>div{min-width:0;padding:16px 19px;background:#e7eee4;border-radius:9px}
+.pair>div+div{background:#efeade}
+.pair .label{display:block;color:#2b6753;margin-bottom:7px;font-size:11px}
+.pair>div+div .label{color:var(--rust)}
+.pair p{font:20px/1.36 Georgia,serif;color:var(--ink);overflow-wrap:anywhere;white-space:pre-wrap}
+.pair small{display:block;margin-top:11px;font-size:13px;color:var(--muted)}
+.answers>div{border:1px solid #cbd9ca}
+.answers>div+div{border-color:#ded7c8}
+.answers p{font:15px/1.5 var(--mono)}
+.clue{display:flex;align-items:baseline;gap:12px;padding:16px 0 10px;font-weight:550;font-size:15px}
+.letter{font:700 13px/25px var(--mono);text-align:center;background:var(--ink);color:white;border-radius:50%;width:25px;flex:none}
+details{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin:22px 0;padding:13px 0}
+summary{font-weight:600;cursor:pointer;font-size:14px}
+pre{font:14px/1.55 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere;background:#edece2;margin-bottom:5px;padding:15px;border-radius:7px}
+.follow{margin-top:26px}
+.follow .info{grid-template-columns:repeat(3,1fr);gap:22px}
+.follow b{display:block;color:#27735b;font:32px/1.25 Georgia,serif;margin-bottom:5px}
+.follow article{border-top:1px solid var(--rule);padding-top:10px}
+.bridgeControls{display:flex;gap:8px;margin:18px 0 12px}
+#cardQuestion,#bridgeQuestion{flex:1;min-width:0}
+#bridgeSummary{margin:10px 0 16px}
+#bridgePrompt{margin:8px 0 15px}
+footer{border-top:1px solid var(--rule);margin-top:20px;padding:14px 0;color:var(--muted);letter-spacing:0}
+@media(max-width:860px){
+main{padding:19px 21px}.panel{padding:20px}.layout{gap:19px;grid-template-columns:minmax(0,1.4fr) minmax(240px,1fr)}.index{grid-template-columns:repeat(12,1fr)}.choice{margin:0}.info{gap:18px}.route button{padding:9px;font-size:13px}.panel .row{gap:9px}
+}
+@media(max-width:710px){
+.follow .info{grid-template-columns:1fr;gap:12px}.follow b{font-size:27px}.bridgeControls{flex-direction:column}#cardQuestion,#bridgeQuestion{flex:auto}#bridgeSize{margin-left:0;width:100%}
+main{padding:15px}.small{display:none}header,footer{font-size:10px}.lead{font-size:15px;margin-bottom:18px}h1{margin:21px 0 11px}h2{font-size:30px}
+.layout,.info{grid-template-columns:1fr;gap:13px}.layout{margin-top:15px;padding-top:14px}.panel{padding:15px 13px}.route{width:100%;display:grid;grid-template-columns:repeat(3,1fr);gap:4px}.route button{justify-content:center;padding:8px 4px;text-align:left;font-size:12px;gap:7px}
+.scores{grid-template-columns:repeat(3,1fr);gap:3px;margin:7px 0 11px}.scores button{flex-direction:column;text-align:center;font-size:12px;padding:8px 2px;gap:6px}.scores b{font-size:23px}.scores small{font-size:11px}
+.summary{gap:11px;justify-content:space-between;font-size:12px}.summary strong{font-size:23px}.panel p{font-size:13px}.charthead{font-size:12px}.panel .label{font-size:11px}#plot svg{height:186px}
+#scope{margin-top:12px;padding-top:11px}.info{margin-bottom:23px}.explore{padding-top:18px}.navigator{width:100%}#question{flex:1;max-width:none;min-width:0}.index{gap:4px;margin-top:13px}.index button{font-size:12px}.key{gap:10px;font-size:12px}.choice{width:100%}.choice select{flex:1;min-width:0}.pair{grid-template-columns:1fr;gap:6px}.pair>div{padding:13px 14px}.pair p{font-size:18px}.answers p{font-size:14px}#trialSize{margin-left:0;width:100%}.badge{font-size:12px;padding:4px 6px}.judgment{gap:5px}footer{gap:5px}
+}
+</style>
+</head>
+<body>
+<main>
+<header><strong><svg width="32" height="27" viewBox="0 0 32 27" aria-hidden="true"><path stroke="currentColor" stroke-width="4" d="M3 3v21M10 7v17M17 1v23"/><path stroke="#b55225" stroke-width="5" d="M22 5l6 19"/></svg>MEMORIA</strong><span>Cogito <span class="small">research </span>/ Books</span></header>
+<h1>How much evidence <em>is enough?</em></h1>
+<p class="lead">Five Go writers indexed numbers across 10,000 books. Can a fresh Qwen3 4B reader compare facts from two or three books and give the right answer with every supporting value?</p>
+<section class="panel" aria-label="Compare evidence budgets">
+  <div class="row"><span class="label">Finding the evidence</span><div class="route" id="routes" role="group" aria-label="Source selection"></div></div>
+  <div class="layout">
+    <div>
+      <div class="charthead"><strong id="metricName"></strong><span id="goal"></span></div>
+      <div id="plot"></div>
+      <div id="budgets" class="budgets" role="group" aria-label="Words per source"></div>
+      <div class="axis">Words per source</div>
+    </div>
+    <div>
+      <div id="focus" class="label"></div>
+      <div class="scores" id="scores" role="group" aria-label="Measure to plot"></div>
+      <div class="summary">
+        <div><strong id="words"></strong>Median evidence words</div>
+        <div><strong id="tokens"></strong>Median prompt tokens</div>
+      </div>
+    </div>
+  </div>
+  <div aria-live="polite"><p id="scope"></p><p id="split" style="margin-top:4px"></p><p id="threshold"></p></div>
+</section>
+<div class="info">
+  <p><strong>How we score.</strong> A joint answer gets the winner and every value right. A grounded answer also requires the search to select every reference location. The chart shows counts out of 24.</p>
+  <p><strong>What the budget covers.</strong> The word limit applies to each excerpt the reader sees. Search can inspect more context. Prompt tokens include the question and instructions as well as evidence.</p>
+</div>
+<section class="explore" aria-label="Inspect a comparison">
+  <div class="row"><h2>Inside a question</h2>
+    <div class="navigator"><button class="arrow" id="prev" aria-label="Previous question">←</button><select id="question" aria-label="Select question"></select><button class="arrow" id="next" aria-label="Next question">→</button></div>
+  </div>
+  <div class="index" id="index" role="group" aria-label="Question outcomes"></div>
+  <div class="key"><span><i></i>Joint answer correct</span><span><i></i>Missed or incomplete</span>
+    <div class="choice"><select id="mode" aria-label="Source selection for question"></select><select id="width" aria-label="Words per source for question"></select></div>
+  </div>
+  <h3 id="ask"></h3>
+  <div class="judgment" id="judgment"></div>
+  <div class="pair answers"><div><span class="label">Reader’s reply</span><p id="reply"></p></div><div><span class="label">Answer key</span><p id="expected"></p></div></div>
+  <p class="note" style="margin-top:16px">The report includes each search clue and book number for inspection. The reader received only the main question, excerpts and instructions.</p>
+  <div id="evidence"></div>
+  <details><summary>Read the user message sent to Qwen3 4B</summary><pre id="prompt"></pre></details>
+</section>
+<p class="note"><strong>Reading the results.</strong> The questions and separate search clues were written using the collection and fixed before measurement. A correct number can come from a different passage. Even a location match can leave the reader with too little text to explain the fact. <span id="marked"></span></p>
+<section class="explore follow" aria-label="Follow-up comparisons">
+  <h2>What changed in follow-up tests?</h2>
+  <div class="info">
+    <article><span class="label">One number per book</span><b id="freshScore"></b><p id="freshSummary"></p></article>
+    <article><span class="label">Fari compares the numbers</span><b id="fariScore"></b><p id="fariSummary"></p></article>
+    <article><span class="label">One writer removed</span><b id="lostScore"></b><p id="lostSummary"></p></article>
+  </div>
+</section>
+<section class="explore" aria-label="Inspect the five model writers" style="margin-bottom:26px">
+  <h2>Can five writers build a memory another reader can use?</h2>
+  <div class="info">
+    <p><strong>Five local Qwen3 writers.</strong> Each received different passages from 32 books, selected in advance. They saw no questions. They first labeled every excerpt as a work. For the second run, the host recognized “was born” and asked for a place.</p>
+    <p id="cardSummary"></p>
+  </div>
+  <div class="bridgeControls">
+    <select id="cardQuestion" aria-label="Shared memory question"></select>
+    <select id="cardMode" aria-label="Evidence from the writers"></select>
+  </div>
+  <div aria-live="polite">
+    <p class="note" id="cardResult"></p>
+    <div id="sources"></div>
+    <div class="pair answers" style="margin-top:12px"><div><span class="label">Fresh reader’s reply</span><p id="cardReply"></p></div><div><span class="label">Answer key</span><p id="cardKey"></p></div></div>
+  </div>
+  <details><summary>Read the user message and inspect the records</summary><pre id="cardPrompt"></pre><div id="cardRecords"></div></details>
+</section>
+<section class="explore" aria-label="Inspect an authorship question">
+  <h2>What if we supply the right passages?</h2>
+  <div class="info">
+    <p><strong>Four books per question.</strong> Each question came with a clue and three possible matches from four books. The short version used manually extracted surnames and places or titles. The reader had to give both the letter and the text.</p>
+    <p><strong>Why the instructions changed.</strong> The first run returned letters in both fields. This replay shows a second run with clearer instructions on the same questions. <span id="bridgeContrast"></span></p>
+  </div>
+  <div class="bridgeControls">
+    <select id="bridgeQuestion" aria-label="Authorship question"></select>
+    <select id="bridgeMode" aria-label="Authorship evidence"></select>
+  </div>
+  <div aria-live="polite">
+    <p id="bridgeSummary" class="note"></p>
+    <div class="judgment" id="bridgeJudgment"></div>
+  </div>
+  <div class="pair answers"><div><span class="label">Reader’s reply</span><p id="bridgeReply"></p></div><div><span class="label">Answer key</span><p id="bridgeExpected"></p></div></div>
+  <div class="label" style="margin-top:18px">User message</div>
+  <pre id="bridgePrompt"></pre>
+</section>
+<footer><span>PG-19 · 10,000 texts · Five writers</span><span>Memoria / Recorded trials</span></footer>
+</main>
+<script>
+"use strict";
+const data = __DATA__;
+const el = id => document.getElementById(id);
+const put = (id,text) => el(id).textContent=text;
+function add(parent,tag,text,css="") {
+  const item=document.createElement(tag);
+  item.className=css;
+  item.textContent=text;
+  parent.append(item);
+  return item;
+}
+const modes=[
+  {id:"oracle",name:"Known passage",color:"#93e1c8",hint:"Each correct location was marked in advance."},
+  {id:"named",name:"Known book",color:"#ffb286",hint:"Software searched within each specified source book."},
+  {id:"global",name:"Whole library",color:"#c7c2ff",hint:"Software searched all 10,000 books using the clues alone."}
+];
+const metrics=[["win","Winner","Correct winner"],["joint","Joint","Winner and all values"],["grounded","Grounded","Joint answer and locations"]];
+const widths=[1,3,7,15,31], count=data.cases.length, target=Math.ceil(.9*count);
+let route=2, width=7, metric=1, selected=0;
+const group=(m,w)=>data.trials.filter(t=>t.mode===m && t.width===w);
+const sets=modes.map(m=>widths.map(w=>group(m.id,w)));
+const hits=(rows,field)=>rows.filter(t=>t[field]).length;
+const median=(rows,key)=>{
+  const values=rows.map(t=>t[key]).sort((a,b)=>a-b);
+  const n=values.length;
+  return (values[Math.floor(n/2)]+values[Math.floor((n-1)/2)])/2;
+};
+function choices(id,items,choose) {
+  items.forEach((label,i)=>{
+    const b=add(el(id),"button",label);
+    b.onclick=()=>{ choose(i); render(); };
+  });
+}
+function active(id,index) {
+  Array.from(el(id).children).forEach((b,i)=>b.setAttribute("aria-pressed",i===index));
+}
+function select(id,items,choose,refresh=render) {
+  items.forEach((label,i)=>el(id).add(new Option(label,String(i))));
+  el(id).onchange=e=>{ choose(+e.target.value); refresh(); };
+}
+choices("routes",modes.map(m=>m.name),i=>route=i);
+modes.forEach((m,i)=>{
+  const b=el("routes").children[i];
+  b.style.setProperty("--series",m.color);
+  const symbol=document.createElement("i");
+  symbol.className="symbol "+m.id;
+  b.prepend(symbol);
+});
+choices("budgets",widths,i=>width=widths[i]);
+choices("scores",metrics.map(m=>m[1]),i=>metric=i);
+choices("index",data.cases.map((q,i)=>i+1),i=>selected=i);
+select("mode",modes.map(m=>m.name),i=>route=i);
+select("width",widths.map(w=>w+" word"+(w===1?"":"s")+" / source"),i=>width=widths[i]);
+select("question",data.cases.map((q,i)=>(i+1)+". "+q.ask),i=>selected=i);
+el("prev").onclick=()=>{selected=(selected+count-1)%count;render();};
+el("next").onclick=()=>{selected=(selected+1)%count;render();};
+function plot() {
+  const box=el("plot"), W=Math.max(200,box.clientWidth), H=186;
+  const step=(W-31)/5, x=i=>31+(i+.5)*step, y=v=>H-15-v*(H-36)/count;
+  const col=widths.indexOf(width);
+  const field=metrics[metric][0];
+  let s='<rect fill="#ffffff0c" x="'+(x(col)-step/2)+'" width="'+step+'" height="'+H+'" rx="5"/>';
+  for(const tick of [0,6,12,18,24]) {
+    s+='<path d="M31 '+y(tick)+'H'+W+'" stroke="#ffffff24"/>';
+    s+='<text x="20" y="'+(y(tick)+4)+'" text-anchor="end" fill="#bdd2c7" font-family="monospace" font-size="12">'+tick+'</text>';
+  }
+  if(field==="joint") s+='<path d="M31 '+y(target)+'H'+W+'" stroke="#e6e2ce" stroke-dasharray="4 4" opacity=".8"/>';
+  const alt=[];
+  for(const i of [0,1,2].filter(i=>i!==route).concat(route)){
+    const m=modes[i], values=sets[i].map(rows=>hits(rows,field)), color=m.color;
+    alt.push(m.name+" "+values.join(", "));
+    s+='<g fill="'+color+'" opacity="'+(i===route?1:.68)+'"><polyline points="'+values.map((v,j)=>x(j)+","+y(v)).join(" ")+'" stroke="'+color+'" stroke-width="'+(i===route?3:2)+'" fill="none"/>';
+    values.forEach((value,j)=>{
+      const cx=x(j), cy=y(value);
+      if(i===route && j===col) s+='<circle cx="'+cx+'" cy="'+cy+'" r="8" stroke="'+color+'" stroke-width="2" fill="#142d27"/>';
+      s+='<g transform="translate('+cx+' '+cy+')"><title>'+m.name+' · '+widths[j]+' words · '+value+' of '+count+'</title>';
+      s+=i===0?'<circle r="4"/>':'<rect x="-4" y="-4" width="8" height="8" transform="rotate('+(i===2?45:0)+')"/>';
+      s+='</g>';
+      if(i===route) s+='<text x="'+cx+'" y="'+(cy-10)+'" fill="'+color+'" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="12" stroke="#142d27" stroke-width="3" paint-order="stroke">'+value+'</text>';
+    });
+    s+='</g>';
+  }
+  box.innerHTML='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+metrics[metric][2]+' from 1 to 31 words. '+alt.join(". ")+'">'+s+'</svg>';
+  box.onclick=e=>{
+    width=widths[Math.min(4,Math.max(0,Math.floor((e.clientX-box.getBoundingClientRect().left-31)/step)))];
+    render();
+  };
+}
+function inspect(rows) {
+  const q=data.cases[selected];
+  const trial=rows.find(t=>t.id===q.id);
+  el("question").value=selected;
+  el("mode").value=route;
+  el("width").value=widths.indexOf(width);
+  active("index",selected);
+  data.cases.forEach((item,i)=>{
+    const ok=rows.find(t=>t.id===item.id).joint;
+    const b=el("index").children[i];
+    b.classList.toggle("correct",ok);
+    b.title=item.ask;
+    b.setAttribute("aria-label","Question "+(i+1)+", "+(ok?"joint answer correct":"missed or incomplete")+". "+item.ask);
+  });
+  put("ask",q.ask);
+  const result=el("judgment");
+  result.replaceChildren();
+  for(const [field,name] of metrics) add(result,"span",(trial[field]?"✓ ":"× ")+name,"badge"+(trial[field]?" ok":""));
+  add(result,"span",trial.words+" evidence words · "+trial.tokens+" prompt tokens").id="trialSize";
+  put("reply",trial.reply || "No reply");
+  put("expected","Winner "+q.win+"  ·  "+q.parts.map((p,i)=>"ABC"[i]+" = "+p.value).join("  ·  "));
+  put("prompt",trial.prompt);
+  const evidence=el("evidence");
+  evidence.replaceChildren();
+  q.parts.forEach((part,i)=>{
+    const clue=add(evidence,"div","","clue");
+    add(clue,"span","ABC"[i],"letter");
+    add(clue,"span",part.clue);
+    const pair=add(evidence,"div","","pair");
+    const input=add(pair,"div","");
+    add(input,"span","Text sent to the reader","label");
+    add(input,"p",trial.texts?.[i] || "[missing]");
+    const book=trial.books?.[i];
+    add(input,"small",book ? "Selected book "+book+(book!==part.book?" · Different book":"") : "No book selected");
+    const key=add(pair,"div","");
+    add(key,"span","Reference passage · "+part.value,"label");
+    add(key,"p",part.quote);
+    add(key,"small","Book "+part.book+" · "+part.title);
+  });
+}
+function render() {
+  const col=widths.indexOf(width), rows=sets[route][col], m=modes[route];
+  active("routes",route);active("budgets",col);active("scores",metric);
+  put("focus",m.name+" · "+width+" word"+(width===1?"":"s"));
+  put("metricName",metrics[metric][2]);
+  put("goal",metric===1?"Target "+target+"/"+count:"");
+  metrics.forEach(([field,name,description],i)=>{
+    const b=el("scores").children[i];
+    b.textContent=name;
+    const value=hits(rows,field);
+    add(add(b,"b",value),"small"," / "+count);
+    b.title="Plot "+description.toLowerCase();
+    b.setAttribute("aria-label",description+", "+value+" of "+count+". Plot this measure");
+  });
+  put("words",median(rows,"words"));put("tokens",median(rows,"tokens"));
+  put("scope",m.hint+" "+(width===1 ? (route===0?"The reader received one hand-picked number per source.":"The reader received one number per source, chosen by the search software.") : "Each excerpt centers on the selected number."));
+  put("split",[2,3].map(n=>{
+    const subset=rows.filter(r=>r.texts.length===n);
+    return (n===2?"Two books":"Three books")+" · "+hits(subset,"joint")+"/"+subset.length+" joint, "+hits(subset,"grounded")+"/"+subset.length+" grounded";
+  }).join("　 | 　"));
+  const first=widths.find((w,i)=>hits(sets[route][i],"joint")>=target);
+  put("threshold",first ? "The first tested budget to reach 90% joint accuracy was "+first+" word"+(first===1?"":"s")+" per source." : "No tested budget reached 90% joint accuracy for this search.");
+  plot();inspect(rows);
+}
+const marked=group("marked",0);
+if(marked.length===count) put("marked","With the full human-marked passages, the reader gave "+hits(marked,"joint")+" correct joint answers out of "+count+".");
+const fresh=data.follow.find(r=>r.panel==="fresh" && r.check_units);
+const baseline=data.follow.find(r=>r.panel==="fresh" && !r.check_units);
+const control=data.control, lost=control.with_one_writer_removed;
+put("freshScore",fresh.direct_joint+" / "+fresh.questions);
+put("freshSummary","On new questions, preferring years and matching units raised joint answers from "+baseline.direct_joint+" to "+fresh.direct_joint+". Of those, "+fresh.direct_joint_at_reference+" used both reference locations. The reader saw one numeric word per book and a median of "+fresh.median_direct_tokens+" prompt tokens.");
+put("fariScore",control.legend_joint+" / "+control.legend_questions);
+put("fariSummary","In an exploratory rerun, explicit definitions helped Qwen3 choose min or max correctly "+control.legend_operations_correct+" times at a median of "+control.median_prompt_tokens+" prompt tokens. Fari received the numbers separately. Of the joint answers, "+control.legend_joint_at_reference+" matched every reference location.");
+put("lostScore",lost.joint+" / "+lost.questions);
+put("lostSummary","With a required writer unavailable, search returned alternatives from the remaining books. At "+lost.width+" words per source the reader got "+lost.correct_choice+" winners right, gave "+lost.joint+" joint answers and abstained "+lost.abstained+" times. No answer matched all sources.");
+
+const cardModes=[
+  ["pair","Join by surname"],["all","All candidate records"],["prior","Question alone"],
+  ["omit_link","Remove first writer"],["omit_target","Remove second writer"]
+];
+const cards=data.cards.filter(r=>r.mode==="pair");
+const pair=data.cardStats.conditions.find(s=>s.mode==="pair");
+put("cardSummary","A surname lookup linked the right two books in "+pair.reference_books_in_order+"/8 cases. The stored fields matched "+pair.exact_stored_pair+"/8 answers. Asked to write out the surname and answer, the reader matched "+pair.reader_joint+"/8. Removing either required writer blocked all 16 attempts.");
+let cardIndex=0, cardMode=0;
+function inspectCard(){
+  const r=data.cards.find(t=>t.id===cards[cardIndex].id && t.mode===cardModes[cardMode][0]);
+  const source=el("sources"),records=el("cardRecords");
+  source.replaceChildren();records.replaceChildren();
+  const books=(r.books||[]).map(n=>data.room.find(b=>b.book===n));
+  const status=r.abstained?"Abstained":r.joint?"Correct surname and answer":"Missed or incomplete";
+  const missing=r.excluded<0?"":"Writer "+(r.excluded)+" removed · ";
+  put("cardResult",missing+status+" · "+(r.prompt?r.words+" evidence words · "+r.tokens+" prompt tokens":"No unique pair, so the reader was skipped."));
+  put("cardReply",r.reply||"No reply requested");
+  put("cardKey",r.surname+"  ·  "+r.answer);
+  put("cardPrompt",r.prompt||"No reader message");
+  if(books.length===2){
+    const box=add(source,"div","","pair");
+    box.style.marginTop="16px";
+    for(const b of books){
+      const cell=add(box,"div","");
+      add(cell,"span","Writer "+(b.book%5)+" · Book "+b.book,"label");
+      add(cell,"p",b.text);
+      add(cell,"small",b.person+" · "+b.value);
+    }
+  }
+  for(const b of books){
+    const p=add(records,"p","","note");
+    add(p,"strong","Book "+b.book+" · "+b.kind+" · ");
+    add(p,"span",b.person+" · "+b.value);
+  }
+}
+select("cardQuestion",cards.map((r,i)=>(i+1)+". "+r.ask),i=>cardIndex=i,inspectCard);
+select("cardMode",cardModes.map(m=>m[1]),i=>cardMode=i,inspectCard);
+inspectCard();
+const bridgeModes=[
+  ["full","Full passages","The reader sees four manually selected excerpts."],
+  ["short","Short extracts","Only the surname and three surname–answer pairs remain."],
+  ["rotate","Changed surname","The clue now names another candidate. The key follows the new surname."],
+  ["no_link","Missing clue","Without the first book the reader should return ? in both fields."],
+  ["no_target","Missing match","Without the matching book the reader should return ? in both fields."]
+];
+const bridgeRows=mode=>data.bridges.filter(r=>r.mode===mode);
+const bridgeCases=bridgeRows("full");
+const bridgeCount=mode=>hits(bridgeRows(mode),"joint")+"/"+bridgeCases.length;
+put("bridgeContrast","Both fields matched for "+bridgeCount("full")+" full passages and "+bridgeCount("short")+" short extracts. With the clue removed, "+bridgeCount("no_link")+" responses correctly abstained.");
+let bridgeIndex=0, condition=0;
+function inspectBridge() {
+  const [mode,,hint]=bridgeModes[condition], rows=bridgeRows(mode);
+  const row=rows.find(r=>r.id===bridgeCases[bridgeIndex].id);
+  put("bridgeSummary",hint+" Across these questions, "+hits(rows,"win")+"/"+rows.length+" letters matched and "+bridgeCount(mode)+" replies matched both fields.");
+  const result=el("bridgeJudgment");
+  result.replaceChildren();
+  for(const [field,label] of [["win","Letter"],["joint","Both fields"]]) add(result,"span",(row[field]?"✓ ":"× ")+label,"badge"+(row[field]?" ok":""));
+  add(result,"span",row.words+" evidence words · "+row.tokens+" prompt tokens").id="bridgeSize";
+  put("bridgeReply",row.reply);
+  put("bridgeExpected","Winner "+row.winner+"  ·  Answer "+row.answer);
+  put("bridgePrompt",row.prompt);
+}
+select("bridgeQuestion",bridgeCases.map((r,i)=>(i+1)+". "+r.prompt.split("\n")[0]),i=>bridgeIndex=i,inspectBridge);
+select("bridgeMode",bridgeModes.map(m=>m[1]),i=>condition=i,inspectBridge);
+inspectBridge();
+window.addEventListener("resize",plot);
+render();
+</script>
+</body>
+</html>

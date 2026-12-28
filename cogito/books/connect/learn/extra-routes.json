@@ -1,0 +1,50 @@
+{
+  "Annan miles": {
+    "first": {
+      "book": 8742,
+      "word": 27586,
+      "score": 4224,
+      "center": 15,
+      "text": "Firth, one of the Dumfries district of burghs. Pop. 3928.--The River _Annan_ is a stream 40 miles long running through the central division of Dumfriesshire, to which it gives the name"
+    },
+    "rival": {
+      "book": 6,
+      "word": 19295,
+      "score": 1984,
+      "center": 15,
+      "text": "a variety of sects in religion, politics, and philosophy. The territory of Morosofia is about 150 miles square. This brief sketch must content the reader for the present. I refer those"
+    }
+  },
+  "Niemen miles": {
+    "first": {
+      "book": 5836,
+      "word": 90743,
+      "score": 4960,
+      "center": 15,
+      "text": "whose rich, alluvial soil give forth abundant crops of cereals. Here, too, flows the Niemen, 500 miles in length, watering a basin 40,000 square miles in area and separating Poland from"
+    },
+    "rival": {
+      "book": 5836,
+      "word": 150996,
+      "score": 3808,
+      "center": 15,
+      "text": "from the Niemen in the north to Lomsha in the south, a distance of about 150 miles. Neither side was able to gain any decisive advantage, for both the offensive and"
+    }
+  },
+  "Yukon miles": {
+    "first": {
+      "book": 7970,
+      "word": 158616,
+      "score": 4384,
+      "center": 15,
+      "text": "knowledge was new. The explorers learned that the length of the great river Yukon is 2,044 miles, which makes it the third in length in the United States, the fourth in"
+    },
+    "rival": {
+      "book": 45,
+      "word": 26203,
+      "score": 4304,
+      "center": 15,
+      "text": "and the remainder easy. \"From Stewart River to the mouth of the Yukon is about 1,650 miles, and the only difficult place in all this distance is the part near the"
+    }
+  }
+}

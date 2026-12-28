@@ -1,0 +1,71 @@
+{
+  "model": {
+    "feature": "margin",
+    "threshold": 10,
+    "samples": 60,
+    "accepted": 13,
+    "correct": 12,
+    "digest": "23c07b2b20424af835d9445072ec357a070391834f55221bf9ebc9a8c81074ae"
+  },
+  "summaries": [
+    {
+      "mode": "raw",
+      "total": 30,
+      "correct": 6,
+      "wrong": 19,
+      "withheld": 5,
+      "grounded": 4
+    },
+    {
+      "mode": "manual",
+      "total": 30,
+      "correct": 14,
+      "wrong": 11,
+      "withheld": 5,
+      "grounded": 12
+    },
+    {
+      "mode": "single",
+      "total": 30,
+      "correct": 11,
+      "wrong": 12,
+      "withheld": 7,
+      "grounded": 8
+    },
+    {
+      "mode": "counts",
+      "total": 30,
+      "correct": 15,
+      "wrong": 12,
+      "withheld": 3,
+      "grounded": 13
+    },
+    {
+      "mode": "learned",
+      "total": 30,
+      "correct": 15,
+      "wrong": 12,
+      "withheld": 3,
+      "grounded": 13
+    },
+    {
+      "mode": "trusted",
+      "total": 30,
+      "correct": 10,
+      "wrong": 1,
+      "withheld": 19,
+      "grounded": 9
+    }
+  ],
+  "median_input_tokens": 31,
+  "median_plan_tokens": 48,
+  "median_combined_tokens": 78.5,
+  "unique_queries": 142,
+  "learned_keys": 61,
+  "matched_properties": 29,
+  "advice_changed_mappings": 8,
+  "advice_changed_lookups": 1,
+  "advice_changed_answers": 1,
+  "alternate_value_comparisons": 30,
+  "alternate_value_correct": 0
+}

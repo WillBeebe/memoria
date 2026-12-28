@@ -1,0 +1,203 @@
+{
+  "checkpoints": [
+    {
+      "books": 1,
+      "library_pin": "9df89e1ad2552bd1ae7d7b90cf72d213635f04a59b488d30c1e0d0a95531d086",
+      "text_bytes": 4332639,
+      "anchor_count": 25661,
+      "anchor_bytes": 410576,
+      "manifest_bytes": 45409,
+      "count_snapshot_bytes": 291,
+      "before_each_book_36_words": {
+        "correct_location_and_continuation": 0,
+        "wrong": 0,
+        "abstained": 1,
+        "candidate_visits": 0,
+        "pages_read": 0
+      },
+      "after_learning": {
+        "pages_correct": 1,
+        "first_page_probe_retained": true,
+        "eight_words": {
+          "correct_location_and_continuation": 0,
+          "wrong": 0,
+          "abstained": 1,
+          "candidate_visits": 0,
+          "pages_read": 0
+        },
+        "thirty_six_words": {
+          "correct_location_and_continuation": 1,
+          "wrong": 0,
+          "abstained": 0,
+          "candidate_visits": 3,
+          "pages_read": 3
+        },
+        "damaged_cue": {
+          "correct_location_and_continuation": 0,
+          "wrong": 0,
+          "abstained": 1,
+          "candidate_visits": 3,
+          "pages_read": 3
+        }
+      },
+      "fresh_replies_identical": true,
+      "held_out_word_length": {
+        "books": 1,
+        "training": 12,
+        "probes": 12,
+        "pin": "0e57b1d5bc6b1748be2665f2e06ec50c388fcc00f0ef3b1a4308ad60f974c665",
+        "context_bits": 1.4285613794165306,
+        "global_bits": 1.586433392956297,
+        "blind_bits": 1.5849625007211563
+      },
+      "cumulative_ingest_ms": 236.97788699999998,
+      "fresh_open_ms": 2.709193,
+      "fresh_reader_heap_bytes": 1428152,
+      "live_warm": {
+        "median_page_ns": 3570,
+        "p95_page_ns": 5440,
+        "median_36_word_ns": 12600,
+        "p95_36_word_ns": 18520
+      },
+      "fresh_warm": {
+        "median_page_ns": 3570,
+        "p95_page_ns": 5330,
+        "median_36_word_ns": 12590,
+        "p95_36_word_ns": 18560
+      }
+    },
+    {
+      "books": 1000,
+      "library_pin": "4195747322551fcae519e6247391cf381d938eec5749b0def5ce458fdfaa7cc9",
+      "text_bytes": 403053939,
+      "anchor_count": 2196648,
+      "anchor_bytes": 35146368,
+      "manifest_bytes": 4369733,
+      "count_snapshot_bytes": 410,
+      "before_each_book_36_words": {
+        "correct_location_and_continuation": 0,
+        "wrong": 3,
+        "abstained": 997,
+        "candidate_visits": 3345,
+        "pages_read": 3641
+      },
+      "after_learning": {
+        "pages_correct": 1000,
+        "first_page_probe_retained": true,
+        "eight_words": {
+          "correct_location_and_continuation": 160,
+          "wrong": 6,
+          "abstained": 834,
+          "candidate_visits": 1195,
+          "pages_read": 1260
+        },
+        "thirty_six_words": {
+          "correct_location_and_continuation": 957,
+          "wrong": 0,
+          "abstained": 43,
+          "candidate_visits": 7014,
+          "pages_read": 7607
+        },
+        "damaged_cue": {
+          "correct_location_and_continuation": 0,
+          "wrong": 0,
+          "abstained": 1000,
+          "candidate_visits": 6488,
+          "pages_read": 7061
+        }
+      },
+      "fresh_replies_identical": true,
+      "held_out_word_length": {
+        "books": 1000,
+        "training": 12000,
+        "probes": 12000,
+        "pin": "63c9ac1bd7f9d98092e1c0f1fe1b31fe02eed108da65f677e18f150acccb25a9",
+        "context_bits": 1.5184428777532017,
+        "global_bits": 1.5355549003236297,
+        "blind_bits": 1.5849625007211563
+      },
+      "cumulative_ingest_ms": 5326.799176000001,
+      "fresh_open_ms": 293.515738,
+      "fresh_reader_heap_bytes": 106372864,
+      "live_warm": {
+        "median_page_ns": 3470,
+        "p95_page_ns": 4760,
+        "median_36_word_ns": 13861,
+        "p95_36_word_ns": 146801
+      },
+      "fresh_warm": {
+        "median_page_ns": 3500,
+        "p95_page_ns": 4930,
+        "median_36_word_ns": 13880,
+        "p95_36_word_ns": 144591
+      }
+    },
+    {
+      "books": 10000,
+      "library_pin": "68054c309eb7ad9746903e6f3ec9a9cb5036fac588222ae199a14fc4dbebb12b",
+      "text_bytes": 3804780513,
+      "anchor_count": 20705711,
+      "anchor_bytes": 331291376,
+      "manifest_bytes": 41351489,
+      "count_snapshot_bytes": 438,
+      "before_each_book_36_words": {
+        "correct_location_and_continuation": 0,
+        "wrong": 36,
+        "abstained": 9964,
+        "candidate_visits": 147395,
+        "pages_read": 159076
+      },
+      "after_learning": {
+        "pages_correct": 10000,
+        "first_page_probe_retained": true,
+        "eight_words": {
+          "correct_location_and_continuation": 1467,
+          "wrong": 60,
+          "abstained": 8473,
+          "candidate_visits": 45047,
+          "pages_read": 46868
+        },
+        "thirty_six_words": {
+          "correct_location_and_continuation": 7918,
+          "wrong": 0,
+          "abstained": 2082,
+          "candidate_visits": 240681,
+          "pages_read": 259438
+        },
+        "damaged_cue": {
+          "correct_location_and_continuation": 0,
+          "wrong": 0,
+          "abstained": 10000,
+          "candidate_visits": 222942,
+          "pages_read": 240499
+        }
+      },
+      "fresh_replies_identical": true,
+      "held_out_word_length": {
+        "books": 10000,
+        "training": 120000,
+        "probes": 120000,
+        "pin": "6ecc90c07ed1fdf38e3202e18b13e8afd0696d12e5958e976abfe9fa8c627381",
+        "context_bits": 1.5223396580801527,
+        "global_bits": 1.5406702879710412,
+        "blind_bits": 1.5849625007211563
+      },
+      "cumulative_ingest_ms": 59737.32230800015,
+      "fresh_open_ms": 4870.277734,
+      "fresh_reader_heap_bytes": 887796576,
+      "live_warm": {
+        "median_page_ns": 4520,
+        "p95_page_ns": 5480,
+        "median_36_word_ns": 75810,
+        "p95_36_word_ns": 354821
+      },
+      "fresh_warm": {
+        "median_page_ns": 4950,
+        "p95_page_ns": 11360,
+        "median_36_word_ns": 84540,
+        "p95_36_word_ns": 383322
+      }
+    }
+  ],
+  "full_texts_verified": 10000
+}

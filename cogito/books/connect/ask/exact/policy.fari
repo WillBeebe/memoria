@@ -1,0 +1,33 @@
+fari 4
+
+# Missing and out-of-range observations fail validation on entry.
+type Quantity = Range<1,999999999>
+type Arity = Range<2,3>
+type Slot = Range<0,3>
+type Operation = Ascii<3,3>
+
+refrain beats(op: Operation, a: Quantity, b: Quantity) -> Bool ! {}
+    return match op
+        "min" -> a < b
+        "max" -> a > b
+        _ -> false
+    end
+end
+
+# A slot is one-based. Zero withholds the answer, including a tied best.
+export decision winner(op: Operation, count: Arity, a: Quantity, b: Quantity, c: Quantity) -> Slot ! {}
+    let first = beats(op, a, b) and (count == 2 or beats(op, a, c))
+    let second = beats(op, b, a) and (count == 2 or beats(op, b, c))
+    let third = count == 3 and beats(op, c, a) and beats(op, c, b)
+    return match first | second | third
+        true | _ | _ -> 1
+        _ | true | _ -> 2
+        _ | _ | true -> 3
+        _ | _ | _ -> 0
+    end
+end
+
+# The host counts identity matches and records the last one-based slot.
+export decision unique(matches: UInt, slot: UInt) -> UInt ! {}
+    return if matches == 1 then slot else 0
+end

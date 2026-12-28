@@ -1,0 +1,242 @@
+[
+  {
+    "id": "bridge01",
+    "ask": "In which city was the author of Penrod and Sam born?",
+    "link": "Booth Tarkington",
+    "source": {
+      "book": 951,
+      "quote": "PENROD AND SAM By Booth Tarkington"
+    },
+    "options": [
+      {
+        "book": 402,
+        "quote": "Richard Henry Dana was born at Cambridge, Massachusetts, on August 1, 1815.",
+        "answer": "Cambridge",
+        "surname": "Dana"
+      },
+      {
+        "book": 8914,
+        "quote": "Booth Tarkington was born in Indianapolis, Indiana, July 29, 1869.",
+        "answer": "Indianapolis",
+        "surname": "Tarkington"
+      },
+      {
+        "book": 2063,
+        "quote": "Herman Melville was born in New York on August 1,1819, and received his early education in that city.",
+        "answer": "New York",
+        "surname": "Melville"
+      }
+    ],
+    "correct": "B"
+  },
+  {
+    "id": "bridge02",
+    "ask": "Where was the author of Old Saint Paul's, a tale of the plague and the fire, born?",
+    "link": "William Harrison Ainsworth",
+    "source": {
+      "book": 727,
+      "quote": "OLD SAINT PAUL'S _A TALE OF THE PLAGUE AND THE FIRE_ BY WILLIAM HARRISON AINSWORTH"
+    },
+    "options": [
+      {
+        "book": 1043,
+        "quote": "Samuel Taylor Coleridge was born at Ottery St. Mary, in the county of Devon, on October 21, 1772.",
+        "answer": "Ottery St. Mary",
+        "surname": "Coleridge"
+      },
+      {
+        "book": 9180,
+        "quote": "Thomas Carlyle was born at Ecclefechan, in a house still standing,",
+        "answer": "Ecclefechan",
+        "surname": "Carlyle"
+      },
+      {
+        "book": 2786,
+        "quote": "William Harrison Ainsworth was born in King Street, Manchester, February 4, 1805,",
+        "answer": "Manchester",
+        "surname": "Ainsworth"
+      }
+    ],
+    "correct": "C"
+  },
+  {
+    "id": "bridge03",
+    "ask": "Lady Mary Loyd translated the prose work Carmen. In which city was its author born?",
+    "link": "Prosper Merimee",
+    "source": {
+      "book": 3075,
+      "quote": "CARMEN by Prosper Merimee Translated by Lady Mary Loyd"
+    },
+    "options": [
+      {
+        "book": 794,
+        "quote": "Prosper Merimee was born in Paris on September 23, 1803.",
+        "answer": "Paris",
+        "surname": "Merimee"
+      },
+      {
+        "book": 5067,
+        "quote": "Maurice Maeterlinck was born in Ghent, Belgium, August 29, 1862.",
+        "answer": "Ghent",
+        "surname": "Maeterlinck"
+      },
+      {
+        "book": 2311,
+        "quote": "Alphonse Daudet was born at Nimes on the 13th of May, 1840.",
+        "answer": "Nimes",
+        "surname": "Daudet"
+      }
+    ],
+    "correct": "A"
+  },
+  {
+    "id": "bridge04",
+    "ask": "Which work was written by the poet born in Portland, Maine, on February 27, 1807?",
+    "link": "Henry Wadsworth Longfellow",
+    "source": {
+      "book": 8268,
+      "quote": "Henry Wadsworth Longfellow was born in Portland, Maine, February 27, 1807,"
+    },
+    "options": [
+      {
+        "book": 136,
+        "quote": "SWORD BLADES AND POPPY SEED by Amy Lowell",
+        "answer": "Sword Blades and Poppy Seed",
+        "surname": "Lowell"
+      },
+      {
+        "book": 1120,
+        "quote": "SAPPHO ONE HUNDRED LYRICS BY BLISS CARMAN",
+        "answer": "Sappho One Hundred Lyrics",
+        "surname": "Carman"
+      },
+      {
+        "book": 294,
+        "quote": "THE GOLDEN LEGEND BY HENRY WADSWORTH LONGFELLOW",
+        "answer": "The Golden Legend",
+        "surname": "Longfellow"
+      }
+    ],
+    "correct": "C"
+  },
+  {
+    "id": "bridge05",
+    "ask": "Which travel account was written by the author born in Bombay on December 30, 1865?",
+    "link": "Rudyard Kipling",
+    "source": {
+      "book": 6581,
+      "quote": "Rudyard Kipling was born at Bombay on the 30th of December, 1865."
+    },
+    "options": [
+      {
+        "book": 7287,
+        "quote": "SOME RAMBLING NOTES OF AN IDLE EXCURSION by Mark Twain",
+        "answer": "Some Rambling Notes of an Idle Excursion",
+        "surname": "Twain"
+      },
+      {
+        "book": 1049,
+        "quote": "LETTERS OF TRAVEL (1892-1913) BY RUDYARD KIPLING",
+        "answer": "Letters of Travel",
+        "surname": "Kipling"
+      },
+      {
+        "book": 930,
+        "quote": "THE JOURNAL OF A VOYAGE TO LISBON by Henry Fielding",
+        "answer": "The Journal of a Voyage to Lisbon",
+        "surname": "Fielding"
+      }
+    ],
+    "correct": "B"
+  },
+  {
+    "id": "bridge06",
+    "ask": "Which novel was written by the author born at Landport in Portsea on February 7, 1812?",
+    "link": "Charles Dickens",
+    "source": {
+      "book": 3334,
+      "quote": "Charles Dickens was born at Landport in Portsea, on the 7th of February, 1812."
+    },
+    "options": [
+      {
+        "book": 1388,
+        "quote": "GREAT EXPECTATIONS [1867 Edition] by Charles Dickens",
+        "answer": "Great Expectations",
+        "surname": "Dickens"
+      },
+      {
+        "book": 1585,
+        "quote": "THE MOONSTONE A Romance by Wilkie Collins",
+        "answer": "The Moonstone",
+        "surname": "Collins"
+      },
+      {
+        "book": 682,
+        "quote": "TESS OF THE D'URBERVILLES A Pure Woman Faithfully presented by THOMAS HARDY",
+        "answer": "Tess of the d'Urbervilles",
+        "surname": "Hardy"
+      }
+    ],
+    "correct": "A"
+  },
+  {
+    "id": "bridge07",
+    "ask": "What was the birthplace of the author of The Oregon Trail?",
+    "link": "Francis Parkman",
+    "source": {
+      "book": 123,
+      "quote": "THE OREGON TRAIL by Francis Parkman, Jr."
+    },
+    "options": [
+      {
+        "book": 1089,
+        "quote": "Sidney Lanier was born in Macon, Ga., February 3, 1842.",
+        "answer": "Macon",
+        "surname": "Lanier"
+      },
+      {
+        "book": 2006,
+        "quote": "Francis Parkman was born in Boston on September 16, 1822.",
+        "answer": "Boston",
+        "surname": "Parkman"
+      },
+      {
+        "book": 6447,
+        "quote": "Walt Whitman was born at West Hills, Long Island, May 30, 1819,",
+        "answer": "West Hills",
+        "surname": "Whitman"
+      }
+    ],
+    "correct": "B"
+  },
+  {
+    "id": "bridge08",
+    "ask": "Which autobiographical work was written by the author born in Beverly, Massachusetts, in 1826?",
+    "link": "Lucy Larcom",
+    "source": {
+      "book": 6494,
+      "quote": "Lucy Larcom was born in Beverly, Mass., in 1826."
+    },
+    "options": [
+      {
+        "book": 2677,
+        "quote": "A NEW ENGLAND GIRLHOOD OUTLINED FROM MEMORY By LUCY LARCOM",
+        "answer": "A New England Girlhood",
+        "surname": "Larcom"
+      },
+      {
+        "book": 2836,
+        "quote": "THE STORY OF MY LIFE By Helen Keller",
+        "answer": "The Story of My Life",
+        "surname": "Keller"
+      },
+      {
+        "book": 9865,
+        "quote": "All the Days of My Life: An Autobiography The Red Leaves of a Human Heart By Amelia E. Barr",
+        "answer": "All the Days of My Life",
+        "surname": "Barr"
+      }
+    ],
+    "correct": "A"
+  }
+]

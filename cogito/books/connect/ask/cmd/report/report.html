@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Can Cogito plan from a question? · Memoria</title>
+<style>
+:root{--paper:#f7f4e9;--ink:#132e28;--muted:#52655d;--rule:#c8cfc1;--mint:#95e4c8;--gold:#ffbf83;--rust:#a24324;--mono:ui-monospace,"Liberation Mono",monospace;--serif:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);margin:0;font:16px/1.48 system-ui,sans-serif}
+main{max-width:1120px;margin:auto;padding:24px 34px}
+header,footer,.row,.controls,.tabs,.legend,.tags,.stage{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header,footer,.label{font:12px/1.4 var(--mono);letter-spacing:.075em;text-transform:uppercase}
+header{padding-bottom:15px;border-bottom:1px solid var(--ink)}
+header strong{font-size:15px;display:flex;align-items:center;gap:12px;letter-spacing:.16em}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font:normal 35px/1.08 var(--serif);letter-spacing:-.035em}
+h1{font-size:clamp(37px,5.2vw,64px);margin:26px 0 10px;text-wrap:balance}
+h3{font-size:clamp(23px,2.6vw,31px);line-height:1.22;max-width:960px;margin:17px 0 8px}
+em{color:#27735b}
+p{color:var(--muted)}
+.lead{font-size:17px;max-width:900px;margin-bottom:22px}
+button,select{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
+button{padding:8px 12px;border-radius:7px;font-size:14px;font-weight:600}
+button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #cb7336;outline-offset:3px}
+.label{color:var(--rust);font-weight:600}
+.panel{color:var(--paper);background:#142d27;border-radius:16px;padding:23px 27px}
+.panel .label{color:#c2d6cd}
+.tabs{gap:6px}
+.settings{display:flex;justify-content:space-between;gap:15px 25px}
+#models button[aria-pressed=true]{border-color:#d1cbff;color:#d1cbff;background:#2d4344}
+@media(max-width:1010px){.settings .row{flex-direction:column;align-items:flex-start;gap:7px}}
+.tabs button{display:flex;align-items:center;gap:9px;line-height:1.3;background:#213e36;border:1px solid transparent;color:#e9f1e9}
+.tabs span{font:13px var(--mono);opacity:.9}
+.tabs button:hover,.budget:hover{background:#33564c}
+.tabs button[aria-pressed=true]{border-color:var(--mint);background:#26473d;color:var(--mint)}
+.layout{display:grid;grid-template-columns:minmax(0,1.95fr) minmax(246px,1fr);gap:36px;border-top:1px solid #ffffff30;margin-top:18px;padding-top:16px}
+.columns{display:grid;grid-template-columns:minmax(115px,1.6fr) repeat(3,minmax(44px,.55fr)) minmax(85px,1.6fr) 57px;gap:8px;align-items:center;text-align:right;width:100%;padding:10px 12px}
+.columns>:first-child{text-align:left}
+.head{font-size:12px;padding-block:0 7px;color:#c1d6cd}
+.head>:last-child{grid-column:5/-1}
+.budget{font-weight:500;border:1px solid transparent;color:#dceae2;padding-block:5px;min-height:33px}
+.family{font:11px/1.25 var(--mono);letter-spacing:.055em;text-transform:uppercase;color:#a8c6b9;padding:8px 0 3px 12px}
+.family:first-child{padding-top:1px}
+#modelScores{margin-top:18px;padding-top:14px;border-top:1px solid #ffffff30}
+#modelScores table{width:100%;font:13px var(--mono);margin-top:6px}
+#modelScores th,#modelScores td{text-align:right;font-weight:400;padding:3px 0}
+#modelScores th:first-child{text-align:left}
+#modelScores thead{color:#c2d6cd;font:12px system-ui,sans-serif}
+#modelScores .highlight{color:var(--mint)}
+#planNote{font-size:13px;margin:7px 0}
+#planNote:empty{display:none}
+
+.budget[aria-pressed=true]{background:#254b3f;border-color:#6f9e8a;color:white}
+.budget .number{font:14px var(--mono)}
+.budget strong{font:600 14px var(--mono);color:var(--mint)}
+.track{display:flex;height:10px;border-radius:3px;overflow:hidden;background:#ffffff24}
+.track i,.legend i{display:inline-block;background:var(--mint)}
+.track i+ i,.legend .other{background:var(--gold)}
+.control .budget{background:#ffffff08}
+.control .budget span:first-child{color:#ffcea7}
+.legend{font-size:13px;justify-content:flex-start;gap:6px 17px;color:var(--muted)}
+.legend i{width:10px;height:10px;border-radius:2px;margin-right:6px}
+.panel .legend{color:#c2d6cd;margin:11px 0 0 12px;font-size:12px}
+#summary{border-left:1px solid #ffffff30;padding-left:25px}
+#summary strong{font:42px/1.2 var(--serif);color:var(--mint);font-variant-numeric:lining-nums}
+#summary .row{font-size:14px;gap:4px}
+#summary .row+.row{border-top:1px solid #ffffff22;padding:6px 0;color:#e0eae3}
+#summary .row b{font:16px var(--mono);color:var(--mint)}
+#summary p{color:#c8dcd2;font-size:13px;margin-top:9px}
+#scope{border-top:1px solid #ffffff30;padding-top:13px;margin-top:16px;color:#d2dfd7;font-size:14px}
+.info{margin:16px 0 27px;display:grid;grid-template-columns:1fr 1fr;gap:30px;font-size:14px}
+.info strong{color:var(--ink)}
+.explore{border-top:1px solid var(--ink);padding-top:22px}
+.controls{gap:6px;min-width:0;flex-wrap:nowrap}
+select,.arrow{border:1px solid #b7c2b6;border-radius:7px;font-size:14px;height:39px;padding:5px 9px;background:#fcfaf1;min-width:0}
+.arrow{font-size:19px;width:39px;padding:2px;flex:none}
+.arrow:hover,.index button:hover{border-color:var(--ink)}
+#question{width:260px}
+.index{display:grid;grid-template-columns:repeat(12,1fr);gap:5px;margin:18px 0 10px}
+.index button{display:flex;align-items:center;justify-content:center;gap:5px;padding:8px 0;border-radius:5px;font:14px var(--mono);border:1px solid transparent}
+.index button[aria-pressed=true]{outline:2px solid var(--ink);outline-offset:-2px;font-weight:700}
+.index button[aria-pressed=true]:focus-visible{box-shadow:0 0 0 3px #cb7336}
+.ok{background:#d1e8db;color:#174637}
+.alt{background:#fbe7bf;color:#74440d}
+.miss{background:#efd8c8;color:#793517}
+.skip{background:#e1e3da;color:#47524d}
+.legend b{margin-right:4px;font:700 14px var(--mono)}
+.legend .ok,.legend .alt,.legend .miss,.legend .skip{background:none}
+.tags{gap:7px;justify-content:flex-start;margin:9px 0 20px}
+.badge{font-size:13px;font-weight:550;border-radius:5px;padding:4px 9px}
+#size{font:12px/1.5 var(--mono);color:var(--muted);margin-left:auto}
+.step{position:relative;padding:0 0 24px 39px}
+.step::before{content:"";position:absolute;left:13px;top:26px;bottom:0;border-left:1px solid #9cb3a5}
+.step:last-child::before{display:none}
+.stage{font-weight:600;justify-content:flex-start;line-height:1.25;margin-bottom:11px;gap:6px 14px;min-height:27px}
+.stage .count{position:absolute;top:0;left:0;width:27px;border-radius:50%;color:var(--paper);background:var(--ink);font:700 13px/27px var(--mono);text-align:center}
+.stage small{font-size:13px;color:var(--muted);font-weight:450}
+.step:last-child{padding-bottom:5px}
+.boxes{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+.box{padding:14px 16px;min-width:0;overflow-wrap:anywhere;border-radius:9px;background:#e7eee4}
+.box .label{display:block;color:#2b6753;font-size:11px;margin-bottom:6px}
+.box p{color:var(--ink);font:19px/1.38 var(--serif);white-space:pre-wrap}
+.box small{display:block;font-size:13px;color:var(--muted);margin-top:10px}
+#queries .box{background:#fdfbf3;border:1px solid #ced4c6}
+#queries p{font:15px/1.4 system-ui,sans-serif}
+#evidence p{font-size:17px}
+#evidence strong{display:block;font:25px/1.3 var(--serif);margin-bottom:6px}
+#result .box{border:1px solid #cbd9ca}
+#result .box+ .box{background:#efeade;border-color:#ded7c8}
+#result .box+ .box .label{color:var(--rust)}
+details{margin-top:10px}
+summary{font-weight:600;color:#2b6753;cursor:pointer;font-size:14px}
+.raw{margin-top:10px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.raw div{min-width:0}
+pre{font:13px/1.55 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere;margin:4px 0;padding:14px;background:#edece2;border-radius:7px}
+footer{border-top:1px solid var(--rule);margin-top:19px;padding:14px 0;color:var(--muted);letter-spacing:0}
+@media(max-width:940px){
+ main{padding:20px}.layout{gap:19px}.panel{padding:20px}#summary{padding-left:17px}.columns{padding-inline:7px;gap:5px;grid-template-columns:minmax(115px,1.5fr) repeat(3,minmax(39px,.5fr)) minmax(50px,1.3fr) 50px}
+ .budget,.budget .number,.budget strong{font-size:13px}#question{width:210px}
+}
+@media(max-width:790px){
+ .layout{grid-template-columns:1fr;gap:14px}#summary{border-left:none;border-top:1px solid #ffffff30;padding:12px 0 0;display:grid;gap:7px 20px;grid-template-columns:1fr 1fr}
+ #modelScores{grid-column:1/-1;margin-top:6px}#summary .row+.row{border-top:none;padding:0}#summary .label,#summary p{grid-column:1/-1;margin:0}#summary strong{font-size:27px}
+ .columns{grid-template-columns:minmax(120px,1.4fr) repeat(3,minmax(41px,.55fr)) minmax(60px,1.6fr) 50px}
+ .index{grid-template-columns:repeat(9,1fr)}.controls{width:100%}#question{flex:1;width:0}
+ .info{gap:16px}.tabs button{font-size:13px}
+}
+@media(max-width:590px){
+ main{padding:15px}.small{display:none}header,footer{font-size:10px}h1{margin-top:21px}h2{font-size:30px}.lead{font-size:15px;margin-bottom:18px}
+ .settings{display:grid;grid-template-columns:1fr;gap:10px}
+ .settings .row{align-items:stretch}
+ #models,#panels:has(button:nth-child(4)){grid-template-columns:repeat(2,1fr)}
+ .panel{padding:15px 12px}.panel .label{font-size:11px}.tabs{width:100%;gap:4px;display:grid;grid-template-columns:repeat(3,1fr)}
+ .tabs button{font-size:12px;justify-content:center;gap:5px;padding:9px 3px}.tabs span{font-size:12px}
+ .layout{margin-top:12px;padding-top:12px}.columns{padding-inline:6px;gap:4px;grid-template-columns:minmax(78px,1.45fr) repeat(3,minmax(34px,.55fr)) 46px}
+ .head{font-size:11px}.head>:last-child{grid-column:5}.budget{position:relative;margin-bottom:5px;padding-block:9px 12px}
+ .family{padding:7px 0 4px 6px;font-size:10px}.budget,.budget .number,.budget strong{font-size:12px}.track{position:absolute;left:6px;right:6px;bottom:3px;height:4px}
+ #modelScores{margin-top:12px}.panel .legend{margin:9px 0 0 6px;font-size:11px;gap:7px}#summary{display:block}#summary .row{font-size:13px}#summary .row+.row{padding:3px 0}#summary p{margin-top:6px}
+ #scope{font-size:13px;margin-top:12px;padding-top:11px}.info,.raw{grid-template-columns:1fr;gap:9px}.info{font-size:13px;margin-bottom:22px}
+ .explore{padding-top:17px}.controls{flex-wrap:wrap;gap:5px}.arrow{width:35px}#budget{width:100%}
+ .index{grid-template-columns:repeat(6,1fr)}.index button{gap:3px;font-size:12px}.legend{font-size:12px;gap:6px 12px}
+ .tags{margin-bottom:15px}.badge{font-size:12px}#size{width:100%;margin-left:0}.step{padding-left:32px;padding-bottom:19px}.stage{font-size:15px;gap:4px 13px}.stage small{font-size:12px}
+ .boxes{grid-template-columns:1fr;gap:7px}.box{padding:11px 13px}.box p{font-size:17px}#evidence p{font-size:16px}
+}
+</style>
+</head>
+<body>
+<main>
+<header><strong><svg width="32" height="27" viewBox="0 0 32 27" aria-hidden="true"><path stroke="currentColor" stroke-width="4" d="M3 3v21M10 7v17M17 1v23"/><path stroke="#b55225" stroke-width="5" d="M22 5l6 19"/></svg>MEMORIA</strong><span>Cogito <span class="small">research </span>/ Books</span></header>
+<h1>Can Cogito plan <em>from a question?</em></h1>
+<p class="lead">A fresh Cogito chooses what to ask Memoria. Fari uses the results to select an answer. How much instruction does the planner need when it sees <strong>zero words from the books</strong>?</p>
+<section class="panel" aria-label="Compare prompt lengths">
+  <div class="settings">
+    <div class="row"><span class="label">Planner</span><div id="models" class="tabs" role="group" aria-label="Planner model"></div></div>
+    <div class="row"><span class="label">Question set</span><div id="panels" class="tabs" role="group" aria-label="Question set"></div></div>
+  </div>
+  <div class="layout">
+    <div>
+      <div class="columns head" aria-hidden="true"><span>Prompt</span><span>Input</span><span>Output</span><span>Total</span><span>Exact</span></div>
+      <div id="budgets" role="group" aria-label="Select a prompt and compare median token counts"></div>
+      <div class="legend"><span><i></i>Exact with all sources</span><span><i class="other"></i>Exact with other sources</span></div>
+    </div>
+    <div id="summary" aria-live="polite">
+      <div class="label" id="chosen"></div>
+      <div class="row"><span>Exact answers</span><strong id="exact"></strong></div>
+      <div class="row"><span>Exact with all sources</span><b id="grounded"></b></div>
+      <div class="row"><span>Correct operation and query count</span><b id="plans"></b></div>
+      <div class="row"><span>Abstained</span><b id="abstain"></b></div>
+      <p id="condition"></p>
+      <div id="modelScores">
+        <div class="label">Exact answers by model</div>
+        <table aria-label="Exact answers with this plan on each question set">
+          <thead><tr><th scope="col">Planner</th><th scope="col">Earlier</th><th scope="col">New</th></tr></thead>
+          <tbody id="comparison"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+  <p id="scope"></p>
+</section>
+<div class="info">
+  <p><strong>Reading the table.</strong> Input, output and total each show median tokens per call. Input includes the chat wrapper. Output counts the model’s reply. <span id="controlNote"></span></p>
+  <p id="scoring"></p>
+</div>
+<section class="explore" aria-label="Inspect a recorded question">
+  <div class="row">
+    <h2>Follow one question</h2>
+    <div class="controls">
+      <button class="arrow" id="prev" aria-label="Previous question">←</button>
+      <select id="question" aria-label="Select question"></select>
+      <button class="arrow" id="next" aria-label="Next question">→</button>
+      <select id="budget" aria-label="Change prompt for this question"></select>
+    </div>
+  </div>
+  <div class="index" id="index" role="group" aria-label="Question outcomes"></div>
+  <div class="legend"><span><b class="ok">✓</b>Exact with sources</span><span><b class="alt">≈</b>Exact with other sources</span><span><b class="miss">×</b>Miss</span><span><b class="skip">–</b>Abstained</span></div>
+  <div aria-live="polite"><h3 id="ask"></h3><div class="tags"><span id="status"></span><span id="size"></span></div></div>
+  <div class="step">
+    <div class="stage"><span class="count">1</span><span id="planner"></span><small id="operation"></small></div>
+    <div id="queries" class="boxes"></div>
+    <details><summary>Inspect the user message and model reply</summary>
+      <p id="planNote"></p>
+      <div class="raw">
+        <div><span class="label">User message</span><pre id="prompt"></pre></div>
+        <div><span class="label">Raw model reply</span><pre id="reply"></pre></div>
+      </div>
+    </details>
+  </div>
+  <div class="step">
+    <div class="stage"><span class="count">2</span>Memoria <small id="sourceNote"></small></div>
+    <div id="evidence" class="boxes"></div>
+  </div>
+  <div class="step">
+    <div class="stage"><span class="count">3</span>Fari <small>Decision from the retrieved records</small></div>
+    <div id="result" class="boxes">
+      <div class="box"><span class="label">Returned answer</span><p id="answer"></p><small id="subject"></small></div>
+      <div class="box"><span class="label">Answer key</span><p id="expected"></p></div>
+    </div>
+  </div>
+</section>
+<footer><span>Memoria / Question planning</span><span>Recorded trials · Offline replay</span></footer>
+</main>
+<script>
+"use strict";
+const data=__DATA__;
+const el=id=>document.getElementById(id);
+const put=(id,text)=>el(id).textContent=text;
+function add(node,tag,text,style=""){
+  const item=document.createElement(tag);
+  item.className=style;
+  item.textContent=text;
+  node.append(item);
+  return item;
+}
+function button(node,text,onClick,style=""){
+  const b=add(node,"button",text,style);
+  b.onclick=onClick;
+  return b;
+}
+function median(values){
+  values.sort((a,b)=>a-b);
+  const n=values.length;
+  return (values[(n-1)>>1]+values[n>>1])/2;
+}
+const panelNames={previous:"Earlier",new:"New",authors:"Authors",validation:"Validation"};
+const budgetNames={
+  bare:"Question only",brief:"Brief",short:"Short",guide:"Guide",full:"Detailed",
+  fields:"Fields only",hint:"Fields + hint",details:"Fields + detail",
+  alias_fields:"Aliases only",alias_hint:"Aliases + hint",alias_details:"Aliases + detail",
+  reference:"4B control"
+};
+const families=[
+  ["Free-form queries",["bare","brief","short","guide","full"]],
+  ["Shared property",["fields","hint","details"]],
+  ["Same plans with search aliases",["alias_fields","alias_hint","alias_details"]],
+  ["Handwritten search clues",["reference"]]
+];
+const isField=key=>families[1][1].includes(key)||key.startsWith("alias_");
+const name=id=>budgetNames[id]||id.replaceAll("_"," ");
+const modelNames={"qwen3:4b":"Qwen3 4B","qwen3:30b-a3b":"Qwen3 30B A3B"};
+const models=Object.keys(modelNames).filter(model=>data.some(r=>r.model===model));
+const booksMatched=r=>r.correct&&r.grounded;
+const count=(rows,match)=>rows.filter(match).length;
+const caption=n=>n===1?"1 query":n+" queries";
+function summarize(rows){
+  return {
+    rows, n:rows.length, exact:count(rows,r=>r.correct), grounded:count(rows,booksMatched),
+    plans:count(rows,r=>r.plan_ok), abstained:count(rows,r=>r.abstained),
+    input:median(rows.map(r=>r.tokens)), output:median(rows.map(r=>r.generated)),
+    total:median(rows.map(r=>r.tokens+r.generated))
+  };
+}
+const modelButtons=new Map(),tabButtons=new Map(),budgetButtons=new Map();
+let groups,initial,panel,budget,summary,position=0;
+for(const key of models){
+  const b=button(el("models"),modelNames[key]||key||"Qwen3",()=>chooseModel(key));
+  modelButtons.set(key,b);
+}
+function chooseModel(model){
+  for(const [id,b] of modelButtons)b.setAttribute("aria-pressed",id===model);
+  const cohort=data.filter(r=>r.model===model);
+  groups=new Map();
+  el("panels").replaceChildren();
+  tabButtons.clear();
+  for(const key of Object.keys(panelNames)){
+    const rows=cohort.filter(r=>r.panel===key);
+    if(!rows.length)continue;
+    const sets=[...new Set(rows.map(r=>r.budget))].map(key=>({
+      key,...summarize(rows.filter(r=>r.budget===key))
+    }));
+    sets.sort((a,b)=>(a.key==="reference")-(b.key==="reference")||a.input-b.input);
+    groups.set(key,sets);
+    const b=button(el("panels"),panelNames[key],()=>choosePanel(key));
+    add(b,"span",sets[0].n);
+    tabButtons.set(key,b);
+  }
+  initial=groups.has("previous")?best("previous"):null;
+  choosePanel(groups.has(panel)?panel:groups.keys().next().value);
+}
+function best(key){
+  return groups.get(key).filter(s=>s.key!=="reference").reduce((a,b)=>b.exact>a.exact?b:a);
+}
+function budgetButton(s,options){
+  const node=s.key==="reference"?add(el("budgets"),"div","","control"):el("budgets");
+  const b=button(node,"",()=>chooseBudget(s.key),"columns budget");
+  add(b,"span",name(s.key));
+  for(const v of [s.input,s.output,s.total])add(b,"span",v,"number");
+  const track=add(b,"span","","track");
+  for(const v of [s.grounded,s.exact-s.grounded])add(track,"i","").style.width=100*v/s.n+"%";
+  add(b,"strong",s.exact+"/"+s.n);
+  b.setAttribute("aria-label",name(s.key)+", median tokens "+s.input+" input, "+s.output+" output, "+s.total+" total. "+s.exact+" of "+s.n+" exact answers. "+s.grounded+" also match all sources.");
+  budgetButtons.set(s.key,b);
+  options.append(new Option(name(s.key),s.key));
+}
+function choosePanel(key){
+  panel=key;
+  for(const [id,b] of tabButtons)b.setAttribute("aria-pressed",id===panel);
+  el("budgets").replaceChildren();
+  el("budget").replaceChildren();
+  budgetButtons.clear();
+  for(const [family,keys] of families){
+    const group=groups.get(panel).filter(s=>keys.includes(s.key));
+    if(!group.length)continue;
+    const title=keys.includes("reference")?"Control":panel==="validation"?"Validation":isField(keys[0])?"Exploratory":"Original";
+    const label=title+" · "+family;
+    add(el("budgets"),"div",label,"family");
+    const options=add(el("budget"),"optgroup","");
+    options.label=label;
+    for(const s of group)budgetButton(s,options);
+  }
+  const source=panel==="authors";
+  put("controlNote",budgetButtons.has("reference")?"The 4B control uses handwritten search clues.":"Search and decision steps use no additional model calls.");
+  const text=el("scoring");
+  text.replaceChildren();
+  add(text,"strong","Scoring. ");
+  add(text,"span",source
+    ?"An exact answer needs the right operation, one query, the surname and the city or title. The stricter score also requires both reference books."
+    :"The operation, query count, every number and the winning option must match. The stricter score also requires each reference book and word position.");
+  if(panel==="validation"){
+    put("scope","Fields + detail and Aliases + detail were selected before validation. This set uses new questions with Qwen3 4B only.");
+  }else if(source){
+    put("scope","The author questions use 32 previously selected passages. Five model writers extracted records from those passages with a rule for recognizing birth notices.");
+  }else{
+    const target=Math.ceil(.9*groups.get(panel)[0].n);
+    const followup=groups.get(panel).some(s=>isField(s.key));
+    const note=followup?" The shared property and alias tests are exploratory on previously seen questions.":"";
+    put("scope","Memoria searched 10,000 books. The 90% target requires "+target+" exact answers."+note);
+  }
+  const fallback=panel==="validation"?"details":initial?.key;
+  const keyToShow=[budget,budget?.replace("alias_",""),fallback].find(k=>budgetButtons.has(k));
+  chooseBudget(keyToShow||groups.get(panel)[0].key);
+}
+function compareModels(key){
+  const body=el("comparison");
+  body.replaceChildren();
+  el("modelScores").hidden=panel==="authors"||panel==="validation"||key==="reference";
+  if(el("modelScores").hidden)return;
+  for(const model of models){
+    const tr=add(body,"tr","",model===summary.rows[0].model?"highlight":"");
+    add(tr,"th",model==="qwen3:4b"?"4B":"30B").scope="row";
+    for(const set of ["previous","new"]){
+      const peers=data.filter(r=>r.model===model&&r.panel===set&&r.budget===key);
+      add(tr,"td",peers.length?count(peers,r=>r.correct)+"/"+peers.length:"—");
+    }
+  }
+}
+function chooseBudget(key){
+  const current=summary?.rows[position];
+  budget=key;
+  summary=groups.get(panel).find(s=>s.key===key);
+  const rows=summary.rows;
+  for(const [id,b] of budgetButtons)b.setAttribute("aria-pressed",id===key);
+  el("budget").value=key;
+  put("chosen",name(key));
+  compareModels(key);
+  put("exact",summary.exact+" / "+summary.n);
+  put("grounded",summary.grounded);
+  put("plans",summary.plans);
+  put("abstain",summary.abstained);
+  const notes={
+    bare:"The user message contains only the question. A shared output format specifies the available operations and search fields.",
+    brief:"A brief instruction asks for a separate search for each option, in order.",
+    short:"The instructions explain the two numeric operations and ask for the event and unit in each query.",
+    guide:"The guide also explains how to request a birthplace or title and how to search for dates.",
+    fields:"The model sees only the question. The response format asks for subjects, a shared property and a selection.",
+    hint:"A hint asks for subjects in order, their shared event or unit, and what to select.",
+    details:"The instructions describe ordering, events and units, and how to select dates, measurements, titles or birthplaces.",
+    reference:"The earlier Qwen3 4B control used handwritten search clues. The model chose only the operation. Both model views show that same assisted run."
+  };
+  const alias=key.startsWith("alias_");
+  const plan=key.replace("alias_","");
+  const extra=alias?(panel==="authors"
+    ?" The software joins identifying fragments into one search."
+    :" The search reuses this plan with aliases such as “born” for “birth date” and estimated units."):"";
+  put("condition",(notes[plan]||"Inspect the user message below.")+extra);
+  const at=rows.findIndex(r=>r.id===current?.id&&r.panel===current?.panel);
+  el("index").replaceChildren();
+  el("question").replaceChildren();
+  rows.forEach((r,i)=>{
+    const [style,icon,label]=outcome(r);
+    const b=button(el("index"),i+1,()=>chooseQuestion(i),style);
+    add(b,"span",icon);
+    b.title=r.question;
+    b.setAttribute("aria-label","Question "+(i+1)+", "+label+". "+r.question);
+    el("question").add(new Option((i+1)+". "+r.question,String(i)));
+  });
+  chooseQuestion(at<0?0:at);
+}
+function outcome(r){
+  if(booksMatched(r))return ["ok","✓","Exact with all sources"];
+  if(r.correct)return ["alt","≈","Exact with other sources"];
+  if(r.abstained)return ["skip","–","Abstained"];
+  return ["miss","×","Miss"];
+}
+function chooseQuestion(index){
+  const rows=summary.rows;
+  position=(index+rows.length)%rows.length;
+  const r=rows[position],reference=r.budget==="reference";
+  const [style,icon,label]=outcome(r);
+  el("question").value=position;
+  [...el("index").children].forEach((b,i)=>b.setAttribute("aria-pressed",i===position));
+  put("ask",r.question);
+  el("status").className="badge "+style;
+  put("status",icon+" "+label);
+  put("size",r.tokens+" input + "+r.generated+" output · "+(r.tokens+r.generated)+" tokens");
+  put("planner",reference?"Qwen3 4B and handwritten clues":"Cogito");
+  const queries=r.queries||[];
+  const op=r.operation||"No operation";
+  const state=r.plan_ok?"Operation and query count match":"Plan check failed";
+  put("operation",op+" · "+caption(queries.length)+" · "+state);
+  const list=el("queries");
+  list.replaceChildren();
+  if(!queries.length)add(list,"p","No search queries available.");
+  queries.forEach((q,i)=>{
+    const box=add(list,"div","","box");
+    add(box,"span",(reference?"Supplied clue ":"Query ")+String.fromCharCode(65+i),"label");
+    add(box,"p",q||"Empty request");
+  });
+  const alias=r.budget.startsWith("alias_");
+  put("planNote",isField(r.budget)
+    ?"The software compiles queries from the subjects, property and selection in the reply."+(alias?" This run applies search aliases to the same saved plan.":"")
+    :reference?"The model chose the operation. The search clues were supplied separately.":"");
+  put("prompt",r.prompt||"Message unavailable");
+  put("reply",r.reply||"No reply");
+  const records=r.evidence||[];
+  const evidence=el("evidence");
+  evidence.replaceChildren();
+  const indexed=records.some(e=>e&&e.book>0&&e.word>=0);
+  put("sourceNote",indexed?"Retrieved passages · Word indices start at zero":"Retrieved records");
+  if(!records.length)add(evidence,"p","No records returned for this plan.");
+  records.forEach((item,i)=>{
+    const e=item||{};
+    const box=add(evidence,"div","","box");
+    let address=e.book>0?"Book "+e.book:"No book";
+    if(e.book>0&&e.word>=0)address+=" · Word "+e.word;
+    add(box,"span",String.fromCharCode(65+i)+" · "+address,"label");
+    add(box,"strong",e.value||"No value");
+    if(e.text)add(box,"p",e.text);
+    if(e.expected_book>0||e.expected_value){
+      const key=["Reference"];
+      if(e.expected_book>0)key.push("Book "+e.expected_book);
+      if(e.expected_value)key.push(e.expected_value);
+      add(box,"small",key.join(" · "));
+    }
+  });
+  put("answer",r.answer||(r.abstained?"Withheld":"No answer"));
+  put("subject",r.subject?"Selected subject from the plan · "+r.subject:"");
+  put("expected",r.expected||"Key unavailable");
+}
+el("question").onchange=e=>chooseQuestion(Number(e.target.value));
+el("budget").onchange=e=>chooseBudget(e.target.value);
+el("prev").onclick=()=>chooseQuestion(position-1);
+el("next").onclick=()=>chooseQuestion(position+1);
+chooseModel(models[0]);
+</script>
+</body>
+</html>

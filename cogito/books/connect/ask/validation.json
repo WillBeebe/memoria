@@ -1,0 +1,254 @@
+[
+  {
+    "id": "validation01",
+    "ask": "Which city was founded first, Colima or Bogota?",
+    "rule": "min",
+    "parts": [
+      {
+        "book": 7313,
+        "clue": "In what year was Colima founded by Gonzalo de Sandoval?",
+        "value": 1522,
+        "quote": "Colima was founded in 1522 by Gonzalo de Sandoval."
+      },
+      {
+        "book": 8377,
+        "clue": "When was Bogota founded by Gonzalo Jimenez de Quesada?",
+        "value": 1538,
+        "quote": "Bogota was founded in 1538 by Gonzalo Jimenez de Quesada"
+      }
+    ]
+  },
+  {
+    "id": "validation02",
+    "ask": "Which institution was established last, Guelph Agricultural College, Branch Normal College, or Howard University?",
+    "rule": "max",
+    "parts": [
+      {
+        "book": 7781,
+        "clue": "When was the Guelph Agricultural College established?",
+        "value": 1874,
+        "quote": "the Guelph Agricultural College was established in 1874;"
+      },
+      {
+        "book": 5124,
+        "clue": "In what year was the Branch Normal College established as one of the Land Grant colleges?",
+        "value": 1875,
+        "quote": "The Branch Normal College was established in 1875 as one of the Land Grant colleges,"
+      },
+      {
+        "book": 5193,
+        "clue": "When was Howard University established by a special act of Congress?",
+        "value": 1867,
+        "quote": "Howard University was established by a special act of Congress in 1867."
+      }
+    ]
+  },
+  {
+    "id": "validation03",
+    "ask": "Which writer was born first, Charlotte Bronte, Arthur Machen, or James Sheridan Knowles?",
+    "rule": "min",
+    "parts": [
+      {
+        "book": 4458,
+        "clue": "When was Charlotte Bronte born in Yorkshire?",
+        "value": 1816,
+        "quote": "Charlotte Bronte was born in Yorkshire in 1816."
+      },
+      {
+        "book": 9706,
+        "clue": "In what year was Arthur Machen born in Wales?",
+        "value": 1863,
+        "quote": "Arthur Machen was born in Wales in 1863."
+      },
+      {
+        "book": 9210,
+        "clue": "When was James Sheridan Knowles born at Cork?",
+        "value": 1784,
+        "quote": "James Sheridan Knowles was born at Cork in 1784,"
+      }
+    ]
+  },
+  {
+    "id": "validation04",
+    "ask": "Which substance was discovered later, nickel or azobenzene?",
+    "rule": "max",
+    "parts": [
+      {
+        "book": 9193,
+        "clue": "In what year was nickel discovered by Cronstedt?",
+        "value": 1751,
+        "quote": "Nickel was discovered by Cronstedt during the year 1751,"
+      },
+      {
+        "book": 8097,
+        "clue": "When was azobenzene discovered by Mitscherlich?",
+        "value": 1834,
+        "quote": "Azobenzene, which was discovered by Mitscherlich in 1834,"
+      }
+    ]
+  },
+  {
+    "id": "validation05",
+    "ask": "Which work was published earlier, The Descent of Man or Queen Mab?",
+    "rule": "min",
+    "parts": [
+      {
+        "book": 5337,
+        "clue": "In what year was The Descent of Man published in two volumes with numerous illustrations?",
+        "value": 1871,
+        "quote": "The \"Descent of Man,\" which was published in 1871 in two volumes, with numerous illustrations,"
+      },
+      {
+        "book": 6385,
+        "clue": "When was the poem Queen Mab published?",
+        "value": 1813,
+        "quote": "His first considerable poem, \"Queen Mab,\" was published in 1813;"
+      }
+    ]
+  },
+  {
+    "id": "validation06",
+    "ask": "Which opened later, the Bristol and Gloucester Railway or Regent's Canal?",
+    "rule": "max",
+    "parts": [
+      {
+        "book": 8831,
+        "clue": "When was the Bristol and Gloucester Railway opened to the public?",
+        "value": 1844,
+        "quote": "The Bristol and Gloucester Railway was opened to the public on the 8th July, 1844."
+      },
+      {
+        "book": 6093,
+        "clue": "In what year was Regent's Canal opened with a procession of boats and barges?",
+        "value": 1820,
+        "quote": "Regent's Canal was begun in 1812, and was opened August 1, 1820, with a procession of boats, barges, etc."
+      }
+    ]
+  },
+  {
+    "id": "validation07",
+    "ask": "Which mountain has the lower reported height in feet, Monte Oliena or Monte Rosa?",
+    "rule": "min",
+    "parts": [
+      {
+        "book": 5425,
+        "clue": "How many feet high is Monte Oliena in the central group near Nuoro?",
+        "value": 4390,
+        "quote": "The Monte Oliena in the central group near Nuoro, 4390 feet high,"
+      },
+      {
+        "book": 793,
+        "clue": "How many feet high is the summit of Monte Rosa?",
+        "value": 15284,
+        "quote": "the summit of Monte Rosa is 15,284 feet high,"
+      }
+    ]
+  },
+  {
+    "id": "validation08",
+    "ask": "Which river has the shortest reported length in miles, the Yukon, the Annan, or the Niemen?",
+    "rule": "min",
+    "parts": [
+      {
+        "book": 6323,
+        "clue": "How many miles in length is the Yukon River?",
+        "value": 2300,
+        "quote": "The Yukon River is 2,300 miles in length"
+      },
+      {
+        "book": 8742,
+        "clue": "How many miles long is the River Annan in Dumfriesshire?",
+        "value": 40,
+        "quote": "River _Annan_ is a stream 40 miles long running through the central division of Dumfriesshire,"
+      },
+      {
+        "book": 5836,
+        "clue": "What is the length of the Niemen in miles?",
+        "value": 500,
+        "quote": "Here, too, flows the Niemen, 500 miles in length,"
+      }
+    ]
+  },
+  {
+    "id": "validation09",
+    "ask": "Which reported distance is longer in miles, Hamadan to Bagdad or Honey Nest Kloof to Orange River station?",
+    "rule": "max",
+    "parts": [
+      {
+        "book": 5881,
+        "clue": "How many miles from Bagdad is the city of Hamadan?",
+        "value": 250,
+        "quote": "the city of Hamadan, 250 miles from Bagdad."
+      },
+      {
+        "book": 5178,
+        "clue": "How many miles from Orange River station is Honey Nest Kloof?",
+        "value": 37,
+        "quote": "to Honey Nest Kloof, 37 miles from Orange River station."
+      }
+    ]
+  },
+  {
+    "id": "validation10",
+    "ask": "Which place is reported to have the most inhabitants, Moyubamba, Kilmarnock, or Diarbekr?",
+    "rule": "max",
+    "parts": [
+      {
+        "book": 4553,
+        "clue": "How many inhabitants are reported for the city of Moyubamba?",
+        "value": 10000,
+        "quote": "Moyubamba, a city of 10,000 inhabitants,"
+      },
+      {
+        "book": 9049,
+        "clue": "How many inhabitants are reported for the little town of Kilmarnock?",
+        "value": 28447,
+        "quote": "The little town of Kilmarnock, with only 28,447 inhabitants,"
+      },
+      {
+        "book": 5882,
+        "clue": "How many inhabitants does the account give for the town of Diarbekr?",
+        "value": 35000,
+        "quote": "Diarbekr is a town of 35,000 inhabitants,"
+      }
+    ]
+  },
+  {
+    "id": "validation11",
+    "ask": "Which state has the smaller reported area in square miles, Florida or New Jersey?",
+    "rule": "min",
+    "parts": [
+      {
+        "book": 1114,
+        "clue": "How many square miles are listed for Florida when acquired from Spain?",
+        "value": 59268,
+        "quote": "Florida, from Spain in 1821, with 59,268 square miles."
+      },
+      {
+        "book": 3391,
+        "clue": "What is the area of New Jersey in square miles?",
+        "value": 8320,
+        "quote": "Now the area of New Jersey is but 8,320 square miles;"
+      }
+    ]
+  },
+  {
+    "id": "validation12",
+    "ask": "Which ship has the greater reported tonnage, the Three Brothers or the Brooklyn?",
+    "rule": "max",
+    "parts": [
+      {
+        "book": 545,
+        "clue": "How many tons burden is the vessel called the Three Brothers?",
+        "value": 600,
+        "quote": "a vessel, called the Three Brothers, some 600 tons burden,"
+      },
+      {
+        "book": 2921,
+        "clue": "How many tons was the Brooklyn chartered by Brannan?",
+        "value": 450,
+        "quote": "Brannan chartered the Brooklyn, a ship of 450 tons,"
+      }
+    ]
+  }
+]

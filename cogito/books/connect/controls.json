@@ -1,0 +1,19 @@
+{
+  "with_one_writer_removed": {
+    "mode": "global",
+    "width": 7,
+    "questions": 56,
+    "correct_choice": 20,
+    "joint": 2,
+    "joint_at_reference": 0,
+    "abstained": 12,
+    "median_evidence_words": 14,
+    "median_input_tokens": 100.5,
+    "max_input_tokens": 121
+  },
+  "legend_operations_correct": 36,
+  "legend_questions": 36,
+  "median_prompt_tokens": 60,
+  "legend_joint": 30,
+  "legend_joint_at_reference": 28
+}

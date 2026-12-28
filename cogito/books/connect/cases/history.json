@@ -1,0 +1,202 @@
+[
+  {
+    "id": "history01",
+    "ask": "Which discovery came last, the action of spongy platinum, the asteroid Eros, or the method for transmitting musical tones telegraphically?",
+    "rule": "max",
+    "parts": [
+      {
+        "book": 1091,
+        "clue": "In what year did Dobereiner discover that spongy platinum could cause oxygen and hydrogen to combine?",
+        "value": 1823,
+        "quote": "spongy platinum to cause the combination of oxygen and hydrogen had been discovered by Dobereiner in 1823,"
+      },
+      {
+        "book": 9232,
+        "clue": "In what year was the asteroid Eros discovered?",
+        "value": 1898,
+        "quote": "the discovery, in 1898, of an asteroid, or planet, Eros,"
+      },
+      {
+        "book": 8853,
+        "clue": "In what year did the writer discover a method of transmitting musical tones telegraphically?",
+        "value": 1874,
+        "quote": "In 1874 I discovered a method of transmitting musical tones telegraphically,"
+      }
+    ]
+  },
+  {
+    "id": "history02",
+    "ask": "Which vessel was launched last, the Colbert, the Monterey, or the Gustave Zede?",
+    "rule": "max",
+    "parts": [
+      {
+        "book": 1390,
+        "clue": "In what year was the Colbert launched at Brest?",
+        "value": 1875,
+        "quote": "The Colbert was launched at Brest in 1875,"
+      },
+      {
+        "book": 4178,
+        "clue": "In what year was the coast-defence vessel Monterey launched?",
+        "value": 1891,
+        "quote": "the coast-defence vessel \"Monterey,\" which was launched in 1891;"
+      },
+      {
+        "book": 6264,
+        "clue": "In what year was the Gustave Zede launched at Toulon?",
+        "value": 1893,
+        "quote": "The _Gustave Zede_ was launched at Toulon on June 1, 1893;"
+      }
+    ]
+  },
+  {
+    "id": "history03",
+    "ask": "Which agreement was signed first, the treaty of St. Germains, the peace at Utrecht, or Jay’s treaty?",
+    "rule": "min",
+    "parts": [
+      {
+        "book": 4183,
+        "clue": "In what year was the treaty of St. Germains signed in August?",
+        "value": 1570,
+        "quote": "The treaty of St. Germains was signed on August 8, 1570,"
+      },
+      {
+        "book": 417,
+        "clue": "In what year was peace signed at Utrecht defining the boundaries of the European states?",
+        "value": 1713,
+        "quote": "a peace was signed at Utrecht in 1713 defining the boundaries of the European States"
+      },
+      {
+        "book": 1011,
+        "clue": "In what year was Jay's treaty signed?",
+        "value": 1794,
+        "quote": "Jay's treaty was signed late in 1794"
+      }
+    ]
+  },
+  {
+    "id": "history04",
+    "ask": "Which battle took place earliest, the first battle of Newbury, Flodden, or the White Hill?",
+    "rule": "min",
+    "parts": [
+      {
+        "book": 87,
+        "clue": "In what year was the first battle of Newbury fought in September?",
+        "value": 1643,
+        "quote": "The first battle of Newbury was fought on September, 1643."
+      },
+      {
+        "book": 639,
+        "clue": "In what year was the great battle of Flodden fought in September?",
+        "value": 1513,
+        "quote": "The great battle of Flodden was fought upon the 9th of September, 1513."
+      },
+      {
+        "book": 2341,
+        "clue": "In what year was the battle of the White Hill fought in November?",
+        "value": 1620,
+        "quote": "The battle of the White Hill was fought (November 8th, 1620)."
+      }
+    ]
+  },
+  {
+    "id": "history05",
+    "ask": "Which work appeared in print first, The Raven, Vision of Judgment, or Theory of the Earth?",
+    "rule": "min",
+    "parts": [
+      {
+        "book": 34,
+        "clue": "In what year was The Raven first published in January?",
+        "value": 1845,
+        "quote": "\"The Raven\" was first published on the 29th January, 1845,"
+      },
+      {
+        "book": 9525,
+        "clue": "In what year was Byron's Vision of Judgment first published in Part I?",
+        "value": 1822,
+        "quote": "Byron's \"Vision of Judgment\" was first published in Part I, 1822,"
+      },
+      {
+        "book": 9031,
+        "clue": "In what year was Hutton's Theory of the Earth first published, before it appeared in enlarged form?",
+        "value": 1788,
+        "quote": "Hutton's \"Theory of the Earth\" was first published in 1788,"
+      }
+    ]
+  },
+  {
+    "id": "history06",
+    "ask": "Which opened last, the Thames Tunnel, the Erie Canal, or Cuba’s first railway?",
+    "rule": "max",
+    "parts": [
+      {
+        "book": 9097,
+        "clue": "In what year was the Thames Tunnel opened?",
+        "value": 1843,
+        "quote": "The neighbouring Thames Tunnel was opened in 1843,"
+      },
+      {
+        "book": 1635,
+        "clue": "In what year did the Erie Canal open along a route through a primitive forest?",
+        "value": 1825,
+        "quote": "When the Erie Canal was opened, in 1825, it ran through a primitive forest."
+      },
+      {
+        "book": 931,
+        "clue": "In what year was Cuba's first railway opened to traffic in November?",
+        "value": 1837,
+        "quote": "Cuba's first railway was opened to traffic in November, 1837."
+      }
+    ]
+  },
+  {
+    "id": "history07",
+    "ask": "Which university was founded first, the one in Bonn, Moscow, or Corfu?",
+    "rule": "min",
+    "parts": [
+      {
+        "book": 8799,
+        "clue": "In what year was the University of Bonn founded after the peace?",
+        "value": 1818,
+        "quote": "after the peace, the university of Bonn was founded in 1818,"
+      },
+      {
+        "book": 7826,
+        "clue": "In what year was the first Russian university founded in Moscow?",
+        "value": 1755,
+        "quote": "The first Russian university was founded in Moscow in 1755,"
+      },
+      {
+        "book": 3322,
+        "clue": "In what year was a university founded at Corfu with the money of its first chancellor?",
+        "value": 1824,
+        "quote": "his money, that a University was founded in 1824 at Corfu, of which he was the first chancellor,"
+      }
+    ]
+  },
+  {
+    "id": "history08",
+    "ask": "Which was patented last, Carte’s improved Boehm clarinet, wrought-iron rails, or McCormick’s reaper?",
+    "rule": "max",
+    "parts": [
+      {
+        "book": 7182,
+        "clue": "In what year did Richard Carte take out a patent for an improved Boehm clarinet?",
+        "value": 1858,
+        "quote": "Richard Carte, who took out a patent in 1858 for an improved Boehm clarinet"
+      },
+      {
+        "book": 5851,
+        "clue": "In what year were wrought-iron rails patented?",
+        "value": 1820,
+        "quote": "Wrought-iron rails were patented in 1820."
+      },
+      {
+        "book": 7970,
+        "clue": "In what year was McCormick's reaper patented?",
+        "value": 1834,
+        "quote": "McCormick's reaper was patented in 1834,"
+      }
+    ]
+  }
+]

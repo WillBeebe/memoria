@@ -1,0 +1,40 @@
+{
+  "archive": "68054c309eb7ad9746903e6f3ec9a9cb5036fac588222ae199a14fc4dbebb12b",
+  "shards": [
+    {
+      "writer": 0,
+      "books": 2000,
+      "locations": 1040507,
+      "bytes": 4178028,
+      "pin": "d46de94d6154fda7484c0b95b37be50830534b046241d71489d54f9418cd0380"
+    },
+    {
+      "writer": 1,
+      "books": 2000,
+      "locations": 1021148,
+      "bytes": 4100592,
+      "pin": "aadc6dee4aaade2ac3d0cc65965918f63d6bdb8d071cd5917db4b9a714b5d25d"
+    },
+    {
+      "writer": 2,
+      "books": 2000,
+      "locations": 1081883,
+      "bytes": 4343532,
+      "pin": "a038b2c6244bd84b78a82f116b60b9e3118f34abfe862c710cd9ac55f98885e5"
+    },
+    {
+      "writer": 3,
+      "books": 2000,
+      "locations": 1244710,
+      "bytes": 4994840,
+      "pin": "7d28b0123bcbb1bef8ec4afda3ff514db91b890ff72df5d349b6e03b0d4b9c5f"
+    },
+    {
+      "writer": 4,
+      "books": 2000,
+      "locations": 1056075,
+      "bytes": 4240300,
+      "pin": "a5004402eabf824cdd195c777e2ddfb8b55c3613b025d2a27e498de8352d78e3"
+    }
+  ]
+}

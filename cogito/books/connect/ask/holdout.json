@@ -1,0 +1,254 @@
+[
+  {
+    "id": "fresh01",
+    "ask": "Who was born earlier, John Cassell or William Watts McNair?",
+    "rule": "min",
+    "parts": [
+      {
+        "book": 26,
+        "clue": "In what year was John Cassell born in Manchester?",
+        "value": 1817,
+        "quote": "John Cassell was born in Manchester in 1817."
+      },
+      {
+        "book": 217,
+        "clue": "In what year was William Watts McNair born?",
+        "value": 1849,
+        "quote": "William Watts McNair, who was born on the 13th September, 1849,"
+      }
+    ]
+  },
+  {
+    "id": "fresh02",
+    "ask": "Which writer died first, Nathaniel Hawthorne, Edmond About, or Washington Irving?",
+    "rule": "min",
+    "parts": [
+      {
+        "book": 674,
+        "clue": "In what year did Nathaniel Hawthorne die?",
+        "value": 1864,
+        "quote": "Nathaniel Hawthorne died on May 18, 1864."
+      },
+      {
+        "book": 281,
+        "clue": "When did Edmond About die shortly after his election to the French Academy?",
+        "value": 1885,
+        "quote": "Edmond About died on January 17, 1885, shortly after his election to the French Academy."
+      },
+      {
+        "book": 842,
+        "clue": "When did Washington Irving die at Sunnyside?",
+        "value": 1859,
+        "quote": "Washington Irving died on the 28th of November, 1859, at his dear Sunnyside,"
+      }
+    ]
+  },
+  {
+    "id": "fresh03",
+    "ask": "Who was born later, Samuel Johnson or Isaac Barrow?",
+    "rule": "max",
+    "parts": [
+      {
+        "book": 698,
+        "clue": "In what year was Samuel Johnson born in Lichfield?",
+        "value": 1709,
+        "quote": "Samuel Johnson was born in Lichfield in 1709."
+      },
+      {
+        "book": 156,
+        "clue": "When was Isaac Barrow born in London?",
+        "value": 1630,
+        "quote": "Isaac Barrow was born in London in 1630."
+      }
+    ]
+  },
+  {
+    "id": "fresh04",
+    "ask": "Which marriage took place later, Godwin's to Mary Wollstonecraft or Hardy's to Emma Lavinia Gifford?",
+    "rule": "max",
+    "parts": [
+      {
+        "book": 109,
+        "clue": "When did Godwin marry Mary Wollstonecraft?",
+        "value": 1797,
+        "quote": "Godwin married Mary Wollstonecraft in 1797."
+      },
+      {
+        "book": 393,
+        "clue": "In what year did Hardy marry Miss Emma Lavinia Gifford and go to live at Sturminster Newton?",
+        "value": 1874,
+        "quote": "Hardy married Miss Emma Lavinia Gifford in 1874 and went to live at Sturminster Newton."
+      }
+    ]
+  },
+  {
+    "id": "fresh05",
+    "ask": "Which periodical was founded first, John Scott's London Magazine or the Edinburgh Review?",
+    "rule": "min",
+    "parts": [
+      {
+        "book": 186,
+        "clue": "When was the London Magazine founded with John Scott as its editor?",
+        "value": 1820,
+        "quote": "The _London Magazine_, with John Scott (1783-1821) as its editor was founded in 1820 by Baldwin, Cradock & Joy."
+      },
+      {
+        "book": 25,
+        "clue": "In what year was the Edinburgh Review founded?",
+        "value": 1802,
+        "quote": "The Edinburgh Review was founded in 1802,"
+      }
+    ]
+  },
+  {
+    "id": "fresh06",
+    "ask": "Which university was founded later, the University of Pavia or the University of Louvain?",
+    "rule": "max",
+    "parts": [
+      {
+        "book": 1609,
+        "clue": "When was the University of Pavia founded in Italy?",
+        "value": 1361,
+        "quote": "The University of Pavia was founded in 1361,"
+      },
+      {
+        "book": 356,
+        "clue": "In what year was the university of Louvain, described as a great nursery of science, founded?",
+        "value": 1425,
+        "quote": "The university of Louvain, that great nursery of science, was founded in 1425,"
+      }
+    ]
+  },
+  {
+    "id": "fresh07",
+    "ask": "Which organization was founded first, the Pastoral Aid Society, the Borzoi Club, or the New England Emigrant Aid Society?",
+    "rule": "min",
+    "parts": [
+      {
+        "book": 2130,
+        "clue": "When was the Pastoral Aid Society founded?",
+        "value": 1836,
+        "quote": "The Pastoral Aid Society was founded in 1836,"
+      },
+      {
+        "book": 672,
+        "clue": "In what year was the Borzoi Club founded?",
+        "value": 1892,
+        "quote": "The Borzoi Club was founded in 1892,"
+      },
+      {
+        "book": 878,
+        "clue": "When was the New England Emigrant Aid Society founded by Eli Thayer of Worcester?",
+        "value": 1854,
+        "quote": "The New England Emigrant Aid Society was founded in 1854 by Hon. Eli Thayer of Worcester, Mass.,"
+      }
+    ]
+  },
+  {
+    "id": "fresh08",
+    "ask": "Which book was published later, Mauprat or Aunt Jane's Hero?",
+    "rule": "max",
+    "parts": [
+      {
+        "book": 1352,
+        "clue": "In what year was Mauprat by George Sand published?",
+        "value": 1837,
+        "quote": "_Mauprat_ was published in 1837,"
+      },
+      {
+        "book": 944,
+        "clue": "When was Aunt Jane's Hero published?",
+        "value": 1871,
+        "quote": "_Aunt Jane's Hero_ was published in 1871."
+      }
+    ]
+  },
+  {
+    "id": "fresh09",
+    "ask": "Which lake has the highest reported elevation in feet, Lake Taupo, Lake Tapps, or Lake Buhi?",
+    "rule": "max",
+    "parts": [
+      {
+        "book": 2318,
+        "clue": "How many feet above the level of the sea is the wondrous lake of Taupo?",
+        "value": 1250,
+        "quote": "the wondrous lake of Taupo, lying 1,250 feet above the level of the sea,"
+      },
+      {
+        "book": 2537,
+        "clue": "What elevation in feet above tide is given for Lake Tapps?",
+        "value": 540,
+        "quote": "Lake Tapps, elevation 540 feet above tide."
+      },
+      {
+        "book": 489,
+        "clue": "How many feet above sea level is the Lake of Buhi?",
+        "value": 300,
+        "quote": "The Lake of Buhi (300 feet above the sea-level)"
+      }
+    ]
+  },
+  {
+    "id": "fresh10",
+    "ask": "Which reported distance is shorter in miles, Oloron to Pau or Llandilo to Carmarthen?",
+    "rule": "min",
+    "parts": [
+      {
+        "book": 235,
+        "clue": "How many miles from Pau is Oloron by way of Gan and Belair?",
+        "value": 20,
+        "quote": "OLORON.--A town on a hill above the river of same name, in the Basses-Pyrenees, 20 miles from Pau, by Gan and Belair."
+      },
+      {
+        "book": 934,
+        "clue": "How many miles from Carmarthen is the town of Llandilo?",
+        "value": 12,
+        "quote": "the town of Llandilo, 12 miles from Carmarthen.]"
+      }
+    ]
+  },
+  {
+    "id": "fresh11",
+    "ask": "Which is reported to cover fewer acres, the township of Cumberland or the Black Mesa Forest Reserve?",
+    "rule": "min",
+    "parts": [
+      {
+        "book": 1313,
+        "clue": "How many acres were in the township of Cumberland?",
+        "value": 100800,
+        "quote": "The township of Cumberland had an area of 100,800 acres."
+      },
+      {
+        "book": 257,
+        "clue": "How many acres does the Black Mesa Forest Reserve in central-eastern Arizona contain?",
+        "value": 1658880,
+        "quote": "The Black Mesa Forest Reserve lies in central-eastern Arizona, and contains 1,658,880 acres,"
+      }
+    ]
+  },
+  {
+    "id": "fresh12",
+    "ask": "Which vessel has the largest reported tonnage, the Mary Rose, the Catalpa, or the Britannia?",
+    "rule": "max",
+    "parts": [
+      {
+        "book": 2129,
+        "clue": "How many tons was the ship called the Mary Rose in the reign of Henry VIII?",
+        "value": 500,
+        "quote": "In the reign of Henry VIII., a ship called the _Mary Rose_, of 500 tons,"
+      },
+      {
+        "book": 1761,
+        "clue": "How many tons was the American barque Catalpa before it was converted into a whaler?",
+        "value": 202,
+        "quote": "An American barque, of 202 tons, the _Catalpa_, was bought, and converted into a whaler,"
+      },
+      {
+        "book": 3185,
+        "clue": "How many tons was the Britannia, the first Cunarder to arrive in Canada?",
+        "value": 1154,
+        "quote": "The first 'Cunarder' to arrive in Canada was the _Britannia_, 1154 tons,"
+      }
+    ]
+  }
+]

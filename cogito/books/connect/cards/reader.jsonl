@@ -1,0 +1,23 @@
+{"hash":"db6eaf86d5ecdc77c8ebb4a39cb4ab32847f491c4f987044faff48368478c987","reply":"{\n  \"answer\": \"Charles S. Gillis\",\n  \"surname\": \"Gillis\"\n}","tokens":48,"generated":22}
+{"hash":"946e2b0d4625032261804475fb05d001312867cf75d67837fa90baf684e2b306","reply":"{\n  \"answer\": \"Indianapolis\",\n  \"surname\": \"tarkington\"\n}","tokens":141,"generated":23}
+{"hash":"3a2149145508f84558d2c5f5e89f59fe6ce50b2589c72d02f5fa041bc5d4f0b5","reply":"{\n    \"answer\": \"Indianapolis\",\n    \"surname\": \"tarkington\"\n  }","tokens":60,"generated":24}
+{"hash":"e939388f709f9f86358ef9ac1b2c780b315fa8f2e55de5017f0fa0f6fd6f32ae","reply":"{\n  \"answer\": \"The author of *Old Saint Paul's*, a tale of the plague and the fire, is **William Kirby**. He was born in **Dublin, Ireland**.\",\n  \"surname\": \"Kirby, William (William Kirby","tokens":56,"generated":56}
+{"hash":"536ffdb53389c8df29f6f0d29b0fee2f0f523404e9564bee6a4bb5b0c145cf10","reply":"{\n  \"answer\": \"ainsworth Manchester\",\n  \"surname\": \"ainsworth\"\n}","tokens":149,"generated":23}
+{"hash":"f55f63187e0f9ba668c5eac1cae625f81a69fec0887626eecf88d5d245bb2286","reply":"{\n    \"answer\": \"ainsworth\",\n    \"surname\": \"ainsworth\"\n  }","tokens":67,"generated":20}
+{"hash":"a6ff4523fb4449203257c45a414f2948e98377148ad7c411cdbe8e764d37a1ef","reply":"{\n  \"answer\": \"Georges Bizet\",\n  \"surname\": \"Bizet\"\n  }","tokens":53,"generated":22}
+{"hash":"08024483358171486c391112d4515e4b4467d0c9ffcc787f289806affe1871e4","reply":"{\n  \"answer\": \"daudet\",\n  \"surname\": \"daudet\"\n}","tokens":146,"generated":21}
+{"hash":"159bf145b0299f2394bfabde9c5e76264727b48f5803d8ec642c11abdcb0f54e","reply":"{\n    \"answer\": \"Carmen\",\n    \"surname\": \"Bizet\"\n  }","tokens":65,"generated":24}
+{"hash":"67c9661da2007e04a09f526b273eb11c3cc4586ed2cb378d0451ad51cac9e617","reply":"{\n  \"answer\": \"Longfellow\",\n  \"surname\": \"Longfellow\"\n}","tokens":60,"generated":21}
+{"hash":"54017fb0f1f71564cc6096db8f45af3ee9271ce84bc898c20e00a2ce0b1e9829","reply":"{\n  \"answer\": \"longfellow THE GOLDEN LEGEND\",\n  \"surname\": \"longfellow\"\n}","tokens":241,"generated":29}
+{"hash":"796aaa2ebbe63481449b0a664faa89beace5de89ba17a8f5a94fd1939d1f0ff3","reply":"{\n  \"answer\": \"longfellow\",\n  \"surname\": \"longfellow\"\n}","tokens":76,"generated":21}
+{"hash":"d0d94a553540b9ac93b8b687e9eace9c0301322c63c8ce0ba4e1f930dd9fd365","reply":"{\n  \"answer\": \"Ruskin Bond\",\n  \"surname\": \"Bond, Ruskin (Ruskin Bond is the author's full name, but the surname is Bond.)\"\n  }","tokens":58,"generated":42}
+{"hash":"712437117f6aa0c94b1f30d607e45147b262fed9dd4c8fcc179a1b3e6a1f6016","reply":"{\n  \"answer\": \"kipling LETTERS OF TRAVEL (1892-1:1913)\",\n  \"surname\": \"kipling\"\n}","tokens":239,"generated":40}
+{"hash":"e5109b6c8d68e8b9f7730f0681af483693b50f1d83241528826ac54f6f0277d3","reply":"{\n  \"answer\": \"Kipling\",\n  \"surname\": \"Kipling\"\n}","tokens":84,"generated":24}
+{"hash":"4828bc9359f1e86a9c6ff9a058ad7f2afd74da2b89e75d45d575bbe39063c61a","reply":"{\n  \"answer\": \"The author born at Landport in Portsea on February 7, 1812 is Charles Dickens. The novel that fits this description is 'Barnaby Rudge' (1841). However, the question asks for the","tokens":60,"generated":56}
+{"hash":"b9425209f4c34786eef0b8f9779eaf3d6d976d111948ce6e56acbcf259cde20b","reply":"{\n  \"answer\": \"dickens GREAT EXPECTATIONS\",\n  \"surname\": \"dickens\"\n}","tokens":240,"generated":27}
+{"hash":"a0056d7c707ca23f2bcf0f36de9af7734bea5e1410002d71abe6dce161823c18","reply":"{\n  \"answer\": \"Dickens\",\n  \"surname\": \"Dickens\"\n}","tokens":73,"generated":19}
+{"hash":"b211c606e75607d57acc60b5cc4efc9c1a63070792a95d3972da18faa6c078aa","reply":"{\n  \"answer\": \"The author of *The Oregon Trail* is a reference to a specific work. However, *The Oregon Trail* is a historical simulation game, not a book. There is no single author for the game, as it was developed by multiple people over","tokens":48,"generated":56}
+{"hash":"48be71f46433b3144d92ab535183fe4d7cfa6e2eda8117c2d994a7400994412e","reply":"{\n  \"answer\": \"parkman Boston\",\n  \"surname\": \"parkman\"\n}","tokens":140,"generated":20}
+{"hash":"0767f521a12ab60f47e4805655574925fdb8974ccdffa80aabc74c500f725812","reply":"{\n  \"answer\": \"Parkman\",\n  \"surname\": \"Parkman\"\n}","tokens":58,"generated":22}
+{"hash":"0df51011250e760fe8e53c674118a74e43484fe8f14547d88471b6e82165e9d7","reply":"{\n  \"answer\": \"Hawthorne\",\n  \"surname\": \"Hawthorne\"\n}","tokens":57,"generated":23}
+{"hash":"6ae9fb8958c2fd6fb92368efaff35f356707d24b6a64fbbe08cebc525651a96d","reply":"{\n  \"answer\": \"parkman\",\n  \"surname\": \"parkman\"\n}","tokens":237,"generated":19}

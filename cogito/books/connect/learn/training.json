@@ -1,0 +1,1050 @@
+{
+  "per_writer": [
+    23,
+    32,
+    29,
+    24,
+    28
+  ],
+  "literal_proposals": 91,
+  "searchable_books": 3571,
+  "out_of_fold": [
+    {
+      "signals": {
+        "coverage": 100,
+        "margin": 16,
+        "agreement": 50,
+        "support": 100,
+        "proximity": 64
+      },
+      "correct": true
+    },
+    {
+      "signals": {
+        "coverage": 60,
+        "margin": 15,
+        "agreement": 100,
+        "support": 0,
+        "proximity": 35
+      },
+      "correct": true
+    },
+    {
+      "signals": {
+        "coverage": 50,
+        "margin": 2,
+        "agreement": 100,
+        "support": 0,
+        "proximity": 45
+      },
+      "correct": true
+    },
+    {
+      "signals": {
+        "coverage": 33,
+        "margin": 0,
+        "agreement": 100,
+        "support": 0,
+        "proximity": 29
+      },
+      "correct": false
+    },
+    {
+      "signals": {
+        "coverage": 80,
+        "margin": 8,
+        "agreement": 100,
+        "support": 0,
+        "proximity": 65
+      },
+      "correct": false
+    },
+    {
+      "signals": {
+        "coverage": 100,
+        "margin": 3,
+        "agreement": 50,
+        "support": 100,
+        "proximity": 68
+      },
+      "correct": true
+    },
+    {
+      "signals": {
+        "coverage": 100,
+        "margin": 14,
+        "agreement": 50,
+        "support": 100,
+        "proximity": 75
+      },
+      "correct": true
+    },
+    {
+      "signals": {
+        "coverage": 50,
+        "margin": 1,
+        "agreement": 0,
+        "support": 100,
+        "proximity": 46
+      },
+      "correct": false
+    },
+    {
+      "signals": {
+        "coverage": 33,
+        "margin": 0,
+        "agreement": 0,
+        "support": 100,
+        "proximity": 31
+      },
+      "correct": false
+    },
+    {
+      "signals": {
+        "coverage": 100,
+        "margin": 2,
+        "agreement": 50,
+        "support": 100,
+        "proximity": 53
+      },
+      "correct": true
+    },
+    {
+      "signals": {
+        "coverage": 100,
+        "margin": 0,
+        "agreement": 33,
+        "support": 100,
+        "proximity": 90
+      },
+      "correct": false
+    },
+    {
+      "signals": {
+        "coverage": 100,
+        "margin": 21,
+        "agreement": 100,
+        "support": 0,
+        "proximity": 58
+      },
+      "correct": true
+    },
+    {
+      "signals": {
+        "coverage": 50,
+        "margin": 0,
+        "agreement": 100,
+        "support": 0,
+        "proximity": 35
+      },
+      "correct": false
+    },
+    {
+      "signals": {
+        "coverage": 100,
+        "margin": 2,
+        "agreement": 0,
+        "support": 100,
+        "proximity": 78
+      },
+      "correct": true
+    },
+    {
+      "signals": {
+        "coverage": 50,
+        "margin": 2,
+        "agreement": 50,
+        "support": 100,
+        "proximity": 46
+      },
+      "correct": false
+    },
+    {
+      "signals": {
+        "coverage": 50,
+        "margin": 34,
+        "agreement": 100,
+        "support": 0,
+        "proximity": 33
+      },
+      "correct": true
+    },
+    {
+      "signals": {
+        "coverage": 25,
+        "margin": 0,
+        "agreement": 100,
+        "support": 0,
+        "proximity": 23
+      },
+      "correct": false
+    },
+    {
+      "signals": {
+        "coverage": 50,
+        "margin": 0,
+        "agreement": 66,
+        "support": 66,
+        "proximity": 31
+      },
+      "correct": false
+    },
+    {
+      "signals": {
+        "coverage": 50,
+        "margin": 0,
+        "agreement": 100,
+        "support": 0,
+        "proximity": 43
+      },
+      "correct": false
+    },
+    {
+      "signals": {
+        "coverage": 50,
+        "margin": 0,
+        "agreement": 100,
+        "support": 0,
+        "proximity": 43
+      },
+      "correct": false
+    },
+    {
+      "signals": {
+        "coverage": 33,
+        "margin": 0,
+        "agreement": 100,
+        "support": 0,
+        "proximity": 31
+      },
+      "correct": true
+    },
+    {
+      "signals": {
+        "coverage": 100,
+        "margin": 0,
+        "agreement": 100,
+        "support": 100,
+        "proximity": 54
+      },
+      "correct": false
+    },
+    {
+      "signals": {
+        "coverage": 75,
+        "margin": 3,
+        "agreement": 33,
+        "support": 100,
+        "proximity": 56
+      },
+      "correct": false
+    },
+    {
+      "signals": {
+        "coverage": 66,
+        "margin": 3,
+        "agreement": 66,
+        "support": 100,
+        "proximity": 52
+      },
+      "correct": false
+    },
+    {
+      "signals": {
+        "coverage": 50,
+        "margin": 0,
+        "agreement": 100,
+        "support": 0,
+        "proximity": 34
+      },
+      "correct": false
+    },
+    {
+      "signals": {
+        "coverage": 50,
+        "margin": 3,
+        "agreement": 100,
+        "support": 0,
+        "proximity": 35
+      },
+      "correct": true
+    },
+    {
+      "signals": {
+        "coverage": 50,
+        "margin": 6,
+        "agreement": 100,
+        "support": 0,
+        "proximity": 42
+      },
+      "correct": false
+    },
+    {
+      "signals": {
+        "coverage": 75,
+        "margin": 0,
+        "agreement": 50,
+        "support": 100,
+        "proximity": 51
+      },
+      "correct": true
+    },
+    {
+      "signals": {
+        "coverage": 100,
+        "margin": 14,
+        "agreement": 0,
+        "support": 90,
+        "proximity": 77
+      },
+      "correct": true
+    },
+    {
+      "signals": {
+        "coverage": 33,
+        "margin": 0,
+        "agreement": 100,
+        "support": 0,
+        "proximity": 31
+      },
+      "correct": false
+    },
+    {
+      "signals": {
+        "coverage": 0,
+        "margin": 0,
+        "agreement": 0,
+        "support": 0,
+        "proximity": 0
+      },
+      "correct": false
+    },
+    {
+      "signals": {
+        "coverage": 100,
+        "margin": 1,
+        "agreement": 0,
+        "support": 100,
+        "proximity": 87
+      },
+      "correct": false
+    },
+    {
+      "signals": {
+        "coverage": 100,
+        "margin": 2,
+        "agreement": 100,
+        "support": 0,
+        "proximity": 78
+      },
+      "correct": false
+    },
+    {
+      "signals": {
+        "coverage": 50,
+        "margin": 3,
+        "agreement": 100,
+        "support": 66,
+        "proximity": 34
+      },
+      "correct": false
+    },
+    {
+      "signals": {
+        "coverage": 60,
+        "margin": 8,
+        "agreement": 50,
+        "support": 100,
+        "proximity": 32
+      },
+      "correct": false
+    },
+    {
+      "signals": {
+        "coverage": 100,
+        "margin": 2,
+        "agreement": 100,
+        "support": 0,
+        "proximity": 54
+      },
+      "correct": false
+    },
+    {
+      "signals": {
+        "coverage": 100,
+        "margin": 10,
+        "agreement": 0,
+        "support": 100,
+        "proximity": 50
+      },
+      "correct": true
+    },
+    {
+      "signals": {
+        "coverage": 100,
+        "margin": 0,
+        "agreement": 0,
+        "support": 100,
+        "proximity": 68
+      },
+      "correct": false
+    },
+    {
+      "signals": {
+        "coverage": 100,
+        "margin": 6,
+        "agreement": 0,
+        "support": 100,
+        "proximity": 64
+      },
+      "correct": true
+    },
+    {
+      "signals": {
+        "coverage": 75,
+        "margin": 0,
+        "agreement": 50,
+        "support": 100,
+        "proximity": 60
+      },
+      "correct": false
+    },
+    {
+      "signals": {
+        "coverage": 100,
+        "margin": 11,
+        "agreement": 0,
+        "support": 92,
+        "proximity": 47
+      },
+      "correct": true
+    },
+    {
+      "signals": {
+        "coverage": 100,
+        "margin": 1,
+        "agreement": 50,
+        "support": 91,
+        "proximity": 75
+      },
+      "correct": false
+    },
+    {
+      "signals": {
+        "coverage": 100,
+        "margin": 29,
+        "agreement": 66,
+        "support": 100,
+        "proximity": 66
+      },
+      "correct": true
+    },
+    {
+      "signals": {
+        "coverage": 100,
+        "margin": 35,
+        "agreement": 50,
+        "support": 100,
+        "proximity": 73
+      },
+      "correct": true
+    },
+    {
+      "signals": {
+        "coverage": 66,
+        "margin": 0,
+        "agreement": 66,
+        "support": 100,
+        "proximity": 58
+      },
+      "correct": false
+    },
+    {
+      "signals": {
+        "coverage": 100,
+        "margin": 1,
+        "agreement": 0,
+        "support": 100,
+        "proximity": 87
+      },
+      "correct": false
+    },
+    {
+      "signals": {
+        "coverage": 66,
+        "margin": 2,
+        "agreement": 50,
+        "support": 75,
+        "proximity": 56
+      },
+      "correct": false
+    },
+    {
+      "signals": {
+        "coverage": 100,
+        "margin": 4,
+        "agreement": 0,
+        "support": 100,
+        "proximity": 87
+      },
+      "correct": true
+    },
+    {
+      "signals": {
+        "coverage": 100,
+        "margin": 4,
+        "agreement": 0,
+        "support": 90,
+        "proximity": 81
+      },
+      "correct": true
+    },
+    {
+      "signals": {
+        "coverage": 66,
+        "margin": 1,
+        "agreement": 33,
+        "support": 61,
+        "proximity": 54
+      },
+      "correct": false
+    },
+    {
+      "signals": {
+        "coverage": 100,
+        "margin": 6,
+        "agreement": 0,
+        "support": 100,
+        "proximity": 64
+      },
+      "correct": false
+    },
+    {
+      "signals": {
+        "coverage": 0,
+        "margin": 0,
+        "agreement": 100,
+        "support": 0,
+        "proximity": 0
+      },
+      "correct": false
+    },
+    {
+      "signals": {
+        "coverage": 100,
+        "margin": 8,
+        "agreement": 100,
+        "support": 100,
+        "proximity": 70
+      },
+      "correct": true
+    },
+    {
+      "signals": {
+        "coverage": 100,
+        "margin": 13,
+        "agreement": 100,
+        "support": 100,
+        "proximity": 71
+      },
+      "correct": false
+    },
+    {
+      "signals": {
+        "coverage": 100,
+        "margin": 13,
+        "agreement": 50,
+        "support": 100,
+        "proximity": 66
+      },
+      "correct": true
+    },
+    {
+      "signals": {
+        "coverage": 50,
+        "margin": 0,
+        "agreement": 0,
+        "support": 66,
+        "proximity": 46
+      },
+      "correct": false
+    },
+    {
+      "signals": {
+        "coverage": 100,
+        "margin": 42,
+        "agreement": 100,
+        "support": 100,
+        "proximity": 83
+      },
+      "correct": true
+    },
+    {
+      "signals": {
+        "coverage": 0,
+        "margin": 0,
+        "agreement": 100,
+        "support": 0,
+        "proximity": 46
+      },
+      "correct": false
+    },
+    {
+      "signals": {
+        "coverage": 100,
+        "margin": 3,
+        "agreement": 0,
+        "support": 100,
+        "proximity": 62
+      },
+      "correct": false
+    },
+    {
+      "signals": {
+        "coverage": 100,
+        "margin": 2,
+        "agreement": 0,
+        "support": 100,
+        "proximity": 84
+      },
+      "correct": true
+    }
+  ],
+  "vocabulary": {
+    "above": {
+      "term": "feet",
+      "sources": 2,
+      "total": 2,
+      "writers": 2,
+      "votes": 2
+    },
+    "acres": {
+      "term": "acres",
+      "sources": 2,
+      "total": 2,
+      "writers": 2,
+      "votes": 2
+    },
+    "area": {
+      "term": "square",
+      "sources": 6,
+      "total": 10,
+      "writers": 4,
+      "votes": 6
+    },
+    "area in square miles": {
+      "term": "square",
+      "sources": 2,
+      "total": 2,
+      "writers": 2,
+      "votes": 2
+    },
+    "birth": {
+      "term": "born",
+      "sources": 9,
+      "total": 9,
+      "writers": 5,
+      "votes": 0
+    },
+    "birth date": {
+      "term": "born",
+      "sources": 6,
+      "total": 6,
+      "writers": 5,
+      "votes": 0
+    },
+    "birth year": {
+      "term": "born",
+      "sources": 3,
+      "total": 3,
+      "writers": 3,
+      "votes": 0
+    },
+    "count": {
+      "term": "species",
+      "sources": 2,
+      "total": 2,
+      "writers": 2,
+      "votes": 2
+    },
+    "date signed": {
+      "term": "signed",
+      "sources": 3,
+      "total": 3,
+      "writers": 3,
+      "votes": 0
+    },
+    "death": {
+      "term": "died",
+      "sources": 7,
+      "total": 7,
+      "writers": 4,
+      "votes": 1
+    },
+    "death date": {
+      "term": "died",
+      "sources": 7,
+      "total": 7,
+      "writers": 4,
+      "votes": 1
+    },
+    "discovery": {
+      "term": "discovered",
+      "sources": 4,
+      "total": 5,
+      "writers": 3,
+      "votes": 0
+    },
+    "discovery date": {
+      "term": "discovered",
+      "sources": 4,
+      "total": 5,
+      "writers": 3,
+      "votes": 0
+    },
+    "distance": {
+      "term": "miles",
+      "sources": 8,
+      "total": 8,
+      "writers": 5,
+      "votes": 8
+    },
+    "distance in miles": {
+      "term": "miles",
+      "sources": 2,
+      "total": 2,
+      "writers": 2,
+      "votes": 2
+    },
+    "earlier": {
+      "term": "married",
+      "sources": 2,
+      "total": 2,
+      "writers": 2,
+      "votes": 1
+    },
+    "elevation": {
+      "term": "feet",
+      "sources": 5,
+      "total": 5,
+      "writers": 4,
+      "votes": 5
+    },
+    "elevation in feet": {
+      "term": "feet",
+      "sources": 5,
+      "total": 5,
+      "writers": 4,
+      "votes": 5
+    },
+    "established": {
+      "term": "established",
+      "sources": 3,
+      "total": 3,
+      "writers": 3,
+      "votes": 0
+    },
+    "established year": {
+      "term": "established",
+      "sources": 3,
+      "total": 3,
+      "writers": 3,
+      "votes": 0
+    },
+    "establishment": {
+      "term": "bank",
+      "sources": 2,
+      "total": 2,
+      "writers": 2,
+      "votes": 0
+    },
+    "establishment date": {
+      "term": "bank",
+      "sources": 2,
+      "total": 2,
+      "writers": 2,
+      "votes": 0
+    },
+    "feet": {
+      "term": "feet",
+      "sources": 9,
+      "total": 9,
+      "writers": 5,
+      "votes": 9
+    },
+    "founded": {
+      "term": "founded",
+      "sources": 15,
+      "total": 16,
+      "writers": 5,
+      "votes": 3
+    },
+    "founded first": {
+      "term": "founded",
+      "sources": 2,
+      "total": 2,
+      "writers": 2,
+      "votes": 0
+    },
+    "founded year": {
+      "term": "founded",
+      "sources": 13,
+      "total": 14,
+      "writers": 5,
+      "votes": 3
+    },
+    "graduation": {
+      "term": "graduated",
+      "sources": 2,
+      "total": 2,
+      "writers": 2,
+      "votes": 0
+    },
+    "graduation date": {
+      "term": "graduated",
+      "sources": 2,
+      "total": 2,
+      "writers": 2,
+      "votes": 0
+    },
+    "height": {
+      "term": "feet",
+      "sources": 8,
+      "total": 8,
+      "writers": 5,
+      "votes": 8
+    },
+    "height above sea level": {
+      "term": "feet",
+      "sources": 2,
+      "total": 2,
+      "writers": 2,
+      "votes": 2
+    },
+    "height in feet": {
+      "term": "feet",
+      "sources": 4,
+      "total": 4,
+      "writers": 4,
+      "votes": 4
+    },
+    "largest": {
+      "term": "tons",
+      "sources": 3,
+      "total": 3,
+      "writers": 3,
+      "votes": 3
+    },
+    "largest reported tonnage": {
+      "term": "tons",
+      "sources": 3,
+      "total": 3,
+      "writers": 3,
+      "votes": 3
+    },
+    "later": {
+      "term": "opened",
+      "sources": 2,
+      "total": 2,
+      "writers": 2,
+      "votes": 0
+    },
+    "launched": {
+      "term": "launched",
+      "sources": 3,
+      "total": 3,
+      "writers": 3,
+      "votes": 1
+    },
+    "launched last": {
+      "term": "launched",
+      "sources": 3,
+      "total": 3,
+      "writers": 3,
+      "votes": 1
+    },
+    "length": {
+      "term": "miles",
+      "sources": 5,
+      "total": 5,
+      "writers": 4,
+      "votes": 5
+    },
+    "length in miles": {
+      "term": "miles",
+      "sources": 3,
+      "total": 3,
+      "writers": 3,
+      "votes": 3
+    },
+    "level": {
+      "term": "feet",
+      "sources": 2,
+      "total": 2,
+      "writers": 2,
+      "votes": 2
+    },
+    "marriage": {
+      "term": "married",
+      "sources": 4,
+      "total": 4,
+      "writers": 4,
+      "votes": 1
+    },
+    "marriage date": {
+      "term": "married",
+      "sources": 2,
+      "total": 2,
+      "writers": 2,
+      "votes": 1
+    },
+    "marriage year": {
+      "term": "married",
+      "sources": 2,
+      "total": 2,
+      "writers": 2,
+      "votes": 0
+    },
+    "married": {
+      "term": "married",
+      "sources": 2,
+      "total": 2,
+      "writers": 2,
+      "votes": 1
+    },
+    "married earlier": {
+      "term": "married",
+      "sources": 2,
+      "total": 2,
+      "writers": 2,
+      "votes": 1
+    },
+    "miles": {
+      "term": "miles",
+      "sources": 9,
+      "total": 9,
+      "writers": 4,
+      "votes": 5
+    },
+    "opened": {
+      "term": "opened",
+      "sources": 5,
+      "total": 5,
+      "writers": 4,
+      "votes": 0
+    },
+    "opened later": {
+      "term": "opened",
+      "sources": 2,
+      "total": 2,
+      "writers": 2,
+      "votes": 0
+    },
+    "patented": {
+      "term": "patented",
+      "sources": 2,
+      "total": 3,
+      "writers": 2,
+      "votes": 1
+    },
+    "patented last": {
+      "term": "patented",
+      "sources": 2,
+      "total": 3,
+      "writers": 2,
+      "votes": 1
+    },
+    "population": {
+      "term": "inhabitants",
+      "sources": 3,
+      "total": 3,
+      "writers": 3,
+      "votes": 3
+    },
+    "publication": {
+      "term": "published",
+      "sources": 4,
+      "total": 4,
+      "writers": 3,
+      "votes": 0
+    },
+    "publication year": {
+      "term": "published",
+      "sources": 4,
+      "total": 4,
+      "writers": 3,
+      "votes": 0
+    },
+    "reported": {
+      "term": "tons",
+      "sources": 5,
+      "total": 7,
+      "writers": 3,
+      "votes": 5
+    },
+    "reported area in square miles": {
+      "term": "square",
+      "sources": 2,
+      "total": 2,
+      "writers": 2,
+      "votes": 2
+    },
+    "reported tonnage": {
+      "term": "tons",
+      "sources": 2,
+      "total": 2,
+      "writers": 2,
+      "votes": 2
+    },
+    "sea": {
+      "term": "feet",
+      "sources": 2,
+      "total": 2,
+      "writers": 2,
+      "votes": 2
+    },
+    "signed": {
+      "term": "signed",
+      "sources": 3,
+      "total": 3,
+      "writers": 3,
+      "votes": 0
+    },
+    "square": {
+      "term": "square",
+      "sources": 4,
+      "total": 4,
+      "writers": 4,
+      "votes": 4
+    },
+    "tonnage": {
+      "term": "tons",
+      "sources": 7,
+      "total": 7,
+      "writers": 4,
+      "votes": 6
+    },
+    "total": {
+      "term": "species",
+      "sources": 2,
+      "total": 2,
+      "writers": 2,
+      "votes": 2
+    },
+    "total number": {
+      "term": "species",
+      "sources": 2,
+      "total": 2,
+      "writers": 2,
+      "votes": 2
+    }
+  },
+  "model": {
+    "feature": "margin",
+    "threshold": 10,
+    "samples": 60,
+    "accepted": 13,
+    "correct": 12,
+    "digest": "23c07b2b20424af835d9445072ec357a070391834f55221bf9ebc9a8c81074ae"
+  }
+}

@@ -1,0 +1,17 @@
+fari 4
+
+type Percent = Range<0,100>
+type Feature = Ascii<4,9>
+
+# A missing source is never eligible, even for the unfiltered baseline.
+export decision trust(feature: Feature, threshold: Percent, coverage: Percent, margin: Percent, agreement: Percent, support: Percent, proximity: Percent) -> Bool ! {}
+    let passes = match feature
+        "coverage" -> coverage >= threshold
+        "margin" -> margin >= threshold
+        "agreement" -> agreement >= threshold
+        "support" -> support >= threshold
+        "proximity" -> proximity >= threshold
+        _ -> false
+    end
+    return coverage > 0 and passes
+end

@@ -1,0 +1,19 @@
+fari 4
+
+# Route by lexical evidence. An exact tie keeps the earlier source.
+export refrain prefer(score: UInt, incumbent: UInt) -> Bool ! {}
+    return score > incumbent
+end
+
+# Leave the answer uncredited if any part of the evidence chain fails.
+export refrain grounded(winner: Bool, values: Bool, sources: Bool) -> Bool ! {}
+    return winner and values and sources
+end
+
+# The model selects the operation. Keep only the leading observed value.
+export refrain leads(candidate: UInt, incumbent: UInt, maximum: Bool) -> Bool ! {}
+    return match maximum
+        true -> candidate > incumbent
+        _ -> candidate < incumbent
+    end
+end

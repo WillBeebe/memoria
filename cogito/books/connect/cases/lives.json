@@ -1,0 +1,154 @@
+[
+  {
+    "id": "life01",
+    "ask": "Who was born first, Pierre Augereau or Sir John Sinclair?",
+    "rule": "min",
+    "parts": [
+      {
+        "book": 2845,
+        "clue": "In what year was Pierre Augereau born in Paris?",
+        "value": 1757,
+        "quote": "Pierre Augereau was born in Paris in 1757."
+      },
+      {
+        "book": 3304,
+        "clue": "In what year was Sir John Sinclair born at Thurso Castle?",
+        "value": 1754,
+        "quote": "Sir John Sinclair was born in 1754 at Thurso Castle."
+      }
+    ]
+  },
+  {
+    "id": "life02",
+    "ask": "Which happened later, Monk becoming Bishop of Gloucester or George Johnston becoming a sub-agent of Indian Affairs?",
+    "rule": "max",
+    "parts": [
+      {
+        "book": 3719,
+        "clue": "In what year did Monk become Bishop of Gloucester?",
+        "value": 1830,
+        "quote": "Monk became Bishop of Gloucester in 1830."
+      },
+      {
+        "book": 753,
+        "clue": "When was George Johnston appointed Sub-agent of Indian Affairs?",
+        "value": 1826,
+        "quote": "George Johnston was appointed Sub-agent of Indian Affairs at this point in 1826,"
+      }
+    ]
+  },
+  {
+    "id": "life03",
+    "ask": "Which musician married earlier, Lilli Lehmann or Marie Soldat?",
+    "rule": "min",
+    "parts": [
+      {
+        "book": 8100,
+        "clue": "In what year did Lilli Lehmann marry Paul Kalisch, the tenor from Berlin?",
+        "value": 1888,
+        "quote": "In 1888 Lilli Lehmann married Paul Kalisch, of Berlin, a tenor singer of good repute."
+      },
+      {
+        "book": 1529,
+        "clue": "When did Marie Soldat marry a lawyer named Roeger?",
+        "value": 1889,
+        "quote": "In 1889 Marie Soldat married a lawyer named Roeger, but did not retire from her profession."
+      }
+    ]
+  },
+  {
+    "id": "life04",
+    "ask": "Which officer graduated later, Torbert or Custer?",
+    "rule": "max",
+    "parts": [
+      {
+        "book": 4232,
+        "clue": "In what year did Torbert graduate from the Military Academy and receive a commission in the infantry?",
+        "value": 1855,
+        "quote": "Torbert graduated from the Military Academy in 1855, and was commissioned in the infantry,"
+      },
+      {
+        "book": 5385,
+        "clue": "When did Cadet Custer graduate from West Point and hurry to the front?",
+        "value": 1861,
+        "quote": "Cadet Custer graduated from West Point in 1861, and hurried to the front at once,"
+      }
+    ]
+  },
+  {
+    "id": "life05",
+    "ask": "Who entered a military academy first, Cadet Flipper or Gordon?",
+    "rule": "min",
+    "parts": [
+      {
+        "book": 2953,
+        "clue": "In what year did Cadet Flipper enter the Military Academy at West Point?",
+        "value": 1873,
+        "quote": "by West Point. In 1873 Cadet Flipper entered the Military Academy."
+      },
+      {
+        "book": 4180,
+        "clue": "When did Gordon enter the Royal Military Academy at Woolwich?",
+        "value": 1848,
+        "quote": "Gordon entered the Royal Military Academy at Woolwich in 1848,"
+      }
+    ]
+  },
+  {
+    "id": "life06",
+    "ask": "Who died later, Vittoria Colonna or Duke Francesco Maria della Rovere?",
+    "rule": "max",
+    "parts": [
+      {
+        "book": 9626,
+        "clue": "In what year did Vittoria Colonna die at Rome?",
+        "value": 1547,
+        "quote": "Vittoria Colonna died at Rome, in 1547."
+      },
+      {
+        "book": 837,
+        "clue": "When did Duke Francesco Maria della Rovere die, leaving his son Guidobaldo as his successor?",
+        "value": 1538,
+        "quote": "The Duke Francesco Maria della Rovere died in 1538, and was succeeded by his son, Guidobaldo II."
+      }
+    ]
+  },
+  {
+    "id": "life07",
+    "ask": "Whose death came first, Breame Skepper's or Dora Wordsworth's?",
+    "rule": "min",
+    "parts": [
+      {
+        "book": 9216,
+        "clue": "In what year did Breame Skepper die, leaving a wife and six children?",
+        "value": 1837,
+        "quote": "Breame Skepper died (May 1837), leaving a wife and six children."
+      },
+      {
+        "book": 1118,
+        "clue": "In which year did Dora Wordsworth die in July?",
+        "value": 1847,
+        "quote": "Dora Wordsworth died in July 1847."
+      }
+    ]
+  },
+  {
+    "id": "life08",
+    "ask": "Which marriage took place later, Robert Stephenson's to Frances or Cosima's to Hans von Buelow?",
+    "rule": "max",
+    "parts": [
+      {
+        "book": 4891,
+        "clue": "When did Robert Stephenson marry Frances, the daughter of John Sanderson?",
+        "value": 1829,
+        "quote": "In 1829 Robert Stephenson married Frances, daughter of John Sanderson,"
+      },
+      {
+        "book": 922,
+        "clue": "In what year did Cosima marry Hans von Buelow?",
+        "value": 1857,
+        "quote": "Cosima had married Hans von Buelow in 1857."
+      }
+    ]
+  }
+]

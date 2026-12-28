@@ -1,0 +1,226 @@
+[
+  {
+    "book": 123,
+    "text": "THE OREGON TRAIL by Francis Parkman, Jr.",
+    "person": "Francis Parkman, Jr.",
+    "kind": "work",
+    "value": "THE OREGON TRAIL"
+  },
+  {
+    "book": 136,
+    "text": "SWORD BLADES AND POPPY SEED by Amy Lowell",
+    "person": "Amy Lowell",
+    "kind": "work",
+    "value": "SWORD BLADES AND POPPY SEED"
+  },
+  {
+    "book": 294,
+    "text": "THE GOLDEN LEGEND BY HENRY WADSWORTH LONGFELLOW",
+    "person": "HENRY WADSWORTH LONGFELLOW",
+    "kind": "work",
+    "value": "THE GOLDEN LEGEND"
+  },
+  {
+    "book": 402,
+    "text": "Richard Henry Dana was born at Cambridge, Massachusetts, on August 1, 1815.",
+    "person": "Richard Henry Dana",
+    "kind": "birth",
+    "value": "Cambridge"
+  },
+  {
+    "book": 682,
+    "text": "TESS OF THE D'URBERVILLES A Pure Woman Faithfully presented by THOMAS HARDY",
+    "person": "Thomas Hardy",
+    "kind": "work",
+    "value": "TESS OF THE D'URBERV.ILLES"
+  },
+  {
+    "book": 727,
+    "text": "OLD SAINT PAUL'S _A TALE OF THE PLAGUE AND THE FIRE_ BY WILLIAM HARRISON AINSWORTH",
+    "person": "William Harrison Ainsworth",
+    "kind": "work",
+    "value": "OLD SAINT PAUL'S _A TALE OF THE PLAGUE AND THE FIRE_"
+  },
+  {
+    "book": 794,
+    "text": "Prosper Merimee was born in Paris on September 23, 1803.",
+    "person": "Prosper Merimee",
+    "kind": "birth",
+    "value": "Paris"
+  },
+  {
+    "book": 930,
+    "text": "THE JOURNAL OF A VOYAGE TO LISBON by Henry Fielding",
+    "person": "Henry Fielding",
+    "kind": "work",
+    "value": "THE JOURNAL OF A VOYAGE TO LISBON"
+  },
+  {
+    "book": 951,
+    "text": "PENROD AND SAM By Booth Tarkington",
+    "person": "Booth Tarkington",
+    "kind": "work",
+    "value": "PENROD AND SAM"
+  },
+  {
+    "book": 1043,
+    "text": "Samuel Taylor Coleridge was born at Ottery St. Mary, in the county of Devon, on October 21, 1772.",
+    "person": "Samuel Taylor Coleridge",
+    "kind": "birth",
+    "value": "Ottery St. Mary"
+  },
+  {
+    "book": 1049,
+    "text": "LETTERS OF TRAVEL (1892-1913) BY RUDYARD KIPLING",
+    "person": "Rudyard Kipling",
+    "kind": "work",
+    "value": "LETTERS OF TRAVEL (1892-1913)"
+  },
+  {
+    "book": 1089,
+    "text": "Sidney Lanier was born in Macon, Ga., February 3, 1842.",
+    "person": "Sidney Lanier",
+    "kind": "birth",
+    "value": "Macon"
+  },
+  {
+    "book": 1120,
+    "text": "SAPPHO ONE HUNDRED LYRICS BY BLISS CARMAN",
+    "person": "Bliss Carman",
+    "kind": "work",
+    "value": "Sappho One Hundred Lyrics"
+  },
+  {
+    "book": 1388,
+    "text": "GREAT EXPECTATIONS [1867 Edition] by Charles Dickens",
+    "person": "Charles Dickens",
+    "kind": "work",
+    "value": "GREAT EXPECTATIONS"
+  },
+  {
+    "book": 1585,
+    "text": "THE MOONSTONE A Romance by Wilkie Collins",
+    "person": "Wilkie Collins",
+    "kind": "work",
+    "value": "THE MOONSTONE"
+  },
+  {
+    "book": 2006,
+    "text": "Francis Parkman was born in Boston on September 16, 1822.",
+    "person": "Francis Parkman",
+    "kind": "birth",
+    "value": "Boston"
+  },
+  {
+    "book": 2063,
+    "text": "Herman Melville was born in New York on August 1,1819, and received his early education in that city.",
+    "person": "Herman Melville",
+    "kind": "birth",
+    "value": "New York"
+  },
+  {
+    "book": 2311,
+    "text": "Alphonse Daudet was born at Nimes on the 13th of May, 1840.",
+    "person": "Alphonse Daudet",
+    "kind": "birth",
+    "value": "Nimes"
+  },
+  {
+    "book": 2677,
+    "text": "A NEW ENGLAND GIRLHOOD OUTLINED FROM MEMORY By LUCY LARCOM",
+    "person": "Lucy Larcom",
+    "kind": "work",
+    "value": "A NEW ENGLAND GIRLHOOD OUTLINED FROM MEMORY"
+  },
+  {
+    "book": 2786,
+    "text": "William Harrison Ainsworth was born in King Street, Manchester, February 4, 1805,",
+    "person": "William Harrison Ainsworth",
+    "kind": "birth",
+    "value": "Manchester"
+  },
+  {
+    "book": 2836,
+    "text": "THE STORY OF MY LIFE By Helen Keller",
+    "person": "Helen Keller",
+    "kind": "work",
+    "value": "THE STORY OF MY LIFE"
+  },
+  {
+    "book": 3075,
+    "text": "CARMEN by Prosper Merimee Translated by Lady Mary Loyd",
+    "person": "Prosper Merimee",
+    "kind": "work",
+    "value": "CARMEN"
+  },
+  {
+    "book": 3334,
+    "text": "Charles Dickens was born at Landport in Portsea, on the 7th of February, 1812.",
+    "person": "Charles Dickens",
+    "kind": "birth",
+    "value": "Portsea"
+  },
+  {
+    "book": 5067,
+    "text": "Maurice Maeterlinck was born in Ghent, Belgium, August 29, 1862.",
+    "person": "Maurice Maeterlinck",
+    "kind": "birth",
+    "value": "Ghent"
+  },
+  {
+    "book": 6447,
+    "text": "Walt Whitman was born at West Hills, Long Island, May 30, 1819,",
+    "person": "Walt Whitman",
+    "kind": "birth",
+    "value": "West Hills"
+  },
+  {
+    "book": 6494,
+    "text": "Lucy Larcom was born in Beverly, Mass., in 1826.",
+    "person": "Lucy Larcom",
+    "kind": "birth",
+    "value": "Beverly"
+  },
+  {
+    "book": 6581,
+    "text": "Rudyard Kipling was born at Bombay on the 30th of December, 1865.",
+    "person": "Rudyard Kipling",
+    "kind": "birth",
+    "value": "Bombay"
+  },
+  {
+    "book": 7287,
+    "text": "SOME RAMBLING NOTES OF AN IDLE EXCURSION by Mark Twain",
+    "person": "Mark Twain",
+    "kind": "work",
+    "value": "SOME RAMBLING NOTES OF AN IDLE EXCURSION"
+  },
+  {
+    "book": 8268,
+    "text": "Henry Wadsworth Longfellow was born in Portland, Maine, February 27, 1807,",
+    "person": "Henry Wadsworth Longfellow",
+    "kind": "birth",
+    "value": "Portland"
+  },
+  {
+    "book": 8914,
+    "text": "Booth Tarkington was born in Indianapolis, Indiana, July 29, 1869.",
+    "person": "Booth Tarkington",
+    "kind": "birth",
+    "value": "Indianapolis"
+  },
+  {
+    "book": 9180,
+    "text": "Thomas Carlyle was born at Ecclefechan, in a house still standing,",
+    "person": "Thomas Carlyle",
+    "kind": "birth",
+    "value": "Ecclefechan"
+  },
+  {
+    "book": 9865,
+    "text": "All the Days of My Life: An Autobiography The Red Leaves of a Human Heart By Amelia E. Barr",
+    "person": "Amelia E. Barr",
+    "kind": "work",
+    "value": "All the Days of My Life"
+  }
+]

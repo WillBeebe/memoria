@@ -1,0 +1,154 @@
+[
+  {
+    "id": "world01",
+    "ask": "Which place has the greater reported elevation in feet, Lombak Hill or Naini Tal?",
+    "rule": "max",
+    "parts": [
+      {
+        "book": 4521,
+        "clue": "How many feet high is Lombak Hill, described as sloping gradually from the peak to the sea?",
+        "value": 7000,
+        "quote": "Lombak Hill, 7000 feet high, sloping gradually from the peak to the sea,"
+      },
+      {
+        "book": 4524,
+        "clue": "What height in feet above the level of the sea is given for Naini Tal as the expedition prepares to enter the Unknown Land?",
+        "value": 6407,
+        "quote": "Naini Tal is 6407 feet above the level of the sea."
+      }
+    ]
+  },
+  {
+    "id": "world02",
+    "ask": "Which mountain has the lower reported height in feet, Corcovado or Lippavara?",
+    "rule": "min",
+    "parts": [
+      {
+        "book": 701,
+        "clue": "How many feet high is the Corcovado in the chain of mountains surrounding Rio Janeiro?",
+        "value": 2100,
+        "quote": "a tolerably high chain of mountains (among which is the Corcovado, 2,100 feet high),"
+      },
+      {
+        "book": 3522,
+        "clue": "What altitude in feet is given for Lippavara, the highest mountain in that part of Lapland?",
+        "value": 1900,
+        "quote": "Lippavara, which is the highest in this part of Lapland, having an altitude of 1900 feet"
+      }
+    ]
+  },
+  {
+    "id": "world03",
+    "ask": "Which reported distance is shorter in miles, Olean to New York or Baton Rouge to New Orleans?",
+    "rule": "min",
+    "parts": [
+      {
+        "book": 915,
+        "clue": "When the western end of the wire reached Olean, N.Y., how many miles was it from New York?",
+        "value": 400,
+        "quote": "the western end of this remarkable wire reached Olean, N.Y., 400 miles from New York,"
+      },
+      {
+        "book": 596,
+        "clue": "When the travelers passed Baton Rouge in the dark, how many miles from New Orleans was it?",
+        "value": 140,
+        "quote": "It was consequently dark when we passed Baton Rouge, 140 miles from New Orleans."
+      }
+    ]
+  },
+  {
+    "id": "world04",
+    "ask": "Which property is listed with fewer acres, Lincoln Park or the Forrestville Community's land?",
+    "rule": "min",
+    "parts": [
+      {
+        "book": 9756,
+        "clue": "How many acres did Lincoln Park contain in the account of Chicago's lakeside refuge during the great fire?",
+        "value": 310,
+        "quote": "Lincoln Park, lying upon the lake to the northward, contains 310 acres,"
+      },
+      {
+        "book": 9849,
+        "clue": "How many acres of land are listed for the Forrestville Community in Indiana?",
+        "value": 325,
+        "quote": "Forrestville Community; Indiana; \"over 60 members;\" 325 acres of land;"
+      }
+    ]
+  },
+  {
+    "id": "world05",
+    "ask": "Which reported species count is greater, the Bohemian Cephalopoda or the ferns cited as evidence about climate?",
+    "rule": "max",
+    "parts": [
+      {
+        "book": 8929,
+        "clue": "How many species of Cephalopoda does M. Barrande enumerate in Bohemia alone?",
+        "value": 253,
+        "quote": "M. Barrande enumerates, in Bohemia alone, the astonishing number of 253 species of Cephalopoda."
+      },
+      {
+        "book": 8146,
+        "clue": "How many species of ferns, some arborescent, are cited when discussing a warm and uniform temperature in high latitudes?",
+        "value": 250,
+        "quote": "temperature in high latitudes, from the presence of 250 species of ferns, some of them arborescent,"
+      }
+    ]
+  },
+  {
+    "id": "world06",
+    "ask": "Which vessel has the larger reported tonnage, the Beagle or the Caledonia?",
+    "rule": "max",
+    "parts": [
+      {
+        "book": 2079,
+        "clue": "How many tons was the barque H.M.S. Beagle under Capt. FitzRoy on the circumnavigation?",
+        "value": 235,
+        "quote": "in H.M.S. \"Beagle\", a barque of 235 tons carrying 6 guns, under Capt. FitzRoy."
+      },
+      {
+        "book": 8027,
+        "clue": "What weight in tons was used to calculate the steamer Caledonia's transit payment?",
+        "value": 4125,
+        "quote": "our steamer \"Caledonia\" paid for her weight of 4,125 tons,"
+      }
+    ]
+  },
+  {
+    "id": "world07",
+    "ask": "Which area is smaller in square miles, the former grand duchy of Lithuania or Hungary's Aljoela plains?",
+    "rule": "min",
+    "parts": [
+      {
+        "book": 8613,
+        "clue": "How many square miles did Lithuania contain as an independent grand duchy before its union with Poland?",
+        "value": 60000,
+        "quote": "Lithuania, once an independent grand duchy containing 60,000 square miles which was united to Poland"
+      },
+      {
+        "book": 7087,
+        "clue": "How many square miles are attributed to Hungary's majestic Aljoela, or plains?",
+        "value": 5400,
+        "quote": "its majestic Aljoela, or plains, which extend over an area of 5,400 square miles,"
+      }
+    ]
+  },
+  {
+    "id": "world08",
+    "ask": "Which total is greater, the beetle species inhabiting Madeira or those common to North America, Northern Asia and Europe?",
+    "rule": "max",
+    "parts": [
+      {
+        "book": 1097,
+        "clue": "In Wollaston's observation about beetles deficient in wings, how many species in total inhabited Madeira?",
+        "value": 550,
+        "quote": "200 beetles, out of the 550 species inhabiting Madeira, are so far deficient in wings"
+      },
+      {
+        "book": 8154,
+        "clue": "How many species of Coleoptera are enumerated as common to North America, Northern Asia and Europe?",
+        "value": 487,
+        "quote": "He enumerates 487 species of _Coleoptera_ as being common to North America, Northern Asia, and Europe,"
+      }
+    ]
+  }
+]
