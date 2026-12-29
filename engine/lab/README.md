@@ -8,7 +8,7 @@ All 36 questions used new calls without previous messages.
 
 ## Try one signed exchange
 
-Use sibling Memoria and Nectere checkouts with Go 1.26+, the pinned Go
+Use sibling Memoria and Nectere checkouts with Go 1.27+, the pinned Go
 modules cached, and local Unix sockets. Run from the Memoria root.
 
 ```sh

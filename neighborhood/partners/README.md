@@ -38,7 +38,7 @@ The [Fari rules](policy.fari) add two confidence points on a match and subtract 
 
 The Memoria room `neighbor-relationships-v1` stores exact selected-edge counts, local confidence, the archive and search cursors. The [initial room](results/seed0.json) and [updated room](results/updated0.json) are the first world's snapshots after 10,000 and 20,000 practice windows. [Initial digests](results/history.json) and [final digests](results/retry.json) cover all eight. The follow-up resumed every bounded reader at window 15,000. Every subsequent route and the final saved bytes matched uninterrupted copies.
 
-Run from the Memoria repository root using Go 1.26+.
+Run from the Memoria repository root using Go 1.27+.
 
 ```sh
 make partners

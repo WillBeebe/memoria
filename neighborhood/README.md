@@ -31,7 +31,7 @@ In the four-district reader each group asks at most one peer. The eight sibling 
 
 ## Reproduce and integrate
 
-From the repository root use Go 1.26 or later.
+From the repository root use Go 1.27 or later.
 
 ```sh
 make neighborhood

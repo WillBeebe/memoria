@@ -1,6 +1,6 @@
 # Reader and publisher guide
 
-Start with the [local walkthrough](../README.md#try-it-in-a-minute). Run `make native` once from the Memoria checkout with Go 1.26 or newer. Use `build/memoria` for the examples below. Only the local publisher needs write access to the shared directory.
+Start with the [local walkthrough](../README.md#try-it-in-a-minute). Run `make native` once from the Memoria checkout with Go 1.27 or newer. Use `build/memoria` for the examples below. Only the local publisher needs write access to the shared directory.
 
 ## 1. Give each population a room
 

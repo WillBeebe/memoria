@@ -165,7 +165,7 @@ title. It has a different task and output format from the five-writer run.
 
 ## Replay
 
-From the Memoria root, use Go 1.26 or later. No model, corpus, browser
+From the Memoria root, use Go 1.27 or later. No model, corpus, browser
 service or network is required to regenerate the scores or the HTML.
 
 ```sh

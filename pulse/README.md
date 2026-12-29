@@ -1,6 +1,6 @@
 # Asynchronous curiosity
 
-[Try the interactive comparison](https://fari.fyi/memoria/pulse.html) or run `make pulse` from the repository root with Go 1.26 or later. The scheduler, synthetic data generator, replay, scorer and tests use the Go standard library and compiled Fari. No model or network connection is required.
+[Try the interactive comparison](https://fari.fyi/memoria/pulse.html) or run `make pulse` from the repository root with Go 1.27 or later. The scheduler, synthetic data generator, replay, scorer and tests use the Go standard library and compiled Fari. No model or network connection is required.
 
 **A quiet neighborhood can leave its timer alone while a different one asks for more evidence.** On identical simulated service traces, independent clocks finished the fixed workload in **76.15% less time**. With adaptive sleep the live reader recovered an isolated relationship in a median 88.5 ticks, compared with 208 for the barrier and 44 for continuous independent service.
 

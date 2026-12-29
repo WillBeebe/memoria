@@ -37,7 +37,7 @@ When every signal slowed in the original test, a frozen forecast got 3 of 1,000 
 
 ## Run or reuse it
 
-From the repository root, Go 1.26+ and the checked-in Fari output are sufficient for the offline replay.
+From the repository root, Go 1.27+ and the checked-in Fari output are sufficient for the offline replay.
 
 ```sh
 make speculate

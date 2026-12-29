@@ -121,7 +121,7 @@ from the library, so they are a small, selected sample.
 
 ## Reproduce
 
-From the Memoria root with Go 1.26 or newer, replay saved responses and
+From the Memoria root with Go 1.27 or newer, replay saved responses and
 produce the self-contained interactive report. Neither requires a GPU.
 
 ```sh
