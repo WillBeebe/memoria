@@ -89,8 +89,8 @@ func (v Intent) Validate() error {
 			return fmt.Errorf("length %d outside [1,32]", len(v.inspectGate_id))
 		}
 		for f4v1 := 0; f4v1 < len(v.inspectGate_id); f4v1++ {
-			if v.inspectGate_id[f4v1] > 0x7f {
-				return errors.New("invalid ASCII string: non-ASCII byte")
+			if v.inspectGate_id[f4v1] < 32 || v.inspectGate_id[f4v1] > 126 {
+				return errors.New("invalid ASCII string: expected printable ASCII")
 			}
 		}
 		return nil
@@ -105,8 +105,8 @@ func NewIntentInspectGate(id string) (Intent, error) {
 		return Intent{}, fmt.Errorf("length %d outside [1,32]", len(id))
 	}
 	for f4v2 := 0; f4v2 < len(id); f4v2++ {
-		if id[f4v2] > 0x7f {
-			return Intent{}, errors.New("invalid ASCII string: non-ASCII byte")
+		if id[f4v2] < 32 || id[f4v2] > 126 {
+			return Intent{}, errors.New("invalid ASCII string: expected printable ASCII")
 		}
 	}
 	return Intent{
@@ -138,8 +138,8 @@ func NewGateRow(key string, label string, tier Tier, selected bool) (GateRow, er
 		return GateRow{}, fmt.Errorf("length %d outside [1,32]", len(key))
 	}
 	for f4v3 := 0; f4v3 < len(key); f4v3++ {
-		if key[f4v3] > 0x7f {
-			return GateRow{}, errors.New("invalid ASCII string: non-ASCII byte")
+		if key[f4v3] < 32 || key[f4v3] > 126 {
+			return GateRow{}, errors.New("invalid ASCII string: expected printable ASCII")
 		}
 	}
 	if uint64(len(label)) < 1 || uint64(len(label)) > 128 {
@@ -165,8 +165,8 @@ func (r GateRow) Validate() error {
 		return fmt.Errorf("length %d outside [1,32]", len(r.key))
 	}
 	for f4v4 := 0; f4v4 < len(r.key); f4v4++ {
-		if r.key[f4v4] > 0x7f {
-			return errors.New("invalid ASCII string: non-ASCII byte")
+		if r.key[f4v4] < 32 || r.key[f4v4] > 126 {
+			return errors.New("invalid ASCII string: expected printable ASCII")
 		}
 	}
 	if uint64(len(r.label)) < 1 || uint64(len(r.label)) > 128 {
