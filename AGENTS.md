@@ -14,7 +14,7 @@ Memoria is the source of truth for the predictive bank, the local CLI, the repla
 
 ## Development and verification
 
-- Use Go 1.26+ and run `make verify` for the native bank, CLI and core replay. Use `go test -race -short ./...` for the race checks. Keep these paths free of Node and Python. The historical studies and website use `make legacy-verify` with their original toolchain.
+- Use Go 1.27+ and run `make verify` for the native bank, CLI and core replay. Use `go test -race -short ./...` for the race checks. Keep these paths free of Node and Python. The historical studies and website use `make legacy-verify` with their original toolchain.
 - Edit learning semantics in `shared.fari` and display precision in `precision/policy.fari`. Generated files under `runtime/` are checked in for offline readers. Run `make legacy-runtime` with the pinned compiler after editing Fari, then update the Go policy and source pin tests and run `make verify` and `make legacy-verify`. Review schema changes before mixing old and new snapshots.
 - Keep rooms and sources separate. Preserve exact counters. Reserve full test histories before generating observations. The [numeric handoff](docs/handoff.md) uses a separate Fari bank in `handoff/votes.fari`. Run `make handoff` for its replay. A teacher vote is a forecast. It must never enter the observed event stream.
 - Use `make compose` to replay the [separate-memory experiment](docs/composition.md). Keep the teacher blind to adjacent edges and the student blind to targets. Report single answers, model-predicted states and controller results separately.

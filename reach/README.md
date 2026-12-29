@@ -48,7 +48,7 @@ These are observed rates. Starts can overlap, and each configuration uses the sa
 
 ## Reproduce offline
 
-From the repository root with Go 1.26 or newer, run `make reach`. It generates shuffled 17-byte records, reopens each snapshot into both directories and compares the 88 summaries and full curve digests with the archive. The final snapshot remains in ignored build output. The summary marks the test ceiling with empty failure fields. Each digest covers the corresponding ordered CSV rows, including line endings and excluding the header. Inspect the full 6,016 rows in `build/reach/curves.csv`. For example, this selects the original pooled series at 64 reads with the larger index.
+From the repository root with Go 1.27 or newer, run `make reach`. It generates shuffled 17-byte records, reopens each snapshot into both directories and compares the 88 summaries and full curve digests with the archive. The final snapshot remains in ignored build output. The summary marks the test ceiling with empty failure fields. Each digest covers the corresponding ordered CSV rows, including line endings and excluding the header. Inspect the full 6,016 rows in `build/reach/curves.csv`. For example, this selects the original pooled series at 64 reads with the larger index.
 
 ```sh
 awk -F, 'NR == 1 || ($1 == 0 && $2 == 1048576 && $3 == 262144 && $4 == 64 && $5 == "pooled")' build/reach/curves.csv

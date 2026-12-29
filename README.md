@@ -89,7 +89,7 @@ measurements to the same 24 rooms as the original musical score. A missing edge 
 | **[`CAT-MEM-003`](https://fari.fyi/memoria/engineering.html#dwg-03)** | Fari 4 Routing &amp; Precision Policies | Pure Fari 4 `routing/policy.fari`, pinned training tables, `precision/policy.fari`, and `handoff/votes.fari` forecast isolation |
 | **[`CAT-MEM-004`](https://fari.fyi/memoria/engineering.html#dwg-04)** | Ecosystem Waterline &amp; Metrics v1 | Hard cryptographic authority waterline (`Nexum`/`Fides`/`Speculum`/`Comlink`), Nectere/Comlink/Cogitamus bridges &amp; `memoria-metrics-v1` |
 
-## Try It Locally (Go 1.26+, Zero External Deps)
+## Try It Locally (Go 1.27+, Zero External Deps)
 
 ```sh
 git clone https://github.com/WillBeebe/memoria.git
